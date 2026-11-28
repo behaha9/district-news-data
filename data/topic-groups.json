@@ -1,10 +1,18 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-11-28T20:50:55+08:00",
+  "updated_at": "2026-11-29T07:18:49+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
+        {
+          "id": "20261128-chunglien-delist",
+          "note": "泰山、福壽轉投資的中聯油脂大幅虧損、生產線仍停工，決定撤銷公開發行",
+          "representative": "https://m.cnyes.com/news/id/6674575",
+          "urls": [
+            "https://m.cnyes.com/news/id/6674575"
+          ]
+        },
         {
           "id": "20261121-cna-demand-gap",
           "note": "經濟部協調增產、進口並媒合供貨，沙拉油月需求2.41萬噸，補缺口",
