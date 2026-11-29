@@ -1,7 +1,43 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T12:22:22+08:00",
+ "generated_at": "2026-11-29T16:55:19+08:00",
  "items": [
+  {
+   "id": "20261129-gongguan-fire",
+   "title": "公館商圈知名排骨飯店樓上起火，警消出水灌救",
+   "summary": "11月29日上午台北市羅斯福路三段「大福利排骨」樓上起火，警消到場灌救；適逢假日，商圈周邊人潮眾多。",
+   "category": "商圈動向",
+   "alert": "商圈受災",
+   "published_at": "2026-11-29T13:26:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "台大公館商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "台大公館商圈為115年補助名單，可留意火警是否影響周邊店家營業與人潮。",
+   "sources": [
+    {
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/mirrordaily_100939",
+     "published_at": "2026-11-29T13:26:00+08:00"
+    },
+    {
+     "outlet": "鏡報",
+     "url": "https://www.mirrordaily.news/story/100939",
+     "published_at": "2026-11-29T13:26:00+08:00"
+    },
+    {
+     "outlet": "鏡新聞",
+     "url": "https://www.mnews.tw/external/mirrordaily100939",
+     "published_at": "2026-11-29T13:26:00+08:00"
+    }
+   ],
+   "image": "https://statics-prod.mirrordaily.news/images/08406289-1bfb-49b4-827d-0d414c9bb0df-w1600.webp"
+  },
   {
    "id": "20261127-ipassmoney-kaohsiung-voucher",
    "title": "一卡通協助高雄發放數位券，5天發出4萬張引導人潮至商圈",
@@ -121,6 +157,51 @@
    "image": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a21d2fdc6f7090bc2c16ae44a824ba.jpg"
   },
   {
+   "id": "20261127-hsinchu-oldcity-market",
+   "title": "新竹市「風漫遊 城有味」舊城成果市集12月6日登場",
+   "summary": "新竹市政府12月6日於新竹大遠百一樓廣場舉辦成果市集，集結20個特色攤位，搭配音樂演出與消費滿額兌換活動。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-11-27T17:42:00+08:00",
+   "cities": [
+    "新竹市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "Yahoo奇摩新聞",
+     "url": "https://tw.news.yahoo.com/%E7%AB%B9%E5%B8%82-%E9%A2%A8%E6%BC%AB%E9%81%8A-%E5%9F%8E%E6%9C%89%E5%91%B3-%E6%88%90%E6%9E%9C%E5%B8%82%E9%9B%8612-6%E7%99%BB%E5%A0%B4-094234183.html",
+     "published_at": "2026-11-27T17:42:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261127774449",
+     "published_at": "2026-11-27T11:18:00+08:00"
+    },
+    {
+     "outlet": "LIFE 生活網",
+     "url": "https://life.tw/article/%E6%96%B0%E7%AB%B9%E5%B8%82%E8%88%89%E8%BE%A6-%E9%A2%A8%E6%BC%AB%E9%81%8A-%E5%9F%8E%E6%9C%89%E5%91%B3-%E6%88%90%E6%9E%9C%E5%B8%82%E9%9B%86-12%E6%9C%886%E6%97%A5%E7%99%BB%E5%A0%B4-3237541",
+     "published_at": "2026-11-27T10:59:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7324/9905119",
+     "published_at": "2026-11-27T09:59:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/postwrite/chi/451441",
+     "published_at": "2026-11-27T05:46:00+08:00"
+    },
+    {
+     "outlet": "勁報",
+     "url": "https://twpowernews.com/news_pagein.php?iType=1004&n_id=298315",
+     "published_at": "2026-11-27T00:00:00+08:00"
+    }
+   ],
+   "image": "https://ni.yam.com/20261127/hsinchu_city-serno432e921f-d6ea-4586-b66f-9664b4300867-1-d3afaede4a705778.webp"
+  },
+  {
    "id": "20261127-jins-tianmu-sogo",
    "title": "日本眼鏡品牌JINS進駐遠東SOGO天母店，看準北士科人口紅利",
    "summary": "中華日報報導，JINS於26日宣布進駐遠東SOGO百貨天母店，看準北士科人口紅利與天母捷運路網規劃利多。",
@@ -165,46 +246,6 @@
     }
    ],
    "image": "https://3kingtw.com/wp-content/uploads/2026/11/649213c65e9a397.webp"
-  },
-  {
-   "id": "20261127-hsinchu-oldcity-market",
-   "title": "新竹市「風漫遊 城有味」舊城成果市集12月6日登場",
-   "summary": "新竹市政府12月6日於新竹大遠百一樓廣場舉辦成果市集，集結20個特色攤位，搭配音樂演出與消費滿額兌換活動。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-11-27T11:18:00+08:00",
-   "cities": [
-    "新竹市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261127774449",
-     "published_at": "2026-11-27T11:18:00+08:00"
-    },
-    {
-     "outlet": "LIFE 生活網",
-     "url": "https://life.tw/article/%E6%96%B0%E7%AB%B9%E5%B8%82%E8%88%89%E8%BE%A6-%E9%A2%A8%E6%BC%AB%E9%81%8A-%E5%9F%8E%E6%9C%89%E5%91%B3-%E6%88%90%E6%9E%9C%E5%B8%82%E9%9B%86-12%E6%9C%886%E6%97%A5%E7%99%BB%E5%A0%B4-3237541",
-     "published_at": "2026-11-27T10:59:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7324/9905119",
-     "published_at": "2026-11-27T09:59:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/postwrite/chi/451441",
-     "published_at": "2026-11-27T05:46:00+08:00"
-    },
-    {
-     "outlet": "勁報",
-     "url": "https://twpowernews.com/news_pagein.php?iType=1004&n_id=298315",
-     "published_at": "2026-11-27T00:00:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261127/hsinchu_city-serno432e921f-d6ea-4586-b66f-9664b4300867-1-d3afaede4a705778.webp"
   },
   {
    "id": "20261126-yunlin-excellence-award",
@@ -2156,56 +2197,6 @@
     }
    ],
    "image": "https://images.ctee.com.tw/newsphoto/2026-11-15/1024/20261115700625.jpg"
-  },
-  {
-   "id": "20261110-yunlin-huwei-dounan-award",
-   "title": "雲林虎尾鎮魅力商圈、斗南商圈獲全國卓越商圈獎肯定",
-   "summary": "雲林縣虎尾鎮魅力商圈與斗南商圈在經濟部商業發展署主辦的全國卓越商圈評選中獲獎。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-11-15T15:35:00+08:00",
-   "cities": [
-    "雲林縣"
-   ],
-   "districts": [
-    {
-     "name": "虎尾鎮魅力商圈",
-     "priority": true
-    },
-    {
-     "name": "斗南商圈",
-     "priority": false
-    }
-   ],
-   "admin_note": "虎尾鎮魅力商圈為115年補助名單，獲獎可作為執行成效的參考。",
-   "sources": [
-    {
-     "outlet": "行銷人",
-     "url": "https://www.marketersgo.com/uncategorized/202611/%E5%B0%8F%E9%8E%AE%E9%AD%85%E5%8A%9B%E6%88%90%E5%8A%9F%E5%87%BA%E5%9C%88-%E8%99%8E%E5%B0%BE%E5%95%86%E5%9C%88%E5%A5%AA%E5%A4%A7%E7%8D%8E/",
-     "published_at": "2026-11-15T15:35:00+08:00"
-    },
-    {
-     "outlet": "商傳媒",
-     "url": "https://sunmedia.tw/news/collaborative/1i4pc1MpcXmZHD8KvBPi05uC9hZiCbYotnU4fsG6wR03x47yoHh0zNg8",
-     "published_at": "2026-11-15T15:05:00+08:00"
-    },
-    {
-     "outlet": "17news民生好報",
-     "url": "https://17news.net/archives/345984",
-     "published_at": "2026-11-15T15:05:00+08:00"
-    },
-    {
-     "outlet": "雲林縣政府",
-     "url": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=613563",
-     "published_at": "2026-11-10T15:32:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261110662902",
-     "published_at": "2026-11-10T00:00:00+08:00"
-    }
-   ],
-   "image": "https://secure.gravatar.com/avatar/1d376d4c5e0c105211d0995b2087c627be58097e649e78748f3571367e4399c0?s=96&d=mm&r=g"
   }
  ],
  "discussions": []
