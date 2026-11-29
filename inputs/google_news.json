@@ -1,15 +1,19 @@
 {
- "fetched_at": "2026-11-29T20:50:16+08:00",
+ "fetched_at": "2026-11-30T01:00:43+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 67,
-  "kept": 17,
-  "resolved": 17,
-  "items": 17,
+  "raw": 76,
+  "kept": 22,
+  "resolved": 22,
+  "items": 20,
   "resolve_this_run": {
-   "online": 7
-  }
+   "online": 9
+  },
+  "dropped_old": [
+   "洋流慧聚來了！沈伯洋．蘇巧慧三峽老街掃街（原文日期 2026-10-03）",
+   "老街玩童趣 世代共歡樂 大溪新南老街童玩節（原文日期 2024-04-01）"
+  ]
  },
  "items": [
   {
@@ -33,13 +37,33 @@
    "resolved": true
   },
   {
-   "title": "台中購物節抽出第三台百萬電車 促進東勢商圈發展",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlT2JyQjAyNkI0QjlaTGJ4U0RFYUV4VzFqODNnNGpucEZFeEpMeEt3WklFT1IxbmVMUXZUV2RySXdVU2d1SG1XYkRTNFJ3WnFjUWc?oc=5",
-   "source": "蕃新聞",
-   "source_site": "https://n.yam.com",
-   "published_at": "2026-11-29T17:26+08:00",
+   "title": "南投商圈聯合成果展車埕登場 11個商圈榮獲表揚",
+   "google_url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNMGNldTN0Njc3UHY1LVV2YmxzYjZmLWpJSEhWVmN4N083a3M1aFJkNGJDaWdTaUFNcHQ1c2VYZ0U4NThCV1E5Y2hydHdUS1h4QTF3MkRpYzhiX0FIWjhKZ25iNTlYZllkM1gyb21IUE9QSmpLSWNfQmk5SFZWU1VranNiRFByOHRNN3h1SGJ6UGw1bElqVFI4MEl0eHBwLXlVSnFoSTRtVUpZeU1PU3R1RkgxYi04cUdTb1JFNHN0WDNhSHhuVUxzNXRRVzY5YTJMVkszNjg3ZnJNdVF0VEs5ZjhGbTFwaUtDMU1hZ0N0MjJmNXRMZjRmTDQ4UEpzaXJlZzJqdzduWTVFRU9YMVRGOWh6VDBRQVZzbHJabU9mc3pnWWxwMVJ4Y19hbjcxaFlobkU5V2Y0SnV4V0pWZGRianhyMll1SVlFdGxuT1ZiTnEwaktLNWtudUlvOGM2Y25kZ3pNZ3pjWUhXZw?oc=5",
+   "source": "台灣好新聞",
+   "source_site": "https://www.taiwanhot.net",
+   "published_at": "2026-11-29T18:32+08:00",
    "query": "商圈",
-   "url": "https://n.yam.com/Article/20261129816115",
+   "url": "https://www.taiwanhot.net/news/focus/1155648/%E5%8D%97%E6%8A%95%E5%95%86%E5%9C%88%E8%81%AF%E5%90%88%E6%88%90%E6%9E%9C%E5%B1%95%E8%BB%8A%E5%9F%95%E7%99%BB%E5%A0%B4+11%E5%80%8B%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E8%A1%A8%E6%8F%9A/94/%E5%8D%97%E6%8A%95",
+   "resolved": true
+  },
+  {
+   "title": "南投商圈聯合成果展車埕登場 11商圈榮獲表揚",
+   "google_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzUlNrY2J0OWU5NDZPVURjREwtUWYwdXBTMnVtZmcySVpHZjNoUHhlaG55UUNQRURlUkhGUTM3dlo5dTQ5c2pkVzBSTndzRnh2VFFEUGljNA?oc=5",
+   "source": "觀傳媒",
+   "source_site": "https://www.watchmedia01.com",
+   "published_at": "2026-11-29T17:42+08:00",
+   "query": "商圈",
+   "url": "https://www.watchmedia01.com/archives/575049",
+   "resolved": true
+  },
+  {
+   "title": "台中購物節抽出第三台百萬電車 促進東勢商圈發展",
+   "google_url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNajB1d1c3UFdyQ1J4YURqeUhVblVobWVRWUlLMzBmWVdMdHRsdXV1Y0pwVjI0b0NYRzBZZm41QmFCc2VibS01YXoyT1dvZ21jWWd2YkxsSEFmc1NTQlNXa2pMSVhNWTdBSW82Mm9XMWlJY1J0LTFSdmZhQkpGaDNXeGRIekpIc1VSSVhPMHliNjlIblI4anNRTXdLa2R4cFVndkZSdmdWMGZTb2Zsem5jdWRpU0V4OTdsMHlRN3dnVUVJd2ViNXJ0ZUZkWkRIdmo1VXZxMFFUaHRRZTJWcks3WG9mZWkyQlNweFF5aGo1S2hucFBNTHNHNGZRcTliTUI0Tnp0eWZUMktyWXgzSUFoTWJrOXpxWmZDZGE4Ym9ENHlKQ200RDRoeDhPMFRWSkw0YXdTYW5rVjRtcTMydVlEOWhtS0ZvMUNTd1pCOWdFWk8?oc=5",
+   "source": "LIFE 生活網",
+   "source_site": "https://life.tw",
+   "published_at": "2026-11-29T17:21+08:00",
+   "query": "商圈",
+   "url": "https://life.tw/article/%E5%8F%B0%E4%B8%AD%E8%B3%BC%E7%89%A9%E7%AF%80%E6%8A%BD%E5%87%BA%E7%AC%AC%E4%B8%89%E5%8F%B0%E7%99%BE%E8%90%AC%E9%9B%BB%E8%BB%8A-%E4%BF%83%E9%80%B2%E6%9D%B1%E5%8B%A2%E5%95%86%E5%9C%88%E7%99%BC%E5%B1%95-3240371",
    "resolved": true
   },
   {
@@ -53,13 +77,13 @@
    "resolved": true
   },
   {
-   "title": "南投商圈聯合成果展車埕登場 11個商圈榮獲表揚",
-   "google_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9mXzMxUzNrdXkwODBkVlU5TDRValJyNy12YVl2MmFULUViOEFlREIzYWlsRXluNnBLYzVUdTc0WXdrZw?oc=5",
-   "source": "墨新聞-MORE News",
-   "source_site": "https://more-news.tw",
-   "published_at": "2026-11-29T17:02+08:00",
+   "title": "討論牆 | 快訊／公館商圈驚傳火警！知名排骨飯樓上竄火 假日人潮多警消急灌救",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0X1BLNmljLTJ2YjA0Q2xnMUM4aWQza3BoM21yQUtrWVl5c1ItNXE0ei0wdUxQQS0yeWpLbTVwTTlTbkN2Z2kwNi1fem1HOVhhbTRNRUdmaERFVUt0elFCbE4xOWg?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-11-29T16:48+08:00",
    "query": "商圈",
-   "url": "https://more-news.tw/780916/",
+   "url": "https://today.line.me/tw/v3/posts/list/article/LXoBqqz",
    "resolved": true
   },
   {
@@ -70,6 +94,26 @@
    "published_at": "2026-11-29T16:31+08:00",
    "query": "老街",
    "url": "https://tw.news.yahoo.com/%E6%A9%9F%E6%8D%B7%E9%80%9A%E8%BB%8A10%E5%91%A8%E5%B9%B4%E6%88%BF%E5%83%B9%E6%BC%B2%E5%B9%85%E5%87%BA%E7%88%90-%E9%9D%92%E5%9F%94a18%E7%AB%99%E9%A3%86138-9-%E8%80%81%E8%A1%97%E6%BA%AA%E4%BB%8D%E6%9C%892%E5%AD%97%E9%A0%AD-083100302.html",
+   "resolved": true
+  },
+  {
+   "title": "機捷通車10周年房價漲幅出爐！青埔A18站飆138.9% 老街溪仍有2字頭- 尋夢新聞",
+   "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5URnlZeVZmVlNINHh1SW5NRkpUTzZtb09xOW54Wk1PdE4xc3l1aGptVmtyNVI0Z0E1ZkRaTTB0RklxVDNKdVdIVXIzYXd5b29yT2pIb0dBTDZQQQ?oc=5",
+   "source": "尋夢園聊天室",
+   "source_site": "https://ek21.com",
+   "published_at": "2026-11-29T16:26+08:00",
+   "query": "老街",
+   "url": "https://ek21.com/news/article/ab2ed31c34203c1b",
+   "resolved": true
+  },
+  {
+   "title": "斗六太平老街｜白天也精彩！彩繪燈籠海與小鎮漫遊",
+   "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZVzhHTzNMQTJMWE55NlZiYVVONDdVVGtGc2lSc1ktVHlJYzM5bE1tUFprRmNyN1R6MmFyQXEzY2JmTUhqdXgxVWVCN1M4MFZlY2ZRdm9PR1h1MUpp?oc=5",
+   "source": "YouTube",
+   "source_site": "https://youtu.be",
+   "published_at": "2026-11-29T08:09+08:00",
+   "query": "老街",
+   "url": "https://youtu.be/1Ws0wcsx1TI?si=DybV99dyJyDvTap1",
    "resolved": true
   },
   {
@@ -113,6 +157,26 @@
    "resolved": true
   },
   {
+   "title": "討論牆 | 鬧區抓人！府中商圈警匪追逐 路人幫壓制",
+   "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hS3c1MXlDZlRWSm1QR2FKNUNoQ09NQlZGYzBrU01TMXl4YVlZWVJiVjJsZnFWTl9JWUJ4S1FQZEdWdmJBWnhZNjlaYW9OZVBXOGl3dGZ4T3hHdnoyRUsydUNIQ3I2cjFhTzRHNWUtMzRMVXByZGhV?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-11-28T14:13+08:00",
+   "query": "商圈",
+   "url": "https://today.line.me/tw/v3/posts/list/article/Wx78aJ?utm_source=amp",
+   "resolved": true
+  },
+  {
+   "title": "討論牆 | 出發「埕市鹽遊會」！ 22組表演團體、雙金音樂人帶你穿梭老街區",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02cnJoLU4tTGh1REpHRXowRklJaHYxUEU4dTczZE90SFlVbFVYVm5vR3pBUGhLbld4ekZGOW1lRkxpdko5aFpKTFl3WU9QOWg0NU9ocVdhbWFoNnFuRVY4U29jRU0?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-11-28T11:50+08:00",
+   "query": "老街",
+   "url": "https://today.line.me/tw/v3/posts/list/article/3NjV3Xr",
+   "resolved": true
+  },
+  {
    "title": "北上搵燒肉｜老街地鐵直梯上樓✅生猛脆鰻專人幫烤，仲有和牛新品| U Community 社群平台",
    "google_url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNZGNLVmFmQTluX2VHQk9qaE9qV3dQSlVhcHo4R2JSNFR1QjJKb1lGUEtyVGlfSjVuTjFzaXRnMWo4cFVsM1MzcF9KUmQ3Zkg1VVo2REljbkYzanNvbXVWWjZ6YmdzUGNxaWZ1dW5oSnNaTGp4TjczQ0JicWRkMEo5b2dkdHdhblkwaEVnZVNyUWVUNjd4SWJQa2hUVEhWdHFOUEhfSEJ3UE1qb282d2MwdmFZYjNTM2pOcXdUaFUxaDR0SFFiUE9CQ1FCMFJWQjg0RDM4bzBDX2sxNkJRUzdrRlNnSzRpNE9QdlNiVHduTWNDYmZZbDBIUFY5dzA4akNWaDZBSlZ3bzYtQWRCQWNhV0xOTThheU1kNlJtMWE0eHZZc1NVdFdxX3BEYXZ3SUVwWVJVYTlWTUpFMFh2Q2dhbjc3eHBIZFRIczVsem5Odmttdw?oc=5",
    "source": "U Lifestyle",
@@ -120,16 +184,6 @@
    "published_at": "2026-11-28T08:30+08:00",
    "query": "老街",
    "url": "https://www.ulifestyle.com.hk/community/detailpost/fac65a47-c5fa-4bd0-be4e-a642e54cccbf/%E6%B7%B1%E5%9C%B3%E6%94%BB%E7%95%A5/%E5%8C%97%E4%B8%8A%E6%90%B5%E7%87%92%E8%82%89%E8%80%81%E8%A1%97%E5%9C%B0%E9%90%B5%E7%9B%B4/sukisukiy/126098",
-   "resolved": true
-  },
-  {
-   "title": "这个冬天务必要在香港拍出大片！ 历年最大规模「缤纷冬日巡礼」点亮3大商圈",
-   "google_url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQR0JnZTYwdHQ4bHlIQWl0YTl3ZXJLZDF5bzM0QmVmLXM0X1FlbHE2d0FXUGNFY29oTVFxY2xvVmZ5ZzExVXRqYWdvXzA5Z2VCZXlrTFh3bFBucnMxU1luT3VrcnhwMXVUSnIyY3l0aUdQSzFGS20xeHRpdHFIVDNmYzlVdzhyVVlIS2dPcHlaNTg4V1l6ZkZlMDVMZWJwWmtXNU5kcDdtWFcxWHJsVE16ZVFWY1VyUFpRQ3Rsc1BSYXA0TUQzaldUTnZVOGdWMjczMzlDOWF5WGd4cTBpcjBGMnJNcEh2d0xfdUNXeWZzRzhCY2dHVDA3aFF5Yk9xRDJHTlFlTWNERks2UHRhdjBpY1ZTeVhXT3hrUHRjNW9mbGh3SV9GZzdlUm9xUk1acGdTTDBja2xZcVZmUmFTYWRQbDVkRlA4QkwzeGdvVWRpVDlGdE9PT0dVdjVCM21OTmo3V0tTdEZsemQ2UjFIZVlxMy1PMzBTN1NqNXJON3ZBMW5lQUduQUttSjBqRnk5d2hDREhranRIZGl4SEF5cTBMZ0hOclJYempuQXE3ejhmM3JGOFVDWEd0WXJEWHN6NjFPbWV6MVp5WHBhTUc2YmtrVHJ3M0hfT0VIbnJZ?oc=5",
-   "source": "am730",
-   "source_site": "https://www.am730.com.hk",
-   "published_at": "2026-11-28T07:30+08:00",
-   "query": "商圈",
-   "url": "https://www.am730.com.hk/%E7%89%B9%E5%88%8A/1066178/%E8%BF%99%E4%B8%AA%E5%86%AC%E5%A4%A9%E5%8A%A1%E5%BF%85%E8%A6%81%E5%9C%A8%E9%A6%99%E6%B8%AF%E6%8B%8D%E5%87%BA%E5%A4%A7%E7%89%87-%E5%8E%86%E5%B9%B4%E6%9C%80%E5%A4%A7%E8%A7%84%E6%A8%A1-%E7%BC%A4%E7%BA%B7%E5%86%AC%E6%97%A5%E5%B7%A1%E7%A4%BC-%E7%82%B9%E4%BA%AE3%E5%A4%A7%E5%95%86%E5%9C%88",
    "resolved": true
   },
   {
@@ -160,26 +214,6 @@
    "published_at": "2026-11-28T01:25+08:00",
    "query": "老街",
    "url": "https://travel.yam.com/post/2436",
-   "resolved": true
-  },
-  {
-   "title": "箭鎮不只有老街！從英式木屋走進華人礦工的淘金歲月",
-   "google_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdGdSRlNadks3RFRqUXdKa2ZFUUxINUtFaDNUc2Z2VzA4eURRMVZSLVZYbENqdmJMaFdEVDhLbEYzTU43SnJVUGIxNVdMY2VuekIyYkJoUTM0VFhmZjNMelU0Nm1VUVRfYjlJZVJBT1AzMmVtNE9KMFFHdjJ0aDVJQ1NLd9IBYkFVX3lxTE9oZE1rRmJHcl9KUTBzanFfYlY5OHM5WWF5UUViSzVJc1hwZHVoU0RaOElscGJZSXdCVHB2dnJ5OGNweWtka2FJX2RXcHR1NlBvS2dNekppVGhFbG9TeEtQRGJ3?oc=5",
-   "source": "udn 女子漾",
-   "source_site": "https://woman.udn.com",
-   "published_at": "2026-11-27T22:28+08:00",
-   "query": "老街",
-   "url": "https://woman.udn.com/woman/story/123162/9906664?from=udn-storynewnews_ch4087",
-   "resolved": true
-  },
-  {
-   "title": "楷書換黑體、中文變英文 第二市場新招牌被批「太粗暴」？",
-   "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05ZE4yM2kyRGQ3emZhQURweUZtajB3ZlJ4UnU0ek9McTJvVVV1b1NiSkphY25zYU1RYzZ5WWtDVGhucWtzbmlfMUNHRHVZc2dDd1NZNW1fTldEUEdfT2N4emIzWTdSNWlmbC1z?oc=5",
-   "source": "taichung-estate.com.tw",
-   "source_site": "https://taichung-estate.com.tw",
-   "published_at": "2026-11-27T22:01+08:00",
-   "query": "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業",
-   "url": "https://taichung-estate.com.tw/articles/detail.php?id=11379",
    "resolved": true
   }
  ]
