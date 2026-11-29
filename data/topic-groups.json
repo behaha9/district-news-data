@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-11-29T16:55:19+08:00",
+  "updated_at": "2026-11-29T20:56:43+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -671,6 +671,10 @@
         {
           "url": "https://today.line.me/tw/v3/posts/list/article/vX8KVx8",
           "reason": "國外新聞（橄欖油國際價格），與食用油缺貨議題無關"
+        },
+        {
+          "url": "https://today.line.me/tw/v3/posts/list/article/oqGXeVN",
+          "reason": "橄欖油得獎宣傳，與食用油缺貨議題無關"
         }
       ]
     }
