@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T07:17:13+08:00",
+ "fetched_at": "2026-11-30T10:47:15+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-11-30T07:17+08:00",
@@ -9836,6 +9836,153 @@
    "checked_at": "2026-11-30T07:17+08:00",
    "status": "error",
    "error": "<urlopen error timed out>"
+  },
+  "https://www.taiwannews.com.tw/zh/news/6482464": {
+   "checked_at": "2026-11-30T10:47+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://www.storm.mg/lifestyle/11183784": {
+   "checked_at": "2026-11-30T10:47+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T09:20+08:00",
+   "site_name": null,
+   "description": "台灣各地老街結合歷史建築、在地小吃、傳統信仰與特色店家，是民眾假日休閒及連假出遊的熱門選擇。根據交通部觀光署最新公布的2026年1至9月統計數據，全台人氣最高的老街由彰化「鹿港老街及周邊地區」奪下，前9個月累計吸引1994萬9695人次；第2名為新北市「瑞芳風景特定區」，累計1845萬550人次，第3名則是「淡水金色水",
+   "cities": {
+    "彰化縣": 4,
+    "新北市": 2,
+    "台北市": 1,
+    "基隆市": 1
+   },
+   "districts": [
+    "九份老街商圈（新北市）",
+    "淡水老街商圈（新北市）",
+    "桂花巷商圈（苗栗縣）",
+    "鹿港老街商圈（彰化縣）"
+   ],
+   "body_chars": 2513,
+   "image": "https://images.storm.mg/cloud/09e22e70abb1fcdb87955cb5fffe5163d85dbc4d.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2158708%2F8loGCdRW9Ow3ugF67LfzV9520Sv5yfj498xjv82n.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.epochtimes.com.tw/n519256/%E8%99%8E%E5%B0%BE%E3%80%81%E6%96%97%E5%8D%97%E5%95%86%E5%9C%88%E7%8D%B2%E5%85%A8%E5%9C%8B%E8%82%AF%E5%AE%9A-%E9%9B%99%E9%9B%99%E6%91%98%E7%8D%8E%E5%B1%95%E5%9C%B0%E6%96%B9%E7%89%B9%E8%89%B2.html": {
+   "checked_at": "2026-11-30T10:47+08:00",
+   "status": 200,
+   "published_at": "2026-11-29T23:48+08:00",
+   "site_name": "台灣大紀元",
+   "description": "雲林商圈發展再獲全國肯定！經濟部商業發展署舉辦的「2026全國卓越商圈評選」，虎尾鎮魅力商圈以「百年糖都·魅力虎尾」為發展主軸，榮獲「魅力特色獎」；斗南一群認真青年商圈創業聯盟協會也獲選「優選商圈」，展現雲林地方商圈的特色與創新能量。縣府建設處長廖政彥代表縣長張麗善前往致贈紅榜，肯定兩個商圈的經營成果。",
+   "cities": {
+    "雲林縣": 5
+   },
+   "districts": [],
+   "body_chars": 596,
+   "image": "https://img.epochtimes.com.tw/upload/images/2026/11/27/887703_medium.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/0M5M9kp": {
+   "checked_at": "2026-11-30T10:47+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 台灣獼猴闖六合商圈！攀牆邊一度搶食　專家：避免驚擾",
+   "cities": {},
+   "districts": [],
+   "body_chars": 119,
+   "image": "https://today-obs.line-scdn.net/0hNa3cHHDLEU4OGg109MxuGTZMHT89fAtHLHgKfSpNH3d3NgZPN3xCLS4TG2IregVPLnlceHkcSX8kIlQYYg/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://today.line.me/tw/v3/posts/list/article/2DJNgQX": {
+   "checked_at": "2026-11-30T10:47+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 南投商圈聯合成果展車埕登場　11商圈榮獲表揚",
+   "cities": {
+    "南投縣": 3
+   },
+   "districts": [],
+   "body_chars": 116,
+   "image": "https://today-obs.line-scdn.net/0hBzj1SFBdHVVXSAA5oXdiAm8eESRkLgdcdS0GY3AcSmR8ZAgCaXtONnscSnkqLFMHdydWMHpMQ2cqf1kFbQ/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.ettoday.net/news/20261130/3280671.htm": {
+   "checked_at": "2026-11-30T10:47+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T08:36+08:00",
+   "site_name": "ETtoday新聞雲",
+   "description": "北市1名男子因發現同居女友手機內有與異性友人的聊天紀錄，心生不滿，雙方爆發口角，他竟拿起女友的手機朝她頭部、臉部砸去，造成女子左眼黃斑部出血，經治療後視力僅剩0.4，且傷害無法復原。女子從此無法騎車，走路容易絆倒，就連原本有興趣的美睫工作也無法從事，因此提告求償1105萬餘元，士林地院判男方應賠償405萬8498元。",
+   "cities": {
+    "台北市": 3,
+    "高雄市": 1
+   },
+   "districts": [],
+   "body_chars": 1199,
+   "image": "https://cdn2.ettoday.net/images/9038/e9038685.png",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ettoday.net/news/20261130/3280707.htm": {
+   "checked_at": "2026-11-30T10:47+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T08:56+08:00",
+   "site_name": "ETtoday新聞雲",
+   "description": "國道3號南向180.6K、台中龍井段今(30日)凌晨3時許傳出一起離奇墜落意外，警方初步調查，一輛自小客行駛至該路段時突然停靠在路肩處，隨後一名25歲男子走下車，並因不明原因自10多公尺高的國道高架橋上墜落；同行友人見狀後連忙報警求救。警消到場後摸黑展開搜救，並於橋下樹林的一處3米深溝渠中尋獲男子，但已經沒有生命徵象，",
+   "cities": {
+    "台中市": 4,
+    "台北市": 2,
+    "高雄市": 1
+   },
+   "districts": [],
+   "body_chars": 782,
+   "image": "https://cdn2.ettoday.net/images/7445/e7445284.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.moneyweekly.com.tw/Home/ChangePage/Article/266211/?Type=3&Line=Home_ArticleSet_103&Page=FCE914305A6531AB6432D7582FBD3210ED807EA1EE4F0EF46B3AD8D7E7A5E9BC32044E43358EF7BE3FFE2B65D95AA3586B10D937329E59C7ED705BACED8B4A93BD912BF951D1FBBCD80C0A736A30F986A1455562434D657A85A3E1709B59167E9BEE9B2534086EF8A781C32F1CBAE04CF19894B679F6BB51E0E34B8F7CFFFA1993B892FE9701BFFBEA26A7C95A43A8A8035E7AD071B2A86625EBE18F5FB640DB0997A73EC1BDF19318838993FDB0258F5EC520735A85015C160A98FFDAC78199D8B3E2D3E29FB4B21A2A5416B5A08750E70368D7628D3640": {
+   "checked_at": "2026-11-30T10:47+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T00:00+08:00",
+   "site_name": "理財周刊",
+   "description": null,
+   "cities": {
+    "雲林縣": 10
+   },
+   "districts": [],
+   "body_chars": 1603,
+   "image": "https://www.moneyweekly.com.tw/Photo/Article/%E6%96%B9%E5%90%91%E6%96%B9%E5%90%91%E7%9B%A4_m2.png",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://funtaipeiasean.travel.taipei/zh-tw/news/details/68394": {
+   "checked_at": "2026-11-30T10:47+08:00",
+   "status": 200,
+   "published_at": "2026-11-24T00:00+08:00",
+   "site_name": "臺北旅遊網",
+   "description": "為持續塑造新北投溫泉商圈的區域品牌，臺北市商業處輔導台北市溫泉發展協會辦理「2026臺北北投花浴衣節」活動，11月22日於七星街盛大登場！2026年活動特別攜手「台北市永樂商圈發展協會」，將北投特有的在地元素&mdash;北投石、地熱谷泉水波紋及在地物產草山柑做了完美結合，經由民眾票選勝出三款花浴衣圖騰於11月22日舞",
+   "cities": {
+    "台北市": 26,
+    "新北市": 8
+   },
+   "districts": [
+    "永樂商圈（台北市）",
+    "新北投溫泉商圈（台北市）",
+    "永樂商圈（彰化縣）"
+   ],
+   "body_chars": 1751,
+   "image": "https://www.travel.taipei/content/images/articles/585151/1024x768_articles-image-tetheobmhus52du1cdhluw.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-24",
+   "date_hint_from": "原文時間"
   }
  }
 }
