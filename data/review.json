@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-11-30T07:17:47+08:00",
+ "updated_at": "2026-11-30T16:55:28+08:00",
  "reviewed": {
   "http://www.legaldaily.com.cn/index_article/content/2026-11/19/content_9493731.html": {
    "decision": "hidden",
@@ -142,10 +142,20 @@
    "reason": "業配遊記",
    "at": "2026-11-28"
   },
+  "https://n.yam.com/Article/20261130612859": {
+   "decision": "kept",
+   "item": "20261129-nantou-district-showcase",
+   "at": "2026-11-30"
+  },
   "https://new-reporter.com/news/334608/": {
    "decision": "kept",
    "item": "20261123-district-carnival-beitou",
    "at": "2026-11-27"
+  },
+  "https://new7.storm.mg/article/5579791": {
+   "decision": "hidden",
+   "reason": "選舉",
+   "at": "2026-11-30"
   },
   "https://news.cts.com.tw/cts/general/202611/202611223104038.html": {
    "decision": "hidden",
@@ -386,6 +396,11 @@
    "decision": "hidden",
    "reason": "房地產",
    "at": "2026-11-27"
+  },
+  "https://www.epochtimes.com.tw/n519256/%E8%99%8E%E5%B0%BE%E3%80%81%E6%96%97%E5%8D%97%E5%95%86%E5%9C%88%E7%8D%B2%E5%85%A8%E5%9C%8B%E8%82%AF%E5%AE%9A-%E9%9B%99%E9%9B%99%E6%91%98%E7%8D%8E%E5%B1%95%E5%9C%B0%E6%96%B9%E7%89%B9%E8%89%B2.html": {
+   "decision": "kept",
+   "item": "20261126-yunlin-excellence-award",
+   "at": "2026-11-30"
   },
   "https://www.fclnews.com/239140/": {
    "decision": "kept",
