@@ -1,14 +1,59 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30T07:23:40+08:00",
+ "generated_at": "2026-11-30T12:22:49+08:00",
  "items": [
+  {
+   "id": "20261130-fenqihu-art-space",
+   "title": "奮起湖老街全新藝文空間試營運開幕",
+   "summary": "報導指奮起湖老街新藝文空間試營運開幕，成為山城文化據點。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-11-30T09:54:00+08:00",
+   "cities": [],
+   "districts": [
+    {
+     "name": "奮起湖老街",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Taiwan News",
+     "url": "https://www.taiwannews.com.tw/zh/news/6482464",
+     "published_at": "2026-11-30T09:54:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "20261125-oldstreet-visitor-rank",
+   "title": "觀光署今年1至9月統計：熱門老街人次排名出爐，榜首吸引1995萬人次",
+   "summary": "風傳媒引述交通部觀光署2026年1至9月統計報導台灣老街人氣排名，指第一名老街吸引1995萬人次。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-11-30T09:20:00+08:00",
+   "cities": [],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "風傳媒",
+     "url": "https://www.storm.mg/lifestyle/11183784",
+     "published_at": "2026-11-30T09:20:00+08:00"
+    },
+    {
+     "outlet": "風傳媒",
+     "url": "https://www.storm.mg/lifestyle/11184317",
+     "published_at": "2026-11-25T15:00:00+08:00"
+    }
+   ],
+   "image": "https://images.storm.mg/cloud/09e22e70abb1fcdb87955cb5fffe5163d85dbc4d.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2158708%2F8loGCdRW9Ow3ugF67LfzV9520Sv5yfj498xjv82n.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+  },
   {
    "id": "20261129-nantou-district-showcase",
    "title": "南投115年度商圈聯合成果展於車埕舉行，11個商圈獲表揚",
    "summary": "南投縣政府建設處29日在水里車埕舉辦商圈聯合成果展，全縣19個商圈齊聚，副縣長為11個獲補助商圈頒獎。",
    "category": "營運與政策",
    "alert": null,
-   "published_at": "2026-11-29T18:32:00+08:00",
+   "published_at": "2026-11-29T21:44:00+08:00",
    "cities": [
     "南投縣"
    ],
@@ -20,6 +65,16 @@
    ],
    "admin_note": "水里坑商圈為115年補助名單，縣級成果展資訊可留意作為執行成效佐證參考。",
    "sources": [
+    {
+     "outlet": "天晴報媒體",
+     "url": "https://news.fclnews.com/61508",
+     "published_at": "2026-11-29T21:44:00+08:00"
+    },
+    {
+     "outlet": "LINE TODAY",
+     "url": "https://today.line.me/tw/v3/posts/list/article/2DJNgQX",
+     "published_at": "2026-11-29T19:00:00+08:00"
+    },
     {
      "outlet": "台灣好新聞",
      "url": "https://www.taiwanhot.net/news/focus/1155648/%E5%8D%97%E6%8A%95%E5%95%86%E5%9C%88%E8%81%AF%E5%90%88%E6%88%90%E6%9E%9C%E5%B1%95%E8%BB%8A%E5%9F%95%E7%99%BB%E5%A0%B4+11%E5%80%8B%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E8%A1%A8%E6%8F%9A/94/%E5%8D%97%E6%8A%95",
@@ -61,7 +116,7 @@
      "published_at": "2026-11-29T00:00:00+08:00"
     }
    ],
-   "image": "https://www.taiwanhot.net/cache/1321421/lg/medias-20261129-6b0becc3b1b7b.jpeg"
+   "image": "https://today-obs.line-scdn.net/0hBzj1SFBdHVVXSAA5oXdiAm8eESRkLgdcdS0GY3AcSmR8ZAgCaXtONnscSnkqLFMHdydWMHpMQ2cqf1kFbQ/w1200"
   },
   {
    "id": "20261129-taichung-festival-dongshi",
@@ -305,7 +360,7 @@
      "published_at": "2026-11-27T00:00:00+08:00"
     }
    ],
-   "image": "https://ni.yam.com/20261127/hsinchu_city-serno432e921f-d6ea-4586-b66f-9664b4300867-1-d3afaede4a705778.webp"
+   "image": "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png"
   },
   {
    "id": "20261118-douliu-lantern-taiping",
@@ -768,24 +823,6 @@
     }
    ],
    "image": "https://s.newtalk.tw/album/news/1074/6b0694c1c82cb.jpg"
-  },
-  {
-   "id": "20261125-oldstreet-visitor-rank",
-   "title": "觀光署今年1至9月統計：熱門老街人次排名出爐，榜首吸引1995萬人次",
-   "summary": "風傳媒引述交通部觀光署2026年1至9月統計報導台灣老街人氣排名，指第一名老街吸引1995萬人次。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-11-25T15:00:00+08:00",
-   "cities": [],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/lifestyle/11184317",
-     "published_at": "2026-11-25T15:00:00+08:00"
-    }
-   ],
-   "image": "https://images.storm.mg/cloud/aa4b35a41534599e87440e648288f3121450c25f.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F1895096%2F20240417-064142_U20715_M947454_3ba8.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
   },
   {
    "id": "20261125-motc-invest-station-district",
@@ -2213,61 +2250,6 @@
    ],
    "admin_note": "中央公園、南華商圈為115年補助名單，活動串聯商圈燈海，可留意商圈參與情形與執行佐證。",
    "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/11/16170311/86009a-20261116155251698-0-1024x676.jpg"
-  },
-  {
-   "id": "20261116-yingge-architects-tour",
-   "title": "新北市建築師公會走訪鶯歌光點，雨中展開陶都老街藝文巡禮",
-   "summary": "新北市建築師公會11月14日走訪鶯歌光點，並在雨中展開陶都鶯歌老街的藝文巡禮。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-11-16T11:01:00+08:00",
-   "cities": [
-    "新北市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261116335895",
-     "published_at": "2026-11-16T11:01:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261116/00450066.202611151603118994m-34c1b49b80a58bae.webp"
-  },
-  {
-   "id": "20261114-bade-3c-dayy",
-   "title": "八德資訊商圈「3C哈樂DAY」14、15日主場週，六組樂團接力開唱",
-   "summary": "臺北市商業處公告八德資訊商圈11月14、15日舉辦3C哈樂DAY，安排六組樂團演出，並有軍武體驗與復古遊戲等活動。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-11-16T09:45:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "八德資訊商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "臺北旅遊網",
-     "url": "https://www.travel.taipei/zh-tw/news/details/68356",
-     "published_at": "2026-11-16T09:45:00+08:00"
-    },
-    {
-     "outlet": "臺北旅遊網",
-     "url": "https://funtaipeiasean.travel.taipei/zh-tw/news/details/68356",
-     "published_at": "2026-11-16T01:45:00+08:00"
-    },
-    {
-     "outlet": "臺北市商業處",
-     "url": "https://www.tcooc.gov.taipei/News_Content.aspx?n=E5927B93F41F8DD4&s=E00D80575E609565",
-     "published_at": "2026-11-14T00:00:00+08:00"
-    }
-   ],
-   "image": "https://www.travel.taipei/content/images/articles/584977/1024x768_articles-image-8q2srfp0ceafkffwto-40a.jpg"
   }
  ],
  "discussions": []
