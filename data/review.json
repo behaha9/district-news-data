@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-11-30T20:52:19+08:00",
+ "updated_at": "2026-12-01T07:23:38+08:00",
  "reviewed": {
   "http://www.legaldaily.com.cn/index_article/content/2026-11/19/content_9493731.html": {
    "decision": "hidden",
@@ -37,10 +37,10 @@
    "reason": "房地產",
    "at": "2026-11-20"
   },
-  "https://hk.crntt.com/crn-webapp/wap/detail.jsp?coluid=92&kindid=0&docid=160289434": {
-   "decision": "hidden",
-   "reason": "選舉",
-   "at": "2026-11-16"
+  "https://hoomedia.com.tw/2026/11/30/184191/": {
+   "decision": "kept",
+   "item": "20261129-nantou-district-showcase",
+   "at": "2026-12-01"
   },
   "https://house.udn.com/house/story/123590/9906704": {
    "decision": "hidden",
@@ -51,11 +51,6 @@
    "decision": "hidden",
    "reason": "業配遊記",
    "at": "2026-11-27"
-  },
-  "https://life.tw/article/%E6%A1%83%E5%B8%82%E5%95%86%E6%A5%AD%E8%BD%89%E5%9E%8B%E6%9C%8D%E5%8B%99%E4%B8%AD%E5%BF%83%E6%9A%A8%E6%A1%83%E9%87%91%E5%A5%BD%E7%A6%AE%E5%A5%BD%E5%BA%97%E6%88%90%E6%9E%9C%E7%99%BC%E8%A1%A8%E6%9C%83-%E5%8A%A9%E5%8A%9B%E5%95%86%E5%9C%88%E8%BD%89%E5%9E%8B%E5%8D%87-3217776": {
-   "decision": "kept",
-   "item": "20261112-taoyuan-biz-transform",
-   "at": "2026-11-16"
   },
   "https://money.udn.com/money/amp/story/12622/9889662": {
    "decision": "hidden",
@@ -147,6 +142,16 @@
    "item": "20261129-nantou-district-showcase",
    "at": "2026-11-30"
   },
+  "https://n.yam.com/Article/20261130726913": {
+   "decision": "kept",
+   "item": "20261129-nantou-district-showcase",
+   "at": "2026-12-01"
+  },
+  "https://n.yam.com/Article/20261130906335": {
+   "decision": "hidden",
+   "reason": "非商圈",
+   "at": "2026-12-01"
+  },
   "https://new-reporter.com/news/334608/": {
    "decision": "kept",
    "item": "20261123-district-carnival-beitou",
@@ -217,11 +222,6 @@
    "reason": "業配遊記",
    "at": "2026-11-29"
   },
-  "https://news.tvbs.com.tw/politics/4051204": {
-   "decision": "hidden",
-   "reason": "選舉",
-   "at": "2026-11-16"
-  },
   "https://news.tvbs.com.tw/politics/4052755": {
    "decision": "hidden",
    "reason": "選舉",
@@ -246,6 +246,11 @@
    "decision": "hidden",
    "reason": "選舉",
    "at": "2026-11-26"
+  },
+  "https://today.line.me/tw/v3/article/YarqMy8": {
+   "decision": "hidden",
+   "reason": "治安車禍",
+   "at": "2026-12-01"
   },
   "https://today.line.me/tw/v3/article/nXpnNRy": {
    "decision": "hidden",
@@ -282,10 +287,10 @@
    "reason": "非商圈",
    "at": "2026-11-18"
   },
-  "https://tw.news.yahoo.com/%E6%B8%B8%E6%B7%91%E8%B2%9E%E6%8F%90%E8%88%8A%E5%9F%8E%E5%95%86%E5%9C%88%E6%8C%AF%E8%88%88%E7%AD%96%E7%95%A5-132619509.html": {
+  "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E4%B8%AD%E5%95%86%E5%9C%88-%E5%AE%89%E5%85%A8%E5%B8%BD-%E5%A4%B1%E7%AB%8A%E7%86%B1%E9%BB%9E-%E6%85%A3%E7%AB%8A%E7%AB%9F%E6%98%AF-121200365.html": {
    "decision": "hidden",
-   "reason": "選舉",
-   "at": "2026-11-16"
+   "reason": "治安車禍",
+   "at": "2026-12-01"
   },
   "https://tw.news.yahoo.com/%E7%99%BE%E5%84%84%E5%A8%9B%E6%A8%82%E5%9F%8E%E9%9A%B1%E8%BA%AB%E6%98%8C%E5%B9%B3%E5%95%86%E5%9C%88-1%E5%B9%B4%E8%B3%AD%E8%B3%87%E9%80%BE155%E5%84%84-%E9%8F%A1%E6%96%B0%E8%81%9E-091728677.html": {
    "decision": "hidden",
@@ -337,11 +342,6 @@
    "item": "20261124-taipei-smokefree-districts",
    "at": "2026-11-25"
   },
-  "https://udn.com/vote2026/story/124652/9880107": {
-   "decision": "hidden",
-   "reason": "選舉",
-   "at": "2026-11-16"
-  },
   "https://www.atanews.net/?Wirenews=H20261124142911": {
    "decision": "kept",
    "item": "20261123-district-carnival-beitou",
@@ -357,21 +357,6 @@
    "item": "20261124-taipei-smokefree-districts",
    "at": "2026-11-25"
   },
-  "https://www.chinatimes.com/newspapers/20261116000499-260118": {
-   "decision": "hidden",
-   "reason": "選舉",
-   "at": "2026-11-16"
-  },
-  "https://www.chinatimes.com/realtimenews/20261115002173-260407": {
-   "decision": "hidden",
-   "reason": "選舉",
-   "at": "2026-11-16"
-  },
-  "https://www.cmoney.tw/forum/article/188733206": {
-   "decision": "hidden",
-   "reason": "選舉",
-   "at": "2026-11-16"
-  },
   "https://www.cmoney.tw/forum/article/189785221": {
    "decision": "hidden",
    "reason": "房地產",
@@ -386,16 +371,6 @@
    "decision": "hidden",
    "reason": "非商圈",
    "at": "2026-11-20"
-  },
-  "https://www.crntt.tw/doc/docDetail.jsp?coluid=92&kindid=0&docid=160289434": {
-   "decision": "hidden",
-   "reason": "選舉",
-   "at": "2026-11-16"
-  },
-  "https://www.ctee.com.tw/news/20261116701273-431401": {
-   "decision": "hidden",
-   "reason": "選舉",
-   "at": "2026-11-16"
   },
   "https://www.ctee.com.tw/news/20261126701433-431206": {
    "decision": "hidden",
@@ -432,11 +407,6 @@
    "item": "20261116-kaohsiung-xmas",
    "at": "2026-11-17"
   },
-  "https://www.ksnews.com.tw/e/159990": {
-   "decision": "hidden",
-   "reason": "選舉",
-   "at": "2026-11-16"
-  },
   "https://www.msn.com/zh-tw/health/mindandbody/%E8%94%A3%E8%90%AC%E5%AE%89%E7%84%A1%E8%8F%B8%E5%9F%8E%E5%B8%82%E6%88%90%E6%95%88%E6%9B%9D-3%E5%A4%A7%E5%95%86%E5%9C%88%E6%BB%BF%E6%84%8F%E5%BA%A6%E9%A3%869%E6%88%90/ar-AA2i7vLC": {
    "decision": "kept",
    "item": "20261124-taipei-smokefree-districts",
@@ -456,16 +426,6 @@
    "decision": "hidden",
    "reason": "治安車禍",
    "at": "2026-11-24"
-  },
-  "https://www.msn.com/zh-tw/news/other/%E8%B2%B7%E6%BB%B7%E5%91%B3%E6%8E%92%E9%9A%8A%E5%90%B5%E6%9E%B6%E5%AE%9C%E8%98%AD%E5%A4%A7%E5%AD%B8%E5%95%86%E5%9C%882%E6%89%931%E7%94%B7%E5%80%92%E5%9C%B0%E8%A2%AB%E6%8B%96%E8%A1%8C-%E6%B0%91%E7%9C%BE%E6%80%A5%E5%A0%B1%E6%A1%88/ar-AA2hkOQ4": {
-   "decision": "hidden",
-   "reason": "治安車禍",
-   "at": "2026-11-16"
-  },
-  "https://www.msn.com/zh-tw/news/other/115%E5%B9%B4%E6%A1%83%E9%87%91%E5%A5%BD%E7%A6%AE%E5%A5%BD%E5%BA%97%E6%88%90%E6%9E%9C%E4%BA%AE%E7%9B%B8-%E5%B1%95%E7%8F%BE%E6%A1%83%E5%9C%92%E5%95%86%E5%9C%88%E6%96%B0%E6%B4%BB%E5%8A%9B/ar-AA2hlqqC": {
-   "decision": "kept",
-   "item": "20261112-taoyuan-biz-transform",
-   "at": "2026-11-16"
   },
   "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-11-25/2536803.html": {
    "decision": "hidden",
@@ -491,16 +451,6 @@
    "decision": "kept",
    "item": "20261116-meishu-yuandao-fest",
    "at": "2026-11-20"
-  },
-  "https://www.scooptw.com/tyenews/552782/%e6%a1%83%e5%9c%923%e5%a4%a7%e5%95%86%e5%9c%88%e7%8d%b2%e4%b8%ad%e5%a4%ae%e8%82%af%e5%ae%9a-%e7%b6%93%e7%99%bc%e5%b1%80%ef%bc%9a%e6%8c%81%e7%ba%8c%e6%8a%95%e5%85%a5%e6%8c%af%e8%88%88%e8%88%87%e8%bd%89/": {
-   "decision": "kept",
-   "item": "20261111-taoyuan-three-districts-merit",
-   "at": "2026-11-16"
-  },
-  "https://www.setn.com/klist/802339": {
-   "decision": "hidden",
-   "reason": "選舉",
-   "at": "2026-11-16"
   },
   "https://www.sjtv.com.tw/articles/126623": {
    "decision": "kept",
