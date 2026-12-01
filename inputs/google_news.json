@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-01T16:50:28+08:00",
+ "fetched_at": "2026-12-01T17:59:44+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 105,
-  "kept": 39,
-  "resolved": 39,
-  "items": 36,
+  "raw": 113,
+  "kept": 40,
+  "resolved": 40,
+  "items": 37,
   "resolve_this_run": {
-   "online": 11
+   "online": 3
   },
   "dropped_old": [
    "洋流慧聚來了！沈伯洋．蘇巧慧三峽老街掃街（原文日期 2026-10-03）",
@@ -18,13 +18,33 @@
  },
  "items": [
   {
-   "title": "投入6,546萬元 鹿港媽祖商圈新設二停車場聯合動土",
-   "google_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DWFZJcGYzUG9aRmkzWDlVY2FOd0ctODJnS3hiTE84YW1oT0hXYXVXcFVUdl9EZE9GZlRzYlVUY09rZXc0M1JlYk95VXBodks4b3ltemoxNHgwbTN1U19QNHRn?oc=5",
-   "source": "三星傳媒",
-   "source_site": "https://www.tristarnews.com.tw",
-   "published_at": "2026-12-01T16:48+08:00",
+   "title": "解決停車塞車問題 鹿港媽祖商圈新設二停車場聯合動土 | 王秀禾 | 地方新聞",
+   "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvRm5CY19uQWJreFpfNWZQQ0NyRndvdTZETk5Rb2pjdzFSRTVJYjRZeGZ0VnktVnVwakNMT0hCOENnbTY3QWF1N2oxY3NaUQ?oc=5",
+   "source": "Storm.mg",
+   "source_site": "https://www.storm.mg",
+   "published_at": "2026-12-01T17:39+08:00",
    "query": "商圈",
-   "url": "https://www.tristarnews.com.tw/news_ii.html?ID=39389",
+   "url": "https://www.storm.mg/article/11186799",
+   "resolved": true
+  },
+  {
+   "title": "鹿港媽祖商圈增348席停車位 兩座停車場同步動土",
+   "google_url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOLTE2aGdxNUIzbG5QWUFRV295RHdoSkduUWxibXFyUC1FNHFiQ2tQVVJZZVFHclJHa1hPXzVmeklWU2Juc3J4dmo5VndNV2ZNQU1fTmdfbmtLNjRHTFo1YTctNzd5bUtDRjZ0R0RJOWtDUjVoZlVoS2JhMjdNYzQ1QjZIY1FFQWdSUUFFa096Vk9NZ1FMcW54alBfRFRRYlg3LWwxSFZ6UWVSd05QRm5yRC0zeWl4RDFfTlVQM1FlZXJrYnBFT0JYb0V4SkRQNW5GbnBaOHZzXzNxWTctVk94U29FQmJRb2hzTjVaWk1wWUM4MW10SGJXZU5vQmtkMHFIbldWVDl6VjV5bFRWTUhPVFZVN1lydGtnazBEMHNCWnZRdGpfT3BxUmRoQkpfNU4wUUZxZVc0NVhDXzBxc2NMVHk2V1FaUQ?oc=5",
+   "source": "台灣好新聞",
+   "source_site": "https://www.taiwanhot.net",
+   "published_at": "2026-12-01T17:13+08:00",
+   "query": "商圈",
+   "url": "https://www.taiwanhot.net/news/1155815/%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E5%A2%9E348%E5%B8%AD%E5%81%9C%E8%BB%8A%E4%BD%8D+%E5%85%A9%E5%BA%A7%E5%81%9C%E8%BB%8A%E5%A0%B4%E5%90%8C%E6%AD%A5%E5%8B%95%E5%9C%9F",
+   "resolved": true
+  },
+  {
+   "title": "投入6,546萬元 鹿港媽祖商圈新設二停車場聯合動土",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hdDl1ZmZheGh5bHl1V3JnN1lXMGpSaEh0Uk95MXYxVWRXUDdZa2hoY0hubU5pamstdFIzRll3TEhWVW9PcjdIdnU5TnJMc24wWlE?oc=5",
+   "source": "蕃新聞",
+   "source_site": "https://n.yam.com",
+   "published_at": "2026-12-01T16:47+08:00",
+   "query": "商圈",
+   "url": "https://n.yam.com/Article/20261201297628",
    "resolved": true
   },
   {
@@ -228,13 +248,13 @@
    "resolved": true
   },
   {
-   "title": "亮相國際商圈中國品牌競逐全球消費市場",
-   "google_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rLXI0dWhQbjhZNk0ycXVIUWxSXzFvQnlvSDZtV1U1UlhMeTkyUnp3c0h6TXJDWmo4THpxeDZBN0NxSkw2NnY5c3B0UTZRb2ZmQmVtRnNSNnNNX2wxQ3NlaEl6Z2xjeG13bVozYmM3OE5kekd4QThkWmVKRnNLUQ?oc=5",
-   "source": "台灣中評網",
-   "source_site": "https://www.crntt.tw",
+   "title": "亮相國際商圈 中國品牌競逐全球消費市場",
+   "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14STd2TWdCNWdualZLX2ZmZ0NrSVNSaGc5R01mU1VjaEliTXZlNFBfR1hUaWt6eUZWYW1PV2hQNVpOaUlOa3hBY1dabmZON0QycmIwOE5QTml4MGFYQWxYa29OWDFjby0tUWZF?oc=5",
+   "source": "中國評論新聞",
+   "source_site": "https://hk.crntt.com",
    "published_at": "2026-11-30T16:14+08:00",
    "query": "商圈",
-   "url": "https://www.crntt.tw/doc/docDetail.jsp?coluid=10&kindid=0&docid=107262984",
+   "url": "https://hk.crntt.com/doc/10_255_107262984_1_1130161442.html",
    "resolved": true
   },
   {
@@ -365,16 +385,6 @@
    "published_at": "2026-11-29T19:25+08:00",
    "query": "商圈",
    "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%85%AC%E9%A4%A8%E5%95%86%E5%9C%88%E9%A9%9A%E5%82%B3%E7%81%AB%E8%AD%A6-%E7%9F%A5%E5%90%8D%E6%8E%92%E9%AA%A8%E9%A3%AF%E6%A8%93%E4%B8%8A%E7%AB%84%E7%81%AB-%E5%81%87%E6%97%A5%E4%BA%BA%E6%BD%AE%E5%A4%9A%E8%AD%A6%E6%B6%88%E6%80%A5%E7%81%8C%E6%95%91-052600762.html",
-   "resolved": true
-  },
-  {
-   "title": "公館商圈知名粵式餐館 通風管冒火竄大量濃煙｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvVzhUaC1QU0FXRU8wY2NvT2FCQkxDUlVwUlpFUjZVRTlpVXJIM0h4RGc0eDZNX1RMWU1JdU9KRFc0aTcyWnVnZm5ESXVXOGtwV1FZU3Nn?oc=5",
-   "source": "TVBS新聞",
-   "source_site": "https://news.tvbs.com.tw",
-   "published_at": "2026-11-29T17:06+08:00",
-   "query": "商圈",
-   "url": "https://news.tvbs.com.tw/videos/xRODmt8T4cU",
    "resolved": true
   }
  ]
