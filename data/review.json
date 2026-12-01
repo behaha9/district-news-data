@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-01T12:23:36+08:00",
+ "updated_at": "2026-12-01T20:57:13+08:00",
  "reviewed": {
   "http://www.legaldaily.com.cn/index_article/content/2026-11/19/content_9493731.html": {
    "decision": "hidden",
@@ -42,6 +42,11 @@
    "reason": "業配遊記",
    "at": "2026-12-01"
   },
+  "https://fgblog.fashionguide.com.tw/4245/posts/461219": {
+   "decision": "hidden",
+   "reason": "業配遊記",
+   "at": "2026-12-01"
+  },
   "https://hoomedia.com.tw/2026/11/30/184191/": {
    "decision": "kept",
    "item": "20261129-nantou-district-showcase",
@@ -71,6 +76,11 @@
    "decision": "kept",
    "item": "20261125-itri-smart-golf",
    "at": "2026-11-26"
+  },
+  "https://money.udn.com/money/amp/story/7307/9912974": {
+   "decision": "kept",
+   "item": "20261201-lukang-mazu-parking",
+   "at": "2026-12-01"
   },
   "https://money.udn.com/money/story/12622/9889662": {
    "decision": "hidden",
@@ -160,6 +170,16 @@
   "https://n.yam.com/Article/20261130906335": {
    "decision": "hidden",
    "reason": "非商圈",
+   "at": "2026-12-01"
+  },
+  "https://n.yam.com/Article/20261201155641": {
+   "decision": "kept",
+   "item": "20261201-lukang-mazu-parking",
+   "at": "2026-12-01"
+  },
+  "https://n.yam.com/Article/20261201517043": {
+   "decision": "kept",
+   "item": "20261201-lukang-mazu-parking",
    "at": "2026-12-01"
   },
   "https://new-reporter.com/news/334608/": {
@@ -346,6 +366,11 @@
    "decision": "kept",
    "item": "20261112-gimme-xinyi",
    "at": "2026-11-18"
+  },
+  "https://udn.com/news/story/7266/9913135": {
+   "decision": "kept",
+   "item": "20261201-newtaipei-tea-market",
+   "at": "2026-12-01"
   },
   "https://udn.com/news/story/7323/9899777": {
    "decision": "kept",

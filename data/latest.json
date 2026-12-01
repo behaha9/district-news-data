@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T16:56:55+08:00",
+ "generated_at": "2026-12-01T20:57:13+08:00",
  "items": [
   {
    "id": "20261201-lukang-mazu-parking",
@@ -8,7 +8,7 @@
    "summary": "彰化縣政府1日舉行鹿港媽祖商圈兩座平面停車場聯合動土典禮，投入6546萬元，盼解決停車與塞車問題。",
    "category": "營運與政策",
    "alert": null,
-   "published_at": "2026-12-01T16:48:00+08:00",
+   "published_at": "2026-12-01T18:58:00+08:00",
    "cities": [
     "彰化縣"
    ],
@@ -20,9 +20,34 @@
    ],
    "sources": [
     {
+     "outlet": "墨新聞",
+     "url": "https://more-news.tw/782520/",
+     "published_at": "2026-12-01T18:58:00+08:00"
+    },
+    {
+     "outlet": "中華新聞雲",
+     "url": "https://www.cdns.com.tw/articles/1499058",
+     "published_at": "2026-12-01T18:01:00+08:00"
+    },
+    {
+     "outlet": "風傳媒",
+     "url": "https://www.storm.mg/article/11186799",
+     "published_at": "2026-12-01T17:39:00+08:00"
+    },
+    {
+     "outlet": "台灣好新聞",
+     "url": "https://www.taiwanhot.net/news/1155815/%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E5%A2%9E348%E5%B8%AD%E5%81%9C%E8%BB%8A%E4%BD%8D+%E5%85%A9%E5%BA%A7%E5%81%9C%E8%BB%8A%E5%A0%B4%E5%90%8C%E6%AD%A5%E5%8B%95%E5%9C%9F",
+     "published_at": "2026-12-01T17:13:00+08:00"
+    },
+    {
      "outlet": "三星傳媒",
      "url": "https://www.tristarnews.com.tw/news_ii.html?ID=39389",
      "published_at": "2026-12-01T16:48:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261201297628",
+     "published_at": "2026-12-01T16:47:00+08:00"
     },
     {
      "outlet": "台灣華報",
@@ -45,7 +70,7 @@
      "published_at": "2026-12-01T12:03:00+08:00"
     }
    ],
-   "image": "https://www.tristarnews.com.tw/upload/newsData/202612011647288f4M.jpg"
+   "image": "https://focus.586.com.tw/wp-content/uploads/2026/12/11%E9%B9%BF%E6%B8%AF%E6%B0%B4%E8%B3%87%E6%BA%90%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%E6%A8%A1%E6%93%AC%E5%9C%96.jpg"
   },
   {
    "id": "20261201-newtaipei-tea-market",
@@ -91,6 +116,41 @@
     }
    ],
    "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/5659382_1_1.jpg"
+  },
+  {
+   "id": "20261201-bookoff-beimen",
+   "title": "BOOKOFF動漫店於北門商圈試營運，先開放動漫模型玩具收購",
+   "summary": "台灣好報報導，BOOKOFF動漫店在北門商圈試營運，搶先開放動漫模型與玩具收購。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-01T13:11:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "北門商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/newsworld/20261201n005.aspx",
+     "published_at": "2026-12-01T13:11:00+08:00"
+    },
+    {
+     "outlet": "台灣好報",
+     "url": "https://newstaiwan.net/2026/12/01/506978/",
+     "published_at": "2026-12-01T00:00:00+08:00"
+    },
+    {
+     "outlet": "台灣民眾電子報",
+     "url": "https://allnews.tw/news/97692",
+     "published_at": "2026-12-01T00:00:00+08:00"
+    }
+   ],
+   "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/2000x1500_wmkn_54361772800184_0.jpg"
   },
   {
    "id": "20261130-fenqihu-art-space",
@@ -143,6 +203,11 @@
      "published_at": "2026-12-01T10:21:00+08:00"
     },
     {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7238/9912373",
+     "published_at": "2026-12-01T10:21:00+08:00"
+    },
+    {
      "outlet": "Yahoo奇摩新聞",
      "url": "https://tw.news.yahoo.com/%E9%BE%94%E6%98%8E%E9%91%AB-%E6%98%8E%E5%B9%B4%E6%8A%95%E5%85%A525-5%E5%84%84-%E5%8A%A9%E5%B8%82%E5%A0%B4%E5%95%86%E5%9C%88%E5%8D%87%E7%B4%9A%E8%BD%89%E5%9E%8B-094901124.html",
      "published_at": "2026-11-30T17:49:00+08:00"
@@ -164,28 +229,6 @@
     }
    ],
    "image": "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png"
-  },
-  {
-   "id": "20261201-bookoff-beimen",
-   "title": "BOOKOFF動漫店於北門商圈試營運，先開放動漫模型玩具收購",
-   "summary": "台灣好報報導，BOOKOFF動漫店在北門商圈試營運，搶先開放動漫模型與玩具收購。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-01T00:00:00+08:00",
-   "cities": [],
-   "districts": [
-    {
-     "name": "北門商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "台灣好報",
-     "url": "https://newstaiwan.net/2026/12/01/506978/",
-     "published_at": "2026-12-01T00:00:00+08:00"
-    }
-   ]
   },
   {
    "id": "20261130-caotun-xmas-lottery",
