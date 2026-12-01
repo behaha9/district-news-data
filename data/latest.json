@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T12:23:36+08:00",
+ "generated_at": "2026-12-01T16:56:55+08:00",
  "items": [
   {
    "id": "20261201-lukang-mazu-parking",
@@ -8,7 +8,7 @@
    "summary": "彰化縣政府1日舉行鹿港媽祖商圈兩座平面停車場聯合動土典禮，投入6546萬元，盼解決停車與塞車問題。",
    "category": "營運與政策",
    "alert": null,
-   "published_at": "2026-12-01T12:03:00+08:00",
+   "published_at": "2026-12-01T16:48:00+08:00",
    "cities": [
     "彰化縣"
    ],
@@ -20,12 +20,112 @@
    ],
    "sources": [
     {
+     "outlet": "三星傳媒",
+     "url": "https://www.tristarnews.com.tw/news_ii.html?ID=39389",
+     "published_at": "2026-12-01T16:48:00+08:00"
+    },
+    {
+     "outlet": "台灣華報",
+     "url": "https://www.kingtop.com.tw/detail.php?type=lastest&id=56307",
+     "published_at": "2026-12-01T16:28:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E7%B4%93%E8%A7%A3%E9%B9%BF%E6%B8%AF%E5%95%86%E5%9C%88%E5%81%9C%E8%BB%8A%E9%9B%A3%E9%A1%8C-%E5%85%A9%E5%BA%A7%E5%B9%B3%E9%9D%A2%E5%81%9C%E8%BB%8A%E5%A0%B4%E6%96%A5%E8%B3%876546%E8%90%AC%E5%8B%95%E5%9C%9F-072023417.html",
+     "published_at": "2026-12-01T15:20:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7325/9912974",
+     "published_at": "2026-12-01T13:28:00+08:00"
+    },
+    {
      "outlet": "互傳媒",
      "url": "https://hoomedia.com.tw/2026/12/01/184308/",
      "published_at": "2026-12-01T12:03:00+08:00"
     }
    ],
-   "image": "https://hoomedia.com.tw/wp-content/uploads/2026/12/6546-1.jpg?v=1796126600"
+   "image": "https://www.tristarnews.com.tw/upload/newsData/202612011647288f4M.jpg"
+  },
+  {
+   "id": "20261201-newtaipei-tea-market",
+   "title": "新北好茶市集12月登場，串聯50家老街商圈推全月優惠",
+   "summary": "新北市農業局與坪林區公所自12月5日起連3週末辦好茶市集，並串聯50家老街商圈推優惠，搭公車另送50元茶券。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-01T14:43:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "經濟日報",
+     "url": "https://money.udn.com/money/story/122328/9913135",
+     "published_at": "2026-12-01T14:43:00+08:00"
+    }
+   ],
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35571363.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1050&exp=3600"
+  },
+  {
+   "id": "20261201-ikea-tainan-dongqu",
+   "title": "IKEA台南首店於南紡購物中心開幕，報導指將挹注東區周邊商圈消費",
+   "summary": "IKEA台南店1日在南紡購物中心A2館開幕，報導指可望為東區及周邊商圈注入消費動能。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-01T13:26:00+08:00",
+   "cities": [
+    "台南市"
+   ],
+   "districts": [
+    {
+     "name": "東區商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5659382",
+     "published_at": "2026-12-01T13:26:00+08:00"
+    }
+   ],
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/5659382_1_1.jpg"
+  },
+  {
+   "id": "20261130-fenqihu-art-space",
+   "title": "奮起湖老街全新藝文空間試營運開幕",
+   "summary": "報導指奮起湖老街新藝文空間試營運開幕，成為山城文化據點。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-01T10:34:00+08:00",
+   "cities": [
+    "嘉義縣"
+   ],
+   "districts": [
+    {
+     "name": "奮起湖老街",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "輕旅行",
+     "url": "https://travel.yam.com/article/141772",
+     "published_at": "2026-12-01T10:34:00+08:00"
+    },
+    {
+     "outlet": "500輯",
+     "url": "https://500times.udn.com/wtimes/story/12672/9910848",
+     "published_at": "2026-11-30T15:03:00+08:00"
+    },
+    {
+     "outlet": "Taiwan News",
+     "url": "https://www.taiwannews.com.tw/zh/news/6482464",
+     "published_at": "2026-11-30T09:54:00+08:00"
+    }
+   ],
+   "image": "https://ytimg.yam.com/img/blob/20261130/1200x630/10341513.jpg"
   },
   {
    "id": "20261130-moea-district-market-budget",
@@ -177,36 +277,6 @@
     }
    ],
    "image": "https://www.thehubnews.net/wp-content/uploads/2026/11/wtfUHLKgxTVGTEwPpDw8.jpeg"
-  },
-  {
-   "id": "20261130-fenqihu-art-space",
-   "title": "奮起湖老街全新藝文空間試營運開幕",
-   "summary": "報導指奮起湖老街新藝文空間試營運開幕，成為山城文化據點。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-11-30T15:03:00+08:00",
-   "cities": [
-    "嘉義縣"
-   ],
-   "districts": [
-    {
-     "name": "奮起湖老街",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "500輯",
-     "url": "https://500times.udn.com/wtimes/story/12672/9910848",
-     "published_at": "2026-11-30T15:03:00+08:00"
-    },
-    {
-     "outlet": "Taiwan News",
-     "url": "https://www.taiwannews.com.tw/zh/news/6482464",
-     "published_at": "2026-11-30T09:54:00+08:00"
-    }
-   ],
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/30/35567944.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=800&exp=3600"
   },
   {
    "id": "20261130-qingpu-2040-oped",
@@ -1856,7 +1926,7 @@
      "published_at": "2026-11-22T11:53:00+08:00"
     }
    ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-11-22/656/20261122001497.jpg"
+   "image": "https://images.chinatimes.com/newsphoto/2026-11-22/1600/20261122001497.jpg"
   },
   {
    "id": "20261121-shilin-yam-festival",
