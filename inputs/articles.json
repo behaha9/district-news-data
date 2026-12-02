@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T00:53:56+08:00",
+ "fetched_at": "2026-12-03T05:46:19+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-03T00:54+08:00",
@@ -206,137 +206,10 @@
    "status": "error",
    "error": "<urlopen error timed out>"
   },
-  "https://n.yam.com/Article/20261129180812": {
-   "checked_at": "2026-11-30T01:00+08:00",
-   "status": 200,
-   "published_at": "2026-11-29T18:26+08:00",
-   "site_name": "蕃新聞",
-   "description": "【點傳媒／記者林明佑報導】百萬純電好車再度開抽！「2026台中購物節－東勢美食嘉年華客庄好食光」今(",
-   "cities": {
-    "台中市": 10,
-    "台北市": 3
-   },
-   "districts": [],
-   "body_chars": 924,
-   "image": "https://ni.yam.com/20261129/2026----c6db782811d0e669.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-29",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261129980282": {
-   "checked_at": "2026-11-30T01:00+08:00",
-   "status": 200,
-   "published_at": "2026-11-29T23:43+08:00",
-   "site_name": "蕃新聞",
-   "description": "【互傳媒／記者 張學宜／台中 報導】百萬純電好車再度開抽！「2026台中購物節－東勢美食嘉年華客庄好",
-   "cities": {
-    "台中市": 12
-   },
-   "districts": [],
-   "body_chars": 985,
-   "image": "https://ni.yam.com/20261129/29-3-e999c71df81a1e98.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-29",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261129688351": {
-   "checked_at": "2026-11-30T01:00+08:00",
-   "status": 200,
-   "published_at": "2026-11-29T19:52+08:00",
-   "site_name": "蕃新聞",
-   "description": "【創新聞 記者顏淑娟／台中報導】台中市政府推廣地方觀光與消費商機，今(29)日在東勢客家文化園區舉辦",
-   "cities": {
-    "台中市": 9
-   },
-   "districts": [],
-   "body_chars": 812,
-   "image": "https://ni.yam.com/20261129/1-60-8996b06eeb91cab8.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-29",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.watchmedia01.com/archives/575049": {
-   "checked_at": "2026-11-30T01:00+08:00",
-   "status": 200,
-   "published_at": "2026-11-29T17:42+08:00",
-   "site_name": "觀傳媒",
-   "description": "（觀傳媒中彰投新聞）【記者石振賢／南投報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展 […]",
-   "cities": {
-    "南投縣": 7
-   },
-   "districts": [
-    "水里坑商圈（南投縣）"
-   ],
-   "body_chars": 664,
-   "image": "https://i0.wp.com/www.watchmedia01.com/wp-content/uploads/2026/11/20261129173724_0_6f18ac.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-29",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E5%8D%97%E6%8A%95%E5%95%86%E5%9C%88%E8%81%AF%E5%90%88%E6%88%90%E6%9E%9C%E5%B1%95%E8%BB%8A%E5%9F%95%E7%99%BB%E5%A0%B4-11%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E8%A1%A8%E6%8F%9A-094253272.html": {
-   "checked_at": "2026-11-30T01:00+08:00",
-   "status": 200,
-   "published_at": "2026-11-29T17:42+08:00",
-   "site_name": "Yahoo News",
-   "description": "（觀傳媒中彰投新聞）【記者石振賢／南投報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展 […]",
-   "cities": {
-    "台北市": 12,
-    "南投縣": 7,
-    "台南市": 6,
-    "新竹市": 6,
-    "台中市": 4
-   },
-   "districts": [
-    "水里坑商圈（南投縣）"
-   ],
-   "body_chars": 3049,
-   "image": "https://media.zenfs.com/en/watchmedia01_426/5350e430a7b151af09ebe8aa1e88030e.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-29",
-   "date_hint_from": "原文時間"
-  },
   "https://ek21.com/news/article/ab2ed31c34203c1b": {
    "checked_at": "2026-11-30T07:17+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
-  },
-  "https://live.setn.com/Live/3892/25096?p=32": {
-   "checked_at": "2026-11-30T01:00+08:00",
-   "status": 200,
-   "published_at": "2026-10-03T14:10+08:00",
-   "site_name": "三立新聞網",
-   "description": "洋流慧聚來了！民進黨台北市長參選人沈伯洋、新北市長參選人蘇巧慧合體三峽老街掃街，《三立新聞網》現場直播。",
-   "cities": {
-    "台北市": 3,
-    "新北市": 3
-   },
-   "districts": [],
-   "body_chars": 126,
-   "image": "https://attach.setn.com/images/livechannel_600x315_2.jpg",
-   "image_checked": true,
-   "date_hint": "2026-10-03",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261129207051": {
-   "checked_at": "2026-11-30T01:00+08:00",
-   "status": 200,
-   "published_at": "2026-11-29T20:31+08:00",
-   "site_name": "蕃新聞",
-   "description": "圖/媽祖平安券合作店家近上百家大公開！【焦點時報／記者張淑慧 報導】南台灣年度宗教盛事再添話題！1",
-   "cities": {
-    "高雄市": 2,
-    "彰化縣": 2,
-    "花蓮縣": 2
-   },
-   "districts": [
-    "在地商圈（南投縣）",
-    "旗山商圈（高雄市）"
-   ],
-   "body_chars": 1448,
-   "image": "https://ni.yam.com/20261129/932738964_4054993861310464_6506636344212897844_n-14c673966cd59fb5.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-29",
-   "date_hint_from": "原文時間"
   },
   "https://youtu.be/1Ws0wcsx1TI?si=DybV99dyJyDvTap1": {
    "checked_at": "2026-11-30T16:45+08:00",
@@ -351,104 +224,6 @@
    "image_checked": true,
    "date_hint": null,
    "date_hint_from": null
-  },
-  "https://today.line.me/tw/v3/posts/list/article/LXoBqqz": {
-   "checked_at": "2026-11-30T01:00+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 快訊／公館商圈驚傳火警！知名排骨飯樓上竄火　假日人潮多警消急灌救",
-   "cities": {},
-   "districts": [],
-   "body_chars": 126,
-   "image": "https://today-obs.line-scdn.net/0hhGBmmHQ9N2h_FCoEy8pIP0dCOxlMci1hXXp6XFpEbllaOCM3RyZkC1MdbERbIXhqX3QoDA0QPV8FJXVqRQ/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.taiwanhot.net/news/focus/1155648/%E5%8D%97%E6%8A%95%E5%95%86%E5%9C%88%E8%81%AF%E5%90%88%E6%88%90%E6%9E%9C%E5%B1%95%E8%BB%8A%E5%9F%95%E7%99%BB%E5%A0%B4+11%E5%80%8B%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E8%A1%A8%E6%8F%9A/94/%E5%8D%97%E6%8A%95": {
-   "checked_at": "2026-11-30T01:00+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "台灣好新聞",
-   "description": "南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」，全縣19個商圈齊聚一堂，分享特色市集、品牌塑造、青創培育及數位體驗等成果，並由副縣長王瑞德為11個獲得補助的商圈頒獎，現場也邀請旅行業者到場與商圈代表交流，期望旅行業者將在地店家、美食及文化體驗納入旅遊行程，為地方商圈拓展客源。王",
-   "cities": {
-    "南投縣": 5
-   },
-   "districts": [
-    "水里坑商圈（南投縣）"
-   ],
-   "body_chars": 1145,
-   "image": "https://www.taiwanhot.net/cache/1321421/lg/medias-20261129-6b0becc3b1b7b.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-11-29",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/3NjV3Xr": {
-   "checked_at": "2026-11-30T01:00+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 出發「埕市鹽遊會」！　22組表演團體、雙金音樂人帶你穿梭老街區",
-   "cities": {},
-   "districts": [],
-   "body_chars": 125,
-   "image": "https://today-obs.line-scdn.net/0hp9pk-Lw6LxZNEjpRdRRQQXVEI2d-dDUfbyNldGFGcHJlPj8XcSR8dW8aJTppJjoQbSRnIm9FcSFjJmpGcQ/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://fuhouse.setn.com/news/1946839": {
-   "checked_at": "2026-11-30T01:00+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T00:26+08:00",
-   "site_name": null,
-   "description": "永慶房產集團統計桃園機場捷運通車前夕實價登錄數據，沿線站點住宅房價10年來漲幅顯著，介於34.5%至138.9%之間。其中，A18高鐵桃園站以138.9%的驚人漲幅居冠，A19桃園體育園區站與A4新莊副都心站分居二、三名。專家分析，受惠於交通建設、產業進駐及生活機能到位，青埔生活圈與新北捷運沿線房市表現亮眼，交易熱區則",
-   "cities": {
-    "桃園市": 13,
-    "新北市": 2,
-    "高雄市": 2,
-    "台北市": 1
-   },
-   "districts": [
-    "新莊副都心商圈（新北市）",
-    "中壢車站商圈（桃園市）"
-   ],
-   "body_chars": 1360,
-   "image": "https://attach.setn.com/newsimages/2026/11/29/5808140-XXL.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cdns.com.tw/articles/1498187": {
-   "checked_at": "2026-11-30T01:00+08:00",
-   "status": 200,
-   "published_at": "2026-11-29T21:11+08:00",
-   "site_name": "中華新聞雲 / China Daily News",
-   "description": "記者康子仁∕台北報導 九合一選舉結果揭曉，國民黨成績不如預期，黨主席鄭麗文原訂十二月二日赴英國訪問，最終決定取消。文傳會主委陳以信表示，經審慎考量，鄭麗文現階段將以選後各項工作為重，與黨務團隊共同為下一階段的挑戰做好準備。 鄭麗文原預計十二月二日出訪英國，行程包括與僑胞交流以及赴母校劍橋大學演講等，但引發黨內質疑，認為",
-   "cities": {
-    "台北市": 2
-   },
-   "districts": [],
-   "body_chars": 540,
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2024/11/23011305/%E4%B8%AD%E8%8F%AF%E6%96%B0%E8%81%9E%E9%9B%B2%E5%88%8A%E9%A0%AD-600x264-1.png",
-   "image_checked": true,
-   "date_hint": "2026-11-29",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.peopo.org/news/865660": {
-   "checked_at": "2026-11-30T01:00+08:00",
-   "status": 200,
-   "published_at": "2024-04-01T08:21+08:00",
-   "site_name": null,
-   "description": "為了讓民眾感受傳統遊戲的樂趣大溪新南老街舉辦一場充滿懷舊氣息的童玩活動邀請大朋友、小朋友一起來體驗不一樣的假日時光我們會成立這個童玩節因為我們這些鄰居其實大人比小孩還喜歡玩  …",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1037,
-   "image": "https://www.peopo.org/files/public/styles/facebook_meta_image/public/video/thumbnail/u28386/thumbnail_3329561_3.jpg?itok=AySdKS41",
-   "image_checked": true,
-   "date_hint": "2024-04-01",
-   "date_hint_from": "原文時間"
   },
   "https://www.thehubnews.net/archives/689296": {
    "checked_at": "2026-11-30T07:17+08:00",
@@ -7353,7 +7128,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/public/taiwanhot/20261201/index-79611624426800221016.html": {
-   "checked_at": "2026-12-02T07:17+08:00",
+   "checked_at": "2026-12-03T05:46+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -8301,7 +8076,7 @@
    "date_hint_from": "原文時間"
   },
   "https://life.tw/article/旗山-旗鹿同福-126登場-媽祖平安券-發送時段曝光-3240534": {
-   "checked_at": "2026-12-02T20:51+08:00",
+   "checked_at": "2026-12-03T05:46+08:00",
    "status": "error",
    "error": "'ascii' codec can't encode characters in position 13-14: ordinal not in range(128)"
   },
@@ -8343,12 +8118,12 @@
    "date_hint_from": "原文時間"
   },
   "https://www.yesmedia.com.tw/%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E5%B0%87%E5%A2%9E348%E5%B8%AD%E8%BB%8A%E4%BD%8D%E3%80%80%E5%BD%B0%E5%8C%96%E7%A0%B86546%E8%90%AC%E5%85%83%E8%88%88%E5%BB%BA%E5%85%A9%E5%BA%A7/": {
-   "checked_at": "2026-12-02T20:51+08:00",
+   "checked_at": "2026-12-03T05:46+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.pchome.com.tw/living/cna/20261127/index-17957727923583918009.html": {
-   "checked_at": "2026-12-02T20:51+08:00",
+   "checked_at": "2026-12-03T05:46+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -8408,7 +8183,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/living/m00363/20261202/index-79619882012211363009.html": {
-   "checked_at": "2026-12-02T20:51+08:00",
+   "checked_at": "2026-12-03T05:46+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -8433,7 +8208,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/living/newstaiwandigi/20261201/index-79609649952956279009.html": {
-   "checked_at": "2026-12-02T20:51+08:00",
+   "checked_at": "2026-12-03T05:46+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -9155,7 +8930,7 @@
    "date_hint_from": "原文時間"
   },
   "https://tw.news.yahoo.com/%E5%8F%B0%E7%B3%96%E7%B2%97%E6%B2%B9%E6%8E%A1%E8%B3%BC%E6%A1%88%E6%B5%81%E6%A8%99-%E5%B8%82%E5%A0%B4%E5%90%83%E7%B7%8A-%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E5%8F%A3%E9%9B%A3%E8%A3%9C-223229348.html": {
-   "checked_at": "2026-12-02T20:51+08:00",
+   "checked_at": "2026-12-03T05:46+08:00",
    "status": 404,
    "error": "HTTP Error 404: Not Found"
   },
@@ -10382,7 +10157,7 @@
    "date_hint_from": "原文時間"
   },
   "https://life.tw/article/新竹通app推特約店家功能-12月中正式上線-3245039": {
-   "checked_at": "2026-12-02T20:51+08:00",
+   "checked_at": "2026-12-03T05:46+08:00",
    "status": "error",
    "error": "'ascii' codec can't encode characters in position 13-15: ordinal not in range(128)"
   },
@@ -10792,7 +10567,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.st-media.com.tw/news/64780": {
-   "checked_at": "2026-12-02T20:51+08:00",
+   "checked_at": "2026-12-03T05:46+08:00",
    "status": "error",
    "error": "<urlopen error timed out>"
   },
@@ -11006,6 +10781,387 @@
    "image": "https://i0.wp.com/twline365.com/wp-content/uploads/img_1795945542_1602.jpg",
    "image_checked": true,
    "date_hint": "2026-11-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.watchmedia01.com/archives/575049": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://news.cts.com.tw/cna/money/202612/202612023107792.html": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://n.yam.com/Article/20261129980282": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-11-29T23:43+08:00",
+   "site_name": "蕃新聞",
+   "description": "【互傳媒／記者 張學宜／台中 報導】百萬純電好車再度開抽！「2026台中購物節－東勢美食嘉年華客庄好",
+   "cities": {
+    "台中市": 12
+   },
+   "districts": [],
+   "body_chars": 987,
+   "image": "https://ni.yam.com/20261129/29-3-e999c71df81a1e98.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261129180812": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-11-29T18:26+08:00",
+   "site_name": "蕃新聞",
+   "description": "【點傳媒／記者林明佑報導】百萬純電好車再度開抽！「2026台中購物節－東勢美食嘉年華客庄好食光」今(",
+   "cities": {
+    "台中市": 10
+   },
+   "districts": [],
+   "body_chars": 914,
+   "image": "https://ni.yam.com/20261129/2026----c6db782811d0e669.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261129688351": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T13:04+08:00",
+   "site_name": "蕃新聞",
+   "description": "【創新聞 記者顏淑娟／台中報導】台中市政府推廣地方觀光與消費商機，今(29)日在東勢客家文化園區舉辦",
+   "cities": {
+    "台中市": 9,
+    "台北市": 2
+   },
+   "districts": [],
+   "body_chars": 825,
+   "image": "https://ni.yam.com/20261130/1-60-8996b06eeb91cab8.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E5%8D%97%E6%8A%95%E5%95%86%E5%9C%88%E8%81%AF%E5%90%88%E6%88%90%E6%9E%9C%E5%B1%95%E8%BB%8A%E5%9F%95%E7%99%BB%E5%A0%B4-11%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E8%A1%A8%E6%8F%9A-094253272.html": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-11-29T17:42+08:00",
+   "site_name": "Yahoo News",
+   "description": "（觀傳媒中彰投新聞）【記者石振賢／南投報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展 […]",
+   "cities": {
+    "台中市": 13,
+    "南投縣": 7,
+    "台北市": 4,
+    "高雄市": 4,
+    "台南市": 3
+   },
+   "districts": [
+    "水里坑商圈（南投縣）"
+   ],
+   "body_chars": 3152,
+   "image": "https://media.zenfs.com/en/watchmedia01_426/5350e430a7b151af09ebe8aa1e88030e.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/story/7241/9916120": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T17:35+08:00",
+   "site_name": "聯合新聞網",
+   "description": "西門町已歇業的in89豪華影城，未來將以「日新威秀影城」重新營業。公平會2日表示，松陽日新影城承租原址後，計畫委託威秀經營。公平會審查認為，這項合作對雙北電影院市場的競爭影響有限，也有望帶動西門町商圈發展，因此決議不禁止結合。",
+   "cities": {
+    "桃園市": 1
+   },
+   "districts": [
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 1320,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/02/35576009.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.taiwanhot.net/news/focus/1155648/%E5%8D%97%E6%8A%95%E5%95%86%E5%9C%88%E8%81%AF%E5%90%88%E6%88%90%E6%9E%9C%E5%B1%95%E8%BB%8A%E5%9F%95%E7%99%BB%E5%A0%B4+11%E5%80%8B%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E8%A1%A8%E6%8F%9A/94/%E5%8D%97%E6%8A%95": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "台灣好新聞",
+   "description": "南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」，全縣19個商圈齊聚一堂，分享特色市集、品牌塑造、青創培育及數位體驗等成果，並由副縣長王瑞德為11個獲得補助的商圈頒獎，現場也邀請旅行業者到場與商圈代表交流，期望旅行業者將在地店家、美食及文化體驗納入旅遊行程，為地方商圈拓展客源。王",
+   "cities": {
+    "南投縣": 5
+   },
+   "districts": [
+    "水里坑商圈（南投縣）"
+   ],
+   "body_chars": 1145,
+   "image": "https://www.taiwanhot.net/cache/1321421/lg/medias-20261129-6b0becc3b1b7b.jpeg",
+   "image_checked": true,
+   "date_hint": "2026-11-29",
+   "date_hint_from": "圖片路徑"
+  },
+  "https://www.msn.com/zh-tw/lifestyle/other/%E8%B3%8A%E5%81%B7%E8%8F%AF%E9%99%B0%E8%A1%97%E7%A5%9E%E7%A7%98-%E6%8C%96%E5%AF%B6%E5%8B%9D%E5%9C%B0-%E8%80%81%E9%97%86%E7%94%A8ai%E6%8F%AA%E8%B3%8A-w-newsebc/vi-AA2iI6e4": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://today.line.me/tw/v3/posts/list/article/LXoBqqz": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 快訊／公館商圈驚傳火警！知名排骨飯樓上竄火　假日人潮多警消急灌救",
+   "cities": {},
+   "districts": [],
+   "body_chars": 126,
+   "image": "https://today-obs.line-scdn.net/0hhGBmmHQ9N2h_FCoEy8pIP0dCOxlMci1hXXp6XFpEbllaOCM3RyZkC1MdbERbIXhqX3QoDA0QPV8FJXVqRQ/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://money.udn.com/money/story/5930/9916048": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T17:01+08:00",
+   "site_name": "經濟日報",
+   "description": "台北市西門町百年門戶地標「新世界大樓」釋出整棟標售，負責標售作業的戴德梁行表示，該案將在2027年1月29日開標，在挾帶著完整產權、全棟釋出、地段絕佳、地標廣告效益、建物屋齡已達都更年限，加上西區門戶計畫加持，將吸引大咖投資機構的目光。",
+   "cities": {
+    "台北市": 8
+   },
+   "districts": [
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 1437,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/02/35575823.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=714&sl=W&fw=1050&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://house.udn.com/house/story/123589/9915517": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T14:12+08:00",
+   "site_name": "udn房地產",
+   "description": "西門町地標H&M台北西門旗艦店因10年租約到期，於11月19日正式熄燈，不到半個月時間，所在的「新世界大樓」隨即宣布整棟公開標售！\n戴德梁行今（2）日發布消息，受業主中影股份有限公司委託，辦理西門町核心地標「新世界大樓」全棟標售案，預計於2027年1月29日開標。\n市場預估，該案具備完整產權與都更開發潛力，整棟身價上看",
+   "cities": {
+    "台北市": 5,
+    "台中市": 4,
+    "彰化縣": 1
+   },
+   "districts": [
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 1728,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/20/35535981.png&M=1&s=Y&x=0&y=0&sw=867&sh=578&sl=W&fw=800&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://estate.ltn.com.tw/article/29532": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T16:54+08:00",
+   "site_name": "自由時報電子報",
+   "description": "台北市西門町商圈地標「新世界大樓」，自知名服飾品牌H&amp;M宣布退租後，目前房東決定改變策略，改整棟標售，預計於2027年1月29日開標，土地面積約435.9坪、建物面積約3475.61坪。",
+   "cities": {
+    "台北市": 6,
+    "基隆市": 1
+   },
+   "districts": [
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 977,
+   "image": "https://img.ltn.com.tw/Upload/house/page/2026/12/02/261202-29532-1-Hocqi.png",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cna.com.tw/news/afe/202612020284.aspx": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T18:44+08:00",
+   "site_name": "中央社 CNA",
+   "description": "松陽日新公司承租已歇業的西門in89豪華影城，計劃委託威秀公司經營，並以日新威秀影城對外營業。公平會今天委員會議決議，此案結合後未大幅改變雙北地區的電影片映演市場結構，不致形成限制競爭，也有望帶動西門町商圈發展，提供消費者多元的娛樂選擇，不禁止結合。",
+   "cities": {
+    "台北市": 1
+   },
+   "districts": [
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 769,
+   "image": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://life.tw/article/%E9%9D%92%E5%B9%B4%E5%89%B5%E6%84%8F%E5%8A%A9%E8%80%81%E5%BA%97%E8%BD%89%E5%9E%8B-%E6%96%B0%E8%8E%8A%E5%BB%9F%E8%A1%97%E6%8B%9B%E5%8B%9F%E5%85%A5%E9%81%B8%E6%9C%80%E9%AB%98%E7%8D%B210%E8%90%AC%E5%85%83-3242825": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-12-01T15:12+08:00",
+   "site_name": "LIFE 生活網",
+   "description": "新北市青年局推動「青年再創．老店新妝」計畫，結合商業顧問及青年設計師，協助傳統店家品牌重塑、空間改造與營運優化。",
+   "cities": {
+    "新北市": 6
+   },
+   "districts": [
+    "新莊廟街商圈（新北市）"
+   ],
+   "body_chars": 1340,
+   "image": "https://img.pressunion.net/wp-content/uploads/2026/12/%E9%9D%92%E8%80%81%E5%BA%97%E4%B8%80.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.stock.yahoo.com/news/%E5%8C%97%E5%A3%AB%E7%A7%91%E4%BA%BA%E5%8F%A3%E7%B4%85%E5%88%A9%E5%8F%AF%E6%9C%9F-%E6%9C%89%E6%9C%9B%E7%82%BA%E5%A4%A9%E6%AF%8D%E5%95%86%E5%9C%88%E6%8C%B9%E6%B3%A8%E6%B6%88%E8%B2%BB%E5%8B%95%E8%83%BD-101217309.html": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T18:12+08:00",
+   "site_name": "Yahoo News",
+   "description": "財經中心／張晏緹、張智凱 台北報導隨著北士科發展逐漸成形，周邊商圈也開始期待科技產業帶來的新商機！百貨公司天母店今天（2號）迎來週年慶，今年以來，黃金珠寶、家電用品買氣表現亮眼，業者也看好未來科技人才進駐，有望進一步提升消費力。不過，這股商機是否已經反映在天母商圈，在地民眾的感受卻是不一。",
+   "cities": {
+    "台北市": 3,
+    "台中市": 1
+   },
+   "districts": [
+    "天母商圈（台北市）"
+   ],
+   "body_chars": 3845,
+   "image": "https://media.zenfs.com/ko/ftvn_finance_535/8d953ed17987dbfec2063cabf6ddd165.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.chinatimes.com/realtimenews/20261202004163-260405": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T18:15+08:00",
+   "site_name": "中時新聞網",
+   "description": "桃園市大園區沿海河口地形變化引發關注！國民黨市議員徐其萬指出，南崁溪出海口近期出現不明石塊堆積，疑似改變原有水流方向，導致海浪轉向竹圍漁港北堤內側沖刷，不僅消波塊遭沖移，堤防也出現破損；此外，老街溪出",
+   "cities": {
+    "桃園市": 4
+   },
+   "districts": [],
+   "body_chars": 1015,
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-02/1600/20261202004167.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://fnc.ebc.net.tw/fncnews/headline/224032": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T23:57+08:00",
+   "site_name": "東森財經新聞",
+   "description": "台北西門町指標大樓才剛結束H&M租約，中影隨即宣布整棟公開標售，市場估值上看60億元。大樓緊鄰捷運西門站，過去曾進駐麥當勞、誠品116，出售消息引發市場關注。",
+   "cities": {
+    "台北市": 3
+   },
+   "districts": [
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 799,
+   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/02/1796245106_94497.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261129207051": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-11-29T20:31+08:00",
+   "site_name": "蕃新聞",
+   "description": "圖/媽祖平安券合作店家近上百家大公開！【焦點時報／記者張淑慧 報導】南台灣年度宗教盛事再添話題！1",
+   "cities": {
+    "高雄市": 2,
+    "彰化縣": 2
+   },
+   "districts": [
+    "在地商圈（南投縣）",
+    "旗山商圈（高雄市）"
+   ],
+   "body_chars": 1447,
+   "image": "https://ni.yam.com/20261129/932738964_4054993861310464_6506636344212897844_n-14c673966cd59fb5.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ebc.net.tw/news/society/583591": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T23:33+08:00",
+   "site_name": "東森新聞",
+   "description": "台北車站華陰街知名玩具店遭竊，小精靈復古遊戲機才上架幾天就不翼而飛，老闆利用AI比對20張監視器截圖，花5小時鎖定遭竊時間，警方已展開追查。",
+   "cities": {
+    "台北市": 4
+   },
+   "districts": [
+    "華陰街商圈（台北市）"
+   ],
+   "body_chars": 741,
+   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/02/1796242592_89103.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.moneyweekly.com.tw/ArticleData/Info/Article/266989/": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T17:25+08:00",
+   "site_name": "理財周刊",
+   "description": "【理財周刊記者顏瓊真報導】到西門町一遊，從捷運站六號出口一出來，抬頭一望的地標建築就是「新世界大樓」，從以前的電影院到翻新成為潮牌據點，在走過百年歷史後傳出公開標售的震撼消息。",
+   "cities": {
+    "台北市": 5
+   },
+   "districts": [
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 988,
+   "image": "https://www.moneyweekly.com.tw/Photo/Article/1202-d13_m2.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://youtu.be/1zeuRYDlSYw": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "在 YouTube 上盡情享受自己喜愛的影片和音樂、上傳原創內容，並與親朋好友和全世界觀眾分享你的影片。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 53,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.cna.com.tw/postwrite/chi/451807": {
+   "checked_at": "2026-12-03T05:46+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T04:51+08:00",
+   "site_name": null,
+   "description": "彰化縣政府1日在鹿港水資源中心旁舉辦港媽祖商圈新設2個平面停車場，包括鹿港水資源中心旁以及中央廣播電臺鹿港分臺北天線區聯合動土典禮，彰化縣長王惠美、經濟部產業園區管理局臺中分局分局長陳高尚、各級民代、各界貴賓等人與會。王縣長表示，不管是假日或是平日，各地遊客來鹿港媽祖商圈，鹿港老街及天后宮周邊湧入觀光、參拜人潮，遊覽車",
+   "cities": {
+    "彰化縣": 12,
+    "台北市": 6,
+    "台中市": 4
+   },
+   "districts": [
+    "鹿港老街商圈（彰化縣）"
+   ],
+   "body_chars": 1955,
+   "image": "https://imgcdn.cna.com.tw/www/postwrite/2026/20261202/00451807.202612021592529676M.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
    "date_hint_from": "原文時間"
   }
  }

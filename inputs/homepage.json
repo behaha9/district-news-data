@@ -1,10 +1,32 @@
 {
- "fetched_at": "2026-12-03T00:53:39+08:00",
- "generated_at": "2026-12-03T00:53:39+08:00",
+ "fetched_at": "2026-12-03T05:46:05+08:00",
+ "generated_at": "2026-12-03T05:46:05+08:00",
  "window": "7d",
  "event_count": 54,
- "article_count": 106,
+ "article_count": 108,
  "items": [
+  {
+   "url": "https://tw.news.yahoo.com/%E8%A5%BF%E9%96%80in89%E8%B1%AA%E8%8F%AF%E5%BD%B1%E5%9F%8E%E8%AE%8A%E8%BA%AB%E6%88%90-%E6%97%A5%E6%96%B0%E5%A8%81%E7%A7%80-%E5%85%AC%E5%B9%B3%E6%9C%83-%E5%88%BA%E6%BF%80%E5%95%86%E5%9C%88%E7%99%BC%E5%B1%95-%E4%B8%8D%E7%A6%81%E6%AD%A2%E7%B5%90%E5%90%88-110304747.html",
+   "title": "西門in89豪華影城變身成「日新威秀」 公平會:刺激商圈發展!不禁止結合",
+   "source": "Yahoo新聞",
+   "published_at": "2026-12-02T19:03:00+08:00",
+   "event_key": "art:bac18d16395c03a9d5f4aef35572c63e42f9af6c370ccb178674212fb1474b3d",
+   "primary": true
+  },
+  {
+   "url": "https://www.ftvnews.com.tw/news/detail/2026C02F02M1",
+   "title": "北士科人口紅利可期! 有望為天母商圈挹注消費動能",
+   "source": "民視新聞網",
+   "published_at": "2026-12-02T18:12:00+08:00",
+   "event_key": "art:3b9cef83b71516e1cc184f039ac3ef6c242d102b7d3de26fd3faae24f4e77f06",
+   "primary": true,
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    "天母商圈"
+   ]
+  },
   {
    "url": "https://www.storm.mg/lifestyle/11187093",
    "title": "台灣知名老街沒落了!遊客嘆商圈已死「一排店倒光、冷清沒人逛」:20 年前熱鬧不再",
@@ -18,37 +40,39 @@
    "title": "戴德梁行:台北西門町商圈「新世界大樓」1月29日開標",
    "source": "AN不動產新聞網",
    "published_at": "2026-12-02T13:40:00+08:00",
-   "event_key": "archive:7a02891c65e4555b",
-   "primary": true
+   "event_key": "art:ca36b184567b98684c04d5d681f85a2c9f634425c03a070438414363e5478018",
+   "primary": true,
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    "西門町商圈"
+   ]
   },
   {
    "url": "https://www.yesmedia.com.tw/%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E5%B0%87%E5%A2%9E348%E5%B8%AD%E8%BB%8A%E4%BD%8D%E3%80%80%E5%BD%B0%E5%8C%96%E7%A0%B86546%E8%90%AC%E5%85%83%E8%88%88%E5%BB%BA%E5%85%A9%E5%BA%A7/",
    "title": "鹿港媽祖商圈將增348席車位 彰化砸6,546萬元興建兩座停車場",
    "source": "https://www.yesmedia.com.tw/",
    "published_at": "2026-12-02T10:48:00+08:00",
-   "event_key": "art:a1f1e6232a3b12b3130e22efa518e95b7f3565fdc2a500bdef0d86623113b38f",
-   "primary": false,
-   "summary": "鹿港老街、天后宮周邊平假日都有觀光與參拜人潮,小客車繞行找車位、遊覽車臨停等候,增加市區交通負擔。彰化縣政府12月1日為鹿港媽祖商圈兩座平面停車場舉行聯合動土典禮,兩案總經費約6,546萬元,完工後將新增348席車位,包括284席小型車位及64席大型車位,並支援大型活動接駁與鹿港轉運站客運調度。",
+   "event_key": "art:8d8e3a95a8aff6618f5290b2495c2c11daa8410403f1b863bb242201c23667ea",
+   "primary": true,
    "cities": [
     "彰化縣"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://n.yam.com/Article/20261202386564",
    "title": "肉多多插旗台中逢甲商圈 12/5開幕試營運買一送一",
    "source": "蕃新聞",
    "published_at": "2026-12-02T09:14:00+08:00",
-   "event_key": "art:f4b9ee5868c91e0dfef2609eecb5894574e25b5611eb763efb93bfd2bb1b0ae5",
-   "primary": false,
-   "summary": "樂多多集團旗下的金字招牌「肉多多」火鍋暌違三年的新展店插旗台中逢甲商圈,5日試營運當天推出限量70組的套餐買一送一,當天下午4點發放號碼牌,每組至多4位,以價格較高者計價,不與其他現行優惠合併使用。",
+   "event_key": "art:bf2a52ed658ea43dfcb6f3372fa7aefd654bd0dc30c979a7f4915d379ff970fb",
+   "primary": true,
    "cities": [
     "台中市"
    ],
    "districts": [
     "逢甲商圈"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://www.msn.com/zh-tw/news/other/%E6%8A%95%E5%85%A56-546%E8%90%AC%E5%85%83-%E8%A7%A3%E6%B1%BA%E5%81%9C%E8%BB%8A%E5%A1%9E%E8%BB%8A%E5%95%8F%E9%A1%8C-%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E6%96%B0%E8%A8%AD2%E5%81%9C%E8%BB%8A%E5%A0%B4%E8%81%AF%E5%90%88%E5%8B%95%E5%9C%9F/ar-AA2iGpG5",
@@ -61,34 +85,48 @@
    "date_only": true
   },
   {
+   "url": "https://www.ctee.com.tw/news/20261202700485-431401",
+   "title": "肉多多插旗台中逢甲商圈12/5開幕試營運買一送一- 生活",
+   "source": "工商時報",
+   "published_at": "2026-12-02T08:08:00+08:00",
+   "event_key": "art:bf2a52ed658ea43dfcb6f3372fa7aefd654bd0dc30c979a7f4915d379ff970fb",
+   "primary": false,
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "逢甲商圈"
+   ]
+  },
+  {
    "url": "https://www.msn.com/zh-tw/lifestyle/other/%E5%8C%97%E5%A3%AB%E7%A7%91%E4%BA%BA%E5%8F%A3%E7%B4%85%E5%88%A9%E5%8F%AF%E6%9C%9F-%E6%9C%89%E6%9C%9B%E7%82%BA%E5%A4%A9%E6%AF%8D%E5%95%86%E5%9C%88%E6%8C%B9%E6%B3%A8%E6%B6%88%E8%B2%BB%E5%8B%95%E8%83%BD-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2iGVVF",
    "title": "北士科人口紅利可期! 有望為天母商圈挹注消費動能-民視新聞",
    "source": "FTV 民視新聞",
    "published_at": "2026-12-02T07:36:19+08:00",
-   "event_key": "archive:31f2fe0150327843",
-   "primary": true,
-   "summary": "【民視即時新聞】隨著北士科發展逐漸成形,周邊商圈也開始期待科技產業帶來的新商機!SOGO天母店今天(2號)迎來週年慶,今年以來,黃金珠寶、家電用品買氣表現亮眼,業者也看好未來科技人才進駐,有望進一步提升消費力。不過,這股商機是否已經反映在天母商圈,在地民眾的感受卻是不一。#台灣新聞 #TaiwanNews #民視新聞 ",
-   "date_only": true
+   "event_key": "art:3b9cef83b71516e1cc184f039ac3ef6c242d102b7d3de26fd3faae24f4e77f06",
+   "primary": false,
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    "天母商圈"
+   ]
   },
   {
    "url": "https://www.taisounds.com/news/content/89/313166",
    "title": "西門in89豪華影城變身成「日新威秀」 公平會:刺激商圈發展!不禁止結合",
    "source": "太報 TaiSounds",
    "published_at": "2026-12-02T05:03:00+08:00",
-   "event_key": "art:0a10cd03850873bdad261cdadb60592547e99197bac0e44ddea93adbdfc6e538",
-   "primary": true,
-   "summary": "2020年,台北日新威秀影城因租約到期結束營運,成為威秀影城開業來第二個結束營業的據點。如今,已歇業半年的西門in89豪華影城將搖身一變成為新的「日新威秀影城」。公平會今日(12/2)委員會議決議,松陽日新影城委託威秀公司經營日新威秀影城之申報結合案,依公平法第13條第1項規定,不禁止結合。",
-   "date_only": true
+   "event_key": "art:bac18d16395c03a9d5f4aef35572c63e42f9af6c370ccb178674212fb1474b3d",
+   "primary": false
   },
   {
    "url": "https://www.taisounds.com/news/content/77/313166",
    "title": "西門in89豪華影城變身成「日新威秀」 公平會:刺激商圈發展!不禁止結合",
    "source": "太報 TaiSounds",
    "published_at": "2026-12-02T05:03:00+08:00",
-   "event_key": "art:0a10cd03850873bdad261cdadb60592547e99197bac0e44ddea93adbdfc6e538",
-   "primary": false,
-   "summary": "2020年,台北日新威秀影城因租約到期結束營運,成為威秀影城開業來第二個結束營業的據點。如今,已歇業半年的西門in89豪華影城將搖身一變成為新的「日新威秀影城」。公平會今日(12/2)委員會議決議,松陽日新影城委託威秀公司經營日新威秀影城之申報結合案,依公平法第13條第1項規定,不禁止結合。",
-   "date_only": true
+   "event_key": "art:bac18d16395c03a9d5f4aef35572c63e42f9af6c370ccb178674212fb1474b3d",
+   "primary": false
   },
   {
    "url": "https://moonvoke.com/posts/culture-event-2bd4/",
@@ -107,67 +145,45 @@
    "primary": true
   },
   {
+   "url": "https://n.yam.com/Article/20261202693268",
+   "title": "鹿港媽祖商圈將增348席車位 彰化砸6,546萬元興建兩座停車場",
+   "source": "蕃新聞・地方",
+   "published_at": "2026-12-02T00:00:00+08:00",
+   "event_key": "art:8d8e3a95a8aff6618f5290b2495c2c11daa8410403f1b863bb242201c23667ea",
+   "primary": false,
+   "cities": [
+    "彰化縣"
+   ]
+  },
+  {
    "url": "https://n.yam.com/Article/20261202428771",
    "title": "鹿港媽祖商圈將增348席車位 彰化砸6,546萬元興建兩座停車場",
    "source": "蕃新聞",
    "published_at": "2026-12-02T00:00:00+08:00",
-   "event_key": "art:a1f1e6232a3b12b3130e22efa518e95b7f3565fdc2a500bdef0d86623113b38f",
-   "primary": true,
-   "summary": "鹿港老街、天后宮周邊平假日都有觀光與參拜人潮,小客車繞行找車位、遊覽車臨停等候,增加市區交通負擔。彰化縣政府12月1日為鹿港媽祖商圈兩座平面停車場舉行聯合動土典禮,兩案總經費約6,546萬元,完工後將新增348席車位,包括284席小型車位及64席大型車位,並支援大型活動接駁與鹿港轉運站客運調度。",
+   "event_key": "art:8d8e3a95a8aff6618f5290b2495c2c11daa8410403f1b863bb242201c23667ea",
+   "primary": false,
    "cities": [
     "彰化縣"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://life.tw/article/%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E5%B0%87%E5%A2%9E348%E5%B8%AD%E8%BB%8A%E4%BD%8D-%E5%BD%B0%E5%8C%96%E7%A0%B86546%E8%90%AC%E5%85%83%E8%88%88%E5%BB%BA%E5%85%A9%E5%BA%A7%E5%81%9C%E8%BB%8A-3244227",
    "title": "鹿港媽祖商圈將增348席車位 彰化砸6,546萬元興建兩座停車場",
    "source": "LIFE 生活網",
    "published_at": "2026-12-02T00:00:00+08:00",
-   "event_key": "art:a1f1e6232a3b12b3130e22efa518e95b7f3565fdc2a500bdef0d86623113b38f",
+   "event_key": "art:8d8e3a95a8aff6618f5290b2495c2c11daa8410403f1b863bb242201c23667ea",
    "primary": false,
-   "summary": "鹿港老街、天后宮周邊平假日都有觀光與參拜人潮,小客車繞行找車位、遊覽車臨停等候,增加市區交通負擔。彰化縣政府12月1日為鹿港媽祖商圈兩座平面停車場舉行聯合動土典禮,兩案總經費約6,546萬元,完工後將新增348席車位,包括284席小型車位及64席大型車位,並支援大型活動接駁與鹿港轉運站客運調度。",
    "cities": [
     "彰化縣"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261202693268",
-   "title": "鹿港媽祖商圈將增348席車位 彰化砸6,546萬元興建兩座停車場",
-   "source": "蕃新聞・地方",
-   "published_at": "2026-12-02T00:00:00+08:00",
-   "event_key": "art:a1f1e6232a3b12b3130e22efa518e95b7f3565fdc2a500bdef0d86623113b38f",
-   "primary": false,
-   "summary": "鹿港老街、天后宮周邊平假日都有觀光與參拜人潮,小客車繞行找車位、遊覽車臨停等候,增加市區交通負擔。彰化縣政府12月1日為鹿港媽祖商圈兩座平面停車場舉行聯合動土典禮,兩案總經費約6,546萬元,完工後將新增348席車位,包括284席小型車位及64席大型車位,並支援大型活動接駁與鹿港轉運站客運調度。",
-   "cities": [
-    "彰化縣"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://www.ctee.com.tw/news/20261202700485-431401",
-   "title": "肉多多插旗台中逢甲商圈 12/5開幕試營運買一送一",
-   "source": "工商時報",
-   "published_at": "2026-12-02T00:00:00+08:00",
-   "event_key": "art:f4b9ee5868c91e0dfef2609eecb5894574e25b5611eb763efb93bfd2bb1b0ae5",
-   "primary": true,
-   "summary": "樂多多集團旗下的金字招牌「肉多多」火鍋暌違三年的新展店插旗台中逢甲商圈,5日試營運當天推出限量70組的套餐買一送一,當天下午4點發放號碼牌,每組至多4位,以價格較高者計價,不與其他現行優惠合併使用。",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    "逢甲商圈"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://www.kingtop.com.tw/detail.php?type=catalog&catalog_id=16&id=56307",
    "title": "「鹿港媽祖商圈」新設二處平面停車場,王縣長和長官聯合動土。(照片縣府提供)",
    "source": "台灣華報",
    "published_at": "2026-12-01T22:43:00+08:00",
-   "event_key": "archive:350bdd8f34ffd538",
-   "primary": true
+   "event_key": "art:75bc6e2cfc2801d0d557a4623234b2f25271776b457974a47fa18273cdb826ce",
+   "primary": false
   },
   {
    "url": "https://tournews.tw/okinawa-naha-hotels/",
@@ -190,8 +206,11 @@
    "title": "台北兩公園工程獲金質獎 克服77%陡坡與商圈挑戰",
    "source": "LIFE 生活網",
    "published_at": "2026-12-01T21:21:00+08:00",
-   "event_key": "archive:eb7507780d5ace25",
-   "primary": true
+   "event_key": "art:18f88ea2c7814af2447e367b58d1983a23df4c2d0ed08bbfc160319fee44ef7b",
+   "primary": true,
+   "cities": [
+    "台北市"
+   ]
   },
   {
    "url": "https://tw.news.yahoo.com/%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E6%96%B0%E8%A8%AD%E5%81%9C%E8%BB%8A%E5%A0%B4-%E5%8B%95%E5%9C%9F-130232144.html",
@@ -206,22 +225,20 @@
   {
    "url": "https://tw.news.yahoo.com/115%E5%B9%B4%E5%BA%A6%E5%95%86%E5%9C%88%E8%81%AF%E5%90%88%E6%88%90%E6%9E%9C%E5%B1%95-%E5%8D%97%E6%8A%95%E8%A1%A8%E6%8F%9A11%E5%80%8B%E6%9C%80%E5%85%B7%E6%BD%9B%E5%8A%9B%E5%95%86%E5%9C%88-123644769.html",
    "title": "115年度商圈聯合成果展 南投表揚11個最具潛力商圈",
-   "source": "Yahoo奇摩新聞",
-   "published_at": "2026-12-01T20:36:44+08:00",
+   "source": "Yahoo新聞",
+   "published_at": "2026-12-01T20:36:00+08:00",
    "event_key": "art:95d469113f31d1fa8ae74602b8b01f5a5f45dcf97d24d4c58e07d9808b9eb7a5",
    "primary": true,
-   "summary": "南投縣政府建設處日昨在水里車埕舉辦「一一五年度商圈聯合成果展」,全縣十九個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為十一個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程,為地方商圈拓展客源。王副縣長表示,縣府推動商圈輔",
    "cities": [
     "南投縣"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://www.kingtop.com.tw/detail.php?type=catalog&catalog_id=14&id=56307",
    "title": "「鹿港媽祖商圈」新設二處平面停車場,王縣長和長官聯合動土。(照片縣府提供)",
    "source": "台灣華報",
    "published_at": "2026-12-01T19:48:00+08:00",
-   "event_key": "archive:350bdd8f34ffd538",
+   "event_key": "art:75bc6e2cfc2801d0d557a4623234b2f25271776b457974a47fa18273cdb826ce",
    "primary": false
   },
   {
@@ -241,11 +258,22 @@
    "primary": false
   },
   {
+   "url": "https://www.cdns.com.tw/articles/1499058",
+   "title": "彰化鹿港媽祖商圈新設二停車場聯合動土",
+   "source": "中華新聞雲/中華日報",
+   "published_at": "2026-12-01T18:06:00+08:00",
+   "event_key": "art:6359861a02b0bd0b3599ab511c0639caf5ac0a66cfb9e2031ff14140577ba962",
+   "primary": true,
+   "cities": [
+    "彰化縣"
+   ]
+  },
+  {
    "url": "https://tw.news.yahoo.com/%E6%97%A5%E8%B6%85%E4%BA%BA%E6%B0%A3%E9%9B%9C%E8%B2%A83coins%E9%80%B2%E9%A7%90%E8%A5%BF%E9%96%80-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88-%E7%B6%B2%E6%9C%80%E6%8E%A8%E5%BF%85%E8%B2%B7%E5%95%86%E5%93%81top-10-094424182.html",
    "title": "日超人氣雜貨3COINS進駐西門、中山商圈! 網最推必買商品TOP 10",
    "source": "Yahoo新聞",
    "published_at": "2026-12-01T17:44:00+08:00",
-   "event_key": "archive:3b58a0efa8123a50",
+   "event_key": "art:d1320e23529e95204ceb7f14a5174e5a38a4d7d8791bf119f31a5ec23fc7601d",
    "primary": true
   },
   {
@@ -269,7 +297,7 @@
    "title": "日超人氣雜貨3COINS進駐西門、中山商圈! 網最推必買商品TOP 10",
    "source": "台視新聞網",
    "published_at": "2026-12-01T17:23:00+08:00",
-   "event_key": "archive:3b58a0efa8123a50",
+   "event_key": "art:d1320e23529e95204ceb7f14a5174e5a38a4d7d8791bf119f31a5ec23fc7601d",
    "primary": false
   },
   {
@@ -277,7 +305,7 @@
    "title": "鹿港媽祖商圈增348席停車位 兩座停車場同步動土",
    "source": "台灣好新聞",
    "published_at": "2026-12-01T17:13:00+08:00",
-   "event_key": "archive:297fa123f9a1336",
+   "event_key": "art:036d83f6af9f3dc147fa68716d5bcf41c4289f269b80c68ae13367717590f8c6",
    "primary": true
   },
   {
@@ -301,8 +329,8 @@
    "title": "「鹿港媽祖商圈」新設二處平面停車場,王縣長和長官聯合動土。(照片縣府提供)",
    "source": "台灣華報",
    "published_at": "2026-12-01T16:28:00+08:00",
-   "event_key": "archive:350bdd8f34ffd538",
-   "primary": false
+   "event_key": "art:75bc6e2cfc2801d0d557a4623234b2f25271776b457974a47fa18273cdb826ce",
+   "primary": true
   },
   {
    "url": "https://youtu.be/MrDqG2qA_ZA",
@@ -317,31 +345,37 @@
    "title": "IKEA台南首店今開幕!落腳南紡購物中心 黃偉哲盼帶動東區商圈新商機",
    "source": "www.wennan.org.tw",
    "published_at": "2026-12-01T15:06:00+08:00",
-   "event_key": "archive:6a7e74f962b2a6cc",
-   "primary": true
+   "event_key": "art:ca5de68dcb424c45fb3f83e0412c4677999ac9adcdfd0ff61722e37db3631d5a",
+   "primary": false,
+   "cities": [
+    "台南市"
+   ]
   },
   {
    "url": "https://media.posu.tw/uninews_view.php?new_sn=151499",
    "title": "IKEA台南首店今開幕!落腳南紡購物中心 黃偉哲盼帶動東區商圈新商機",
    "source": "新媒體經紀人",
    "published_at": "2026-12-01T14:48:00+08:00",
-   "event_key": "archive:6a7e74f962b2a6cc",
-   "primary": false
-  },
-  {
-   "url": "https://money.udn.com/money/story/7307/9912974",
-   "title": "為紓解全台最夯老街停車問題 鹿港兩停車場動土增348席車位",
-   "source": "經濟日報",
-   "published_at": "2026-12-01T14:44:00+08:00",
-   "event_key": "art:9e0020562675272700c62aeaa56ffe85034ec176d566a91eeb01cb09ed9f9da7",
-   "primary": true
+   "event_key": "art:ca5de68dcb424c45fb3f83e0412c4677999ac9adcdfd0ff61722e37db3631d5a",
+   "primary": true,
+   "cities": [
+    "台南市"
+   ]
   },
   {
    "url": "https://money.udn.com/money/amp/story/7307/9912974",
    "title": "為紓解全台最夯老街停車問題 鹿港兩停車場動土增348席車位",
    "source": "經濟日報",
    "published_at": "2026-12-01T14:44:00+08:00",
-   "event_key": "art:9e0020562675272700c62aeaa56ffe85034ec176d566a91eeb01cb09ed9f9da7",
+   "event_key": "art:700647466d1df6928dcd9d29fc5a42678c232074d1f0825063ed710c929a729a",
+   "primary": true
+  },
+  {
+   "url": "https://money.udn.com/money/story/7307/9912974",
+   "title": "為紓解全台最夯老街停車問題 鹿港兩停車場動土增348席車位",
+   "source": "經濟日報",
+   "published_at": "2026-12-01T14:44:00+08:00",
+   "event_key": "art:700647466d1df6928dcd9d29fc5a42678c232074d1f0825063ed710c929a729a",
    "primary": false
   },
   {
@@ -349,37 +383,41 @@
    "title": "新北好茶周末市集12月登場 50家商圈全月優惠搭公車還送50元茶券",
    "source": "經濟日報",
    "published_at": "2026-12-01T14:43:00+08:00",
-   "event_key": "archive:98eb33066602213",
-   "primary": true
+   "event_key": "art:10ce0f48579fb8a80a14a56574b9307b8bd46999038a35d50e8482f0f1dbe7df",
+   "primary": false,
+   "cities": [
+    "新北市"
+   ]
   },
   {
    "url": "https://udn.com/news/story/7266/9913135",
    "title": "新北好茶周末市集12月登場 50家商圈全月優惠搭公車還送50元茶券",
    "source": "UDN",
    "published_at": "2026-12-01T14:24:00+08:00",
-   "event_key": "archive:98eb33066602213",
-   "primary": false
+   "event_key": "art:10ce0f48579fb8a80a14a56574b9307b8bd46999038a35d50e8482f0f1dbe7df",
+   "primary": true,
+   "cities": [
+    "新北市"
+   ]
   },
   {
    "url": "https://udn.com/news/story/7325/9912974",
    "title": "為紓解全台最夯老街停車問題 鹿港兩停車場動土增348席車位",
    "source": "聯合新聞網・地方",
    "published_at": "2026-12-01T13:28:00+08:00",
-   "event_key": "art:9e0020562675272700c62aeaa56ffe85034ec176d566a91eeb01cb09ed9f9da7",
+   "event_key": "art:700647466d1df6928dcd9d29fc5a42678c232074d1f0825063ed710c929a729a",
    "primary": false
   },
   {
    "url": "https://news.ltn.com.tw/news/life/breakingnews/5659382",
    "title": "敲碗成真!IKEA進駐台南開幕 為東區與周邊商圈注入消費動能",
-   "source": "自由時報電子報",
+   "source": "自由時報",
    "published_at": "2026-12-01T13:26:00+08:00",
    "event_key": "art:38dab48cedaab14e6f5c49b15782b1b60bc0c63c1119cee3c37d24f5fe6053d1",
    "primary": true,
-   "summary": "瑞典居家品牌IKEA今日於南紡購物中心A2館B1開幕。IKEA進駐台南,不僅實現市民多年的期待,讓民眾不必再跨縣市選購家具家飾、品嚐瑞典美食,也為東區及周邊商圈注入新的消費動能。市長黃偉哲今日出席開幕典禮,與IKEA台灣董事總經理Sam Wratten、南紡購物中心總經理侯郁琳,以及瑞典貿易暨投資委員會台北辦事處代表古",
    "cities": [
     "台南市"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://news.ltn.com.tw/amp/news/Tainan/breakingnews/5659382",
@@ -388,11 +426,9 @@
    "published_at": "2026-12-01T13:26:00+08:00",
    "event_key": "art:38dab48cedaab14e6f5c49b15782b1b60bc0c63c1119cee3c37d24f5fe6053d1",
    "primary": false,
-   "summary": "瑞典居家品牌IKEA今日於南紡購物中心A2館B1開幕。IKEA進駐台南,不僅實現市民多年的期待,讓民眾不必再跨縣市選購家具家飾、品嚐瑞典美食,也為東區及周邊商圈注入新的消費動能。市長黃偉哲今日出席開幕典禮,與IKEA台灣董事總經理Sam Wratten、南紡購物中心總經理侯郁琳,以及瑞典貿易暨投資委員會台北辦事處代表古",
    "cities": [
     "台南市"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://www.scooptw.com/taiwanpost/561962/%E9%81%B8%E5%8B%99%E5%86%8D%E7%B9%81%E5%BF%99%E4%B9%9F%E8%A6%81%E5%85%88%E6%95%91%E4%BA%BA-%E4%BF%A1%E7%BE%A9%E8%AD%A6%E6%90%9C%E5%B0%8B%E9%95%B7%E8%BC%A9%E7%B9%9E%E5%95%86%E5%9C%88/",
@@ -407,7 +443,7 @@
    "title": "(有影片)/鹿港媽祖商圈停車有解!兩座停車場動土 新增348席車位",
    "source": "LIFE 生活網",
    "published_at": "2026-12-01T12:36:00+08:00",
-   "event_key": "archive:b253630b7c29c328",
+   "event_key": "art:5cdd96d8c52f757b3f673eb6b070c401030168c8108af0a068f9adff20708059",
    "primary": true,
    "summary": "(觀傳媒彰化新聞)【記者陳雅芳/彰化報導】為改善鹿港媽祖商圈停車問題,彰化縣政府今(1)日在鹿港水資源中心旁舉辦兩座平面停車場聯合動土典禮,分別位於鹿港水資源中心旁及中央廣播電臺鹿港分臺北天線區,總經費約6546萬元,完工後將新增348席停車位,包括284席小型車位及64席大型車位,盼紓解鹿港老街、天后宮周邊停車及遊覽",
    "date_only": true
@@ -437,25 +473,15 @@
    "primary": false
   },
   {
-   "url": "https://www.cdns.com.tw/articles/1499058",
-   "title": "彰化鹿港媽祖商圈新設二停車場聯合動土",
-   "source": "中華新聞雲",
-   "published_at": "2026-12-01T10:01:00+08:00",
-   "event_key": "art:6359861a02b0bd0b3599ab511c0639caf5ac0a66cfb9e2031ff14140577ba962",
-   "primary": true,
-   "summary": "記者吳東興∕彰化報導 彰化縣政府一日在鹿港水資源中心旁舉辦鹿港媽祖商圈新設二個平面停車場,包括鹿港水資源中心旁以及中央廣播電臺鹿港分臺北天線區聯合動土典禮,縣長王惠美表示,完工後將新增三四八席停車位(二八四席小型車位、六十四席大型車位),且服務鹿港壘球場、全民運動館停車、大型活動接駁、遊覽車停放與支援鹿港轉運站客運班次",
-   "cities": [
-    "彰化縣"
-   ],
-   "date_only": true
-  },
-  {
    "url": "https://money.udn.com/money/story/122328/9913135",
    "title": "新北好茶周末市集12月登場 50家商圈全月優惠搭公車還送50元茶券",
    "source": "經濟日報",
    "published_at": "2026-12-01T00:44:00+08:00",
-   "event_key": "archive:98eb33066602213",
-   "primary": false
+   "event_key": "art:10ce0f48579fb8a80a14a56574b9307b8bd46999038a35d50e8482f0f1dbe7df",
+   "primary": false,
+   "cities": [
+    "新北市"
+   ]
   },
   {
    "url": "https://fgblog.fashionguide.com.tw/4245/posts/461219",
@@ -498,14 +524,6 @@
    "primary": true
   },
   {
-   "url": "https://n.yam.com/Article/20261130635483",
-   "title": "草屯聖誕煙火嘉年華 商圈消費抽大獎演唱會嗨翻草屯夜空",
-   "source": "蕃新聞",
-   "published_at": "2026-11-30T21:11:00+08:00",
-   "event_key": "archive:ec7c7e0b5d5b1f62",
-   "primary": true
-  },
-  {
    "url": "https://today.line.me/tw/v3/article/YarqMy8",
    "title": "獨家/一中商圈「安全帽」失竊熱點! 慣竊竟是「躲債男」 | EBC 東森新聞",
    "source": "LINE TODAY",
@@ -530,19 +548,11 @@
    "primary": false
   },
   {
-   "url": "https://www.cdns.com.tw/articles/1498471",
-   "title": "草屯聖誕煙火嘉年華推出「商圈消費抽大獎」商家串聯",
-   "source": "中華新聞雲/中華日報",
-   "published_at": "2026-11-30T18:05:00+08:00",
-   "event_key": "archive:9c2ac176c8c9af52",
-   "primary": true
-  },
-  {
    "url": "https://www.taiwanhot.net/news/1155695/%E8%8D%89%E5%B1%AF%E8%81%96%E8%AA%95%E7%85%99%E7%81%AB%E5%98%89%E5%B9%B4%E8%8F%AF+%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E%E6%BC%94%E5%94%B1%E6%9C%83%E5%97%A8%E7%BF%BB%E8%8D%89%E5%B1%AF%E5%A4%9C%E7%A9%BA",
    "title": "草屯聖誕煙火嘉年華 商圈消費抽大獎演唱會嗨翻草屯夜空",
    "source": "台灣好新聞",
    "published_at": "2026-11-30T15:17:00+08:00",
-   "event_key": "archive:ec7c7e0b5d5b1f62",
+   "event_key": "art:c50351cd6d47fac69abec503e0c0ba6032f8da496fc75bc9102f2f8d8374a1be",
    "primary": false
   },
   {
@@ -620,6 +630,16 @@
    "primary": false
   },
   {
+   "url": "https://www.cdns.com.tw/articles/1498471",
+   "title": "草屯聖誕煙火嘉年華推出「商圈消費抽大獎」商家串聯",
+   "source": "中華新聞雲",
+   "published_at": "2026-11-30T09:59:00+08:00",
+   "event_key": "art:b775bacc5e0261e2dab98981518ec8ba95260602809b1db2920c0eb71e05b3db",
+   "primary": true,
+   "summary": "記者張瑞惠/草屯報導 二0二六草屯聖誕煙火嘉年華推出「商圈消費抽大獎」商家串聯活動,自一日起至十二月二十二日,民眾在草屯預計七十家合作店家單筆消費每滿二百元,就能領一張摸彩券,於十二月二十六日晚上,主辦單位將在晚會現場公開抽出機車、iPhone、六十五吋電視等大獎,草屯鎮長簡賜勝希望各地民眾踴踓到草屯來觀光、消費,可以",
+   "date_only": true
+  },
+  {
    "url": "https://n.yam.com/Article/20261130906335",
    "title": "不靠商圈人潮照樣排隊 雲林「田野系」預約制汽美崛起 標準預洗 SOP、義務洗神轎成地方風景",
    "source": "蕃新聞",
@@ -643,7 +663,20 @@
   {
    "url": "https://n.yam.com/Article/20261130612859",
    "title": "南投商圈聯合成果展車埕登場 11個商圈榮獲表揚",
-   "source": "蕃新聞",
+   "source": "蕃新聞・地方",
+   "published_at": "2026-11-30T00:00:00+08:00",
+   "event_key": "art:370944a998f64617993fb745d035c66f5570110662379bd1571f88cb38c23c24",
+   "primary": false,
+   "summary": "南投縣政府建設處在水里車埕舉辦「115年度商圈聯合成果展」,分享品牌塑造、青創培育及數位體驗等成果,並也邀請旅行業者到場參加,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程,為地方商圈拓展客源。 ▲南投商圈聯合成果展車埕登場 11個商圈獲表揚/記者金芸亘攝 副縣長王瑞德親自為11個獲得補助的績優商圈團隊頒獎鼓勵,這",
+   "cities": [
+    "南投縣"
+   ],
+   "date_only": true
+  },
+  {
+   "url": "https://www.centurynews.com.tw/news_content.php?id=25936",
+   "title": "南投商圈聯合成果展車埕登場 11個商圈榮獲表揚",
+   "source": "centurynews.com.tw",
    "published_at": "2026-11-30T00:00:00+08:00",
    "event_key": "art:370944a998f64617993fb745d035c66f5570110662379bd1571f88cb38c23c24",
    "primary": false,
@@ -680,17 +713,12 @@
    "date_only": true
   },
   {
-   "url": "https://www.centurynews.com.tw/news_content.php?id=25936",
-   "title": "南投商圈聯合成果展車埕登場 11個商圈榮獲表揚",
-   "source": "centurynews.com.tw",
+   "url": "https://n.yam.com/Article/20261130635483",
+   "title": "草屯聖誕煙火嘉年華 商圈消費抽大獎演唱會嗨翻草屯夜空",
+   "source": "蕃新聞・生活",
    "published_at": "2026-11-30T00:00:00+08:00",
-   "event_key": "art:370944a998f64617993fb745d035c66f5570110662379bd1571f88cb38c23c24",
-   "primary": false,
-   "summary": "南投縣政府建設處在水里車埕舉辦「115年度商圈聯合成果展」,分享品牌塑造、青創培育及數位體驗等成果,並也邀請旅行業者到場參加,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程,為地方商圈拓展客源。 ▲南投商圈聯合成果展車埕登場 11個商圈獲表揚/記者金芸亘攝 副縣長王瑞德親自為11個獲得補助的績優商圈團隊頒獎鼓勵,這",
-   "cities": [
-    "南投縣"
-   ],
-   "date_only": true
+   "event_key": "art:c50351cd6d47fac69abec503e0c0ba6032f8da496fc75bc9102f2f8d8374a1be",
+   "primary": true
   },
   {
    "url": "https://www.epochtimes.com.tw/n519256/%E8%99%8E%E5%B0%BE%E3%80%81%E6%96%97%E5%8D%97%E5%95%86%E5%9C%88%E7%8D%B2%E5%85%A8%E5%9C%8B%E8%82%AF%E5%AE%9A-%E9%9B%99%E9%9B%99%E6%91%98%E7%8D%8E%E5%B1%95%E5%9C%B0%E6%96%B9%E7%89%B9%E8%89%B2.html",
@@ -705,9 +733,9 @@
    "title": "南投商圈聯合成果展車埕登場 11個商圈榮獲表揚",
    "source": "天晴報媒體",
    "published_at": "2026-11-29T21:44:00+08:00",
-   "event_key": "art:41e00bb096168c9f7b652d6d3d0cdccac5896537c33a5a15b794600fd794c4e8",
+   "event_key": "art:1770b881271eb3644a90c5f1ce69de757ec4ddfc95a4db232ff96c2fe60daee5",
    "primary": false,
-   "summary": "南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程,為地方商圈拓展客源。 王副縣長表示,縣府推",
+   "summary": "(觀傳媒中彰投新聞)【記者石振賢/南投報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程",
    "cities": [
     "南投縣"
    ],
@@ -718,9 +746,15 @@
    "title": "一中商圈飄韓味!章蝦鍋「滿料堆疊」視覺滿分 半年圈粉無數",
    "source": "TVBS新聞網",
    "published_at": "2026-11-29T19:38:00+08:00",
-   "event_key": "archive:ea595881412e3813",
+   "event_key": "art:0f09f08f7859d452519fb37ab99fd4209a04ed0612541f8b02adda92a27a670f",
    "primary": true,
    "summary": "來自韓國的章蝦鍋,鍋內有章魚、肉片和蝦仁,滿滿的食材堆疊出豐盛的視覺效果,讓人食指大動。點火煮鍋後,搭配特製沾醬,將食材拌入烹煮,韓式料理的香氣隨即飄散開來。這家韓國火鍋店進軍台灣,選在台中一中商圈開設第一家門市,短短半年時間便累積不少粉絲,許多食客透過網路得知後慕名前來。",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ],
    "date_only": true
   },
   {
@@ -728,9 +762,9 @@
    "title": "南投商圈聯合成果展車埕登場 11個商圈榮獲表揚",
    "source": "台灣好新聞",
    "published_at": "2026-11-29T18:32:00+08:00",
-   "event_key": "art:41e00bb096168c9f7b652d6d3d0cdccac5896537c33a5a15b794600fd794c4e8",
+   "event_key": "art:1770b881271eb3644a90c5f1ce69de757ec4ddfc95a4db232ff96c2fe60daee5",
    "primary": false,
-   "summary": "南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程,為地方商圈拓展客源。 王副縣長表示,縣府推",
+   "summary": "(觀傳媒中彰投新聞)【記者石振賢/南投報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程",
    "cities": [
     "南投縣"
    ],
@@ -741,9 +775,9 @@
    "title": "南投商圈聯合成果展車埕登場 11商圈榮獲表揚",
    "source": "SCOOP",
    "published_at": "2026-11-29T18:16:00+08:00",
-   "event_key": "art:41e00bb096168c9f7b652d6d3d0cdccac5896537c33a5a15b794600fd794c4e8",
-   "primary": false,
-   "summary": "南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程,為地方商圈拓展客源。 王副縣長表示,縣府推",
+   "event_key": "art:1770b881271eb3644a90c5f1ce69de757ec4ddfc95a4db232ff96c2fe60daee5",
+   "primary": true,
+   "summary": "(觀傳媒中彰投新聞)【記者石振賢/南投報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程",
    "cities": [
     "南投縣"
    ],
@@ -754,9 +788,9 @@
    "title": "南投商圈聯合成果展車埕登場 11商圈榮獲表揚",
    "source": "Yahoo奇摩新聞",
    "published_at": "2026-11-29T17:42:53+08:00",
-   "event_key": "art:41e00bb096168c9f7b652d6d3d0cdccac5896537c33a5a15b794600fd794c4e8",
+   "event_key": "art:1770b881271eb3644a90c5f1ce69de757ec4ddfc95a4db232ff96c2fe60daee5",
    "primary": false,
-   "summary": "南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程,為地方商圈拓展客源。 王副縣長表示,縣府推",
+   "summary": "(觀傳媒中彰投新聞)【記者石振賢/南投報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程",
    "cities": [
     "南投縣"
    ],
@@ -788,9 +822,9 @@
    "title": "南投商圈聯合成果展車埕登場 11個商圈榮獲表揚",
    "source": "台灣線報",
    "published_at": "2026-11-29T17:02:00+08:00",
-   "event_key": "art:41e00bb096168c9f7b652d6d3d0cdccac5896537c33a5a15b794600fd794c4e8",
-   "primary": true,
-   "summary": "南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程,為地方商圈拓展客源。 王副縣長表示,縣府推",
+   "event_key": "art:1770b881271eb3644a90c5f1ce69de757ec4ddfc95a4db232ff96c2fe60daee5",
+   "primary": false,
+   "summary": "(觀傳媒中彰投新聞)【記者石振賢/南投報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程",
    "cities": [
     "南投縣"
    ],
@@ -801,22 +835,12 @@
    "title": "南投商圈聯合成果展車埕登場 11個商圈榮獲表揚",
    "source": "墨新聞-MORE News",
    "published_at": "2026-11-29T17:02:00+08:00",
-   "event_key": "art:41e00bb096168c9f7b652d6d3d0cdccac5896537c33a5a15b794600fd794c4e8",
+   "event_key": "art:1770b881271eb3644a90c5f1ce69de757ec4ddfc95a4db232ff96c2fe60daee5",
    "primary": false,
-   "summary": "南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程,為地方商圈拓展客源。 王副縣長表示,縣府推",
+   "summary": "(觀傳媒中彰投新聞)【記者石振賢/南投報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程",
    "cities": [
     "南投縣"
    ],
-   "date_only": true
-  },
-  {
-   "url": "https://www.mnews.tw/external/mirrordaily100939",
-   "title": "快訊/公館商圈驚傳火警!知名排骨飯樓上竄火 假日人潮多警消急灌救",
-   "source": "鏡新聞",
-   "published_at": "2026-11-29T13:26:00+08:00",
-   "event_key": "art:a8972f4b5a693907eb4dca625cd175fd49439ec5f3a993d5c8a24ffb54527d51",
-   "primary": false,
-   "summary": "台北市公館商圈今(29日)上午驚傳火警!位於羅斯福路三段、知名店家「大福利排骨」樓上,上午11時許突然發生火警,警消獲報後立即派遣人車趕抵現場,並出動水線灑水灌救。由於今天適逢假日,公館商圈周邊人潮眾多,也讓現場狀況備受關注。",
    "date_only": true
   },
   {
@@ -824,7 +848,17 @@
    "title": "快訊/公館商圈驚傳火警!知名排骨飯樓上竄火 假日人潮多警消急灌救",
    "source": "鏡報",
    "published_at": "2026-11-29T13:26:00+08:00",
-   "event_key": "art:a8972f4b5a693907eb4dca625cd175fd49439ec5f3a993d5c8a24ffb54527d51",
+   "event_key": "art:b444f998ad73e2e401e1be3b906c90ec99d599841cec3dfdba7c11911b84610d",
+   "primary": true,
+   "summary": "台北市公館商圈今(29日)上午驚傳火警!位於羅斯福路三段、知名店家「大福利排骨」樓上,上午11時許突然發生火警,警消獲報後立即派遣人車趕抵現場,並出動水線灑水灌救。由於今天適逢假日,公館商圈周邊人潮眾多,也讓現場狀況備受關注。",
+   "date_only": true
+  },
+  {
+   "url": "https://www.mnews.tw/external/mirrordaily100939",
+   "title": "快訊/公館商圈驚傳火警!知名排骨飯樓上竄火 假日人潮多警消急灌救",
+   "source": "鏡新聞",
+   "published_at": "2026-11-29T13:26:00+08:00",
+   "event_key": "art:b444f998ad73e2e401e1be3b906c90ec99d599841cec3dfdba7c11911b84610d",
    "primary": false,
    "summary": "台北市公館商圈今(29日)上午驚傳火警!位於羅斯福路三段、知名店家「大福利排骨」樓上,上午11時許突然發生火警,警消獲報後立即派遣人車趕抵現場,並出動水線灑水灌救。由於今天適逢假日,公館商圈周邊人潮眾多,也讓現場狀況備受關注。",
    "date_only": true
@@ -834,9 +868,9 @@
    "title": "南投商圈聯合成果展車埕登場 11商圈榮獲表揚",
    "source": "tcpttw",
    "published_at": "2026-11-29T10:30:00+08:00",
-   "event_key": "art:41e00bb096168c9f7b652d6d3d0cdccac5896537c33a5a15b794600fd794c4e8",
+   "event_key": "art:1770b881271eb3644a90c5f1ce69de757ec4ddfc95a4db232ff96c2fe60daee5",
    "primary": false,
-   "summary": "南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程,為地方商圈拓展客源。 王副縣長表示,縣府推",
+   "summary": "(觀傳媒中彰投新聞)【記者石振賢/南投報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程",
    "cities": [
     "南投縣"
    ],
@@ -847,7 +881,7 @@
    "title": "用餐時段! 公館商圈竄濃煙 名店客人驚逃 @newsebc",
    "source": "EBC 東森新聞",
    "published_at": "2026-11-29T10:02:20+08:00",
-   "event_key": "archive:b8a7ef2718243d51",
+   "event_key": "art:926094ea0c88a6395b0ffacde92d4f531fdc8f3f7aa01a6cf9267ff1ed350228",
    "primary": true,
    "summary": "今天(29日)中午用餐時段,台北公館商圈,一間知名熱炒店,排油煙管突然起火,老闆趕緊滅火,現場竄出煙霧,濃濃黑煙迅速籠罩整條商圈,不少民眾嚇壞! 就連隔壁老字號排骨飯,也被波及,店內全都是煙,業者還原經過,說當下還以為是自己的店起火,有一半客人嚇得逃出店外。",
    "date_only": true
@@ -866,26 +900,26 @@
    "date_only": true
   },
   {
-   "url": "https://n.yam.com/Article/20261129308233",
-   "title": "南投商圈聯合成果展車埕登場 11商圈榮獲表揚",
-   "source": "蕃新聞",
+   "url": "https://n.yam.com/Article/20261129836007",
+   "title": "南投商圈聯合成果展車埕登場 11個商圈榮獲表揚",
+   "source": "蕃新聞・地方",
    "published_at": "2026-11-29T00:00:00+08:00",
-   "event_key": "art:41e00bb096168c9f7b652d6d3d0cdccac5896537c33a5a15b794600fd794c4e8",
+   "event_key": "art:1770b881271eb3644a90c5f1ce69de757ec4ddfc95a4db232ff96c2fe60daee5",
    "primary": false,
-   "summary": "南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程,為地方商圈拓展客源。 王副縣長表示,縣府推",
+   "summary": "(觀傳媒中彰投新聞)【記者石振賢/南投報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程",
    "cities": [
     "南投縣"
    ],
    "date_only": true
   },
   {
-   "url": "https://n.yam.com/Article/20261129836007",
-   "title": "南投商圈聯合成果展車埕登場 11個商圈榮獲表揚",
-   "source": "蕃新聞・地方",
+   "url": "https://n.yam.com/Article/20261129308233",
+   "title": "南投商圈聯合成果展車埕登場 11商圈榮獲表揚",
+   "source": "蕃新聞",
    "published_at": "2026-11-29T00:00:00+08:00",
-   "event_key": "art:41e00bb096168c9f7b652d6d3d0cdccac5896537c33a5a15b794600fd794c4e8",
+   "event_key": "art:1770b881271eb3644a90c5f1ce69de757ec4ddfc95a4db232ff96c2fe60daee5",
    "primary": false,
-   "summary": "南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程,為地方商圈拓展客源。 王副縣長表示,縣府推",
+   "summary": "(觀傳媒中彰投新聞)【記者石振賢/南投報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」,全縣19個商圈齊聚一堂,分享特色市集、品牌塑造、青創培育及數位體驗等成果,並由副縣長王瑞德為11個獲得補助的商圈頒獎,現場也邀請旅行業者到場與商圈代表交流,期望旅行業者將在地店家、美食及文化體驗納入旅遊行程",
    "cities": [
     "南投縣"
    ],
@@ -896,8 +930,8 @@
    "title": "快訊/公館商圈驚傳火警!知名排骨飯樓上竄火 假日人潮多警消急灌救",
    "source": "鏡週刊",
    "published_at": "2026-11-29T00:00:00+08:00",
-   "event_key": "art:a8972f4b5a693907eb4dca625cd175fd49439ec5f3a993d5c8a24ffb54527d51",
-   "primary": true,
+   "event_key": "art:b444f998ad73e2e401e1be3b906c90ec99d599841cec3dfdba7c11911b84610d",
+   "primary": false,
    "summary": "台北市公館商圈今(29日)上午驚傳火警!位於羅斯福路三段、知名店家「大福利排骨」樓上,上午11時許突然發生火警,警消獲報後立即派遣人車趕抵現場,並出動水線灑水灌救。由於今天適逢假日,公館商圈周邊人潮眾多,也讓現場狀況備受關注。",
    "date_only": true
   },
@@ -988,6 +1022,22 @@
    "primary": false
   },
   {
+   "url": "https://www.storm.mg/lifestyle/11182733",
+   "title": "彰化別只會去鹿港老街!「這1地」湧進1900萬人次,遊客讚:古色古香美食多、停車也很方便",
+   "source": "風傳媒",
+   "published_at": "2026-11-28T00:00:00+08:00",
+   "event_key": "art:babafa43aa07569cd5e660fd6256a658ffbcda8b0fe15a05b8fc3ff3e04e8abf",
+   "primary": true,
+   "summary": "彰化擁有豐富的歷史文化與自然景觀,從充滿古早味的老街、歷史悠久的廟宇,到特色農村、海岸風光與山林景點,各地都有不同的旅遊特色。無論是想走訪經典地標、感受在地人文風情,或安排一趟遠離日常的戶外小旅行,都能找到值得造訪的去處。根據《交通部觀光署》2026年1-9月的統計資料顯示,「鹿港老街及周邊地區」是旅客最愛去的景點,觀",
+   "cities": [
+    "彰化縣"
+   ],
+   "districts": [
+    "鹿港老街商圈"
+   ],
+   "date_only": true
+  },
+  {
    "url": "https://focusnews.com.tw/2026/11/736606/",
    "title": "數位券助力高雄商圈越夜越精彩 5 天兌換破 4 萬張 一卡通「演唱會三重活動好禮」紫定寵你!",
    "source": "今傳媒 JNEWS",
@@ -1011,23 +1061,16 @@
    "date_only": true
   },
   {
-   "url": "https://www.storm.mg/lifestyle/11182733",
-   "title": "彰化別只會去鹿港老街!「這1地」湧進1900萬人次,遊客讚:古色古香美食多、停車也很方便",
-   "source": "風傳媒",
-   "published_at": "2026-11-28T00:00:00+08:00",
-   "event_key": "archive:950bfa46370333df",
-   "primary": true,
-   "summary": "彰化擁有豐富的歷史文化與自然景觀,從充滿古早味的老街、歷史悠久的廟宇,到特色農村、海岸風光與山林景點,各地都有不同的旅遊特色。無論是想走訪經典地標、感受在地人文風情,或安排一趟遠離日常的戶外小旅行,都能找到值得造訪的去處。根據《交通部觀光署》2026年1-9月的統計資料顯示,「鹿港老街及周邊地區」是旅客最愛去的景點,觀",
-   "date_only": true
-  },
-  {
    "url": "https://ec.ltn.com.tw/article/breakingnews/5655443",
    "title": "一卡通力助高雄商圈 iPASS MONEY APP5天發出4萬張數位券",
    "source": "自由財經",
    "published_at": "2026-11-27T16:19:00+08:00",
-   "event_key": "archive:2deec182fde55759",
+   "event_key": "art:caa0d8fe9e9346996634c523f1013701a4d9ef1fec7e7d8f76d5300dca487c8f",
    "primary": true,
    "summary": "一卡通在活動期間也加碼提供專屬回饋,民眾於兌券現場使用 iPASS MONEY APP 掃碼領取高雄商圈夜市數位券,還可額外獲得價值 150 元的限量一卡通儲值卡 1 張。一卡通統計,活動 5 天商圈夜市數位券累計發出 4 萬張,領券率近 6 成,活動期間透過 iPASS MONEY APP 領取數位券的用戶超過 2 ",
+   "cities": [
+    "高雄市"
+   ],
    "date_only": true
   },
   {
