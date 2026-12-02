@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-02T07:17:12+08:00",
- "generated_at": "2026-12-02T07:17:12+08:00",
+ "fetched_at": "2026-12-02T12:17:23+08:00",
+ "generated_at": "2026-12-02T12:17:23+08:00",
  "window": "7d",
- "event_count": 56,
- "article_count": 105,
+ "event_count": 61,
+ "article_count": 113,
  "items": [
   {
    "url": "https://www.kmdn.gov.tw/1117/1271/1272/592182",
@@ -11,6 +11,49 @@
    "source": "金門日報",
    "published_at": "2026-12-02T00:01:00+08:00",
    "event_key": "art:78906f8a57cf9e088dacf3aed61a405700fa43c141d129ebce34645e3ccd8e95",
+   "primary": true
+  },
+  {
+   "url": "https://n.yam.com/Article/20261202693268",
+   "title": "鹿港媽祖商圈將增348席車位 彰化砸6,546萬元興建兩座停車場",
+   "source": "蕃新聞・地方",
+   "published_at": "2026-12-02T00:00:00+08:00",
+   "event_key": "art:d5e897be25f1a1b8bb5259ff2c8a34f89bbd9741258327f4dc0fc4d42f83abc4",
+   "primary": true,
+   "cities": [
+    "彰化縣"
+   ]
+  },
+  {
+   "url": "https://www.ctee.com.tw/news/20261202700485-431401",
+   "title": "肉多多插旗台中逢甲商圈 12/5開幕試營運買一送一",
+   "source": "工商時報",
+   "published_at": "2026-12-02T00:00:00+08:00",
+   "event_key": "art:f4b9ee5868c91e0dfef2609eecb5894574e25b5611eb763efb93bfd2bb1b0ae5",
+   "primary": true,
+   "summary": "樂多多集團旗下的金字招牌「肉多多」火鍋暌違三年的新展店插旗台中逢甲商圈,5日試營運當天推出限量70組的套餐買一送一,當天下午4點發放號碼牌,每組至多4位,以價格較高者計價,不與其他現行優惠合併使用。",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "逢甲商圈"
+   ],
+   "date_only": true
+  },
+  {
+   "url": "https://www.kingtop.com.tw/detail.php?type=catalog&catalog_id=16&id=56307",
+   "title": "「鹿港媽祖商圈」新設二處平面停車場,王縣長和長官聯合動土。(照片縣府提供)",
+   "source": "台灣華報",
+   "published_at": "2026-12-01T22:43:00+08:00",
+   "event_key": "art:e583d3457e871ce0dec59866f88e6542eab6d0e973e6f23bd91a03688ec2d1d2",
+   "primary": true
+  },
+  {
+   "url": "https://tournews.tw/okinawa-naha-hotels/",
+   "title": "沖繩那霸住宿推薦|13間國際通・縣廳前・歌町飯店,走路就到地鐵與商店街",
+   "source": "tournews.tw",
+   "published_at": "2026-12-01T22:24:00+08:00",
+   "event_key": "art:80c45780cc3c40d2bf50cc36fb9ea76865dcd700e7919b8d37a3ba279070c3bf",
    "primary": true
   },
   {
@@ -58,8 +101,8 @@
    "title": "「鹿港媽祖商圈」新設二處平面停車場,王縣長和長官聯合動土。(照片縣府提供)",
    "source": "台灣華報",
    "published_at": "2026-12-01T19:48:00+08:00",
-   "event_key": "art:671f788098f514bd9e03c06ccec9e8e9a532c7e7ee7c6a0a7c9375a4de209ab9",
-   "primary": true
+   "event_key": "art:e583d3457e871ce0dec59866f88e6542eab6d0e973e6f23bd91a03688ec2d1d2",
+   "primary": false
   },
   {
    "url": "https://focus.586.com.tw/2026/12/01/p413975/",
@@ -133,15 +176,34 @@
    "title": "「鹿港媽祖商圈」新設二處平面停車場,王縣長和長官聯合動土。(照片縣府提供)",
    "source": "台灣華報",
    "published_at": "2026-12-01T16:28:00+08:00",
-   "event_key": "art:671f788098f514bd9e03c06ccec9e8e9a532c7e7ee7c6a0a7c9375a4de209ab9",
+   "event_key": "art:e583d3457e871ce0dec59866f88e6542eab6d0e973e6f23bd91a03688ec2d1d2",
    "primary": false
+  },
+  {
+   "url": "https://youtu.be/MrDqG2qA_ZA",
+   "title": "115-12-01 解決停車塞車問題 鹿港媽祖商圈兩座停車場聯合動土",
+   "source": "YouTube",
+   "published_at": "2026-12-01T16:02:00+08:00",
+   "event_key": "art:486827388daedb4b97c43cd3626a8d6bec890c587d231412e7140d6b8d9eb5eb",
+   "primary": true
   },
   {
    "url": "https://www.wennan.org.tw/uninews_view.php?new_sn=151499&lang=TS",
    "title": "IKEA台南首店今開幕!落腳南紡購物中心 黃偉哲盼帶動東區商圈新商機",
    "source": "www.wennan.org.tw",
    "published_at": "2026-12-01T15:06:00+08:00",
-   "event_key": "art:5e1a0d6f0c4b9e1a72f0822e09cb1544655903292c598f8a4e1e4db0718d8e01",
+   "event_key": "art:ca5de68dcb424c45fb3f83e0412c4677999ac9adcdfd0ff61722e37db3631d5a",
+   "primary": false,
+   "cities": [
+    "台南市"
+   ]
+  },
+  {
+   "url": "https://media.posu.tw/uninews_view.php?new_sn=151499",
+   "title": "IKEA台南首店今開幕!落腳南紡購物中心 黃偉哲盼帶動東區商圈新商機",
+   "source": "新媒體經紀人",
+   "published_at": "2026-12-01T14:48:00+08:00",
+   "event_key": "art:ca5de68dcb424c45fb3f83e0412c4677999ac9adcdfd0ff61722e37db3631d5a",
    "primary": true,
    "cities": [
     "台南市"
@@ -164,12 +226,23 @@
    "primary": false
   },
   {
+   "url": "https://money.udn.com/money/amp/story/122328/9913135",
+   "title": "新北好茶周末市集12月登場 50家商圈全月優惠搭公車還送50元茶券",
+   "source": "經濟日報",
+   "published_at": "2026-12-01T14:43:00+08:00",
+   "event_key": "art:0e965d0833111d9413327d7e61a3adf62b335d397ed47c6bba674fdfadeb8311",
+   "primary": true,
+   "cities": [
+    "新北市"
+   ]
+  },
+  {
    "url": "https://udn.com/news/story/7266/9913135",
    "title": "新北好茶周末市集12月登場 50家商圈全月優惠搭公車還送50元茶券",
    "source": "UDN",
    "published_at": "2026-12-01T14:24:00+08:00",
-   "event_key": "art:10ce0f48579fb8a80a14a56574b9307b8bd46999038a35d50e8482f0f1dbe7df",
-   "primary": true,
+   "event_key": "art:0e965d0833111d9413327d7e61a3adf62b335d397ed47c6bba674fdfadeb8311",
+   "primary": false,
    "cities": [
     "新北市"
    ]
@@ -192,6 +265,14 @@
    "cities": [
     "台南市"
    ]
+  },
+  {
+   "url": "https://www.scooptw.com/taiwanpost/561962/%E9%81%B8%E5%8B%99%E5%86%8D%E7%B9%81%E5%BF%99%E4%B9%9F%E8%A6%81%E5%85%88%E6%95%91%E4%BA%BA-%E4%BF%A1%E7%BE%A9%E8%AD%A6%E6%90%9C%E5%B0%8B%E9%95%B7%E8%BC%A9%E7%B9%9E%E5%95%86%E5%9C%88/",
+   "title": "選務再繁忙也要先救人 信義警搜尋長輩繞商圈",
+   "source": "獨家報導",
+   "published_at": "2026-12-01T12:45:00+08:00",
+   "event_key": "art:101acebd15451c4456b2e0c9c966146505fa3fc08491ccd6e184e1fb73ff0bb5",
+   "primary": true
   },
   {
    "url": "https://life.tw/article/%E6%9C%89%E5%BD%B1%E7%89%87-%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E5%81%9C%E8%BB%8A%E6%9C%89%E8%A7%A3-%E5%85%A9%E5%BA%A7%E5%81%9C%E8%BB%8A%E5%A0%B4%E5%8B%95%E5%9C%9F-%E6%96%B0%E5%A2%9E348%E5%B8%AD%E8%BB%8A-3243431",
@@ -232,7 +313,7 @@
    "title": "新北好茶周末市集12月登場 50家商圈全月優惠搭公車還送50元茶券",
    "source": "經濟日報",
    "published_at": "2026-12-01T00:44:00+08:00",
-   "event_key": "art:10ce0f48579fb8a80a14a56574b9307b8bd46999038a35d50e8482f0f1dbe7df",
+   "event_key": "art:0e965d0833111d9413327d7e61a3adf62b335d397ed47c6bba674fdfadeb8311",
    "primary": false,
    "cities": [
     "新北市"
@@ -243,7 +324,7 @@
    "title": "公益商圈最狂火鍋店開幕啦!280元起就能開吃30多種自助吧,而且還免服務費!",
    "source": "FashionGuide 華人時尚專業評鑑",
    "published_at": "2026-12-01T00:40:00+08:00",
-   "event_key": "art:69cc1acd6c50e5007e7d7766779e34dd5218e99b1c79043a1e60028ee353b338",
+   "event_key": "archive:ba854eaaf1063ab",
    "primary": true
   },
   {
@@ -251,7 +332,7 @@
    "title": "公益商圈最狂火鍋店開幕啦!280元起就能開吃30多種自助吧,而且還免服務費!",
    "source": "FashionGuide 華人時尚專業評鑑",
    "published_at": "2026-12-01T00:40:00+08:00",
-   "event_key": "art:69cc1acd6c50e5007e7d7766779e34dd5218e99b1c79043a1e60028ee353b338",
+   "event_key": "archive:ba854eaaf1063ab",
    "primary": false
   },
   {
@@ -298,7 +379,7 @@
    "url": "https://today.line.me/tw/v3/article/YarqMy8",
    "title": "獨家/一中商圈「安全帽」失竊熱點! 慣竊竟是「躲債男」 | EBC 東森新聞",
    "source": "LINE TODAY",
-   "published_at": "2026-11-30T20:44:00+08:00",
+   "published_at": "2026-11-30T20:45:00+08:00",
    "event_key": "art:b1ec9c6a85cc95d77c5461c2d6bb9baae958fa0c8860a1c697071838b459fc07",
    "primary": true,
    "cities": [
@@ -413,22 +494,22 @@
    ]
   },
   {
-   "url": "https://www.taiwanhot.net/news/1155667/%E4%B8%8D%E9%9D%A0%E5%95%86%E5%9C%88%E4%BA%BA%E6%BD%AE%E7%85%A7%E6%A8%A3%E6%8E%92%E9%9A%8A+%E9%9B%B2%E6%9E%97%E3%80%8C%E7%94%B0%E9%87%8E%E7%B3%BB%E3%80%8D%E9%A0%90%E7%B4%84%E5%88%B6%E6%B1%BD%E7%BE%8E%E5%B4%9B%E8%B5%B7+%E6%A8%99%E6%BA%96%E9%A0%90%E6%B4%97+SOP%E3%80%81%E7%BE%A9%E5%8B%99%E6%B4%97%E7%A5%9E%E8%BD%8E%E6%88%90%E5%9C%B0%E6%96%B9%E9%A2%A8%E6%99%AF",
+   "url": "https://www.taiwanhot.net/news/focus/1155667/%E4%B8%8D%E9%9D%A0%E5%95%86%E5%9C%88%E4%BA%BA%E6%BD%AE%E7%85%A7%E6%A8%A3%E6%8E%92%E9%9A%8A+%E9%9B%B2%E6%9E%97%E3%80%8C%E7%94%B0%E9%87%8E%E7%B3%BB%E3%80%8D%E9%A0%90%E7%B4%84%E5%88%B6%E6%B1%BD%E7%BE%8E%E5%B4%9B%E8%B5%B7+%E6%A8%99%E6%BA%96%E9%A0%90%E6%B4%97+SOP%E3%80%81%E7%BE%A9%E5%8B%99%E6%B4%97%E7%A5%9E%E8%BD%8E%E6%88%90%E5%9C%B0%E6%96%B9%E9%A2%A8%E6%99%AF/70/%E7%94%9F%E6%B4%BB%E9%A0%BB%E9%81%93",
    "title": "不靠商圈人潮照樣排隊 雲林「田野系」預約制汽美崛起 標準預洗 SOP、義務洗神轎成地方風景",
    "source": "台灣好新聞",
    "published_at": "2026-11-30T10:30:00+08:00",
-   "event_key": "art:d5219c1eb2b9a34eeeb62cc41441acf33963ce481e1139c36306a6866c332f45",
+   "event_key": "art:e1181210770eaae47d0a95871b65346749b7e833067de19773151f98226a9344",
    "primary": true,
    "cities": [
     "雲林縣"
    ]
   },
   {
-   "url": "https://www.taiwanhot.net/news/focus/1155667/%E4%B8%8D%E9%9D%A0%E5%95%86%E5%9C%88%E4%BA%BA%E6%BD%AE%E7%85%A7%E6%A8%A3%E6%8E%92%E9%9A%8A+%E9%9B%B2%E6%9E%97%E3%80%8C%E7%94%B0%E9%87%8E%E7%B3%BB%E3%80%8D%E9%A0%90%E7%B4%84%E5%88%B6%E6%B1%BD%E7%BE%8E%E5%B4%9B%E8%B5%B7+%E6%A8%99%E6%BA%96%E9%A0%90%E6%B4%97+SOP%E3%80%81%E7%BE%A9%E5%8B%99%E6%B4%97%E7%A5%9E%E8%BD%8E%E6%88%90%E5%9C%B0%E6%96%B9%E9%A2%A8%E6%99%AF/70/%E7%94%9F%E6%B4%BB%E9%A0%BB%E9%81%93",
+   "url": "https://www.taiwanhot.net/news/1155667/%E4%B8%8D%E9%9D%A0%E5%95%86%E5%9C%88%E4%BA%BA%E6%BD%AE%E7%85%A7%E6%A8%A3%E6%8E%92%E9%9A%8A+%E9%9B%B2%E6%9E%97%E3%80%8C%E7%94%B0%E9%87%8E%E7%B3%BB%E3%80%8D%E9%A0%90%E7%B4%84%E5%88%B6%E6%B1%BD%E7%BE%8E%E5%B4%9B%E8%B5%B7+%E6%A8%99%E6%BA%96%E9%A0%90%E6%B4%97+SOP%E3%80%81%E7%BE%A9%E5%8B%99%E6%B4%97%E7%A5%9E%E8%BD%8E%E6%88%90%E5%9C%B0%E6%96%B9%E9%A2%A8%E6%99%AF",
    "title": "不靠商圈人潮照樣排隊 雲林「田野系」預約制汽美崛起 標準預洗 SOP、義務洗神轎成地方風景",
    "source": "台灣好新聞",
    "published_at": "2026-11-30T10:30:00+08:00",
-   "event_key": "art:d5219c1eb2b9a34eeeb62cc41441acf33963ce481e1139c36306a6866c332f45",
+   "event_key": "art:e1181210770eaae47d0a95871b65346749b7e833067de19773151f98226a9344",
    "primary": false,
    "cities": [
     "雲林縣"
@@ -439,7 +520,7 @@
    "title": "不靠商圈人潮照樣排隊 雲林「田野系」預約制汽美崛起 標準預洗 SOP、義務洗神轎成地方風景",
    "source": "蕃新聞",
    "published_at": "2026-11-30T08:00:00+08:00",
-   "event_key": "art:d5219c1eb2b9a34eeeb62cc41441acf33963ce481e1139c36306a6866c332f45",
+   "event_key": "art:e1181210770eaae47d0a95871b65346749b7e833067de19773151f98226a9344",
    "primary": false,
    "cities": [
     "雲林縣"
