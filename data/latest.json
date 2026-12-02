@@ -1,7 +1,33 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T16:52:19+08:00",
+ "generated_at": "2026-12-02T20:52:48+08:00",
  "items": [
+  {
+   "id": "20261202-ximen-in89-vieshow",
+   "title": "西門in89豪華影城將轉型為日新威秀，公平會不禁止結合",
+   "summary": "公平會表示，歇業半年的西門in89豪華影城將由威秀接手為日新威秀影城，認為結合有助刺激商圈發展而不禁止。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-02T19:03:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "西門町商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "太報 TaiSounds",
+     "url": "https://www.taisounds.com/news/content/89/313166",
+     "published_at": "2026-12-02T19:03:00+08:00"
+    }
+   ],
+   "admin_note": "西門町商圈為115年補助名單，影城重新營運可能帶動人潮，可留意商圈消費動能。",
+   "image": "https://cdn.taisounds.com/newsimages/img/2026/1202/695dcdb2e82247539a049860b47de7fc.jpg"
+  },
   {
    "id": "20261202-oldstreet-decline-threads",
    "title": "網友分享走訪雙北老街商圈見店家倒閉、冷清，引發討論",
@@ -19,6 +45,42 @@
     }
    ],
    "image": "https://images.storm.mg/cloud/b132b3172ac89011a2a9bd9c6f030da3d2d548ce.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2265702%2FnOdCIPgkRIuhPIdoq6uacqYwmgxlsNcDaVhxKxuV.png&g=sm&h=900&resize=fill&w=1600&format=jpg"
+  },
+  {
+   "id": "20261202-ximen-newworld-bid",
+   "title": "H&M退場後，西門町新世界大樓整棟公開標售，1月29日開標",
+   "summary": "戴德梁行受業主委託公開標售捷運西門站旁新世界大樓，報導並提到H&M旗艦店已退場，預計1月29日開標。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-02T13:40:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "西門町商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "AN不動產新聞網",
+     "url": "https://annewsmedia.com/2026/12/02/market-news/24102/",
+     "published_at": "2026-12-02T13:40:00+08:00"
+    },
+    {
+     "outlet": "FTNN 新聞網",
+     "url": "https://www.ftnn.com.tw/news/601678",
+     "published_at": "2026-12-02T12:53:00+08:00"
+    },
+    {
+     "outlet": "太報 TaiSounds",
+     "url": "https://www.taisounds.com/news/content/96/313038",
+     "published_at": "2026-12-02T10:46:00+08:00"
+    }
+   ],
+   "admin_note": "西門町商圈為115年補助名單，地標大樓異動可能影響商圈人潮與店面，可留意後續變化。",
+   "image": "https://annewsmedia.com/wp-content/uploads/2026/12/20261202-002.jpg"
   },
   {
    "id": "20261202-kaohsiung-xmas-district",
@@ -116,6 +178,11 @@
      "outlet": "大紀元",
      "url": "https://www.epochtimes.com/b5/26/12/1/n14898857.htm",
      "published_at": "2026-12-02T06:48:00+08:00"
+    },
+    {
+     "outlet": "TDN台灣生活新聞",
+     "url": "https://news.st-media.com.tw/news/64780",
+     "published_at": "2026-12-01T00:00:00+08:00"
     }
    ],
    "image": "https://i.epochtimes.com/assets/uploads/2026/12/id14898873-888350-1200x951.jpg"
@@ -427,6 +494,32 @@
     }
    ],
    "image": "https://media.zenfs.com/ko/taisounds_com_380/9ccf62749a9592b8f25299bb52b4703f.jpg_up.jpg"
+  },
+  {
+   "id": "20261201-tianmu-shinkong-lease",
+   "title": "傳天母新光三越店約到期不續，業者回應",
+   "summary": "討論牆轉載報導，傳天母新光三越店約到期不續租，業者已出面回應。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-01T03:32:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "天母商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "LINE TODAY",
+     "url": "https://today.line.me/tw/v3/posts/list/article/oqKQLX6",
+     "published_at": "2026-12-01T03:32:00+08:00"
+    }
+   ],
+   "admin_note": "天母商圈為115年補助名單，大型百貨去留可能影響商圈人潮，可留意後續說明。",
+   "image": "https://today-obs.line-scdn.net/0hCI3QaoeKHGYOKAAy_LBjMTZ-EBc9TgZvLEgECHl9Sl50BFw0MEtPBS8tREoqG11lLkdXUCkhFwMjTVo5Ow/w1200"
   },
   {
    "id": "20261130-caotun-xmas-lottery",
@@ -1134,7 +1227,7 @@
      "published_at": "2026-11-26T00:00:00+08:00"
     }
    ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-11-26/656/20261126003429.jpg"
+   "image": "https://images.chinatimes.com/newsphoto/2026-11-26/1600/20261126003429.jpg"
   },
   {
    "id": "20261125-huacheng-dazhi-mall",
