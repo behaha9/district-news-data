@@ -1,24 +1,103 @@
 {
- "fetched_at": "2026-12-03T16:50:52+08:00",
+ "fetched_at": "2026-12-03T20:51:01+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 124,
-  "kept": 44,
-  "resolved": 43,
-  "items": 43,
+  "raw": 103,
+  "kept": 42,
+  "resolved": 37,
+  "items": 42,
   "resolve_this_run": {
-   "online": 8,
-   "error": 1,
+   "online": 9,
+   "error": 4,
    "examples": [
+    "error:429",
+    "error:429",
     "error:429"
    ]
-  },
-  "dropped_old": [
-   "中壢站前商圈轉型！「中壢嗨！南洋奶茶生活節」9/12熱鬧登場（原文日期 2026-09-10）"
-  ]
+  }
  },
  "items": [
+  {
+   "title": "台東鐵花商圈相關文章",
+   "google_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSjJJaVcybGhzcHM0dFhib1lJZE4tVUExdGdYX1IyTmx1d05xMFQwUlFyM1J5Z19zeVRzWXRkbGdOT0dEZjlwaWRJZGdWTFN4eDBHT2xDTXFUNU1ZYVJ6b2kwUkVuX1A2Ymd3UkRyQndHUVZnS2Q0WURjTXdyQ1pMRFIxV0JlN1pubmRVeg?oc=5",
+   "source": "Bella.tw儂儂",
+   "source_site": "https://www.bella.tw",
+   "published_at": "2026-12-03T20:32+08:00",
+   "query": "商圈",
+   "url": "https://www.bella.tw/tag?tags=%E5%8F%B0%E6%9D%B1%E9%90%B5%E8%8A%B1%E5%95%86%E5%9C%88",
+   "resolved": true
+  },
+  {
+   "title": "拒檳宣導走入廟宇商圈 奪獎",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RTlhadXZGczNLZXdMcF82dXBLQnBHa1RaT3RoT0E5V3RYNDgwemtFWHFtdzNFLVBxckJmX2VRX19nS0o4WWNwWHlPTzBJTGpPV3c?oc=5",
+   "source": "中華新聞雲／中華日報",
+   "source_site": "https://www.cdns.com.tw",
+   "published_at": "2026-12-03T20:23+08:00",
+   "query": "商圈",
+   "url": "https://www.cdns.com.tw/articles/1500230",
+   "resolved": true
+  },
+  {
+   "title": "神秘買家豪擲6380萬現金！ 當高醫商圈小7房東",
+   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByM1hhazd0cHlWLU9tQi1odGFSZXoxcnFReURSaTNzUGlQN19oMUwwYVE3ZzM1eXVxeU9VQ1FubFJsdllJakh5cE0yRnU0aTBz?oc=5",
+   "source": "自由時報",
+   "source_site": "https://estate.ltn.com.tw",
+   "published_at": "2026-12-03T18:44+08:00",
+   "query": "商圈",
+   "url": "https://estate.ltn.com.tw/article/29549",
+   "resolved": true
+  },
+  {
+   "title": "鹽水區月津附幼探索橋南老街百年壓艙石繪製成「壓艙石藏寶圖」",
+   "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlbHRJNEJrdW9vVkRSS0lFSUdtTW9xb0padWdzb0VxSm5OMVBvRmpadDlfMHJ3a0JjUXkzYlZEcGlQUXJ1d3Nqcw?oc=5",
+   "source": "台灣民眾電子報",
+   "source_site": "https://www.allnews.tw",
+   "published_at": "2026-12-03T17:41+08:00",
+   "query": "老街",
+   "url": "https://www.allnews.tw/news/97786",
+   "resolved": true
+  },
+  {
+   "title": "金正恩天津老街逛大街 搭船夜遊賞天津夜景｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhakJPM1g5Uk80cEN6d2dyY0NQYnBZcUUzVHFSWS1NYkxYMXJyRUM4NlNFdm5ZT1R4Q01aSjdZVmFqWXVUMzFlTGNRbnJhM3RxRFJCZ3ZB?oc=5",
+   "source": "TVBS新聞",
+   "source_site": "https://news.tvbs.com.tw",
+   "published_at": "2026-12-03T17:39+08:00",
+   "query": "老街",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhakJPM1g5Uk80cEN6d2dyY0NQYnBZcUUzVHFSWS1NYkxYMXJyRUM4NlNFdm5ZT1R4Q01aSjdZVmFqWXVUMzFlTGNRbnJhM3RxRFJCZ3ZB?oc=5",
+   "resolved": false
+  },
+  {
+   "title": "深坑老街12月18日開桌！ 「2026深坑多福宴」限量52桌 每桌加贈2,000元伴手禮",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXUGNmY0tIaldXTGZGdGJRZWFwamxmc25UUmN1NlhfeVowV0Zab1R5OHRqMjZjczB1WldoUFZrblAyakdDM2w4R3VPU1ByMmU4cVE?oc=5",
+   "source": "蕃新聞",
+   "source_site": "https://n.yam.com",
+   "published_at": "2026-12-03T17:24+08:00",
+   "query": "老街",
+   "url": "https://n.yam.com/Article/20261203911680",
+   "resolved": true
+  },
+  {
+   "title": "新北深坑老街辦桌飄香 多福宴12/4開放報名",
+   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wQ3lvcDFVLU9JOVRGUFpMNXlBT2FhSGRBcUp0VUlpeXJEcTF5ZVdOVXU1X0o3QVJXdVZ3VjBScWt1RWFMcXpuNGU4TmkxZkdI?oc=5",
+   "source": "客新聞 HakkaNews",
+   "source_site": "https://hakkanews.tw",
+   "published_at": "2026-12-03T17:05+08:00",
+   "query": "老街",
+   "url": "https://hakkanews.tw/2026/12/03/315923/",
+   "resolved": true
+  },
+  {
+   "title": "商圈“新面孔”：中國製造的價值鏈躍遷",
+   "google_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UekpoSDFPdThlMC1yRmd6S1FhLU1kT0xhWjNWUmo2Yko3Yzh4ZkNIcTAwOTJvcXl2RnF0YV9VRjBZWFhUZnNGdHBTYmx1eW45UVF1U3dVUHVwczJmS3BXLWZUTlppZVI0cndldnRxYw?oc=5",
+   "source": "www.hkcna.hk",
+   "source_site": "https://www.hkcna.hk",
+   "published_at": "2026-12-03T16:18+08:00",
+   "query": "商圈",
+   "url": "https://www.hkcna.hk/hk/content/s6b1125cee4b0f1a1d8db0494.html",
+   "resolved": true
+  },
   {
    "title": "肉多多火鍋插旗台中逢甲商圈　12/5試營運祭出買一送一",
    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EOWJrZ2c1VkZxZ1E3MFR0R0xBOFVTTXBjZXUzZkkydUxEN2kxR0ExTzM3LXdVc3hFSUdLSjh3U2dzVVZLc3BrYUR2U2o3RzlqdUx4WDZJRzNtQdIBT0FVX3lxTE5LSmtkWExSNlpFRFFoMW9wbWlhU2NycW5TMjR4Zmk1SUoxcWZqdFN6ZVM0Qy1Ia2pTejV5TUdJN09SVFJoRGd2eUxfRk9IVTQ?oc=5",
@@ -44,7 +123,7 @@
    "google_url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNSmhjMTRxc25SOVcyS04xcS11LXRqcjgtNWQ5d2RxSWFKS19PREQwVGlzNGZwaWRaVVBvZjM0YkRucUtSUFVZZTZad0liNXpPa0xYSk54Q1RzWWtGVnRUWHc0YUlKRnI2VFR1dDl5aFI5allqM0RWRnZ6NEhmZlhnSmt1LWlwcWxuT21ERnp2d25IOW52VDNQR2hsWXBtdnZFMUJGSWVkUERIOGtqc1RjalUxdjNyQ0FPZkxwSlVFdi1vYzRjdXBjak1DM25yc25JYUFDSGtfSGtkdnh1WkFkU0NIb3J4RlI2bkZrN05DUWI0czYtekVXVE5FdnVwZTVubkdNb3VsN3d3dDhMb0swaVVtdUJkeVVsZVZ3NDNBMW50dW9FOFNnVGg3Mk9Rc1RjWUw4di1tZGtfeDZYR1ZaR3hYN2hOdU9hT215VkhsY2tTVWVYRUhMLXQ5Zm04Yjl6NGIwN1dRRURQVlZyS0xTbjhlZ1dxSUdkOE1zWi1fUnpsQ3JnaktmYjF6bWM?oc=5",
    "source": "Yahoo新聞",
    "source_site": "https://tw.news.yahoo.com",
-   "published_at": "2026-12-03T15:01+08:00",
+   "published_at": "2026-12-03T14:55+08:00",
    "query": "老街",
    "url": "https://tw.news.yahoo.com/%E7%B5%90%E5%90%88%E9%B6%AF%E6%AD%8C%E8%80%81%E8%A1%97%E8%A7%80%E5%85%89%E8%88%87%E6%95%99%E8%82%B2%E9%9C%80%E6%B1%82-%E5%90%8C%E6%85%B6%E5%B8%82%E6%B0%91%E6%B4%BB%E5%8B%95%E4%B8%AD%E5%BF%83%E5%A4%9A%E5%8A%9F%E8%83%BD%E4%BA%AE%E7%9B%B8-065508166.html",
    "resolved": true
@@ -72,7 +151,7 @@
   {
    "title": "深坑多福宴18日老街開桌 限量52桌贈2千元伴手禮",
    "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwWWk2MHpzcnVsdG5CS1k4Z3dlU241c19UeVJDaTBSWmJUcExUZV9vd3Rrb3FuMzd0SzRyTk1SMnlqU1hoa01BRl9wdWJjVGl60gFWQVVfeXFMTkY4NEhXbEt5elh0bWI4UzJfWjhvOVZ0dHVWX3NteG56cmNFdmlIRGhST01jcVFmRklkZUlzaHBRZ29QRU9ycFpMVkxHa0RBNXM5WkV2bkE?oc=5",
-   "source": "UDN",
+   "source": "udn",
    "source_site": "https://udn.com",
    "published_at": "2026-12-03T12:05+08:00",
    "query": "老街",
@@ -91,12 +170,12 @@
   },
   {
    "title": "瑞芳慢活尋味之旅！走進石讓咖啡，老宅咖啡香與私房海鮮米粉交織在地風情從火車站後站老街出發，邂逅巷弄藝術、礦業記憶與手作咖啡，還有職人低溫冷榨植物油，品味瑞芳不一樣的慢活日常",
-   "google_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVkw0TDBJb0pxWGdDNXBMSzVYUnNxUUl3eW5qMmdnUFBEdjlERHBBTl9VY3FQcGY3ZnlFYlROb1laLUhZaUtRTWQ2S3RubThKUHZCNTJybnhxM0J5OUIyTzNFYmpDVXhSbnRwZlAxTFV1SzR2TVdLWllpczlYMDBLbzNkMnR4Q0wzRkg2ZHNrT2laQ2FzZ3JMcGZpZDU?oc=5",
-   "source": "商傳媒",
-   "source_site": "https://sunmedia.tw",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00dDRJaHZVWFJzWVNrOURzTUNXRVNlbC0yN3hUXzQzV0l4T1loWUVtNmVETEo2OWFNTjJBc01qQkg1ODlPbk5BeFgyVURRWFBIQVE?oc=5",
+   "source": "蕃新聞",
+   "source_site": "https://n.yam.com",
    "published_at": "2026-12-03T11:43+08:00",
    "query": "老街",
-   "url": "https://sunmedia.tw/news/collaborative/5j1fwDoLlsQb3gFzs3nNbMttg8nKsKOgwkKqNKjQnNTYFCPDmTUPOpwSG",
+   "url": "https://n.yam.com/Article/20261203264564",
    "resolved": true
   },
   {
@@ -118,6 +197,16 @@
    "query": "商圈",
    "url": "https://tyenews.com/2026/12/1436845/",
    "resolved": true
+  },
+  {
+   "title": "櫻花電車-為東京老街區注入新魅力- 舒適愉快日本鐵路之旅Japan Railway Journal | NHK WORLD-JAPAN",
+   "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ycGZUeG5QblpQX3JTUDBBOXB6NkZMRV9WOTVReVp4aEcxMjJwc0dFOE9saDBRNWNtQ3pDbW11R2l0M2ZQMEhXZzFob3lyM3lYcGxXS0NQd05iOHJrLWc?oc=5",
+   "source": "NHKニュース",
+   "source_site": "https://www3.nhk.or.jp",
+   "published_at": "2026-12-02T23:00+08:00",
+   "query": "老街",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ycGZUeG5QblpQX3JTUDBBOXB6NkZMRV9WOTVReVp4aEcxMjJwc0dFOE9saDBRNWNtQ3pDbW11R2l0M2ZQMEhXZzFob3lyM3lYcGxXS0NQd05iOHJrLWc?oc=5",
+   "resolved": false
   },
   {
    "title": "桃園捷運綠線首波通車，對藝文特區周邊商圈有何影響？",
@@ -220,6 +309,16 @@
    "resolved": false
   },
   {
+   "title": "想稱霸嘉義市商圈？後火車站店王就是你的起點，20米大道旁，13.5米大面寬，讓招牌無處可躲，149.73坪空間大到夢想沒有天花板， 一坪58萬老闆的鈔票準備出征，買下這間店面，連隔壁都要尊稱您一聲老闆",
+   "google_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9iTnJncnRYOGk0Q3JMczl1UW10Q2xDaENvb3FmSEktTUtpX0ZmcEJTQUZQR09sVUNHS0xod0twTXR2UQ?oc=5",
+   "source": "YouTube",
+   "source_site": "https://youtu.be",
+   "published_at": "2026-12-02T12:17+08:00",
+   "query": "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業",
+   "url": "https://youtu.be/1zeuRYDlSYw",
+   "resolved": true
+  },
+  {
    "title": "鹿港媽祖商圈將增348席車位 彰化砸6,546萬元興建兩座停車場",
    "google_url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNbTlZVVAwWG5MeWM3dl9xZFp2UVJIY0xnbnV2UWtoYzJsMnRMcVFVbnJuZFNPUFBGZTcxN09VcE1vd3l4VDNBZldVbS1XQzdjM1AyT25iVzQyY0w5QkF5dmQzS0VHcFdhc3RkWXRsSkJNQTFNYTh2N1VqVUQ0SExqMF9MeHFSdHZqWUpiYUc2dkg4V2FldFBkbFEtX09meFRvVTliVWNTT2xxLWNMWTAyWXNqbTlhVXYyZW5MTXJzSkNsQVZyOTEydUtFWlRiZGl0ZkpKZFgySE8zcVh1STViQVp4bjN0WnBqb3FBLUV2b1d4RVVwRHlDYUV2VFZQU0FmWjhPS3VGekZvdnRZY2hIQUcyZ3N5VDFBRXVOZkdESHI3NzJTVTIxeTl4RUctdGRSX1g3NEhkX3VTT0l1ajNvNXgwWV8zSGZU?oc=5",
    "source": "https://www.yesmedia.com.tw/",
@@ -227,16 +326,6 @@
    "published_at": "2026-12-02T10:48+08:00",
    "query": "商圈",
    "url": "https://www.yesmedia.com.tw/%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E5%B0%87%E5%A2%9E348%E5%B8%AD%E8%BB%8A%E4%BD%8D%E3%80%80%E5%BD%B0%E5%8C%96%E7%A0%B86546%E8%90%AC%E5%85%83%E8%88%88%E5%BB%BA%E5%85%A9%E5%BA%A7/",
-   "resolved": true
-  },
-  {
-   "title": "星光之冠點亮港都冬夜高雄聖誕生活節浪漫相伴閃耀燈區交織主題市集集結多元商圈引爆歲末商機",
-   "google_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRXJOLVNWa3ExVWRSenhLbGoyaXVYdmlQSlJEWTlTeHc0YndveW5fT3poUlhxaUhLem5ScVlGM2ZiNWJPQ256OGs3S0UzT0tFMUgtY0ZPM1lRaHZzdmdla2xueTdsOFBIc0UtU3l2aWotVlJBVlZGeXY0UkNjRFk3ag?oc=5",
-   "source": "今周刊",
-   "source_site": "https://www.businesstoday.com.tw",
-   "published_at": "2026-12-02T10:00+08:00",
-   "query": "商圈",
-   "url": "https://www.businesstoday.com.tw/article/category/183031/post/202611240037/",
    "resolved": true
   },
   {
@@ -260,14 +349,24 @@
    "resolved": true
   },
   {
-   "title": "2026 年 12 月 1 日動土鹿港新增348 席停車位紓解老街遊覽車與小客車停車難｜喚月部落格",
-   "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90Y3J4NGZGbUhDcVZVcGh4a0Qtc3d5UG5WeXJYTWpwSUgyQWVJT0J3cElfWHNpZkZDc1N0NzRkX3N5dWU2NE9iVFBLTjgzcTlHRWJCQnhxemtVdw?oc=5",
-   "source": "moonvoke.com",
-   "source_site": "https://moonvoke.com",
-   "published_at": "2026-12-02T03:53+08:00",
-   "query": "老街",
-   "url": "https://moonvoke.com/posts/culture-event-2bd4/",
+   "title": "投入6,546萬元解決停車塞車問題鹿港媽祖商圈新設二停車場聯合動土- 最懂妳的女性風格誌",
+   "google_url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOMnJQWHpPdjJVTXRaeS1RQ2tTWDgxZmNFU2JJdm1QRXVfak5pUU0xWDI0bk94OHhHQl9iSmVKWjNzdkNZQ1NNd2hPaTlwcDdTVUNUZGRxQWFaU0UzQjgtWjZtMU5XcXJCaGRaWTVZdzdPNVYzSVFPNnozenMwN0drZ2hEQWp4R0tUNVRHVTU1MnFfRnZJVEx6TGl0aXlQZTN3b3EwQW5PSjF3WmJIcVpnajZjTVdQMTc3Z2YzMmVGM2NMSjZkblFmQk5HZFVueDZYUTROWldvVlBFdjF4Rzl0cUd0UG5vT245cHZuVmNZMnJRVDd6NkZMVklEd0VBV0c0S0FlVDZicndkTzZWWlhoLV9sWVVKVmJDRUpwMTJGQjgtSXItRDdTWTlicERRNHNzQnJMVEVMZWdxZG44VXZncDFZUUZtc1hkb1JlTGlMY28xaXl5eWhmMQ?oc=5",
+   "source": "www.twjinmedia.com",
+   "source_site": "https://www.twjinmedia.com",
+   "published_at": "2026-12-02T01:34+08:00",
+   "query": "商圈",
+   "url": "https://www.twjinmedia.com/uncategorized/%E6%8A%95%E5%85%A56546%E8%90%AC%E5%85%83-%E8%A7%A3%E6%B1%BA%E5%81%9C%E8%BB%8A%E5%A1%9E%E8%BB%8A%E5%95%8F%E9%A1%8C-%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E6%96%B0%E8%A8%AD%E4%BA%8C/",
    "resolved": true
+  },
+  {
+   "title": "中壢站前商圈轉型！「中壢嗨！南洋奶茶生活節」9/12熱鬧登場",
+   "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MX0FyMG5WVFg3enFOOGM0SjJfWC1uQmRoUFZKQVhfRmM1WFBnZ0o0dGRBQmtnaGZZcDFYbFRacHRaTVIzTlRITNIBTEFVX3lxTE1ERnFYNTI3OFRaZzAySElCWGoyYTNpMnNIZVl1UnFTSHU1S2VYSlV2OWRhMHJWTUY4ai1XbGFMbTBiWEhMWGlDVGh3Y0w?oc=5",
+   "source": "三立新聞",
+   "source_site": "https://www.setn.com",
+   "published_at": "2026-12-02T00:05+08:00",
+   "query": "商圈",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MX0FyMG5WVFg3enFOOGM0SjJfWC1uQmRoUFZKQVhfRmM1WFBnZ0o0dGRBQmtnaGZZcDFYbFRacHRaTVIzTlRITNIBTEFVX3lxTE1ERnFYNTI3OFRaZzAySElCWGoyYTNpMnNIZVl1UnFTSHU1S2VYSlV2OWRhMHJWTUY4ai1XbGFMbTBiWEhMWGlDVGh3Y0w?oc=5",
+   "resolved": false
   },
   {
    "title": "-湖小走讀金沙古蹟 300師生探索百年洋樓與老街風華",
@@ -320,14 +419,14 @@
    "resolved": true
   },
   {
-   "title": "台北兩公園工程獲金質獎 克服77%陡坡與商圈挑戰",
-   "google_url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPTHJjVFB1NHpyWkNjRERlMHhQMVhTUzBPanUyZGJwSVk5LTRBMzQ4aVM5elU0MzNSbk81bE1FdFIyLXBZNUdYWGZNc0ozTGJyb21SS29hMGJEOExzekJPeGNLWDJ2UWQ2MkpFWGtiZFpVSTVRUnRUaTNrM0ZnNE9TX0dFRzRDQS1hZEpBVkh5X1ctOS1vaGdhRk1acG4xWXppNGZlbHRtWnNheUF5ampVM3BjV0hGeTlQOFpIVkpzSVo4UTlRN3BYMFhDeWlMaEM3dEVSc0gwWTZ5dURickR4dXQ2ZTFaR1Jmc2xlMW5URjdOalZOMXdRUm8xTUszaUVSY3VTZlkteGJZY2dfV3hwTzBNaGVYYlVDZng4b09BLWVCTXY3bmFLTi14dE1yNWdfQmNRRlRwSXJsa28?oc=5",
-   "source": "LIFE 生活網",
-   "source_site": "https://life.tw",
-   "published_at": "2026-12-01T21:21+08:00",
+   "title": "（有影片）／鹿港媽祖商圈停車有解！兩座停車場動土 新增348席車位 | 觀傳媒",
+   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NWHVYUkdyVWt1bWIzUTlmbmRJZGx5OElmNzVjYlJVQnoxVzRlaDN5Nmp0V0x6ZWhaQjBaWXYzeThURmdCUVAzd2JuN0FzdDN0ZXVzOEdn?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-01T21:30+08:00",
    "query": "商圈",
-   "url": "https://life.tw/article/%E5%8F%B0%E5%8C%97%E5%85%A9%E5%85%AC%E5%9C%92%E5%B7%A5%E7%A8%8B%E7%8D%B2%E9%87%91%E8%B3%AA%E7%8D%8E-%E5%85%8B%E6%9C%8D77%E9%99%A1%E5%9D%A1%E8%88%87%E5%95%86%E5%9C%88%E6%8C%91%E6%88%B0-3243471",
-   "resolved": true
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NWHVYUkdyVWt1bWIzUTlmbmRJZGx5OElmNzVjYlJVQnoxVzRlaDN5Nmp0V0x6ZWhaQjBaWXYzeThURmdCUVAzd2JuN0FzdDN0ZXVzOEdn?oc=5",
+   "resolved": false
   },
   {
    "title": "遊覽車不用再滿街繞 逛鹿港老街、拜媽祖更便利",
@@ -337,116 +436,6 @@
    "published_at": "2026-12-01T20:59+08:00",
    "query": "老街",
    "url": "https://tw.news.yahoo.com/%E9%81%8A%E8%A6%BD%E8%BB%8A%E4%B8%8D%E7%94%A8%E5%86%8D%E6%BB%BF%E8%A1%97%E7%B9%9E-%E9%80%9B%E9%B9%BF%E6%B8%AF%E8%80%81%E8%A1%97-%E6%8B%9C%E5%AA%BD%E7%A5%96%E6%9B%B4%E4%BE%BF%E5%88%A9-125955190.html",
-   "resolved": true
-  },
-  {
-   "title": "（有影片）／鹿港媽祖商圈停車有解！兩座停車場動土 新增348席車位",
-   "google_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zZ2lSYmdrb1VPTkRMajVDNm1KS2NTOXZUVE9DVWNUNzRTMzN1eU5ZVGtTYkFVMzFDRnRZT3JlWTdzSFp6S1VVbWJSZnFoVzJFc2d1ZHQxMA?oc=5",
-   "source": "觀傳媒",
-   "source_site": "https://www.watchmedia01.com",
-   "published_at": "2026-12-01T20:37+08:00",
-   "query": "商圈",
-   "url": "https://www.watchmedia01.com/archives/575743",
-   "resolved": true
-  },
-  {
-   "title": "115年度商圈聯合成果展 南投表揚11個最具潛力商圈",
-   "google_url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQYUJ0aDN6cmVMa0sxMHdEcHcybGpnLU1OMC1iSndmSnpObkhiR1Q3STZRbEQ1dno1VnEwSnpHUVNZOFQxd0xGWnhXYnJrNk1lWEtEc1RwazBab1VCQ25xQ3EteDVfUm12a2dfRXgzSDJRYnJJcmlveThLN3BBM1VSbkU1NEJDYm10WmhRLWVWSWQwUkRhck1zSVVEbmNDaWVYZ0d0eWNvX0dUX3haZFZqbkpXbFRRdGYyMzlGVXNYamV2X3FPa2ppa3Zud0FrYThkSkNYd1NaY3JKSFBHOUp6czZCUjM4a0Y5LWdRRUpPUldycXVwUkg4U3E5eGJ5Wk5zY2xLNXM5bzJZbl9aME9HaklnX1haTG5SckFqVFJOUE1XaV85cm1pd2t6R2xoOXJ4b2VObjZBbzZWV2tReFh5bWVGVk1lTFhZeXhN?oc=5",
-   "source": "Yahoo新聞",
-   "source_site": "https://tw.news.yahoo.com",
-   "published_at": "2026-12-01T20:36+08:00",
-   "query": "商圈",
-   "url": "https://tw.news.yahoo.com/115%E5%B9%B4%E5%BA%A6%E5%95%86%E5%9C%88%E8%81%AF%E5%90%88%E6%88%90%E6%9E%9C%E5%B1%95-%E5%8D%97%E6%8A%95%E8%A1%A8%E6%8F%9A11%E5%80%8B%E6%9C%80%E5%85%B7%E6%BD%9B%E5%8A%9B%E5%95%86%E5%9C%88-123644769.html",
-   "resolved": true
-  },
-  {
-   "title": "鹿港媽祖商圈解決停車塞車問題 新設二停車場聯合動土",
-   "google_url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPUk9fdUM0MDMycTlXeDRzdDlxdzFSc2JOOUtGbDZDeFF3NEFLZDRQNEVHOXJqXzlfa3BoM0dhempidVhfRmxfNUFBQUNySDY5ZEhPNk1qMzdva01pbnJrNVJWWnFKNVloODlyUFhOaFh1T19pOWk3eS01d1QyN2JtZjVpbzVNTm9UaWhHQmNLcFd2NmdjMmJuWFZ1OWgxX1BSQTUwT1lfT2pVdGlydVlHV3ozdk5mdTd6UkV2dUNZbm9jakJQWUZ4N21FVmdLdVVCdXlZUkJqbGF3U0tISHhWZXR6T0JjdnJ5V1FNSWVrYTY4VzdoUWd6M0dRV3NZcTJ3ZlZWS1ZaMG5qRjVNZEhkOWpWc0lqX2VZSWhBUlJzZm81LXlTVlJiMkVHRzU3WU1CZldyd010cEQ1LWtDa0NSUWFJUVdkUHZWZ09VTlNZczBnbktNMzBqSnBFeG1pUkFiRUZmLVRCRDl4anJrYXRjcVJoLUdiaW9aUWxFQUZZX2lkTG5ydUNaclB0SDU2eWUydHc?oc=5",
-   "source": "新唐人亞太電視台",
-   "source_site": "https://www.ntdtv.com.tw",
-   "published_at": "2026-12-01T19:15+08:00",
-   "query": "商圈",
-   "url": "https://www.ntdtv.com.tw/b5/20261201/video/412578.html?%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E8%A7%A3%E6%B1%BA%E5%81%9C%E8%BB%8A%E5%A1%9E%E8%BB%8A%E5%95%8F%E9%A1%8C%20%E6%96%B0%E8%A8%AD%E4%BA%8C%E5%81%9C%E8%BB%8A%E5%A0%B4%E8%81%AF%E5%90%88%E5%8B%95%E5%9C%9F%20%20",
-   "resolved": true
-  },
-  {
-   "title": "討論牆 | 眷村老街玩遍湖口！一日漫遊小鎮超有趣",
-   "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fSEJlLWRydFJxY3BSQ212RE5mbHJNd2VQRl9LbUlqMllHSnBfeU5YMDdseFIyWUg2R1VURGt6R3ZuWFZXa1lmNGhaT2FISi1vTGFVUHhBem8tTFJsdUl0aV81R3poVHFNZjF2SUZ4TXVVUUNRN0ln?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-01T18:17+08:00",
-   "query": "老街",
-   "url": "https://today.line.me/tw/v3/posts/list/article/kN3PV1?utm_source=amp",
-   "resolved": true
-  },
-  {
-   "title": "投入6546萬元解決停車塞車問題！鹿港媽祖商圈新設二停車場聯合動土",
-   "google_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCTHZHcHRGM0EwckUyalNjZTBPRTEtb0JJcTJVX1RIOWRERkM2N2NjSktfU1gtbnJlMmhXYTlib2MtX0RPMzRESFhCUXVaZUJFOXVQN1Zpaw?oc=5",
-   "source": "焦點時報",
-   "source_site": "https://focus.586.com.tw",
-   "published_at": "2026-12-01T18:12+08:00",
-   "query": "商圈",
-   "url": "https://focus.586.com.tw/2026/12/01/p413975/",
-   "resolved": true
-  },
-  {
-   "title": "投入6546萬元解決停車塞車問題！鹿港媽祖商圈新設二停車場聯合動土- 社會新聞",
-   "google_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmlvT1JVWEMzLXp4bmg3MENQYjNNQkFZNVJKQ09kLU9yVHQxOGczdWRLWmRUb0FSVm5PSjlFR0kyYWI1U0VoNG0zeGg3Z1FtYjZ0d1BpZGw4VE83N05CMDljRlJEcFBIZWd2bXdjd0lJSk5QNExWR2tSVlREYlUzS2xHTE5uU0Qwa2lqQg?oc=5",
-   "source": "PChome Online 新聞",
-   "source_site": "https://news.pchome.com.tw",
-   "published_at": "2026-12-01T18:12+08:00",
-   "query": "老街",
-   "url": "https://news.pchome.com.tw/society/focus586/20261201/index-79611996512792289002.html",
-   "resolved": true
-  },
-  {
-   "title": "彰化鹿港媽祖商圈新設二停車場聯合動土",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wZEZnN0R5enpCelVGMFB3NVBuZVJFRzB6MkhidXVCVjY1dDh6RmFMMlJYb183ekxISW40SURaNU4tOXQzRGNEQ0F3c19mb05jcFE?oc=5",
-   "source": "中華新聞雲／中華日報",
-   "source_site": "https://www.cdns.com.tw",
-   "published_at": "2026-12-01T18:06+08:00",
-   "query": "商圈",
-   "url": "https://www.cdns.com.tw/articles/1499058",
-   "resolved": true
-  },
-  {
-   "title": "鹿港新地標動土！媽祖商圈新闢2座停車場　增348席車位",
-   "google_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zUmxRVllLLUZZVWFzQ2Zodk1fTTlIdzVDbGNLOHo1bjgwSy1VaGxGUnlmRVlnTWRRamIydjFrMS1ta0pkM2duMEdaMFhOOHNLbnctOUs2UjRrb2hTaU55Y1hCeEFmaTg5aFVaUHBhRUjSAXBBVV95cUxPM1JsUVZZSy1GWVVhc0NmaHZNX005SHc1Q2xjSzh6NW44MEstVWhsRlJ5ZkVZZ01kUWpiMnYxazEtbWtKZDNnbjBHWjBYTjhzS253LTlLNlI0a29oU2lOeWNYQnhBZmk4OWhVWlBwYUVI?oc=5",
-   "source": "好房網News",
-   "source_site": "https://news.housefun.com.tw",
-   "published_at": "2026-12-01T17:47+08:00",
-   "query": "商圈",
-   "url": "https://news.housefun.com.tw/news/article/amp/564109491614.html",
-   "resolved": true
-  },
-  {
-   "title": "日超人氣雜貨3COINS進駐西門、中山商圈！ 網最推必買商品TOP 10",
-   "google_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FcTk0ZGNGczNDdlpVM1ljNjRwZS1YM2lnR2VQVXE0NFo1dkFTNUpZVU5mZGx3a2N4MmZETkZfa2xjZU05NWlyNUN1aS1ZMElkbVNQMHZBQQ?oc=5",
-   "source": "台視新聞網",
-   "source_site": "https://news.ttv.com.tw",
-   "published_at": "2026-12-01T17:23+08:00",
-   "query": "商圈",
-   "url": "https://news.ttv.com.tw/news/11512010003400W",
-   "resolved": true
-  },
-  {
-   "title": "鹿港媽祖商圈增348席停車位 兩座停車場同步動土",
-   "google_url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOLTE2aGdxNUIzbG5QWUFRV295RHdoSkduUWxibXFyUC1FNHFiQ2tQVVJZZVFHclJHa1hPXzVmeklWU2Juc3J4dmo5VndNV2ZNQU1fTmdfbmtLNjRHTFo1YTctNzd5bUtDRjZ0R0RJOWtDUjVoZlVoS2JhMjdNYzQ1QjZIY1FFQWdSUUFFa096Vk9NZ1FMcW54alBfRFRRYlg3LWwxSFZ6UWVSd05QRm5yRC0zeWl4RDFfTlVQM1FlZXJrYnBFT0JYb0V4SkRQNW5GbnBaOHZzXzNxWTctVk94U29FQmJRb2hzTjVaWk1wWUM4MW10SGJXZU5vQmtkMHFIbldWVDl6VjV5bFRWTUhPVFZVN1lydGtnazBEMHNCWnZRdGpfT3BxUmRoQkpfNU4wUUZxZVc0NVhDXzBxc2NMVHk2V1FaUQ?oc=5",
-   "source": "台灣好新聞",
-   "source_site": "https://www.taiwanhot.net",
-   "published_at": "2026-12-01T17:13+08:00",
-   "query": "商圈",
-   "url": "https://www.taiwanhot.net/news/1155815/%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E5%A2%9E348%E5%B8%AD%E5%81%9C%E8%BB%8A%E4%BD%8D+%E5%85%A9%E5%BA%A7%E5%81%9C%E8%BB%8A%E5%A0%B4%E5%90%8C%E6%AD%A5%E5%8B%95%E5%9C%9F",
-   "resolved": true
-  },
-  {
-   "title": "投入6,546萬元 鹿港媽祖商圈新設二停車場聯合動土",
-   "google_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DWFZJcGYzUG9aRmkzWDlVY2FOd0ctODJnS3hiTE84YW1oT0hXYXVXcFVUdl9EZE9GZlRzYlVUY09rZXc0M1JlYk95VXBodks4b3ltemoxNHgwbTN1U19QNHRn?oc=5",
-   "source": "三星傳媒",
-   "source_site": "https://www.tristarnews.com.tw",
-   "published_at": "2026-12-01T17:03+08:00",
-   "query": "商圈",
-   "url": "https://www.tristarnews.com.tw/news_ii.html?ID=39389",
    "resolved": true
   }
  ]
