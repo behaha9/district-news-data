@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-04T05:02:34+08:00",
+ "fetched_at": "2026-12-04T07:17:18+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 93,
-  "kept": 37,
-  "resolved": 37,
-  "items": 37,
+  "raw": 101,
+  "kept": 40,
+  "resolved": 40,
+  "items": 40,
   "resolve_this_run": {
-   "online": 9
+   "online": 4
   }
  },
  "items": [
@@ -20,6 +20,26 @@
    "published_at": "2026-12-04T02:41+08:00",
    "query": "商圈",
    "url": "https://www.cardu.com.tw/news/detail.php?67018",
+   "resolved": true
+  },
+  {
+   "title": "金正恩訪中回程參訪天津 考察城市規劃與老街夜遊搭遊輪",
+   "google_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kLXFZZnFfbHBGd2FXWW1iU0VmdTl0NnZrRnZvNnM1Q1NqbkdhRkdxRG1ZWGdxNG1PWnVaYlg4NmJKMkdXOU1vVzdMdzhaNVFWaVFLQkV2MENWM1RyU3JoV2JtSTRtUQ?oc=5",
+   "source": "民視財經網",
+   "source_site": "https://finance.ftvnews.com.tw",
+   "published_at": "2026-12-04T02:08+08:00",
+   "query": "老街",
+   "url": "https://finance.ftvnews.com.tw/news/detail/2026C03W0186",
+   "resolved": true
+  },
+  {
+   "title": "討論牆 | 黃世杰角板山商圈拜票 承諾不因人少路遠忽略復興",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SR0Nta3ctS2FFMkptYTZubFRWNEQxbTV3TC1hamdCckFLWTR1TU9fV0MxU1Q1SnpwTllMc1JEMmdYb2E3SEE3aW9CRlRmS3h3MWRDRnlTR1l6UXliZEpMZXhBM3M?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-03T23:32+08:00",
+   "query": "商圈",
+   "url": "https://today.line.me/tw/v3/posts/list/article/aGp2xZo",
    "resolved": true
   },
   {
@@ -50,6 +70,16 @@
    "published_at": "2026-12-03T20:50+08:00",
    "query": "老街",
    "url": "https://songnews.com.tw/210938/",
+   "resolved": true
+  },
+  {
+   "title": "討論牆 | 一中商圈飄韓味！章蝦鍋「滿料堆疊」視覺滿分 半年圈粉無數",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EU1l4NExsOGNxSWl6LU5HTnQtbFc5Sm1SYnBUb0h0RFdid0FZUWFlZmo2T1Qzc3lhVEJwUGozRDJGdVdtQXhsMDJ1ME9fMENNMDNRUGNHc0NJY0RMRHN0WUh1Z0M?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-03T20:33+08:00",
+   "query": "商圈",
+   "url": "https://today.line.me/tw/v3/posts/list/article/60mBye1",
    "resolved": true
   },
   {
@@ -213,16 +243,6 @@
    "resolved": true
   },
   {
-   "title": "金正恩訪中回程參訪天津 考察城市規劃與老街夜遊搭遊輪",
-   "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSZHpXZ09ZOFZGYUppZW5kRGJidXV3aGRRYjVuNW5yOGhjeldta05mV1BFMFB3VThnZktQVWhESHFDR0hDZ2Jwb3phWVBxNE5JaXZoR2JkVnh4QkN6djlLNQ?oc=5",
-   "source": "民視新聞網",
-   "source_site": "https://www.ftvnews.com.tw",
-   "published_at": "2026-12-03T10:08+08:00",
-   "query": "老街",
-   "url": "https://www.ftvnews.com.tw/news/detail/2026C03W0186",
-   "resolved": true
-  },
-  {
    "title": "投書／商圈與麥田圈：地方商業的邊界如何畫？",
    "google_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFV0RsRW9ncFZmdWtVZER1NU1vb2JrRkF3ZWQ1SVpDTF8taThqWkxnaEZXMkd5ZlB3STRhQy1lV2gyWkhYS29TSTJXaDc?oc=5",
    "source": "桃園電子報",
@@ -240,16 +260,6 @@
    "published_at": "2026-12-02T23:00+08:00",
    "query": "老街",
    "url": "https://www3.nhk.or.jp/nhkworld/zt/shows/5109008/",
-   "resolved": true
-  },
-  {
-   "title": "桃園捷運綠線首波通車，對藝文特區周邊商圈有何影響？",
-   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHN6ZWdqd0F5NWdFN3Q4ekdTelpTVFRWLW5UX2RTN0VfRzkyeGpKcnAwZnhtU2N4aXBhODU2Y2hNMTVlMDEtb0dZb1dKRTJfbVQ4dHpGVXNfOHg0aUNqbVdkY09XTEdfSVJfa3JMSWh0WDNZM0xBemNWQ2JHaTdNdGVGbXdqeEZRYTNqNWVNS3A1TjVKWnE0c0s3aVhnQ1hJV1Q5cWE5SWs?oc=5",
-   "source": "Bella.tw儂儂",
-   "source_site": "https://www.bella.tw",
-   "published_at": "2026-12-02T19:32+08:00",
-   "query": "商圈",
-   "url": "https://www.bella.tw/articles/aigc/answer/%E6%A1%83%E5%9C%92%E6%8D%B7%E9%81%8B%E7%B6%A0%E7%B7%9A-60750518",
    "resolved": true
   },
   {
@@ -360,6 +370,26 @@
    "published_at": "2026-12-02T13:03+08:00",
    "query": "老街",
    "url": "https://www.cmoney.tw/forum/article/190398087",
+   "resolved": true
+  },
+  {
+   "title": "想稱霸嘉義市商圈？後火車站店王就是你的起點，20米大道旁，13.5米大面寬，讓招牌無處可躲，149.73坪空間大到夢想沒有天花板， 一坪58萬老闆的鈔票準備出征，買下這間店面，連隔壁都要尊稱您一聲老闆",
+   "google_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9iTnJncnRYOGk0Q3JMczl1UW10Q2xDaENvb3FmSEktTUtpX0ZmcEJTQUZQR09sVUNHS0xod0twTXR2UQ?oc=5",
+   "source": "YouTube",
+   "source_site": "https://youtu.be",
+   "published_at": "2026-12-02T12:17+08:00",
+   "query": "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業",
+   "url": "https://youtu.be/1zeuRYDlSYw",
+   "resolved": true
+  },
+  {
+   "title": "討論牆 | 台中一中商圈\"鴛鴦大盜\" 偷\"整盤飾品\"行竊過程曝光",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XNnpWZkhDUEpSQjBNOGVLN1NlZmxaTVJCcnhsSm1DY3RSMm83Q3pVUk9XUWstWXdrRXV6V01hQWFSdVo1SzM3a0lTRnRuejhlV25qNlBPMWRiRzZFeFl1cE9lMVY?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-02T10:59+08:00",
+   "query": "商圈",
+   "url": "https://today.line.me/tw/v3/posts/list/article/rmKNj8w",
    "resolved": true
   },
   {

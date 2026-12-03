@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T05:02:44+08:00",
+ "fetched_at": "2026-12-04T07:17:28+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-04T05:02+08:00",
@@ -206,743 +206,10 @@
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
-  "https://www.chinatimes.com/newspapers/20261128000215-260210": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-28T04:10+08:00",
-   "site_name": "中時新聞網",
-   "description": "由台日觀光交流看見地方經濟新動能！台灣亞太國際溫泉旅遊協會於今年8月率團赴日本山口縣及佐賀縣嬉野市進行交流，由台灣商圈文化觀光產業聯合總會總會長周水美領隊，邀集台北市政府產業發展局及觀光傳播局、台灣亞",
-   "cities": {
-    "台北市": 6,
-    "新北市": 1
-   },
-   "districts": [],
-   "body_chars": 596,
-   "image": "https://images.chinatimes.com/newsphoto/2026-11-28/656/A11A00_P_01_01.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://money.udn.com/money/story/5621/9886734": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-18T15:17+08:00",
-   "site_name": "經濟日報",
-   "description": "永慶房產集團根據近一年的實價登錄租賃資料，統計台北捷運沿線各站點周邊800公尺內的店面租賃交易和租金行情。其中，東門站以平均每坪月租金5,281元居首，西門站以每坪月租4,500元居次。",
-   "cities": {
-    "台北市": 8
-   },
-   "districts": [
-    "永康商圈（台北市）",
-    "東區商圈（台北市）",
-    "西門町商圈（台北市）"
-   ],
-   "body_chars": 1587,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/18/35530021.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=1388&sl=W&fw=1050&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-11-18",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7241/9886557": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-18T14:04+08:00",
-   "site_name": "聯合新聞網",
-   "description": "永慶房產集團根據近一年的實價登錄租賃資料，統計台北捷運沿線各站點周邊800公尺內的店面租賃交易和租金行情。其中，東門站以平均單坪租金5281元居首，西門站以4500元居次。至於榜單中店面租賃最熱絡的，是忠孝敦化站與國父紀念館站，近一年分別有44、27件的店面租賃，顯示在大巨蛋啟用後，吸引大量人流，也提升東區商圈消費動能",
-   "cities": {
-    "台北市": 5,
-    "台中市": 2,
-    "基隆市": 2,
-    "桃園市": 1
-   },
-   "districts": [
-    "永康商圈（台北市）",
-    "東區商圈（台北市）",
-    "西門町商圈（台北市）"
-   ],
-   "body_chars": 1679,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/18/35529676.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-11-18",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.ctee.com.tw/news/20261128700120-439901": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-28T03:00+08:00",
-   "site_name": "工商時報",
-   "description": "由台日觀光交流看見地方經濟新動能！台灣亞太國際溫泉旅遊協會於今年8月率團赴日本山口縣及佐賀縣嬉野市進行交流，由台灣商圈文化觀光產業聯合總會總會長周水美領隊，邀集台北市政府產業發展局及觀光傳播局、台灣亞太國際溫泉旅遊協會、台北市溫泉發展協會，以及國際扶輪3523地區第8分區台北華樂扶輪社、臺北新北投扶...",
-   "cities": {
-    "台北市": 9,
-    "新北市": 2
-   },
-   "districts": [],
-   "body_chars": 981,
-   "image": "https://images.ctee.com.tw/newsphoto/2026-11-28/1024/A11AA9_PictureItem_Clipping_01_3.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261124921093": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-24T15:49+08:00",
-   "site_name": "蕃新聞",
-   "description": "報新聞/編輯部花蓮縣政府持續推動地方創生，透過「花蓮縣地方創生輔導團」深入各鄉鎮市，瞭解地方產業發展",
-   "cities": {
-    "花蓮縣": 11
-   },
-   "districts": [
-    "花蓮市形象商圈（花蓮縣）"
-   ],
-   "body_chars": 964,
-   "image": "https://ni.yam.com/20261124/hualien-cover-261124052157689-df5136cf96defccf.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-24",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.msn.com/zh-tw/news/other/%E6%97%97%E5%B1%B1%E8%80%81%E8%A1%97%E6%AF%8F%E5%BD%8E%E5%BF%85%E6%92%9E-%E8%BD%89%E8%A7%92%E5%BA%97%E6%85%98%E6%8C%A8%E6%92%9E14%E6%AC%A1-%E9%81%8A%E8%A6%BD%E8%BB%8A%E7%A1%AC%E9%81%8E%E5%8D%A1%E6%A3%9A-%E6%8E%9B%E7%89%8C%E8%AD%A6%E5%91%8A-%E9%81%8E%E4%B8%8D%E5%8E%BB-%E6%B2%92%E7%94%A8-%E6%B0%91%E6%80%A8%E8%AA%BF%E6%9F%A5%E5%B1%80/vi-AA2i87vp": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://supertaste.tvbs.com.tw/travel/362675": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-27T19:00+08:00",
-   "site_name": "食尚玩家",
-   "description": "全台最早亮燈、展期最長的燈會在雲林！持續多年的「斗六太平老街燈會」以絕美萬顆燈籠海景象聞名，今年活動也已經開跑，可以見到上萬顆燈籠高掛於街區，一顆顆色彩繽紛的燈籠布滿街道，不論白天、夜晚都好拍！食尚小編加碼整理太平老街周邊美食、景點推薦，讓大家安排一趟老街一日遊！趕緊一起來看看吧～下載食尚APP，天天免費抽大獎！ 文章",
-   "cities": {
-    "雲林縣": 5
-   },
-   "districts": [
-    "太平老街商圈（嘉義縣）"
-   ],
-   "body_chars": 1385,
-   "image": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a21d2fdc6f7090bc2c16ae44a824ba.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-27",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261121130714": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-21T22:14+08:00",
-   "site_name": "蕃新聞",
-   "description": "記者陳立驌/綜合報導結合農產展售、特色料理及食農教育，2026士林陽明山山藥季21日在台北假日建國花",
-   "cities": {
-    "台北市": 3
-   },
-   "districts": [],
-   "body_chars": 1152,
-   "image": "https://ni.yam.com/20261121/Obmpy7lk4DoeqL7slRSk-dfc615c2a0019b44.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-21",
-   "date_hint_from": "原文時間"
-  },
-  "https://cnews.com.tw/204261120a04/": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-20T18:36+08:00",
-   "site_name": "匯流新聞網",
-   "description": "CNEWS匯流新聞網記者謝東明／台北報導 秋意漸濃、氣溫轉涼，陽明山上的山藥也進入最肥美的季節，一年一度的山藥季也即將開始，由士林區農會與七星農業發展基金會，共同主辦的「2026士林陽明山山藥季山藥秋收、都會慢活」展售會，將於11月21日、11月22日，在台北市假日建國花市農業櫥窗登場！ 士林區農會表示，每年廣受民眾喜",
-   "cities": {
-    "台北市": 6
-   },
-   "districts": [],
-   "body_chars": 1269,
-   "image": "https://cnews.com.tw/wp-content/uploads/2026/11/2026-11-20_18-32-54_242394.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-20",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cdns.com.tw/articles/1492401": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-18T16:16+08:00",
-   "site_name": "中華新聞雲 / China Daily News",
-   "description": "記者陳正芬∕雲林報導 二○二六斗六燈海節十一月廿一、廿二日，迎合縣府歡樂聖誕城系列活動於斗六圓環及太平老街登場，十八日副縣長陳璧君、斗六市長林聖爵、文觀處長謝明璇等人，宣傳會中率先公布邀請新世代人氣創作歌手李浩瑋到場助陣，並結合燈飾布置、藝人演出、特色市集及親子手作體驗等精彩規劃，歡迎民眾來斗六拍照打卡，在燈光與音樂陪",
-   "cities": {
-    "雲林縣": 4
-   },
-   "districts": [
-    "太平老街商圈（嘉義縣）"
-   ],
-   "body_chars": 876,
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/11/18161615/57662-1024x699.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-18",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cdns.com.tw/articles/1497270": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-27T16:42+08:00",
-   "site_name": "中華新聞雲 / China Daily News",
-   "description": "記者陳建興／台北報導 看準北士科即將迎來的龐大人口紅利，以及北市府重啟天母捷運路網規劃的雙重建設利多，日本銷量第一眼鏡品牌JINS 26號宣布進駐遠東SOGO百貨天母店。這是JINS繼新光三越台北天母店、大葉高島屋店之後，於天母區域開出的第三家門市，象徵JINS看好天母商圈的消費潛力和未來商機，提前卡位天母高含金量市場",
-   "cities": {
-    "台北市": 8
-   },
-   "districts": [
-    "天母商圈（台北市）"
-   ],
-   "body_chars": 989,
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/11/27164129/3-15-1024x599.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-27",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261115929572": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-15T16:06+08:00",
-   "site_name": "蕃新聞",
-   "description": "串聯店家與夜市快閃迎接全球ARMY【記者 王雯玲／高雄 報導】韓國男子團體BTS世界巡迴演唱會《AR",
-   "cities": {
-    "高雄市": 18,
-    "澎湖縣": 1,
-    "金門縣": 1,
-    "連江縣": 1
-   },
-   "districts": [
-    "中央公園商圈（高雄市）",
-    "三多商圈（高雄市）"
-   ],
-   "body_chars": 1530,
-   "image": "https://ni.yam.com/20261115/1-63-4f7184bfd7a7debc.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-15",
-   "date_hint_from": "原文時間"
-  },
-  "https://allnews.tw/news/97277": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "台灣民眾電子報 | 【本報記者楊雅晴高雄報導】韓國天團強勢降臨高雄開唱，引爆全球歌迷的追星熱潮，為港都掀起一陣「紫色旋風」！為迎接來自世界各地的歌迷，高雄市府點亮城市地標、推出系列應援活動，百貨、飯店及在地店家也主動響應...",
-   "cities": {
-    "高雄市": 12
-   },
-   "districts": [
-    "中央公園商圈（高雄市）",
-    "三多商圈（高雄市）"
-   ],
-   "body_chars": 1414,
-   "image": "https://allnewstp.s3.ap-east-2.amazonaws.com/img/news/aFlkOVsmGqvpLif9zyIQ1QcC0SFSb2qVkPOOcTBA.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://n.yam.com/Article/20261115193513": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-15T16:01+08:00",
-   "site_name": "蕃新聞",
-   "description": "波新聞─李至文／高雄韓國男子團體BTS世界巡迴演唱會《ARIRANG》高雄站，將於11月19日、21",
-   "cities": {
-    "高雄市": 19
-   },
-   "districts": [
-    "中央公園商圈（高雄市）",
-    "三多商圈（高雄市）"
-   ],
-   "body_chars": 1471,
-   "image": "https://ni.yam.com/20261115/20261115160147-c02494ea225bbb57.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-15",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.wealth.com.tw/articles/dff80091-be7a-4cc1-bf52-3e680712a8ce": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://mknews.com.tw/2026/11/1023015/": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-24T09:49+08:00",
-   "site_name": "天天上新聞",
-   "description": "墨新聞｜新聞策劃編輯部 記者李婉如／綜合報導 提前迎接聖誕節 … Read More",
-   "cities": {
-    "台南市": 14,
-    "嘉義縣": 8,
-    "新竹縣": 6,
-    "台中市": 4,
-    "高雄市": 4
-   },
-   "districts": [
-    "彰化市大埔商圈（彰化縣）",
-    "在地商圈（南投縣）",
-    "大東橋商圈（台南市）"
-   ],
-   "body_chars": 4000,
-   "image": "https://mknews.com.tw/wp-content/uploads/2024/04/cropped-%E7%B0%A1%E5%A0%B11-1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-24",
-   "date_hint_from": "原文時間"
-  },
-  "https://artouch.com/art-exhibition/content-271495.html": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-03T21:13+08:00",
-   "site_name": "典藏ARTouch.com",
-   "description": "全新藝術博覽會「阿嬤的家 A Ma De Jia 2026」正式宣佈將於12月11日至20日在於雲林西螺登場，帶來對藝術博覽會與一座城鎮之間關係的再思考：「一場藝博會除了展示與交易藝術，還能為它所發生的地方留下什麼？」",
-   "cities": {
-    "雲林縣": 7,
-    "台北市": 3,
-    "台中市": 1,
-    "台南市": 1
-   },
-   "districts": [],
-   "body_chars": 3151,
-   "image": "https://artouch.com/wp-content/uploads/2026/11/image-8.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-11-03",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7241/9874375": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-12T14:26+08:00",
-   "site_name": "聯合新聞網",
-   "description": "雄獅集團跨足生活產業生態圈，旗下餐飲事業欣食旅持續擴大健康餐飲版圖，全新品牌「GIMME」於12日在信義商圈新光三越A8館正式開幕，品牌名稱「GIMME」靈感取自日常口語中的「Give me」傳達「Gimme more healthy food」、「Gimme more good stuff」與「Gimme somet",
-   "cities": {
-    "嘉義": 2,
-    "台北市": 1,
-    "台中市": 1
-   },
-   "districts": [],
-   "body_chars": 2655,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/12/35511024.jpg&M=1&s=Y&x=0&y=0&sw=1211&sh=808&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-11-12",
-   "date_hint_from": "原文時間"
-  },
-  "https://ec.ltn.com.tw/article/breakingnews/5638831": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-12T19:02+08:00",
-   "site_name": "自由時報電子報",
-   "description": "〔記者王憶紅／台北報導〕雄獅集團旗下餐飲事業欣食旅持續擴大健康餐飲版圖，全新品牌「GIMME」今（12）日在信義商圈正式開幕，欣食旅總經理陳斯重指出，加上GIMME，欣食旅今年總計有12家，營收",
-   "cities": {
-    "台北市": 2
-   },
-   "districts": [],
-   "body_chars": 784,
-   "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/11/12/5638831_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-12",
-   "date_hint_from": "原文時間"
-  },
-  "https://stock.ltn.com.tw/article/uu8jflqfpwry": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "雄獅集團旗下餐飲事業欣食旅持續擴大健康餐飲版圖，全新品牌「GIMME」今（12）日在信義商圈正式開幕，欣食旅總經理陳斯重指出，加上GIMME，欣食旅今年總計有12家，營收目標6 億元，而預計明年再新增6家，除1家GIMME外，gonna express 2-3 家，以及gonna eat等，營收目標",
-   "cities": {},
-   "districts": [],
-   "body_chars": 151,
-   "image": "https://img.ltn.com.tw/Upload/business/page/400S/2026/11/12/5638831_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-12",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://art.ltn.com.tw/amp/article/breakingnews/5638955": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-12T20:59+08:00",
-   "site_name": "自由時報電子報",
-   "description": "瞄準都會輕社交商機，欣食旅新品牌「GIMME」進軍台北信義商圈，今（12）日在新光三越A8館3樓正式開幕，為慶祝開幕，GIMME推出3重優惠：「Cheers to Us！調酒買1送1」於11月12至15日登場，每日限前30組，限內用；「TASTE IT FIRST」於11月12日至12月13日，會員",
-   "cities": {
-    "台北市": 6,
-    "高雄市": 1
-   },
-   "districts": [],
-   "body_chars": 1876,
-   "image": "https://img.ltn.com.tw/Upload/art/page/800/2026/11/12/5638955_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-12",
-   "date_hint_from": "原文時間"
-  },
-  "https://money.udn.com/money/story/5612/9874375": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-12T14:26+08:00",
-   "site_name": "經濟日報",
-   "description": "雄獅集團跨足生活產業生態圈，旗下餐飲事業欣食旅持續擴大健康餐飲版圖，全新品牌「GIMME」於12日在信義商圈新光三越A8館正式開幕，品牌名稱「GIMME」靈感取自日常口語中的「Give me」傳達「Gimme more healthy food」、「Gimme more good stuff」與「Gimme somet",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1796,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/12/35511024.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=808&sl=W&fw=1050&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-11-12",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.stock.yahoo.com/news/%E9%9B%84%E7%8D%85%E9%A4%90%E9%A3%B2%E5%B0%8F%E9%87%91%E9%9B%9E%E3%80%8C%E6%AC%A3%E9%A3%9F%E6%97%85%E3%80%8D%E6%8B%9A2032%E5%B9%B4ipo-%E6%96%B0%E5%93%81%E7%89%8C%E3%80%8Cgimme%E3%80%8D%E6%8F%92%E6%97%97%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88-061517262.html": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-12T14:15+08:00",
-   "site_name": "Yahoo News",
-   "description": "雄獅集團（2731）旗下餐飲事業「欣食旅」擴大布局，全新品牌「GIMME」今（12）日進駐台北信義商圈新光三越A8館，旗下規模增至5個品牌、12間門市。欣食旅表示，今年營收上看6億元、年增逾一成，規畫5年內全品牌門市擴增至50間，並朝2032年IPO（首次公開發行）目標邁進。",
-   "cities": {
-    "台北市": 2
-   },
-   "districts": [],
-   "body_chars": 3725,
-   "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/s-183066716-0_5983.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-12",
-   "date_hint_from": "原文時間"
-  },
-  "https://hoomedia.com.tw/2026/11/30/184191/": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T15:10+08:00",
-   "site_name": "互傳媒",
-   "description": "【互傳媒／記者 蘇彩娥／南投 報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」，全縣19個商圈齊聚一堂，分享特色市集、品牌塑造、青創培育及數位體驗等成果，並由副縣長王瑞德為11個獲得補助的商圈頒獎，現場也邀請旅行業者到場與商圈代表交流，期望旅行業者將在地店家、美食及文化體驗納入旅遊行程，為地方",
-   "cities": {
-    "南投縣": 7,
-    "新北市": 1
-   },
-   "districts": [
-    "水里坑商圈（南投縣）"
-   ],
-   "body_chars": 984,
-   "image": "https://hoomedia.com.tw/wp-content/uploads/2026/11/1zt2wybgqv9ymdr6.jpg?v=1796051447",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://blog.104.com.tw/?post_type=post&p=264531": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "104 職場力",
-   "description": "南臺科技大學「文化底蘊的在地創生與傳播－府城VS月津」USR計畫團隊，自2018年狗年首度舉辦神農街元宵花燈展，至2027年羊年將正式邁入第十年。為迎接十週年，團隊自2026年7月起展開籌備工作，此次共招募577位學生投入燈展，參與人數創歷年新高。學生透過花燈彩繪、構成設計、繪畫設計及社群媒體創作等課程，參與神農街主街",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1531,
-   "image": "https://blog.104.com.tw/wp-content/uploads/2026/11/18143221/stust18-0.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
   "https://zeekmagazine.com/archives/268066": {
    "checked_at": "2026-12-04T05:02+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
-  },
-  "https://n.yam.com/Article/20261130726913": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T12:52+08:00",
-   "site_name": "蕃新聞",
-   "description": "報新聞/編輯部南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」，全縣19個商圈齊",
-   "cities": {
-    "南投縣": 5,
-    "金門縣": 3
-   },
-   "districts": [
-    "水里坑商圈（南投縣）"
-   ],
-   "body_chars": 770,
-   "image": "https://ni.yam.com/20261130/nantou-169688-cover-261130042527634-09b35c809423f93a.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.ctee.com.tw/news/20261112701000-430503": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-12T12:36+08:00",
-   "site_name": "工商時報",
-   "description": "雄獅集團跨足生活產業生態圈，旗下餐飲事業欣食旅持續擴大健康餐飲版圖，全新品牌「GIMME」於今（12）日在信義商圈新光三越A8館正式開幕，品牌名稱「GIMME」靈感取自日常口語中的「Give me」，傳達「Gimme more healthy food」、「Gimme more good stuff...",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1482,
-   "image": "https://images.ctee.com.tw/newsphoto/2026-11-12/1024/20261112701001.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-12",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.xinmedia.com/article/306748": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-12T09:34+08:00",
-   "site_name": "XINMEDIA欣傳媒",
-   "description": "雄獅集團跨足生活產業生態圈，旗下餐飲事業欣食旅持續擴大健康餐飲版圖，全新品牌「GIMME」於今（12）日在信義商圈新光三越A8館正式開幕，品牌名稱「GIMME」靈感取自日常口語中的「Give me」。",
-   "cities": {
-    "台北市": 2
-   },
-   "districts": [],
-   "body_chars": 2604,
-   "image": null,
-   "image_checked": true,
-   "date_hint": "2026-11-12",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261127413425": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-27T08:00+08:00",
-   "site_name": "蕃新聞",
-   "description": "記者徐泰澤/社會新聞報導臺北市西門町商圈11月20日發生街頭暴力事件，一名酒後男子疑因向他人索討香菸",
-   "cities": {
-    "台北市": 2
-   },
-   "districts": [
-    "西門町商圈（台北市）"
-   ],
-   "body_chars": 242,
-   "image": "https://ni.yam.com/20261127/202611271320230-05182bcd0a23d2b4.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-27",
-   "date_hint_from": "原文時間"
-  },
-  "https://dailyview.tw/top100/item/27923": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "網路溫度計 DailyView",
-   "description": "最新口碑排名出爐！網路溫度計透過《KEYPO大數據關鍵引擎》深度分析網友於新聞社群、PTT、Dcard等平台之討論聲量及評價，完整懶人包一次看！",
-   "cities": {
-    "台東縣": 1
-   },
-   "districts": [
-    "太麻里商圈（台東縣）"
-   ],
-   "body_chars": 82,
-   "image": "https://2024-dailyview.s3.ap-northeast-1.amazonaws.com/topic_image/2024/12/c1d81e04a8e8f9461e7247593a0e4cbc4525e94a50bc29a02350d2026ff8a94a.webp",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://news.nextapple.com/tag/%E7%89%9F%E7%94%B7/7e5473d3e91f12eacfb1ad5bdf456806": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-27T10:38+08:00",
-   "site_name": "壹蘋新聞網",
-   "description": "《壹蘋新聞網》收錄與牟男相關的新聞、專題與深度內容。掌握牟男的最新動態、人物故事、影音報導與網路熱門討論，一次看懂完整話題，立即掌握最新動態！",
-   "cities": {
-    "新竹": 3,
-    "新北市": 2
-   },
-   "districts": [],
-   "body_chars": 1047,
-   "image": "https://static.nextapple.tw/web/layout/img/index.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-27",
-   "date_hint_from": "原文時間"
-  },
-  "https://house.udn.com/house/story/123590/9906704": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-28T02:05+08:00",
-   "site_name": "udn房地產",
-   "description": "台中市太平區在74號快速道路、台鐵高架化等重要交通建設利多帶動下，成為房市熱區；尤其與北屯、東區等緊鄰的行政區相比，房價仍處於相對低基期，性價比極高，吸引建商搶進卡位，屋齡十年內的成屋，近五年房價平均漲幅逾四成以上。",
-   "cities": {
-    "台中市": 8,
-    "台南市": 4,
-    "高雄市": 3,
-    "台北市": 2,
-    "桃園市": 2
-   },
-   "districts": [],
-   "body_chars": 1997,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/27/35561243.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=800&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-11-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://life.tw/article/%E9%A0%82%E5%A5%BD%E5%95%86%E5%9C%88%E6%90%B6%E9%8A%80%E8%A1%8C-%E5%89%8D%E5%BE%B7%E5%B7%9E%E6%92%B2%E5%85%8B%E5%86%A0%E8%BB%8D%E5%88%A4%E5%88%918%E5%B9%B42%E6%9C%88-3241027": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T12:38+08:00",
-   "site_name": "LIFE 生活網",
-   "description": "前德州撲克冠軍林姓男子因積欠債務，蒙面持BB槍與假手榴彈搶劫台北市頂好商圈的中國信託銀行忠孝分行千萬元現金。",
-   "cities": {
-    "台北市": 7
-   },
-   "districts": [],
-   "body_chars": 1260,
-   "image": "https://cnews.com.tw/wp-content/uploads/2026/11/2026-11-30_12-27-45_463776.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://macrocosm.tw/%E8%8D%89%E5%B1%AF%E8%81%96%E8%AA%95%E3%80%8C%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E%E3%80%8D12%E6%9C%881-%E5%9B%9B%E9%96%8B%E8%B7%91-%E9%A0%90%E8%A8%88-70-%E5%AE%B6%E5%90%88/": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {
-    "南投縣": 1
-   },
-   "districts": [
-    "草屯鎮形象商圈（南投縣）"
-   ],
-   "body_chars": 1530,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://fgblog.fashionguide.com.tw/4245/posts/461218": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "FashionGuide 華人時尚專業評鑑",
-   "description": "公益商圈最狂火鍋店開幕啦！280元起就能開吃30多種自助吧，而且還免服務費！你以為只有這樣嗎？似錦涮南屯店還推出超狂的平日下午大胃王優惠，週一至週五14:00－16:30，只要點任一款有肉鍋物，就免費送你一份6盎司大胃王肉盤！這價格是不是太狂了啦～～～\r\n\r\n&nbs...",
-   "cities": {
-    "台中市": 5
-   },
-   "districts": [],
-   "body_chars": 2583,
-   "image": "https://blogwww.s3.amazonaws.com/uploads/post/4245/20261201004138-cover-6b0da74254f6a.jpeg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.taiwanhot.net/news/focus/1155667/%E4%B8%8D%E9%9D%A0%E5%95%86%E5%9C%88%E4%BA%BA%E6%BD%AE%E7%85%A7%E6%A8%A3%E6%8E%92%E9%9A%8A+%E9%9B%B2%E6%9E%97%E3%80%8C%E7%94%B0%E9%87%8E%E7%B3%BB%E3%80%8D%E9%A0%90%E7%B4%84%E5%88%B6%E6%B1%BD%E7%BE%8E%E5%B4%9B%E8%B5%B7+%E6%A8%99%E6%BA%96%E9%A0%90%E6%B4%97+SOP%E3%80%81%E7%BE%A9%E5%8B%99%E6%B4%97%E7%A5%9E%E8%BD%8E%E6%88%90%E5%9C%B0%E6%96%B9%E9%A2%A8%E6%99%AF/70/%E7%94%9F%E6%B4%BB%E9%A0%BB%E9%81%93": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "台灣好新聞",
-   "description": "生活中心/綜合報導隨著新車售價攀升與國人擁車週期拉長，台灣汽機車美容市場近年出現明顯的消費升級趨勢。過去民眾洗車多半偏好都會區主幹道旁、強調快速平價的加油站隧道洗車或路邊快洗店；但如今越來越多車主重視漆面養護與鍍膜壽命，帶動中南部非都會區興起一波「預約制精緻汽美」風潮。不少工作室刻意避開高租金的鬧區",
-   "cities": {
-    "雲林縣": 9
-   },
-   "districts": [],
-   "body_chars": 1931,
-   "image": "https://www.taiwanhot.net/cache/1321447/lgnw/medias-20261130-6b0cdfb1e4a41.png",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://focusnews.com.tw/2026/11/731714/": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "今傳媒 JNEWS",
-   "description": "【今傳媒/記者李祖東報導】 高雄市議員湯詠瑜表示，玉竹商圈、南華商圈和新興第一公有市場，都是高雄重要的在地生活 […]",
-   "cities": {
-    "高雄市": 6
-   },
-   "districts": [
-    "南華商圈（高雄市）"
-   ],
-   "body_chars": 320,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://tw.news.yahoo.com/%E8%8D%89%E5%B1%AF%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E-12-26%E6%99%9A%E6%9C%83%E6%8A%BD%E6%A9%9F%E8%BB%8A-iphone-131641915.html": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T21:16+08:00",
-   "site_name": "Yahoo News",
-   "description": "草屯鎮公所昨（三十）日舉行草屯聖誕煙火嘉年華推出「商圈消費抽大獎」商家串聯活動記者會。鎮長簡賜勝宣布十二月一日至十二月二十二日，民眾在草屯七十家合作店家單筆消費每滿二百元，就能領一張摸彩券。十二月廿六日晚會現場抽出機車、iPhone、65吋電視等大獎。鎮長簡賜勝表示，這次活動希望把聖誕煙火帶來的人潮，延伸到鎮內的餐廳、",
-   "cities": {
-    "新竹市": 8,
-    "台中市": 6,
-    "新北市": 5,
-    "台北市": 3,
-    "桃園市": 1
-   },
-   "districts": [
-    "草屯商圈（南投縣）",
-    "草屯鎮形象商圈（南投縣）"
-   ],
-   "body_chars": 3539,
-   "image": null,
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.pts.org.tw/article/838019": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T19:40+08:00",
-   "site_name": "公視新聞 PNN",
-   "description": "新北市新莊今（30）日發生重大工安事故，新莊路一處新建案下午2時許磚牆倒塌，3名工人閃躲不及，被磚牆壓住受困。消防人員趕赴現場，陸續救出2名工人，經搶救仍宣告死亡，稍早已發現第3人。新北市長侯友宜也趕赴現場，經初步認定，施工單位涉及違反作業安全規定，依《職安法》最高可處300萬罰鍰，勞工局要求立即停工改善。",
-   "cities": {
-    "新北市": 5
-   },
-   "districts": [],
-   "body_chars": 439,
-   "image": "https://news-data.pts.org.tw/media/303382/conversions/zhoGBJC3OPZepUPj7K6FkvkPzQgYxBCpUtcNLsbF-og_jpg.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://ec.ltn.com.tw/article/paper/1780607": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-01T05:30+08:00",
-   "site_name": "自由時報電子報",
-   "description": "不排除改以生物辨識取代 〔記者王孟倫／台北報導〕金管會銀行局局長童政彰昨天在立法院受訪表示，為強化數位金融安全，已經指示銀行公會全面檢討簡訊OTP（一次性密碼）的安全認證強度，未來不排除讓OTP「逐",
-   "cities": {
-    "台北市": 2
-   },
-   "districts": [],
-   "body_chars": 941,
-   "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/01/105.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-01",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ltn.com.tw/news/society/paper/1780545": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-01T05:30+08:00",
-   "site_name": "自由時報電子報",
-   "description": "新北市府勒令停工 重罰最高300萬元新北市新莊區一處新建案工地，昨下午發生磚牆倒塌意外，造成三名施工人員遭活埋，經先後挖出送醫搶救，均傷重不治，新北市工務局初判，包商當時進行連續壁前置的導溝工程時，鄰棟六公尺高磚牆突然倒塌，因現場缺乏支撐鄰棟壁體的鋼構防護設施，才釀成三死重大工安意外，除勒令停工重罰外，並將一併追究過失",
-   "cities": {
-    "新北市": 11
-   },
-   "districts": [],
-   "body_chars": 913,
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/46.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-01",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ltn.com.tw/news/society/paper/1780546": {
-   "checked_at": "2026-12-01T07:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-01T05:30+08:00",
-   "site_name": "自由時報電子報",
-   "description": "新北市新莊區新莊路上一處新建案工地，昨下午施工時，一旁新莊文昌祠後方廚房六公尺高磚牆突然倒塌，活埋三名工人。新北市消防局出動上百名消防、義消人員救援，以徒手搬運石塊、小心開挖，先後救出三人，但三人仍因傷重不治；新北市長侯友宜、消防局長陳崇岳到場指揮救災，侯友宜表示，已勒令業者停工，並依過失致死罪送辦。\b（記者吳仁捷）",
-   "cities": {
-    "新北市": 10
-   },
-   "districts": [],
-   "body_chars": 524,
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/47.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-01",
-   "date_hint_from": "原文時間"
   },
   "https://newstaiwan.net/2026/12/01/506978/": {
    "checked_at": "2026-12-04T05:02+08:00",
@@ -11175,6 +10442,635 @@
    ],
    "body_chars": 123,
    "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/03/35577905.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=960&sl=W&fw=800&exp=3600&w=800",
+   "image_checked": true,
+   "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://macrocosm.tw/%E8%8D%89%E5%B1%AF%E8%81%96%E8%AA%95%E3%80%8C%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E%E3%80%8D12%E6%9C%881-%E5%9B%9B%E9%96%8B%E8%B7%91-%E9%A0%90%E8%A8%88-70-%E5%AE%B6%E5%90%88/": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 5,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.chinatimes.com/newspapers/20261128000215-260210": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-28T04:10+08:00",
+   "site_name": "中時新聞網",
+   "description": "由台日觀光交流看見地方經濟新動能！台灣亞太國際溫泉旅遊協會於今年8月率團赴日本山口縣及佐賀縣嬉野市進行交流，由台灣商圈文化觀光產業聯合總會總會長周水美領隊，邀集台北市政府產業發展局及觀光傳播局、台灣亞",
+   "cities": {
+    "台北市": 6,
+    "新北市": 1
+   },
+   "districts": [],
+   "body_chars": 596,
+   "image": "https://images.chinatimes.com/newsphoto/2026-11-28/1600/A11A00_P_01_01.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ctee.com.tw/news/20261128700120-439901": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-28T03:00+08:00",
+   "site_name": "工商時報",
+   "description": "由台日觀光交流看見地方經濟新動能！台灣亞太國際溫泉旅遊協會於今年8月率團赴日本山口縣及佐賀縣嬉野市進行交流，由台灣商圈文化觀光產業聯合總會總會長周水美領隊，邀集台北市政府產業發展局及觀光傳播局、台灣亞太國際溫泉旅遊協會、台北市溫泉發展協會，以及國際扶輪3523地區第8分區台北華樂扶輪社、臺北新北投扶...",
+   "cities": {
+    "台北市": 9,
+    "新北市": 2
+   },
+   "districts": [],
+   "body_chars": 981,
+   "image": "https://images.ctee.com.tw/newsphoto/2026-11-28/1024/A11AA9_PictureItem_Clipping_01_3.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://supertaste.tvbs.com.tw/travel/362675": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-27T19:00+08:00",
+   "site_name": "食尚玩家",
+   "description": "全台最早亮燈、展期最長的燈會在雲林！持續多年的「斗六太平老街燈會」以絕美萬顆燈籠海景象聞名，今年活動也已經開跑，可以見到上萬顆燈籠高掛於街區，一顆顆色彩繽紛的燈籠布滿街道，不論白天、夜晚都好拍！食尚小編加碼整理太平老街周邊美食、景點推薦，讓大家安排一趟老街一日遊！趕緊一起來看看吧～下載食尚APP，天天免費抽大獎！ 文章",
+   "cities": {
+    "雲林縣": 5
+   },
+   "districts": [
+    "太平老街商圈（嘉義縣）"
+   ],
+   "body_chars": 1381,
+   "image": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a21d2fdc6f7090bc2c16ae44a824ba.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-27",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cdns.com.tw/articles/1497270": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-27T16:42+08:00",
+   "site_name": "中華新聞雲 / China Daily News",
+   "description": "記者陳建興／台北報導 看準北士科即將迎來的龐大人口紅利，以及北市府重啟天母捷運路網規劃的雙重建設利多，日本銷量第一眼鏡品牌JINS 26號宣布進駐遠東SOGO百貨天母店。這是JINS繼新光三越台北天母店、大葉高島屋店之後，於天母區域開出的第三家門市，象徵JINS看好天母商圈的消費潛力和未來商機，提前卡位天母高含金量市場",
+   "cities": {
+    "台北市": 8
+   },
+   "districts": [
+    "天母商圈（台北市）"
+   ],
+   "body_chars": 989,
+   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/11/27164129/3-15-1024x599.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-27",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cdns.com.tw/articles/1492401": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-18T16:16+08:00",
+   "site_name": "中華新聞雲 / China Daily News",
+   "description": "記者陳正芬∕雲林報導 二○二六斗六燈海節十一月廿一、廿二日，迎合縣府歡樂聖誕城系列活動於斗六圓環及太平老街登場，十八日副縣長陳璧君、斗六市長林聖爵、文觀處長謝明璇等人，宣傳會中率先公布邀請新世代人氣創作歌手李浩瑋到場助陣，並結合燈飾布置、藝人演出、特色市集及親子手作體驗等精彩規劃，歡迎民眾來斗六拍照打卡，在燈光與音樂陪",
+   "cities": {
+    "雲林縣": 4
+   },
+   "districts": [
+    "太平老街商圈（嘉義縣）"
+   ],
+   "body_chars": 876,
+   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/11/18161615/57662-1024x699.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-18",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.msn.com/zh-tw/news/other/%E6%97%97%E5%B1%B1%E8%80%81%E8%A1%97%E6%AF%8F%E5%BD%8E%E5%BF%85%E6%92%9E-%E8%BD%89%E8%A7%92%E5%BA%97%E6%85%98%E6%8C%A8%E6%92%9E14%E6%AC%A1-%E9%81%8A%E8%A6%BD%E8%BB%8A%E7%A1%AC%E9%81%8E%E5%8D%A1%E6%A3%9A-%E6%8E%9B%E7%89%8C%E8%AD%A6%E5%91%8A-%E9%81%8E%E4%B8%8D%E5%8E%BB-%E6%B2%92%E7%94%A8-%E6%B0%91%E6%80%A8%E8%AA%BF%E6%9F%A5%E5%B1%80/vi-AA2i87vp": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://money.udn.com/money/story/5621/9886734": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-18T15:17+08:00",
+   "site_name": "經濟日報",
+   "description": "永慶房產集團根據近一年的實價登錄租賃資料，統計台北捷運沿線各站點周邊800公尺內的店面租賃交易和租金行情。其中，東門站以平均每坪月租金5,281元居首，西門站以每坪月租4,500元居次。",
+   "cities": {
+    "台北市": 8
+   },
+   "districts": [
+    "永康商圈（台北市）",
+    "東區商圈（台北市）",
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 1783,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/18/35530021.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=1388&sl=W&fw=1050&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-11-18",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E8%8D%89%E5%B1%AF%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E-12-26%E6%99%9A%E6%9C%83%E6%8A%BD%E6%A9%9F%E8%BB%8A-iphone-131641915.html": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T21:16+08:00",
+   "site_name": "Yahoo News",
+   "description": "草屯鎮公所昨（三十）日舉行草屯聖誕煙火嘉年華推出「商圈消費抽大獎」商家串聯活動記者會。鎮長簡賜勝宣布十二月一日至十二月二十二日，民眾在草屯七十家合作店家單筆消費每滿二百元，就能領一張摸彩券。十二月廿六日晚會現場抽出機車、iPhone、65吋電視等大獎。鎮長簡賜勝表示，這次活動希望把聖誕煙火帶來的人潮，延伸到鎮內的餐廳、",
+   "cities": {
+    "台北市": 4,
+    "台中市": 3,
+    "高雄市": 1,
+    "南投縣": 1
+   },
+   "districts": [
+    "草屯商圈（南投縣）",
+    "草屯鎮形象商圈（南投縣）"
+   ],
+   "body_chars": 2705,
+   "image": null,
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261124921093": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-24T15:49+08:00",
+   "site_name": "蕃新聞",
+   "description": "報新聞/編輯部花蓮縣政府持續推動地方創生，透過「花蓮縣地方創生輔導團」深入各鄉鎮市，瞭解地方產業發展",
+   "cities": {
+    "花蓮縣": 11,
+    "台北市": 1
+   },
+   "districts": [
+    "花蓮市形象商圈（花蓮縣）"
+   ],
+   "body_chars": 959,
+   "image": "https://ni.yam.com/20261124/hualien-cover-261124052157689-df5136cf96defccf.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-24",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261121130714": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-21T22:14+08:00",
+   "site_name": "蕃新聞",
+   "description": "記者陳立驌/綜合報導結合農產展售、特色料理及食農教育，2026士林陽明山山藥季21日在台北假日建國花",
+   "cities": {
+    "台北市": 3
+   },
+   "districts": [],
+   "body_chars": 1164,
+   "image": "https://ni.yam.com/20261121/Obmpy7lk4DoeqL7slRSk-dfc615c2a0019b44.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-21",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.msn.com/zh-tw/news/other/%E5%8C%97%E5%A3%AB%E7%A7%91%E4%BA%BA%E5%8F%A3%E7%B4%85%E5%88%A9%E5%8F%AF%E6%9C%9F-%E6%9C%89%E6%9C%9B%E7%82%BA%E5%A4%A9%E6%AF%8D%E5%95%86%E5%9C%88%E6%8C%B9%E6%B3%A8%E6%B6%88%E8%B2%BB%E5%8B%95%E8%83%BD-%E6%B0%91%E8%A6%96%E5%8F%B0%E8%AA%9E%E6%96%B0%E8%81%9E/vi-AA2iKtlB": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://udn.com/news/story/7241/9886557": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-18T14:04+08:00",
+   "site_name": "聯合新聞網",
+   "description": "永慶房產集團根據近一年的實價登錄租賃資料，統計台北捷運沿線各站點周邊800公尺內的店面租賃交易和租金行情。其中，東門站以平均單坪租金5281元居首，西門站以4500元居次。至於榜單中店面租賃最熱絡的，是忠孝敦化站與國父紀念館站，近一年分別有44、27件的店面租賃，顯示在大巨蛋啟用後，吸引大量人流，也提升東區商圈消費動能",
+   "cities": {
+    "台北市": 5,
+    "基隆市": 2,
+    "台中市": 1
+   },
+   "districts": [
+    "永康商圈（台北市）",
+    "東區商圈（台北市）",
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 1672,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/18/35529676.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-11-18",
+   "date_hint_from": "原文時間"
+  },
+  "https://mknews.com.tw/2026/11/1023015/": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-24T09:49+08:00",
+   "site_name": "天天上新聞",
+   "description": "墨新聞｜新聞策劃編輯部 記者李婉如／綜合報導 提前迎接聖誕節 … Read More",
+   "cities": {
+    "台南市": 15,
+    "新竹市": 10,
+    "高雄市": 6,
+    "金門縣": 5,
+    "嘉義": 4
+   },
+   "districts": [
+    "在地商圈（南投縣）",
+    "大東橋商圈（台南市）"
+   ],
+   "body_chars": 4000,
+   "image": "https://mknews.com.tw/wp-content/uploads/2024/04/cropped-%E7%B0%A1%E5%A0%B11-1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-24",
+   "date_hint_from": "原文時間"
+  },
+  "https://cnews.com.tw/204261120a04/": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-20T18:36+08:00",
+   "site_name": "匯流新聞網",
+   "description": "CNEWS匯流新聞網記者謝東明／台北報導 秋意漸濃、氣溫轉涼，陽明山上的山藥也進入最肥美的季節，一年一度的山藥季也即將開始，由士林區農會與七星農業發展基金會，共同主辦的「2026士林陽明山山藥季山藥秋收、都會慢活」展售會，將於11月21日、11月22日，在台北市假日建國花市農業櫥窗登場！ 士林區農會表示，每年廣受民眾喜",
+   "cities": {
+    "台北市": 6
+   },
+   "districts": [],
+   "body_chars": 1269,
+   "image": "https://cnews.com.tw/wp-content/uploads/2026/11/2026-11-20_18-32-54_242394.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-20",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261115929572": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-15T16:06+08:00",
+   "site_name": "蕃新聞",
+   "description": "串聯店家與夜市快閃迎接全球ARMY【記者 王雯玲／高雄 報導】韓國男子團體BTS世界巡迴演唱會《AR",
+   "cities": {
+    "高雄市": 18
+   },
+   "districts": [
+    "中央公園商圈（高雄市）",
+    "三多商圈（高雄市）"
+   ],
+   "body_chars": 1531,
+   "image": "https://ni.yam.com/20261115/1-63-4f7184bfd7a7debc.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-15",
+   "date_hint_from": "原文時間"
+  },
+  "https://life.tw/article/%E9%A0%82%E5%A5%BD%E5%95%86%E5%9C%88%E6%90%B6%E9%8A%80%E8%A1%8C-%E5%89%8D%E5%BE%B7%E5%B7%9E%E6%92%B2%E5%85%8B%E5%86%A0%E8%BB%8D%E5%88%A4%E5%88%918%E5%B9%B42%E6%9C%88-3241027": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T12:38+08:00",
+   "site_name": "LIFE 生活網",
+   "description": "CNEWS匯流新聞網記者張孝義／台北報導位於台北市頂好商圈的中國信託銀行忠孝分行，今年4月24日下午發生千萬元現金搶案，曾是德州撲克冠軍的林姓男子",
+   "cities": {
+    "台北市": 6
+   },
+   "districts": [],
+   "body_chars": 863,
+   "image": "https://cnews.com.tw/wp-content/uploads/2026/11/2026-11-30_12-27-45_463776.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261115193513": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-15T16:01+08:00",
+   "site_name": "蕃新聞",
+   "description": "波新聞─李至文／高雄韓國男子團體BTS世界巡迴演唱會《ARIRANG》高雄站，將於11月19日、21",
+   "cities": {
+    "高雄市": 19
+   },
+   "districts": [
+    "中央公園商圈（高雄市）",
+    "三多商圈（高雄市）"
+   ],
+   "body_chars": 1485,
+   "image": "https://ni.yam.com/20261115/20261115160147-c02494ea225bbb57.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-15",
+   "date_hint_from": "原文時間"
+  },
+  "https://allnews.tw/news/97277": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "台灣民眾電子報 | 【本報記者楊雅晴高雄報導】韓國天團強勢降臨高雄開唱，引爆全球歌迷的追星熱潮，為港都掀起一陣「紫色旋風」！為迎接來自世界各地的歌迷，高雄市府點亮城市地標、推出系列應援活動，百貨、飯店及在地店家也主動響應...",
+   "cities": {
+    "高雄市": 12
+   },
+   "districts": [
+    "中央公園商圈（高雄市）",
+    "三多商圈（高雄市）"
+   ],
+   "body_chars": 1414,
+   "image": "https://allnewstp.s3.ap-east-2.amazonaws.com/img/news/aFlkOVsmGqvpLif9zyIQ1QcC0SFSb2qVkPOOcTBA.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://n.yam.com/Article/20261130726913": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T12:52+08:00",
+   "site_name": "蕃新聞",
+   "description": "報新聞/編輯部南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」，全縣19個商圈齊",
+   "cities": {
+    "南投縣": 5
+   },
+   "districts": [
+    "水里坑商圈（南投縣）"
+   ],
+   "body_chars": 781,
+   "image": "https://ni.yam.com/20261130/nantou-169688-cover-261130042527634-09b35c809423f93a.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://dailyview.tw/top100/item/27923": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "網路溫度計 DailyView",
+   "description": "最新口碑排名出爐！網路溫度計透過《KEYPO大數據關鍵引擎》深度分析網友於新聞社群、PTT、Dcard等平台之討論聲量及評價，完整懶人包一次看！",
+   "cities": {
+    "台東縣": 1
+   },
+   "districts": [
+    "太麻里商圈（台東縣）"
+   ],
+   "body_chars": 82,
+   "image": "https://2024-dailyview.s3.ap-northeast-1.amazonaws.com/topic_image/2024/12/c1d81e04a8e8f9461e7247593a0e4cbc4525e94a50bc29a02350d2026ff8a94a.webp",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://house.udn.com/house/story/123590/9906704": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-28T02:05+08:00",
+   "site_name": "udn房地產",
+   "description": "台中市太平區在74號快速道路、台鐵高架化等重要交通建設利多帶動下，成為房市熱區；尤其與北屯、東區等緊鄰的行政區相比，房價仍處於相對低基期，性價比極高，吸引建商搶進卡位，屋齡十年內的成屋，近五年房價平均漲幅逾四成以上。",
+   "cities": {
+    "台中市": 8,
+    "台南市": 3,
+    "桃園市": 2,
+    "台北市": 1,
+    "新北市": 1
+   },
+   "districts": [
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 1966,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/27/35561243.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=800&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-11-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.taiwanhot.net/news/focus/1155667/%E4%B8%8D%E9%9D%A0%E5%95%86%E5%9C%88%E4%BA%BA%E6%BD%AE%E7%85%A7%E6%A8%A3%E6%8E%92%E9%9A%8A+%E9%9B%B2%E6%9E%97%E3%80%8C%E7%94%B0%E9%87%8E%E7%B3%BB%E3%80%8D%E9%A0%90%E7%B4%84%E5%88%B6%E6%B1%BD%E7%BE%8E%E5%B4%9B%E8%B5%B7+%E6%A8%99%E6%BA%96%E9%A0%90%E6%B4%97+SOP%E3%80%81%E7%BE%A9%E5%8B%99%E6%B4%97%E7%A5%9E%E8%BD%8E%E6%88%90%E5%9C%B0%E6%96%B9%E9%A2%A8%E6%99%AF/70/%E7%94%9F%E6%B4%BB%E9%A0%BB%E9%81%93": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "台灣好新聞",
+   "description": "生活中心/綜合報導隨著新車售價攀升與國人擁車週期拉長，台灣汽機車美容市場近年出現明顯的消費升級趨勢。過去民眾洗車多半偏好都會區主幹道旁、強調快速平價的加油站隧道洗車或路邊快洗店；但如今越來越多車主重視漆面養護與鍍膜壽命，帶動中南部非都會區興起一波「預約制精緻汽美」風潮。不少工作室刻意避開高租金的鬧區",
+   "cities": {
+    "雲林縣": 9
+   },
+   "districts": [],
+   "body_chars": 1931,
+   "image": "https://www.taiwanhot.net/cache/1321447/lgnw/medias-20261130-6b0cdfb1e4a41.png",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "圖片路徑"
+  },
+  "https://hoomedia.com.tw/2026/11/30/184191/": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T15:10+08:00",
+   "site_name": "互傳媒",
+   "description": "【互傳媒／記者 蘇彩娥／南投 報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」，全縣19個商圈齊聚一堂，分享特色市集、品牌塑造、青創培育及數位體驗等成果，並由副縣長王瑞德為11個獲得補助的商圈頒獎，現場也邀請旅行業者到場與商圈代表交流，期望旅行業者將在地店家、美食及文化體驗納入旅遊行程，為地方",
+   "cities": {
+    "南投縣": 9
+   },
+   "districts": [
+    "水里坑商圈（南投縣）"
+   ],
+   "body_chars": 983,
+   "image": "https://hoomedia.com.tw/wp-content/uploads/2026/11/1zt2wybgqv9ymdr6.jpg?v=1796051447",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://fgblog.fashionguide.com.tw/4245/posts/461218": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "FashionGuide 華人時尚專業評鑑",
+   "description": "公益商圈最狂火鍋店開幕啦！280元起就能開吃30多種自助吧，而且還免服務費！你以為只有這樣嗎？似錦涮南屯店還推出超狂的平日下午大胃王優惠，週一至週五14:00－16:30，只要點任一款有肉鍋物，就免費送你一份6盎司大胃王肉盤！這價格是不是太狂了啦～～～\r\n\r\n&nbs...",
+   "cities": {
+    "台中市": 5
+   },
+   "districts": [],
+   "body_chars": 2583,
+   "image": "https://blogwww.s3.amazonaws.com/uploads/post/4245/20261201004138-cover-6b0da74254f6a.jpeg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://focusnews.com.tw/2026/11/731714/": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "今傳媒 JNEWS",
+   "description": "【今傳媒/記者李祖東報導】 高雄市議員湯詠瑜表示，玉竹商圈、南華商圈和新興第一公有市場，都是高雄重要的在地生活 […]",
+   "cities": {
+    "高雄市": 6
+   },
+   "districts": [
+    "南華商圈（高雄市）"
+   ],
+   "body_chars": 320,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.msn.com/zh-tw/news/other/%E8%B3%8A%E5%81%B7%E8%8F%AF%E9%99%B0%E8%A1%97%E7%A5%9E%E7%A7%98-%E6%8C%96%E5%AF%B6%E5%8B%9D%E5%9C%B0-%E8%80%81%E9%97%86%E7%94%A8ai%E6%8F%AA%E8%B3%8A-w-newsebc/vi-AA2iI6e4": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://finance.ftvnews.com.tw/news/detail/2026C03W0186": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://newtalk.tw/news/view/2026-12-03/1075291": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-03T17:02+08:00",
+   "site_name": "Newtalk新聞",
+   "description": "去年12月台北車站與中山商圈發生張文隨機攻擊事件，引發全台譁然，隨後陸續有大量模仿犯出現，高雄34歲蘇姓男子在臉書接連發文嗆聲「張文、鄭捷都是我的人」、「還沒完成炸小港機場的任務也該行動了」，引發社會恐慌遭檢警拘提聲押，高雄地方法院審理後，認定蘇男毫無悔意，依散布危害飛航安全之不實訊息罪論以累犯，判",
+   "cities": {
+    "高雄市": 4,
+    "台北市": 2
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 577,
+   "image": "https://s.newtalk.tw/album/news/1076/6b1129c6eae45.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261127413425": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-27T08:00+08:00",
+   "site_name": "蕃新聞",
+   "description": "記者徐泰澤/社會新聞報導臺北市西門町商圈11月20日發生街頭暴力事件，一名酒後男子疑因向他人索討香菸",
+   "cities": {
+    "台北市": 2
+   },
+   "districts": [
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 231,
+   "image": "https://ni.yam.com/20261127/202611271320230-05182bcd0a23d2b4.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-27",
+   "date_hint_from": "原文時間"
+  },
+  "https://twline365.com/2026/11/1288659/": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 404,
+   "error": "HTTP Error 404: Not Found"
+  },
+  "https://news.nextapple.com/tag/%E7%89%9F%E7%94%B7/7e5473d3e91f12eacfb1ad5bdf456806": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-27T10:38+08:00",
+   "site_name": "壹蘋新聞網",
+   "description": "《壹蘋新聞網》收錄與牟男相關的新聞、專題與深度內容。掌握牟男的最新動態、人物故事、影音報導與網路熱門討論，一次看懂完整話題，立即掌握最新動態！",
+   "cities": {
+    "新北市": 2,
+    "新竹": 1
+   },
+   "districts": [],
+   "body_chars": 989,
+   "image": "https://static.nextapple.tw/web/layout/img/index.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-27",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/aGp2xZo": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 黃世杰角板山商圈拜票 承諾不因人少路遠忽略復興",
+   "cities": {},
+   "districts": [
+    "角板山商圈（桃園市）"
+   ],
+   "body_chars": 117,
+   "image": "https://today-obs.line-scdn.net/0hVb25fcDDCU0PTBQrapN2GjcaBTw8KhNELX9Ff3hEUn0iYE8fMH9aLixOB2EqL00bL3gVLipPU3QiLx5PNw/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.cdns.com.tw/articles/1500076": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-03T17:29+08:00",
+   "site_name": "中華新聞雲 / China Daily News",
+   "description": "記者許正雄／高雄報導 「二０二六高雄聖誕生活節」將在高雄中央公園登場，今年邁入第四屆，已成為南台灣具代表性的年末盛事，今年擴大推出為期九天的「聖誕黃金週」系列演出與市集活動，活動結合音樂演出、主燈飄雪秀及超過百攤聖誕市集，邀請全台民眾到高雄過聖誕。 今年高雄聖誕生活節將在十二月十九日至廿七日，在高雄中央公園推出「聖誕黃",
+   "cities": {
+    "高雄市": 20
+   },
+   "districts": [
+    "新堀江商圈（高雄市）",
+    "中央公園商圈（高雄市）"
+   ],
+   "body_chars": 647,
+   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/03172924/86009a-20261203134825619-2-1024x655.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/rmKNj8w": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 台中一中商圈&quot;鴛鴦大盜&quot; 偷&quot;整盤飾品&quot...",
+   "cities": {
+    "台中市": 3
+   },
+   "districts": [],
+   "body_chars": 136,
+   "image": "https://today-obs.line-scdn.net/0h8eR1wBdZZ0pvSHsbcmwYHVceaztcLn1DTSYsKh1MPXNKZHNIBHw0KRlNbWZLenQVT31_fE0aPnlKLyEfVw/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://today.line.me/tw/v3/posts/list/article/60mBye1": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "18則貼文 | 快來參與LINE TODAY討論牆上的討論 | 一中商圈飄韓味！章蝦鍋「滿料堆疊」視覺滿分　半年圈粉無數",
+   "cities": {},
+   "districts": [],
+   "body_chars": 125,
+   "image": "https://today-obs.line-scdn.net/0hcsfPUJjTPFxbKSE3WR9DC2N_MC1oTyZVeUxzO39-MTxwBSteZhxvP3x7ZXAlTHNde0t6ai4pZDgkSSwNNw/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://mknews.com.tw/2026/12/1027996/": {
+   "checked_at": "2026-12-04T07:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-03T20:09+08:00",
+   "site_name": "天天上新聞",
+   "description": "【今傳媒/記者李祖東報導】 「2026高雄聖誕生活節」將於1 … Read More",
+   "cities": {
+    "高雄市": 10
+   },
+   "districts": [
+    "新堀江商圈（高雄市）",
+    "中央公園商圈（高雄市）"
+   ],
+   "body_chars": 701,
+   "image": "https://mknews.com.tw/wp-content/uploads/2024/04/cropped-%E7%B0%A1%E5%A0%B11-1.jpg",
    "image_checked": true,
    "date_hint": "2026-12-03",
    "date_hint_from": "原文時間"
