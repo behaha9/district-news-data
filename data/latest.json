@@ -1,7 +1,172 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T07:17:52+08:00",
+ "generated_at": "2026-12-03T12:23:56+08:00",
  "items": [
+  {
+   "id": "20261203-shenkeng-duofu-banquet",
+   "title": "2026深坑多福宴12/18於深坑老街開桌，限量52桌",
+   "summary": "新北市深坑區公所舉行記者會公布菜色與伴手禮，多福宴12月18日晚間6時30分在深坑老街開桌，限量52桌。",
+   "category": "活動與街區",
+   "alert": null,
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "深坑老街商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "深坑老街商圈為115年補助名單，活動辦理情形可能可作為執行佐證參考。",
+   "sources": [
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7270/9917618",
+     "published_at": "2026-12-03T12:05:00+08:00"
+    }
+   ],
+   "published_at": "2026-12-03T12:05:00+08:00",
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/03/35577907.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600"
+  },
+  {
+   "id": "20261203-yingge-center-renovation",
+   "title": "鶯歌同慶市民活動中心改造啟用，盼活化老街城市美學",
+   "summary": "新北市鶯歌區公所表示，位於鶯歌老街節點的同慶市民活動中心改造啟用，盼民眾走訪老街時感受城市特色。",
+   "category": "商圈動向",
+   "alert": null,
+   "cities": [
+    "新北市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/aloc/202612030097.aspx",
+     "published_at": "2026-12-03T11:52:00+08:00"
+    }
+   ],
+   "published_at": "2026-12-03T11:52:00+08:00",
+   "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261203/1277x900_wmkn_0_C20261203000040.jpg"
+  },
+  {
+   "id": "20261202-fengjia-roroduo",
+   "title": "「肉多多」火鍋插旗台中逢甲商圈，12/5試營運推買一送一",
+   "summary": "樂多多集團旗下肉多多火鍋睽違三年再展店，落腳台中逢甲商圈，12月5日試營運當天推出限量70組套餐買一送一。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-03T09:54:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    {
+     "name": "逢甲商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "NOWnews今日新聞",
+     "url": "https://www.nownews.com/news/6897780",
+     "published_at": "2026-12-03T09:54:00+08:00"
+    },
+    {
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/setn_1948206",
+     "published_at": "2026-12-02T10:47:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261202386564",
+     "published_at": "2026-12-02T09:14:00+08:00"
+    },
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261202700485-431401",
+     "published_at": "2026-12-02T08:08:00+08:00"
+    }
+   ],
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1796262446779-ed9db3e9eb574a2ea8eb16764e2be90f-1200x800.webp?unShow=false"
+  },
+  {
+   "id": "20261203-district-boundary-oped",
+   "title": "投書：商圈與麥田圈，談地方商業邊界如何劃設",
+   "summary": "桃園電子報刊出投書，以「商圈與麥田圈」為題探討地方商業的邊界。",
+   "category": "商圈動向",
+   "alert": null,
+   "cities": [],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "桃園電子報",
+     "url": "https://tyenews.com/2026/12/1436845/",
+     "published_at": "2026-12-03T09:00:00+08:00"
+    }
+   ],
+   "published_at": "2026-12-03T09:00:00+08:00",
+   "image": "https://i0.wp.com/tyenews.com/wp-content/uploads/2026/12/ywwr-2.webp"
+  },
+  {
+   "id": "20261202-ximen-newworld-bid",
+   "title": "H&M退場後，西門町新世界大樓整棟公開標售，1月29日開標",
+   "summary": "戴德梁行受業主委託公開標售捷運西門站旁新世界大樓，報導並提到H&M旗艦店已退場，預計1月29日開標。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-02T23:57:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "西門町商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "東森財經新聞",
+     "url": "https://fnc.ebc.net.tw/fncnews/headline/224032",
+     "published_at": "2026-12-02T23:57:00+08:00"
+    },
+    {
+     "outlet": "理財周刊",
+     "url": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/266989/",
+     "published_at": "2026-12-02T17:25:00+08:00"
+    },
+    {
+     "outlet": "經濟日報",
+     "url": "https://money.udn.com/money/story/5930/9916048",
+     "published_at": "2026-12-02T17:01:00+08:00"
+    },
+    {
+     "outlet": "自由時報",
+     "url": "https://estate.ltn.com.tw/article/29532",
+     "published_at": "2026-12-02T16:54:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網房地產",
+     "url": "https://house.udn.com/house/story/123589/9915517",
+     "published_at": "2026-12-02T14:12:00+08:00"
+    },
+    {
+     "outlet": "AN不動產新聞網",
+     "url": "https://annewsmedia.com/2026/12/02/market-news/24102/",
+     "published_at": "2026-12-02T13:40:00+08:00"
+    },
+    {
+     "outlet": "FTNN 新聞網",
+     "url": "https://www.ftnn.com.tw/news/601678",
+     "published_at": "2026-12-02T12:53:00+08:00"
+    },
+    {
+     "outlet": "太報 TaiSounds",
+     "url": "https://www.taisounds.com/news/content/96/313038",
+     "published_at": "2026-12-02T10:46:00+08:00"
+    }
+   ],
+   "admin_note": "西門町商圈為115年補助名單，地標大樓異動可能影響商圈人潮與店面，可留意後續變化。",
+   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/02/1796245106_94497.jpg"
+  },
   {
    "id": "20261202-ximen-in89-vieshow",
    "title": "西門in89豪華影城將轉型為日新威秀，公平會不禁止結合",
@@ -43,6 +208,11 @@
      "outlet": "太報 TaiSounds",
      "url": "https://www.taisounds.com/news/content/77/313166",
      "published_at": "2026-12-02T05:03:00+08:00"
+    },
+    {
+     "outlet": "華視新聞網",
+     "url": "https://news.cts.com.tw/cna/money/202612/202612023107792.html",
+     "published_at": "2026-12-02T00:00:00+08:00"
     }
    ],
    "admin_note": "西門町商圈為115年補助名單，影城重新營運可能帶動人潮，可留意商圈消費動能。",
@@ -83,57 +253,6 @@
     }
    ],
    "image": "https://media.zenfs.com/ko/ftvn_finance_535/8d953ed17987dbfec2063cabf6ddd165.jpg"
-  },
-  {
-   "id": "20261202-ximen-newworld-bid",
-   "title": "H&M退場後，西門町新世界大樓整棟公開標售，1月29日開標",
-   "summary": "戴德梁行受業主委託公開標售捷運西門站旁新世界大樓，報導並提到H&M旗艦店已退場，預計1月29日開標。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-12-02T17:25:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "西門町商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "理財周刊",
-     "url": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/266989/",
-     "published_at": "2026-12-02T17:25:00+08:00"
-    },
-    {
-     "outlet": "經濟日報",
-     "url": "https://money.udn.com/money/story/5930/9916048",
-     "published_at": "2026-12-02T17:01:00+08:00"
-    },
-    {
-     "outlet": "自由時報",
-     "url": "https://estate.ltn.com.tw/article/29532",
-     "published_at": "2026-12-02T16:54:00+08:00"
-    },
-    {
-     "outlet": "AN不動產新聞網",
-     "url": "https://annewsmedia.com/2026/12/02/market-news/24102/",
-     "published_at": "2026-12-02T13:40:00+08:00"
-    },
-    {
-     "outlet": "FTNN 新聞網",
-     "url": "https://www.ftnn.com.tw/news/601678",
-     "published_at": "2026-12-02T12:53:00+08:00"
-    },
-    {
-     "outlet": "太報 TaiSounds",
-     "url": "https://www.taisounds.com/news/content/96/313038",
-     "published_at": "2026-12-02T10:46:00+08:00"
-    }
-   ],
-   "admin_note": "西門町商圈為115年補助名單，地標大樓異動可能影響商圈人潮與店面，可留意後續變化。",
-   "image": "https://www.moneyweekly.com.tw/Photo/Article/1202-d13_m2.jpg"
   },
   {
    "id": "20261202-oldstreet-decline-threads",
@@ -179,6 +298,46 @@
    "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35571363.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1050&exp=3600"
   },
   {
+   "id": "20261201-ikea-tainan-dongqu",
+   "title": "IKEA台南首店於南紡購物中心開幕，報導指將挹注東區周邊商圈消費",
+   "summary": "IKEA台南店1日在南紡購物中心A2館開幕，報導指可望為東區及周邊商圈注入消費動能。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-02T10:02:00+08:00",
+   "cities": [
+    "台南市"
+   ],
+   "districts": [
+    {
+     "name": "東區商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "經濟日報",
+     "url": "https://money.udn.com/money/story/5635/9913931",
+     "published_at": "2026-12-02T10:02:00+08:00"
+    },
+    {
+     "outlet": "LIFE 生活網",
+     "url": "https://life.tw/article/%E5%8F%B0%E5%8D%97ikea%E4%BB%8A%E9%96%8B%E5%B9%95-400%E5%9D%AA%E7%A9%BA%E9%96%93%E5%BC%95%E9%80%B2%E4%B8%8A%E5%8D%83%E9%A0%85%E5%95%86%E5%93%81-%E9%82%84%E6%9C%892%E6%AC%BE%E9%99%90%E5%AE%9A-3243059",
+     "published_at": "2026-12-01T16:31:00+08:00"
+    },
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5659382",
+     "published_at": "2026-12-01T13:26:00+08:00"
+    },
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/amp/news/Tainan/breakingnews/5659382",
+     "published_at": "2026-12-01T13:26:00+08:00"
+    }
+   ],
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35572699.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1050&exp=3600"
+  },
+  {
    "id": "20261202-kaohsiung-xmas-district",
    "title": "2026高雄聖誕生活節登場，市府攜手商圈設主題市集迎歲末商機",
    "summary": "高雄市府與商圈合作辦理聖誕生活節，中央公園設26公尺主燈、燈區與主題市集，串聯多個商圈帶動歲末買氣。",
@@ -197,36 +356,6 @@
     }
    ],
    "image": "https://doqvf81n9htmm.cloudfront.net/data/crop_article/195614/1200900_20261124163240.jpg_600x450.jpg"
-  },
-  {
-   "id": "20261202-fengjia-roroduo",
-   "title": "「肉多多」火鍋插旗台中逢甲商圈，12/5試營運推買一送一",
-   "summary": "樂多多集團旗下肉多多火鍋睽違三年再展店，落腳台中逢甲商圈，12月5日試營運當天推出限量70組套餐買一送一。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-02T09:14:00+08:00",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    {
-     "name": "逢甲商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261202386564",
-     "published_at": "2026-12-02T09:14:00+08:00"
-    },
-    {
-     "outlet": "工商時報",
-     "url": "https://www.ctee.com.tw/news/20261202700485-431401",
-     "published_at": "2026-12-02T08:08:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261202/6ihuLkdplG5O429m2Hh1-ad76609ad3400630.webp"
   },
   {
    "id": "20261202-xiluo-oldstreet-art",
@@ -391,47 +520,17 @@
      "published_at": "2026-12-01T15:25:00+08:00"
     },
     {
+     "outlet": "LIFE生活網",
+     "url": "https://life.tw/article/%E9%9D%92%E5%B9%B4%E5%89%B5%E6%84%8F%E5%8A%A9%E8%80%81%E5%BA%97%E8%BD%89%E5%9E%8B-%E6%96%B0%E8%8E%8A%E5%BB%9F%E8%A1%97%E6%8B%9B%E5%8B%9F%E5%85%A5%E9%81%B8%E6%9C%80%E9%AB%98%E7%8D%B210%E8%90%AC%E5%85%83-3242825",
+     "published_at": "2026-12-01T15:12:00+08:00"
+    },
+    {
      "outlet": "hoomedia",
      "url": "https://hoomedia.com.tw/2026/12/01/184350/",
      "published_at": "2026-12-01T14:09:00+08:00"
     }
    ],
    "image": "https://ni.yam.com/20261201/1024x768-b8372528c3a6c63e.webp"
-  },
-  {
-   "id": "20261201-ikea-tainan-dongqu",
-   "title": "IKEA台南首店於南紡購物中心開幕，報導指將挹注東區周邊商圈消費",
-   "summary": "IKEA台南店1日在南紡購物中心A2館開幕，報導指可望為東區及周邊商圈注入消費動能。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-01T16:31:00+08:00",
-   "cities": [
-    "台南市"
-   ],
-   "districts": [
-    {
-     "name": "東區商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "LIFE 生活網",
-     "url": "https://life.tw/article/%E5%8F%B0%E5%8D%97ikea%E4%BB%8A%E9%96%8B%E5%B9%95-400%E5%9D%AA%E7%A9%BA%E9%96%93%E5%BC%95%E9%80%B2%E4%B8%8A%E5%8D%83%E9%A0%85%E5%95%86%E5%93%81-%E9%82%84%E6%9C%892%E6%AC%BE%E9%99%90%E5%AE%9A-3243059",
-     "published_at": "2026-12-01T16:31:00+08:00"
-    },
-    {
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5659382",
-     "published_at": "2026-12-01T13:26:00+08:00"
-    },
-    {
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/amp/news/Tainan/breakingnews/5659382",
-     "published_at": "2026-12-01T13:26:00+08:00"
-    }
-   ],
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/5659382_1_1.jpg"
   },
   {
    "id": "20261201-bookoff-beimen",
@@ -454,6 +553,11 @@
      "outlet": "中央社",
      "url": "https://www.cna.com.tw/news/newsworld/20261201n005.aspx",
      "published_at": "2026-12-01T13:11:00+08:00"
+    },
+    {
+     "outlet": "商傳媒",
+     "url": "https://sunmedia.tw/news/collaborative/61y1WYZxLcfCO86A8I5yFRvK6wLSxYeB7Wykku3cbs4WnM3clZOcPqfAyrkKY",
+     "published_at": "2026-12-01T11:41:00+08:00"
     },
     {
      "outlet": "台灣好報",
@@ -1947,7 +2051,7 @@
      "published_at": "2026-11-24T03:00:00+08:00"
     }
    ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-11-24/656/A06A00_P_04_02.jpg"
+   "image": "https://images.chinatimes.com/newsphoto/2026-11-24/1600/A06A00_P_04_02.jpg"
   },
   {
    "id": "20261122-beitou-hanayukata",
@@ -2551,86 +2655,6 @@
    ],
    "admin_note": "西門町商圈為115年補助名單，新店開幕可留意商圈人潮與店家進駐動態。",
    "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/11/19165054/11-2-1024x765.png"
-  },
-  {
-   "id": "20261119-xiluo-italian-startup",
-   "title": "西螺延平老街周邊吹起義式餐桌與手作甜點的返鄉創業風",
-   "summary": "報導指雲林西螺除延平老街的傳統小吃外，近年有返鄉青年開設義式餐廳與手作甜點店，帶來街區新風貌。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-11-19T10:30:00+08:00",
-   "cities": [
-    "雲林縣"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "台灣好新聞",
-     "url": "https://www.taiwanhot.net/news/1154641/%E8%80%81%E8%A1%97%E5%B0%8F%E5%90%83%E5%A4%96%E7%9A%84%E6%85%A2%E9%A3%9F%E6%96%B0%E9%A2%A8%E6%99%AF+%E9%9B%B2%E6%9E%97%E8%A5%BF%E8%9E%BA%E5%90%B9%E8%B5%B7%E3%80%8C%E7%BE%A9%E5%BC%8F%E9%A4%90%E6%A1%8C%EF%BC%8B%E6%89%8B%E4%BD%9C%E7%94%9C%E9%BB%9E%E3%80%8D%E8%BF%94%E9%84%89%E5%89%B5%E6%A5%AD%E6%BD%AE",
-     "published_at": "2026-11-19T10:30:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261119129608",
-     "published_at": "2026-11-19T08:00:00+08:00"
-    }
-   ],
-   "image": "https://www.taiwanhot.net/cache/1319578/lgnw/medias-20261119-6afe5f3341b9f.jpg"
-  },
-  {
-   "id": "20261119-fuxinggang-vietnamese",
-   "title": "北投復興崗商圈平價越式料理店受學區與住宅客群青睞",
-   "summary": "報導指台北市北投中央北路二段、捷運復興崗站周邊商圈，平價道地的越式料理成為日常外食選擇。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-11-19T10:03:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "台灣好新聞",
-     "url": "https://www.taiwanhot.net/news/1154636/%E8%B7%A8%E7%B8%A3%E5%B8%82%E5%82%B3%E6%89%BF%E4%BA%8C%E5%8D%81%E5%B9%B4%E5%AE%B6%E9%84%89%E5%91%B3+%E5%8C%97%E6%8A%95%E5%BE%A9%E8%88%88%E5%B4%97%E5%95%86%E5%9C%88%E5%90%B9%E8%B5%B7%E3%80%8C%E5%B9%B3%E5%83%B9%E9%81%93%E5%9C%B0%E8%B6%8A%E5%BC%8F%E6%96%99%E7%90%86%E3%80%8D%E9%A2%A8%E6%BD%AE",
-     "published_at": "2026-11-19T10:03:00+08:00"
-    },
-    {
-     "outlet": "LIFE 生活網",
-     "url": "https://life.tw/article/%E8%B7%A8%E7%B8%A3%E5%B8%82%E5%82%B3%E6%89%BF%E4%BA%8C%E5%8D%81%E5%B9%B4%E5%AE%B6%E9%84%89%E5%91%B3-%E5%8C%97%E6%8A%95%E5%BE%A9%E8%88%88%E5%B4%97%E5%95%86%E5%9C%88%E5%90%B9%E8%B5%B7-%E5%B9%B3%E5%83%B9%E9%81%93%E5%9C%B0%E8%B6%8A%E5%BC%8F%E6%96%99%E7%90%86-3225709",
-     "published_at": "2026-11-19T08:59:00+08:00"
-    },
-    {
-     "outlet": "理財周刊",
-     "url": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/263276",
-     "published_at": "2026-11-19T00:00:00+08:00"
-    }
-   ],
-   "image": "https://www.taiwanhot.net/cache/1319569/lgnw/medias-20261119-6afe583a3953c.jpg"
-  },
-  {
-   "id": "20261119-dingwang-taoyuan-station",
-   "title": "鼎王麻辣鍋重返桃園，插旗火車站前商圈11月24日試營運",
-   "summary": "報導指鼎王麻辣鍋將在桃園火車站前商圈開設新店，11月24日起搶先試營運。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-11-19T09:46:00+08:00",
-   "cities": [
-    "桃園市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "ETtoday旅遊雲",
-     "url": "https://travel.ettoday.net/article/3274693.htm",
-     "published_at": "2026-11-19T09:46:00+08:00"
-    },
-    {
-     "outlet": "ETtoday旅遊雲",
-     "url": "https://travel.ettoday.net/amp/3274693",
-     "published_at": "2026-11-19T09:45:00+08:00"
-    }
-   ],
-   "image": "https://cdn2.ettoday.net/images/8700/e8700306.jpg"
   }
  ],
  "discussions": []
