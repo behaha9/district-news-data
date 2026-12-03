@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T12:17:44+08:00",
+ "fetched_at": "2026-12-03T16:51:02+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-03T12:18+08:00",
@@ -121,11 +121,6 @@
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
-  "https://www.yesmedia.com.tw/2026%e5%95%86%e5%9c%88%e7%8b%82%e6%ad%a1%e7%af%80%e3%80%8c%e8%90%ac%e5%b8%82%e6%85%b6%e8%b1%90%e5%b9%b4%e3%80%8d%e5%85%a8%e8%87%ba%e7%89%b9%e8%89%b2%e5%95%86%e5%9c%88%e9%bd%8a%e8%81%9a%e5%8c%97-2/": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 403,
-   "error": "HTTP Error 403: Forbidden"
-  },
   "https://www.myhousing.com.tw/l/l04/308138/": {
    "checked_at": "2026-12-03T12:17+08:00",
    "status": 403,
@@ -156,18 +151,8 @@
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
-  "https://www.ftvnews.com.tw/news/detail/2026B24C05M1": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 403,
-   "error": "HTTP Error 403: Forbidden"
-  },
   "https://www.myhousing.com.tw/all-news/309626/": {
    "checked_at": "2026-12-03T12:17+08:00",
-   "status": 403,
-   "error": "HTTP Error 403: Forbidden"
-  },
-  "https://www.ftvnews.com.tw/shortvideo/detail/PT07v2eySo0": {
-   "checked_at": "2026-11-30T16:45+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -186,11 +171,6 @@
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
-  "https://www.kcg.gov.tw/News_Content.aspx?n=F29A02A9D36C47F0&s=4E021CD9DDDE7E24": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": "error",
-   "error": "<urlopen error timed out>"
-  },
   "https://www.yesmedia.com.tw/%e5%bb%a3%e5%bc%8f%e5%b0%8f%e5%90%83%e8%b5%b0%e5%85%a5%e5%8f%b0%e4%b8%ad%e6%97%a5%e5%b8%b8%ef%bc%81%e5%be%9e%e7%9f%b3%e7%a3%a8%e8%85%b8%e7%b2%89%e5%88%b0%e7%94%9f%e6%bb%be%e7%b2%a5-%e5%b9%b3%e5%83%b9/": {
    "checked_at": "2026-12-02T16:51+08:00",
    "status": 403,
@@ -206,20 +186,6 @@
    "status": "error",
    "error": "<urlopen error timed out>"
   },
-  "https://youtu.be/1Ws0wcsx1TI?si=DybV99dyJyDvTap1": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "在 YouTube 上盡情享受自己喜愛的影片和音樂、上傳原創內容，並與親朋好友和全世界觀眾分享你的影片。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 53,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
   "https://news.fclnews.com/61508": {
    "checked_at": "2026-12-03T12:17+08:00",
    "status": 403,
@@ -234,447 +200,6 @@
    "checked_at": "2026-12-03T12:17+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
-  },
-  "https://n.yam.com/Article/20261130612859": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T15:20+08:00",
-   "site_name": "蕃新聞",
-   "description": "【互傳媒／記者 蘇彩娥／南投 報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果",
-   "cities": {
-    "南投縣": 7
-   },
-   "districts": [
-    "水里坑商圈（南投縣）"
-   ],
-   "body_chars": 851,
-   "image": "https://ni.yam.com/20261130/1zt2wybgqv9ymdr6-15540ec643e60473.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261130635483": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T15:14+08:00",
-   "site_name": "蕃新聞",
-   "description": "記者扶小萍／南投報導草屯公所結合在地店家舉辦聖誕節商圈消費抽大獎。（記者扶小萍攝）甫連任成功的草屯",
-   "cities": {
-    "南投縣": 2
-   },
-   "districts": [
-    "在地商圈（南投縣）",
-    "草屯鎮形象商圈（南投縣）"
-   ],
-   "body_chars": 1176,
-   "image": "https://ni.yam.com/20261130/medias-20261130-6b0d0efaecce6-4eb971d998f7293a.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.chinatimes.com/realtimenews/20261127001093-260402": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-27T08:10+08:00",
-   "site_name": "中時新聞網",
-   "description": "台北捷運北車、中山商圈去（114）年發生張文恐怖事件，未料一名當時任職地下街監控設備的男子，自稱以「念力」協助張文自我了解，保護乘客安全有功，向公司申請3500元獎勵金，甚至要求公司向捷運局討獎狀。後來男子",
-   "cities": {
-    "台北市": 3
-   },
-   "districts": [
-    "中山商圈（台北市）"
-   ],
-   "body_chars": 945,
-   "image": "https://images.chinatimes.com/newsphoto/2026-11-27/656/20261127001159.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-27",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.storm.mg/lifestyle/11185123": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-29T09:00+08:00",
-   "site_name": null,
-   "description": "台北大直商圈將迎來全新百貨商場！重電廠華城電機跨足零售市場，接手原ATT大直商場，斥資約8億至10億元改造，打造結合購物、餐飲、電動車展示及能源服務的智慧商場「華城匯」，預計2027年10月開幕。全館樓地板面積約1.3萬坪，規劃零售、餐飲、親子及科技體驗等業態，並將設置約40座電動車充電樁，導入AI智能客服Elena，",
-   "cities": {
-    "台北市": 9,
-    "台中市": 3,
-    "高雄市": 3,
-    "桃園市": 2
-   },
-   "districts": [
-    "大直商圈（台北市）"
-   ],
-   "body_chars": 3434,
-   "image": "https://images.storm.mg/cloud/c7d5dbc2e124d58b0a4c606836dfb346a971d549.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2085188%2F88hJ4OtgYgDkOzbKIITWDp9p6IJTs6sbYEBd23ip.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-29",
-   "date_hint_from": "原文時間"
-  },
-  "https://new7.storm.mg/article/5579791": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T14:03+08:00",
-   "site_name": "新新聞",
-   "description": "立法院副院長、臺中市長參選人江啟臣11日在旗艦城市工作站舉行「臺中會展經濟168」政策發布記者會，提出由市長親自領導的會展專案辦公室，串聯六大平臺、推動八項具體政策。他強調，要讓會展經濟「左手工具機、右手伴手禮」，從製造業訂單到商圈消費，讓百工百業共享發展成果。\n江啟臣表",
-   "cities": {
-    "台中市": 26
-   },
-   "districts": [],
-   "body_chars": 1242,
-   "image": "https://image.cache.storm.mg/styles/smg-800x533-fp/s3/media/image/2026/11/30/20261130-015217_U29724_M1064356_dcba.png?J89b9wE0IEElsgw7cVO5RI5OXjO9y3uw&itok=S2Y2iMA5",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.tvbs.com.tw/local/4056576": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-26T18:43+08:00",
-   "site_name": "TVBS新聞網",
-   "description": "台北市一名女子日前透過第三方平台預約組裝家具服務，卻意外捲入疑似跟蹤騷擾事件。當事人指控，該名工作人員在服務結束後頻繁傳送私人訊息，即便遭封鎖仍不斷更換帳號聯繫，更在將近半年後深夜現身租屋處樓下狂按電鈴，令她飽受驚嚇。",
-   "cities": {
-    "台北市": 6,
-    "高雄市": 6,
-    "桃園市": 3,
-    "台中市": 2,
-    "新北市": 1
-   },
-   "districts": [
-    "永康商圈（台北市）"
-   ],
-   "body_chars": 2780,
-   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a21717-08f3-7370-b9ab-908194040924.jpg?t=16x9&wp=r,b&c=0,20,474,287&w=1200&h=675",
-   "image_checked": true,
-   "date_hint": "2026-11-26",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/article/zNmNGg5?view=topic": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-26T22:24+08:00",
-   "site_name": "LINE TODAY",
-   "description": "九合一大選投票將至，無黨籍花蓮縣長候選人張峻規劃連2天「做伙拚！咱會贏」大遊行，今（26日）晚間先在金三角商圈掃街，拜票，找來和碩集團董事長...",
-   "cities": {
-    "花蓮縣": 17
-   },
-   "districts": [
-    "花蓮市形象商圈（花蓮縣）"
-   ],
-   "body_chars": 987,
-   "image": "https://today-obs.line-scdn.net/0h2FH9PpOtbWl1QHAGPBESPk0WYRhGJndgVyRxWFNEN1oPbHg8THM-ClkSMUVRdi5sVXN3XFdBOl5ccH84HQ/w1200",
-   "image_checked": true,
-   "date_hint": "2026-11-26",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.nextapple.com/local/20261127/41EFF29CC60D36D5C8DC4CDC11D82712": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-27T10:38+08:00",
-   "site_name": "壹蘋新聞網",
-   "description": "台北捷運北車站及中山商圈去（2025）年底發生男子張文無差別殺人的恐怖事件，事後一兼職地下街監控設備的牟姓男子，自稱當時以「念力」引導張文輕生自我了結，因保護乘客安全有功，向公司申請3500元獎金及，還要求公司向捷運局頒發獎狀，以及勞資調解…",
-   "cities": {
-    "高雄市": 9,
-    "台北市": 7,
-    "台中市": 3
-   },
-   "districts": [
-    "中山商圈（台北市）"
-   ],
-   "body_chars": 2396,
-   "image": "https://static-cdn.nextapple.tw/prod/2026-11/41EFF29CC60D36D5C8DC4CDC11D82712/387aa85f5660186584e42279bd765b73_1280.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-11-27",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E8%8D%89%E5%B1%AF%E8%80%B6%E8%AA%95%E7%85%99%E7%81%AB%E5%98%89%E5%B9%B4%E8%8F%AF-%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E-%E6%BB%BF200%E5%85%83%E9%A0%98%E6%91%B8%E5%BD%A9%E5%88%B8-075050125.html": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T15:50+08:00",
-   "site_name": "Yahoo News",
-   "description": "南投縣草屯鎮公所2026草屯耶誕煙火嘉年華推出「商圈消費抽大獎」活動，希望集結在地店家，以特色、純在地優質產品、伴手禮、美食、演唱會等，吸引外地遊客到草屯旅遊消費，帶動地方經濟。12月1日到22日，民",
-   "cities": {
-    "台中市": 10,
-    "台南市": 5,
-    "雲林縣": 4,
-    "南投縣": 2,
-    "新竹市": 2
-   },
-   "districts": [
-    "在地商圈（南投縣）",
-    "草屯鎮形象商圈（南投縣）"
-   ],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/bcc.com.tw/33ef8cf78cc0037ab4e5df465a085c78.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://tyenews.com/2026/11/1435900/": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T15:00+08:00",
-   "site_name": "桃園電子報",
-   "description": "青埔能否像東京品川一樣，成為國際交通與商務門戶，並具備大阪梅田、東京丸之內及首爾江南的商業機能？張善政市長曾提出青埔、桃園、中壢的「鐵三角」發展格局，並期盼以「青埔模式」帶動桃園軌道沿線發展。隨著高鐵站前新商場、商辦、旅宿及桃園市立美術館總",
-   "cities": {
-    "桃園市": 17
-   },
-   "districts": [
-    "青埔商圈（桃園市）"
-   ],
-   "body_chars": 1567,
-   "image": "https://i0.wp.com/tyenews.com/wp-content/uploads/2026/11/907688312_2320375331858715_3429457470043619409_n_result.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://500times.udn.com/wtimes/story/12672/9910848": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T15:03+08:00",
-   "site_name": "500輯",
-   "description": "當山霧漫過山城，阿里山森林鐵路也來到了奮起湖。這座海拔 1,403 公尺的山城，曾是蒸汽火車更換車頭、補充煤水的重要中繼站，人群與物資在此交會，也逐漸形塑出今日的聚落樣貌。如今，奮起湖老街迎來嶄新藝文空間，由在地品牌「奮起福米餅」設立的「福氣｜山的交換所」已正式開幕！空間由瓏宮設計操刀，結合地方風土選物與主題展覽，首展",
-   "cities": {
-    "嘉義縣": 3
-   },
-   "districts": [],
-   "body_chars": 3208,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/30/35567944.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=800&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.crntt.tw/doc/docDetail.jsp?coluid=10&kindid=0&docid=107262984": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": "https://www.crntt.tw/upload/202611/30/107262990.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://tw.news.yahoo.com/%E9%A0%82%E5%A5%BD%E5%95%86%E5%9C%88%E6%90%B6%E9%8A%80%E8%A1%8C-%E5%89%8D%E5%BE%B7%E5%B7%9E%E6%92%B2%E5%85%8B%E5%86%A0%E8%BB%8D%E5%88%A4%E5%88%918%E5%B9%B42%E6%9C%88-043849914.html": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T12:38+08:00",
-   "site_name": "Yahoo News",
-   "description": "CNEWS匯流新聞網記者張孝義／台北報導 位於台北市頂好商圈的中國信託銀行忠孝分行，今年4月24日下午發生千萬元現金搶案，曾是德州撲克冠軍的林姓男子涉嫌蒙面手拿BB槍與假手榴彈，挾持保全人員後，脅迫銀行經理進入金庫，以手提箱裝滿千萬元現金，台北地檢署依加重強盜、加重妨害自由等罪起訴林男，台北地院依2罪各判刑7年8月及1",
-   "cities": {
-    "台北市": 11,
-    "台中市": 5,
-    "台南市": 5,
-    "桃園市": 4,
-    "雲林縣": 4
-   },
-   "districts": [],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/cnews.com.tw/c2fbcc78e088040d640bfc56f8fa0cf8.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.taiwanhot.net/news/1155695/%E8%8D%89%E5%B1%AF%E8%81%96%E8%AA%95%E7%85%99%E7%81%AB%E5%98%89%E5%B9%B4%E8%8F%AF+%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E%E6%BC%94%E5%94%B1%E6%9C%83%E5%97%A8%E7%BF%BB%E8%8D%89%E5%B1%AF%E5%A4%9C%E7%A9%BA": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "台灣好新聞",
-   "description": "甫連任成功的草屯鎮長簡賜勝在2026草屯聖誕煙火嘉年華推出「商圈消費抽大獎」活動，簡鎮長希望集結在地的店家以特色、純在地優質產品、伴手禮、美食、演唱會等，吸引外地遊客前來旅遊消費帶動地方經濟，12月1日起至12月22日止，民眾在貼有合作店家商標的店內消費滿200元即可領得1張摸彩券，並在26日酷比親",
-   "cities": {},
-   "districts": [
-    "在地商圈（南投縣）",
-    "草屯鎮形象商圈（南投縣）"
-   ],
-   "body_chars": 1502,
-   "image": "https://www.taiwanhot.net/cache/1321503/lg/medias-20261130-6b0d0efaecce6.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://www.setn.com/klist/805841": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "老街溪房價新聞事件一把抓，三立新聞幫您整理老街溪房價新聞懶人包，快速暸解新聞事件的過程",
-   "cities": {},
-   "districts": [],
-   "body_chars": 95,
-   "image": "https://attach.setn.com/images/setn_1200x676_20250103.png",
-   "image_checked": true,
-   "date_hint": "2025-01-03",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://z98737406.tw/?p=106630": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T14:02+08:00",
-   "site_name": "全國旅遊時報",
-   "description": "​​【記者陳志彬/報導】 桃園大溪老街必吃！層層酥脆的「哈爾濱蔥花千層大餅」來啦！老街飄香，藏不住的好手藝。 […]",
-   "cities": {
-    "桃園市": 4,
-    "台中市": 1
-   },
-   "districts": [],
-   "body_chars": 463,
-   "image": "https://z98-new.storage.googleapis.com/wp-content/uploads/2026/11/30135222/1796017912894.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.taiwanhot.net/news/1155667/%E4%B8%8D%E9%9D%A0%E5%95%86%E5%9C%88%E4%BA%BA%E6%BD%AE%E7%85%A7%E6%A8%A3%E6%8E%92%E9%9A%8A+%E9%9B%B2%E6%9E%97%E3%80%8C%E7%94%B0%E9%87%8E%E7%B3%BB%E3%80%8D%E9%A0%90%E7%B4%84%E5%88%B6%E6%B1%BD%E7%BE%8E%E5%B4%9B%E8%B5%B7+%E6%A8%99%E6%BA%96%E9%A0%90%E6%B4%97+SOP%E3%80%81%E7%BE%A9%E5%8B%99%E6%B4%97%E7%A5%9E%E8%BD%8E%E6%88%90%E5%9C%B0%E6%96%B9%E9%A2%A8%E6%99%AF": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "台灣好新聞",
-   "description": "生活中心/綜合報導隨著新車售價攀升與國人擁車週期拉長，台灣汽機車美容市場近年出現明顯的消費升級趨勢。過去民眾洗車多半偏好都會區主幹道旁、強調快速平價的加油站隧道洗車或路邊快洗店；但如今越來越多車主重視漆面養護與鍍膜壽命，帶動中南部非都會區興起一波「預約制精緻汽美」風潮。不少工作室刻意避開高租金的鬧區",
-   "cities": {
-    "雲林縣": 9
-   },
-   "districts": [],
-   "body_chars": 1916,
-   "image": "https://www.taiwanhot.net/cache/1321447/lgnw/medias-20261130-6b0cdfb1e4a41.png",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/gzR1oDG": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 感受城市魅力！台南商圈祭8月起到年底推系列主題活動",
-   "cities": {
-    "台南市": 3
-   },
-   "districts": [],
-   "body_chars": 119,
-   "image": "https://today-obs.line-scdn.net/0hSWXUpGo0DHhlLBBmMYxzL116AAlWShZxRxkXSRJ7AEpBABsuDE5fG0cqV1RBGht7RUxCThcoW0lLGhktCw/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://news.pts.org.tw/article/837963": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T16:34+08:00",
-   "site_name": "公視新聞 PNN",
-   "description": "新北新莊區一處建案今（30）日下午突然發生倒塌，造成現場3名工人疑似遭掩埋受困，消防人員救出其中1人時已OHCA，除緊急送往醫院搶救外，現場也持續搜救另外2名受困者。",
-   "cities": {
-    "新北市": 5
-   },
-   "districts": [],
-   "body_chars": 229,
-   "image": "https://news-data.pts.org.tw/media/303354/UsjDI6ba6bE5ZSx19IND0Ra8TtLrvhJjxWeeyv6A.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.pts.org.tw/article/837917": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T14:05+08:00",
-   "site_name": "公視新聞 PNN",
-   "description": "台中發生毒駕撞民宅事件，一名男子今（30）日凌晨駕車途過潭子中山路二段一處民宅，突然逆向撞入路邊騎樓，造成停放的6部汽機車受損。警方到場，經毒品快篩後呈現毒品反應，依法究辦並且建請羈押。",
-   "cities": {
-    "台中市": 4
-   },
-   "districts": [],
-   "body_chars": 484,
-   "image": "https://news-data.pts.org.tw/media/303331/conversions/IWA8B7vltW3fZK5q39hycdO9ZLjerg6kEHQWpQke-og_jpg.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ltn.com.tw/news/society/breakingnews/5658420": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T15:56+08:00",
-   "site_name": "自由時報電子報",
-   "description": "首次上稿：15:41更新時間：15:56（更新救出1受困者）新北市消防局今天下午3時許獲報，新莊區新莊路184號對面新建案磚牆倒塌，消防人員到場後，工地人員告知3人疑似失聯受困，稍早林姓老闆被救出時已無生命跡象，緊急送往輔大醫院搶救。",
-   "cities": {
-    "新北市": 5,
-    "屏東縣": 1
-   },
-   "districts": [],
-   "body_chars": 568,
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/11/30/phpUnKAJb.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://big5.cctv.com/gate/big5/tv.cctv.cn/2026/11/30/VIDEmTDWiKOutKsVZYbviIbp261130.shtml": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "老街老廠的新賬本·陝西西安：電視劇《主角》帶火拍攝地，老工廠變身“時光片場”。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 157,
-   "image": "https://p4.img.cntv.cn/photoAlbum/page/performance/img/2021/9/28/1632795780652_242.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "網址"
-  },
-  "https://www.ettoday.net/news/20261130/3281022.htm": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T15:36+08:00",
-   "site_name": "ETtoday新聞雲",
-   "description": "在台北市松山區的「總督數位影城」成立於民國73年9月28日，影城今（30）日發布公告，表示他們自民國116年1月1日起，暫停營業，復業時間尚未確定，請會員於期限內完成退費申辦。消息一出，也讓許多網友感到不捨。",
-   "cities": {
-    "台北市": 4,
-    "台中市": 2,
-    "南投縣": 2,
-    "高雄市": 1
-   },
-   "districts": [],
-   "body_chars": 1049,
-   "image": "https://cdn2.ettoday.net/images/9039/e9039352.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.ettoday.net/news/20261130/3281018.htm": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T15:30+08:00",
-   "site_name": "ETtoday新聞雲",
-   "description": "新北市新莊區新莊路184號對面一處新建案，今（30日）下午2時58分許發生磚牆倒塌意外，現場約3公尺高的土牆突然崩塌，倒塌範圍約3公尺乘4公尺，初步傳出疑似有3人受困。消防人員獲報趕抵後，立即著手移開上方土石及磚塊，現場評估目前無再次坍塌之虞，不過尚未發現受困者，搜救人員持續清理倒塌區域，確認是否有人遭埋壓，詳細事故原",
-   "cities": {
-    "新北市": 4,
-    "台北市": 2,
-    "高雄市": 1
-   },
-   "districts": [],
-   "body_chars": 761,
-   "image": "https://cdn2.ettoday.net/images/9039/e9039338.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cna.com.tw/news/ahel/202611300056.aspx": {
-   "checked_at": "2026-11-30T16:45+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T11:33+08:00",
-   "site_name": "中央社 CNA",
-   "description": "衛福部今天公布12月新制，包含健康幣累積達1000幣，可自12月1日起到合作通路兌換健康商品；健保新增、擴大11項藥品給付，包含取消C肝口服新藥再次治療次數用藥條件限制。",
-   "cities": {
-    "台北市": 1,
-    "台中市": 1,
-    "新竹縣": 1
-   },
-   "districts": [],
-   "body_chars": 1471,
-   "image": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261130/1147x602_747712596373.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
   },
   "https://www.chinatimes.com/newspapers/20261121000463-260110": {
    "checked_at": "2026-11-30T20:51+08:00",
@@ -6258,7 +5783,7 @@
    "date_hint_from": null
   },
   "https://news.pchome.com.tw/society/focus586/20261201/index-79611996512792289002.html": {
-   "checked_at": "2026-12-02T07:17+08:00",
+   "checked_at": "2026-12-03T16:51+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -11209,6 +10734,459 @@
    "image": "https://cdn2.ettoday.net/images/5086/e5086082.jpg",
    "image_checked": true,
    "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://tyenews.com/2026/11/1435900/": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T15:00+08:00",
+   "site_name": "桃園電子報",
+   "description": "青埔能否像東京品川一樣，成為國際交通與商務門戶，並具備大阪梅田、東京丸之內及首爾江南的商業機能？張善政市長曾提出青埔、桃園、中壢的「鐵三角」發展格局，並期盼以「青埔模式」帶動桃園軌道沿線發展。隨著高鐵站前新商場、商辦、旅宿及桃園市立美術館總",
+   "cities": {
+    "桃園市": 17
+   },
+   "districts": [
+    "青埔商圈（桃園市）"
+   ],
+   "body_chars": 1556,
+   "image": "https://i0.wp.com/tyenews.com/wp-content/uploads/2026/11/907688312_2320375331858715_3429457470043619409_n_result.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://500times.udn.com/wtimes/story/12672/9910848": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T15:03+08:00",
+   "site_name": "500輯",
+   "description": "當山霧漫過山城，阿里山森林鐵路也來到了奮起湖。這座海拔 1,403 公尺的山城，曾是蒸汽火車更換車頭、補充煤水的重要中繼站，人群與物資在此交會，也逐漸形塑出今日的聚落樣貌。如今，奮起湖老街迎來嶄新藝文空間，由在地品牌「奮起福米餅」設立的「福氣｜山的交換所」已正式開幕！空間由瓏宮設計操刀，結合地方風土選物與主題展覽，首展",
+   "cities": {
+    "嘉義縣": 3
+   },
+   "districts": [],
+   "body_chars": 3208,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/30/35567944.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=800&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.taiwanhot.net/news/1155695/%E8%8D%89%E5%B1%AF%E8%81%96%E8%AA%95%E7%85%99%E7%81%AB%E5%98%89%E5%B9%B4%E8%8F%AF+%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E%E6%BC%94%E5%94%B1%E6%9C%83%E5%97%A8%E7%BF%BB%E8%8D%89%E5%B1%AF%E5%A4%9C%E7%A9%BA": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "台灣好新聞",
+   "description": "甫連任成功的草屯鎮長簡賜勝在2026草屯聖誕煙火嘉年華推出「商圈消費抽大獎」活動，簡鎮長希望集結在地的店家以特色、純在地優質產品、伴手禮、美食、演唱會等，吸引外地遊客前來旅遊消費帶動地方經濟，12月1日起至12月22日止，民眾在貼有合作店家商標的店內消費滿200元即可領得1張摸彩券，並在26日酷比親",
+   "cities": {},
+   "districts": [
+    "在地商圈（南投縣）",
+    "草屯鎮形象商圈（南投縣）"
+   ],
+   "body_chars": 1502,
+   "image": "https://www.taiwanhot.net/cache/1321503/lg/medias-20261130-6b0d0efaecce6.jpeg",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "圖片路徑"
+  },
+  "https://tw.news.yahoo.com/%E8%8D%89%E5%B1%AF%E8%80%B6%E8%AA%95%E7%85%99%E7%81%AB%E5%98%89%E5%B9%B4%E8%8F%AF-%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E-%E6%BB%BF200%E5%85%83%E9%A0%98%E6%91%B8%E5%BD%A9%E5%88%B8-075050125.html": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T15:50+08:00",
+   "site_name": "Yahoo News",
+   "description": "南投縣草屯鎮公所2026草屯耶誕煙火嘉年華推出「商圈消費抽大獎」活動，希望集結在地店家，以特色、純在地優質產品、伴手禮、美食、演唱會等，吸引外地遊客到草屯旅遊消費，帶動地方經濟。12月1日到22日，民",
+   "cities": {
+    "台中市": 9,
+    "台北市": 7,
+    "新北市": 2,
+    "高雄市": 2,
+    "南投縣": 2
+   },
+   "districts": [
+    "在地商圈（南投縣）",
+    "草屯鎮形象商圈（南投縣）"
+   ],
+   "body_chars": 3466,
+   "image": "https://media.zenfs.com/ko/bcc.com.tw/33ef8cf78cc0037ab4e5df465a085c78.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.taiwanhot.net/news/1155667/%E4%B8%8D%E9%9D%A0%E5%95%86%E5%9C%88%E4%BA%BA%E6%BD%AE%E7%85%A7%E6%A8%A3%E6%8E%92%E9%9A%8A+%E9%9B%B2%E6%9E%97%E3%80%8C%E7%94%B0%E9%87%8E%E7%B3%BB%E3%80%8D%E9%A0%90%E7%B4%84%E5%88%B6%E6%B1%BD%E7%BE%8E%E5%B4%9B%E8%B5%B7+%E6%A8%99%E6%BA%96%E9%A0%90%E6%B4%97+SOP%E3%80%81%E7%BE%A9%E5%8B%99%E6%B4%97%E7%A5%9E%E8%BD%8E%E6%88%90%E5%9C%B0%E6%96%B9%E9%A2%A8%E6%99%AF": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "台灣好新聞",
+   "description": "生活中心/綜合報導隨著新車售價攀升與國人擁車週期拉長，台灣汽機車美容市場近年出現明顯的消費升級趨勢。過去民眾洗車多半偏好都會區主幹道旁、強調快速平價的加油站隧道洗車或路邊快洗店；但如今越來越多車主重視漆面養護與鍍膜壽命，帶動中南部非都會區興起一波「預約制精緻汽美」風潮。不少工作室刻意避開高租金的鬧區",
+   "cities": {
+    "雲林縣": 9
+   },
+   "districts": [],
+   "body_chars": 1931,
+   "image": "https://www.taiwanhot.net/cache/1321447/lgnw/medias-20261130-6b0cdfb1e4a41.png",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "圖片路徑"
+  },
+  "https://news.pchome.com.tw/public/kcg/20261203/index-79628258097072128016.html": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://n.yam.com/Article/20261130635483": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T15:14+08:00",
+   "site_name": "蕃新聞",
+   "description": "記者扶小萍／南投報導草屯公所結合在地店家舉辦聖誕節商圈消費抽大獎。（記者扶小萍攝）甫連任成功的草屯",
+   "cities": {
+    "南投縣": 2
+   },
+   "districts": [
+    "在地商圈（南投縣）",
+    "草屯鎮形象商圈（南投縣）"
+   ],
+   "body_chars": 1181,
+   "image": "https://ni.yam.com/20261130/medias-20261130-6b0d0efaecce6-4eb971d998f7293a.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261130612859": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T16:43+08:00",
+   "site_name": "蕃新聞",
+   "description": "【互傳媒／記者 蘇彩娥／南投 報導】南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果",
+   "cities": {
+    "南投縣": 7
+   },
+   "districts": [
+    "水里坑商圈（南投縣）"
+   ],
+   "body_chars": 856,
+   "image": "https://ni.yam.com/20261130/1zt2wybgqv9ymdr6-15540ec643e60473.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://new7.storm.mg/article/5579791": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "新新聞歷史新新聞頻道，從新新聞豐沛資料庫中精選歷史新聞，讓讀者重回歷史現場體驗事件細節，了解各類政策形成的過程和前因後果，直透重要人物在歷史轉折點所做決策的當時心境，還原歷史事件最初樣貌。歷史新新聞》「又老又窮」、「北漂青年」　讓高雄人不舒服的詞彙怎麼醞釀「韓流」逆轉勝2026-12-02 08:20:01 歷史新新聞",
+   "cities": {
+    "高雄市": 1
+   },
+   "districts": [],
+   "body_chars": 210,
+   "image": "https://image.cache.storm.mg/styles/smg-800x533-fp/s3/media/image/2018/11/24/20181124-094945_U12418_M477923_00cc.jpg?itok=QApfOrIT",
+   "image_checked": true,
+   "date_hint": "2018-11-24",
+   "date_hint_from": "圖片路徑"
+  },
+  "https://www.epochtimes.com.tw/n519256/%E8%99%8E%E5%B0%BE%E3%80%81%E6%96%97%E5%8D%97%E5%95%86%E5%9C%88%E7%8D%B2%E5%85%A8%E5%9C%8B%E8%82%AF%E5%AE%9A-%E9%9B%99%E9%9B%99%E6%91%98%E7%8D%8E%E5%B1%95%E5%9C%B0%E6%96%B9%E7%89%B9%E8%89%B2.html": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-29T23:48+08:00",
+   "site_name": "台灣大紀元",
+   "description": "雲林商圈發展再獲全國肯定！經濟部商業發展署舉辦的「2026全國卓越商圈評選」，虎尾鎮魅力商圈以「百年糖都·魅力虎尾」為發展主軸，榮獲「魅力特色獎」；斗南一群認真青年商圈創業聯盟協會也獲選「優選商圈」，展現雲林地方商圈的特色與創新能量。縣府建設處長廖政彥代表縣長張麗善前往致贈紅榜，肯定兩個商圈的經營成果。",
+   "cities": {
+    "雲林縣": 5
+   },
+   "districts": [],
+   "body_chars": 596,
+   "image": "https://img.epochtimes.com.tw/upload/images/2026/11/27/887703_medium.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.chinatimes.com/realtimenews/20261127001093-260402": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-27T08:10+08:00",
+   "site_name": "中時新聞網",
+   "description": "台北捷運北車、中山商圈去（114）年發生張文恐怖事件，未料一名當時任職地下街監控設備的男子，自稱以「念力」協助張文自我了解，保護乘客安全有功，向公司申請3500元獎勵金，甚至要求公司向捷運局討獎狀。後來男子",
+   "cities": {
+    "台北市": 3
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 945,
+   "image": "https://images.chinatimes.com/newsphoto/2026-11-27/1600/20261127001159.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-27",
+   "date_hint_from": "原文時間"
+  },
+  "https://travel.ettoday.net/article/3282956.htm": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-03T16:11+08:00",
+   "site_name": "ETtoday旅遊雲",
+   "description": "肉多多火鍋插旗台中逢甲商圈，將於12月5日試營運，業者同時推出買一送一（限量70組），當天16:00發放號碼牌，每組人數至多4位。",
+   "cities": {
+    "台中市": 10,
+    "桃園市": 3,
+    "台北市": 2,
+    "宜蘭縣": 1
+   },
+   "districts": [
+    "逢甲商圈（台中市）"
+   ],
+   "body_chars": 1227,
+   "image": "https://cdn2.ettoday.net/images/9038/e9038148.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.nextapple.com/life/20261203/AFB80825994DEF6AC7C73BDC6753FB8E": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-03T15:20+08:00",
+   "site_name": "壹蘋新聞網",
+   "description": "新北市鶯歌老街再添公共空間新亮點！位於老街重要節點的「同慶市民活動中心」歷經改造後，今（3）日舉行啟用典禮，由市長侯友宜主持，活動中心以全新面貌亮相。",
+   "cities": {
+    "新北市": 13,
+    "台北市": 7,
+    "台中市": 6,
+    "新竹縣": 3,
+    "桃園市": 2
+   },
+   "districts": [],
+   "body_chars": 3641,
+   "image": "https://static-cdn.nextapple.tw/prod/2026-12/AFB80825994DEF6AC7C73BDC6753FB8E/f49acdfd3e7e085eda54df52b08f2f49_1280.jpeg",
+   "image_checked": true,
+   "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E7%B5%90%E5%90%88%E9%B6%AF%E6%AD%8C%E8%80%81%E8%A1%97%E8%A7%80%E5%85%89%E8%88%87%E6%95%99%E8%82%B2%E9%9C%80%E6%B1%82-%E5%90%8C%E6%85%B6%E5%B8%82%E6%B0%91%E6%B4%BB%E5%8B%95%E4%B8%AD%E5%BF%83%E5%A4%9A%E5%8A%9F%E8%83%BD%E4%BA%AE%E7%9B%B8-065508166.html": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-03T14:55+08:00",
+   "site_name": "Yahoo News",
+   "description": "位於鶯歌老街重要節點的「鶯歌區同慶市民活動中心」今（三）日舉行啟用典禮，新北市長侯友宜偕同鶯歌區長曾明華、地方民代及里民共同見證熱鬧揭幕。侯友宜表示，市府近八年來已改造多間市民活動中心，同慶市民活動中心不僅提供共餐、動健康、瑜珈及手作等在地課程，二樓更作為學校使用，全面滿足市民與教育需求。鶯歌區長曾明華受訪表示，鶯歌同",
+   "cities": {
+    "台中市": 12,
+    "台北市": 9,
+    "新北市": 3,
+    "高雄市": 3,
+    "桃園市": 1
+   },
+   "districts": [],
+   "body_chars": 3042,
+   "image": "https://media.zenfs.com/ko/tssdnews.com.tw/e88bf72807dd19e32022d48b71ea5565.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.nextapple.com/local/20261127/41EFF29CC60D36D5C8DC4CDC11D82712": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-27T10:38+08:00",
+   "site_name": "壹蘋新聞網",
+   "description": "台北捷運北車站及中山商圈去（2025）年底發生男子張文無差別殺人的恐怖事件，事後一兼職地下街監控設備的牟姓男子，自稱當時以「念力」引導張文輕生自我了結，因保護乘客安全有功，向公司申請3500元獎金及，還要求公司向捷運局頒發獎狀，以及勞資調解…",
+   "cities": {
+    "台北市": 9,
+    "新竹縣": 3,
+    "桃園市": 1
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 2330,
+   "image": "https://static-cdn.nextapple.tw/prod/2026-11/41EFF29CC60D36D5C8DC4CDC11D82712/387aa85f5660186584e42279bd765b73_1280.jpeg",
+   "image_checked": true,
+   "date_hint": "2026-11-27",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.storm.mg/lifestyle/11185123": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-29T09:00+08:00",
+   "site_name": null,
+   "description": "台北大直商圈將迎來全新百貨商場！重電廠華城電機跨足零售市場，接手原ATT大直商場，斥資約8億至10億元改造，打造結合購物、餐飲、電動車展示及能源服務的智慧商場「華城匯」，預計2027年10月開幕。全館樓地板面積約1.3萬坪，規劃零售、餐飲、親子及科技體驗等業態，並將設置約40座電動車充電樁，導入AI智能客服Elena，",
+   "cities": {
+    "台北市": 9,
+    "台中市": 3,
+    "高雄市": 3,
+    "桃園市": 2
+   },
+   "districts": [
+    "大直商圈（台北市）"
+   ],
+   "body_chars": 3434,
+   "image": "https://images.storm.mg/cloud/c7d5dbc2e124d58b0a4c606836dfb346a971d549.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2085188%2F88hJ4OtgYgDkOzbKIITWDp9p6IJTs6sbYEBd23ip.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.tvbs.com.tw/local/4056576": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-26T18:43+08:00",
+   "site_name": "TVBS新聞網",
+   "description": "台北市一名女子日前透過第三方平台預約組裝家具服務，卻意外捲入疑似跟蹤騷擾事件。當事人指控，該名工作人員在服務結束後頻繁傳送私人訊息，即便遭封鎖仍不斷更換帳號聯繫，更在將近半年後深夜現身租屋處樓下狂按電鈴，令她飽受驚嚇。",
+   "cities": {
+    "台北市": 6,
+    "高雄市": 6,
+    "桃園市": 3,
+    "台中市": 2,
+    "新北市": 1
+   },
+   "districts": [
+    "永康商圈（台北市）"
+   ],
+   "body_chars": 2789,
+   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a21717-08f3-7370-b9ab-908194040924.jpg?t=16x9&wp=r,b&c=0,20,474,287&w=1200&h=675",
+   "image_checked": true,
+   "date_hint": "2026-11-26",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ctee.com.tw/news/20261203700868-431401": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-03T10:24+08:00",
+   "site_name": "工商時報",
+   "description": "「2026高雄聖誕生活節」將於12月19日至27日在高雄中央公園推出「聖誕黃金週」。高雄市政府經發局3日公布首波演出卡司，包括金曲台語歌王許富凱、滅火器 Fire EX.、宇宙人、美秀集團、ABAO阿爆、Tizzy Bac、Gummy B及芒果醬 Mango Jump等8組音樂人與樂團。活動結合音樂...",
+   "cities": {
+    "高雄市": 12
+   },
+   "districts": [
+    "新堀江商圈（高雄市）",
+    "中央公園商圈（高雄市）"
+   ],
+   "body_chars": 743,
+   "image": "https://images.ctee.com.tw/newsphoto/2026-12-03/1024/20261203700869.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://sunmedia.tw/news/collaborative/5j1fwDoLlsQb3gFzs3nNbMttg8nKsKOgwkKqNKjQnNTYFCPDmTUPOpwSG": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-03T11:43+08:00",
+   "site_name": "商傳媒",
+   "description": "瑞芳慢活尋味之旅！走進石讓咖啡，老宅咖啡香與私房海鮮米粉交織在地風情 從火車站後站老街出發，邂逅巷弄藝術、礦業記憶與手作咖啡，還有職人低溫冷榨植物油，品味瑞芳不一樣的慢活日常",
+   "cities": {
+    "新北市": 2
+   },
+   "districts": [
+    "九份老街商圈（新北市）",
+    "瑞芳老街商圈（新北市）"
+   ],
+   "body_chars": 2196,
+   "image": "https://pinnews.com.tw/wp-content/uploads/2026/12/74510A56-E737-4FAB-9F8F-8E5A7A277C38-scaled.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/society/breakingnews/5661769": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-03T13:13+08:00",
+   "site_name": "自由時報電子報",
+   "description": "高雄市一名艾姓男子持有手機不慎掉落水溝，到楠梓警分局右昌所報案想找回手機，不過警方眼尖認出是竊盜通緝犯，當場手到擒來將他逮捕解送歸案。楠梓警分局昨晚接獲41歲艾姓男子報案，「我的手機掉落水溝，可以幫我嗎？」，不料艾男一踏進右昌所，警方眼尖認出是竊盜通緝犯，他因判處拘役90日未到案執行，被高雄地檢署發布竊盜通緝，警方確認",
+   "cities": {
+    "高雄市": 6,
+    "新北市": 1,
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 573,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5661769_1_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/story/7323/9917700": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-03T12:35+08:00",
+   "site_name": "聯合新聞網",
+   "description": "歲末美食盛會登場，新北市深坑區公所今天公布「多福宴」特色佳餚及伴手禮，運用豆腐、竹筍、茶葉、黑豬肉等特色食材，18日晚間...",
+   "cities": {
+    "新北市": 8,
+    "嘉義市": 2,
+    "台北市": 1,
+    "基隆市": 1
+   },
+   "districts": [
+    "深坑老街商圈（新北市）"
+   ],
+   "body_chars": 1425,
+   "image": "https://udn.com/static/img/UDN_BABY.png",
+   "image_checked": true,
+   "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cna.com.tw/news/aloc/202612030113.aspx": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-03T12:22+08:00",
+   "site_name": "中央社 CNA",
+   "description": "歲末美食盛會登場，新北市深坑區公所今天公布「多福宴」特色佳餚及伴手禮，運用豆腐、竹筍、茶葉、黑豬肉等特色食材，18日晚間於深坑老街開桌，4日起開放報名。",
+   "cities": {
+    "新北市": 5
+   },
+   "districts": [
+    "深坑老街商圈（新北市）"
+   ],
+   "body_chars": 793,
+   "image": "https://imgcdn.cna.com.tw/www/webphotos/WebCover/800/20261203/1200x899_510346807578.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ettoday.net/news/20261203/3282973.htm": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-03T16:19+08:00",
+   "site_name": "ETtoday新聞雲",
+   "description": "新竹縣竹北市博愛街今(3日)下午3時許發生氣爆意外！現場1樓為一處停業施工中的餐廳，不明原因突然爆炸，消防局獲報緊急派遣竹北、光明及高鐵車組6車16人前往搶救，抵達時現場已無火煙，惟一名28歲工人全身80%2度燒燙傷，意識清醒，緊急送醫救治中，詳細氣爆原因還有待釐清。",
+   "cities": {
+    "新竹縣": 5,
+    "台北市": 1,
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 614,
+   "image": "https://cdn2.ettoday.net/images/9044/e9044445.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.i-meihua.com/Article/Detail/60474": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-03T14:50+08:00",
+   "site_name": "梅花新聞網",
+   "description": "記者 梅花新聞網 編輯部/台北報導 北韓領導人、勞動黨總書記金正恩結束首次對中國國是訪問，最後一天行程相當緊湊。2日上午先與中國國家主席習近平在中南海茶敘、共進午餐，隨後參訪中央黨校後，之後由政治...",
+   "cities": {
+    "台北市": 2
+   },
+   "districts": [],
+   "body_chars": 1635,
+   "image": "https://www.i-meihua.com/FileUploads/ArticlePhoto/1c9ad626136247f3a7365c06f32f6dab.png?v=639319061274970000",
+   "image_checked": true,
+   "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://twline365.com/2026/11/1287263/": {
+   "checked_at": "2026-12-03T16:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-27T16:37+08:00",
+   "site_name": "台灣線報",
+   "description": "▲新竹市政府將於12月6日中午12時至17時，在新竹大遠百一樓廣場舉辦「風漫遊．城有味」成果市集。(資料照／竹 […]",
+   "cities": {
+    "新竹市": 22
+   },
+   "districts": [
+    "舊城商圈（高雄市）"
+   ],
+   "body_chars": 1275,
+   "image": "https://i0.wp.com/twline365.com/wp-content/uploads/img_1795771965_4083.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-27",
    "date_hint_from": "原文時間"
   }
  }
