@@ -1,10 +1,37 @@
 {
- "fetched_at": "2026-12-04T18:42:41+08:00",
- "generated_at": "2026-12-04T18:42:41+08:00",
+ "fetched_at": "2026-12-04T20:50:51+08:00",
+ "generated_at": "2026-12-04T20:50:51+08:00",
  "window": "7d",
- "event_count": 69,
- "article_count": 135,
+ "event_count": 70,
+ "article_count": 137,
  "items": [
+  {
+   "url": "https://www.storm.mg/lifestyle/11186959",
+   "title": "圖解》台北信義區以前竟有大型兵工廠!政府原本打算蓋國宅,為何最後變成百貨商圈?",
+   "source": "風傳媒",
+   "published_at": "2026-12-04T17:30:00+08:00",
+   "event_key": "art:c77abb651c0209c5abed6b17d0b29cef047bddfcc12c44e7a5d5a19c88fdbe5f",
+   "primary": true,
+   "cities": [
+    "台北市"
+   ]
+  },
+  {
+   "url": "https://www.chinatimes.com/realtimenews/20261204003530-260405",
+   "title": "淡水媽祖遶境12/6登場!老街交管14小時 改走淡金路、淡江大橋",
+   "source": "中時新聞網",
+   "published_at": "2026-12-04T16:53:00+08:00",
+   "event_key": "art:f10b7327b6438b094e53720a0bbe6424a2a865e6f6c1ef3300ca3ce759cf32fe",
+   "primary": true
+  },
+  {
+   "url": "https://www.tynews.com.tw/index/News/Show/id/198828",
+   "title": "斗南商圈攜手斗六高中彩繪變電箱 青年創意為老街注入新活力",
+   "source": "www.tynews.com.tw",
+   "published_at": "2026-12-04T15:23:00+08:00",
+   "event_key": "art:99cf074c532a3f6155441d4acb079a9048706292c554cd39c215f4211d6203ed",
+   "primary": true
+  },
   {
    "url": "https://www.fbs168.com/news/11398-uni-president-leases-taichung-store-to-cosmed-for-decade",
    "title": "藥妝大戰打到勤美商圈 統一超自家店面交給康是美一租10年?",
@@ -55,10 +82,8 @@
    "title": "淡水媽祖遶境12/6登場! 老街交管14小時 改走淡金路、淡江大橋",
    "source": "中時新聞網",
    "published_at": "2026-12-04T08:53:55+08:00",
-   "event_key": "art:db07bc9cf3e80b2a9375c76e98a6b78307fd7218afa9f1df4978e2fdd9f9baf8",
-   "primary": true,
-   "summary": "新北市淡水福佑宮6日將舉辦「媽祖會香 賜福淡水 祈安遶境」活動,適逢周日假期,預估市區將湧入大量人車,淡水警分局當天上午8時至晚間10時實施交通管制,中正路老街部分路段禁止車輛進入,呼籲用路人提前改道。",
-   "date_only": true
+   "event_key": "art:f10b7327b6438b094e53720a0bbe6424a2a865e6f6c1ef3300ca3ce759cf32fe",
+   "primary": false
   },
   {
    "url": "https://www.bella.tw/articles/travel&foodies/61462/taitung-new-landmark-affordable-hotel-kindness-day-hotel",
@@ -102,10 +127,8 @@
    "title": "淡水媽祖遶境12/6登場!老街交管14小時 改走淡金路、淡江大橋",
    "source": "工商時報",
    "published_at": "2026-12-04T00:00:00+08:00",
-   "event_key": "art:db07bc9cf3e80b2a9375c76e98a6b78307fd7218afa9f1df4978e2fdd9f9baf8",
-   "primary": false,
-   "summary": "新北市淡水福佑宮6日將舉辦「媽祖會香 賜福淡水 祈安遶境」活動,適逢周日假期,預估市區將湧入大量人車,淡水警分局當天上午8時至晚間10時實施交通管制,中正路老街部分路段禁止車輛進入,呼籲用路人提前改道。",
-   "date_only": true
+   "event_key": "art:f10b7327b6438b094e53720a0bbe6424a2a865e6f6c1ef3300ca3ce759cf32fe",
+   "primary": false
   },
   {
    "url": "https://n.yam.com/Article/20261204122674",
@@ -114,19 +137,6 @@
    "published_at": "2026-12-04T00:00:00+08:00",
    "event_key": "art:b2673690c8a629de201e0c9e50b169383c005ea02f086d00bf1a9ffad2c53da4",
    "primary": false
-  },
-  {
-   "url": "https://www.storm.mg/lifestyle/11186959",
-   "title": "圖解》台北信義區以前竟有大型兵工廠!政府原本打算蓋國宅,為何最後變成百貨商圈?",
-   "source": "風傳媒",
-   "published_at": "2026-12-04T00:00:00+08:00",
-   "event_key": "art:c77abb651c0209c5abed6b17d0b29cef047bddfcc12c44e7a5d5a19c88fdbe5f",
-   "primary": true,
-   "summary": "現在走出台北捷運市政府站,眼前是一棟棟百貨公司、國際飯店與企業辦公大樓,但數十年前,這一帶卻有大片空地、低矮眷村,以及一座負責生產軍械的聯勤四四兵工廠,就連今日君悅酒店一帶,昔日也是兵工廠行政大樓約略所在的位置。有趣的是,現在以台北101跨年煙火聞名的信義區,早在1960年代,設於當地的兵工廠就曾負責國慶、春節等節慶的",
-   "cities": [
-    "台北市"
-   ],
-   "date_only": true
   },
   {
    "url": "https://www.storm.mg/article/11187628",
@@ -250,40 +260,30 @@
    "primary": false
   },
   {
-   "url": "https://finance.ftvnews.com.tw/news/detail/2026C02F02M1",
-   "title": "北士科人口紅利可期! 有望為天母商圈挹注消費動能",
-   "source": "民視財經網",
-   "published_at": "2026-12-02T18:12:00+08:00",
-   "event_key": "art:c5a75a4049d24a4448bdee92eae6f509a7b176ecc7bb4e490942a1cf430099cf",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "天母商圈"
-   ]
-  },
-  {
    "url": "https://www.ftvnews.com.tw/news/detail/2026C02F02M1",
    "title": "北士科人口紅利可期! 有望為天母商圈挹注消費動能",
    "source": "民視新聞網",
    "published_at": "2026-12-02T18:12:00+08:00",
-   "event_key": "art:c5a75a4049d24a4448bdee92eae6f509a7b176ecc7bb4e490942a1cf430099cf",
-   "primary": false,
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "天母商圈"
-   ]
+   "event_key": "archive:98b2f1106e4b1748",
+   "primary": true
+  },
+  {
+   "url": "https://finance.ftvnews.com.tw/news/detail/2026C02F02M1",
+   "title": "北士科人口紅利可期! 有望為天母商圈挹注消費動能",
+   "source": "民視財經網",
+   "published_at": "2026-12-02T18:12:00+08:00",
+   "event_key": "archive:98b2f1106e4b1748",
+   "primary": false
   },
   {
    "url": "https://n.yam.com/Article/20261202602275",
    "title": "投入6,546萬元 解決停車塞車問題 鹿港媽祖商圈新設2停車場聯合動土",
    "source": "蕃新聞",
    "published_at": "2026-12-02T16:51:00+08:00",
-   "event_key": "art:b29738463dcbfcb01c658ab9efc657bfefde8bd0eb3c9464369924d0df0fea5b",
-   "primary": true
+   "event_key": "art:71a81a702bdeed0ac2abe0b4f038aa33d538f42f37cee4d44aa535070dc6b5c6",
+   "primary": false,
+   "summary": "(中央社訊息服務[聯絡資訊已隱去] 16:57:19) 彰化縣政府1日在鹿港水資源中心旁舉辦港媽祖商圈新設2個平面停車場,包括鹿港水資源中心旁以及中央廣播電臺鹿港分臺北天線區聯合動土典禮,彰化縣長王惠美、經濟部產業園區管理局臺中分局分局長陳高尚、各級民代、各界貴賓等人與會。王縣長表示,不管是假日或是平日,各地遊客來鹿港",
+   "date_only": true
   },
   {
    "url": "https://www.storm.mg/lifestyle/11187093",
@@ -343,22 +343,18 @@
    "title": "投入6,546萬元 解決停車塞車問題 鹿港媽祖商圈新設2停車場聯合動土",
    "source": "中央社",
    "published_at": "2026-12-02T08:51:36+08:00",
-   "event_key": "art:b29738463dcbfcb01c658ab9efc657bfefde8bd0eb3c9464369924d0df0fea5b",
-   "primary": false
+   "event_key": "art:71a81a702bdeed0ac2abe0b4f038aa33d538f42f37cee4d44aa535070dc6b5c6",
+   "primary": true,
+   "summary": "(中央社訊息服務[聯絡資訊已隱去] 16:57:19) 彰化縣政府1日在鹿港水資源中心旁舉辦港媽祖商圈新設2個平面停車場,包括鹿港水資源中心旁以及中央廣播電臺鹿港分臺北天線區聯合動土典禮,彰化縣長王惠美、經濟部產業園區管理局臺中分局分局長陳高尚、各級民代、各界貴賓等人與會。王縣長表示,不管是假日或是平日,各地遊客來鹿港",
+   "date_only": true
   },
   {
    "url": "https://www.msn.com/zh-tw/lifestyle/other/%E5%8C%97%E5%A3%AB%E7%A7%91%E4%BA%BA%E5%8F%A3%E7%B4%85%E5%88%A9%E5%8F%AF%E6%9C%9F-%E6%9C%89%E6%9C%9B%E7%82%BA%E5%A4%A9%E6%AF%8D%E5%95%86%E5%9C%88%E6%8C%B9%E6%B3%A8%E6%B6%88%E8%B2%BB%E5%8B%95%E8%83%BD-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2iGVVF",
    "title": "北士科人口紅利可期! 有望為天母商圈挹注消費動能-民視新聞",
    "source": "FTV 民視新聞",
    "published_at": "2026-12-02T07:36:19+08:00",
-   "event_key": "art:c5a75a4049d24a4448bdee92eae6f509a7b176ecc7bb4e490942a1cf430099cf",
-   "primary": false,
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "天母商圈"
-   ]
+   "event_key": "archive:98b2f1106e4b1748",
+   "primary": false
   },
   {
    "url": "https://moonvoke.com/posts/culture-event-2bd4/",
@@ -373,8 +369,10 @@
    "title": "投入6,546萬元解決停車塞車問題鹿港媽祖商圈新設二停車場聯合動土- 最懂妳的女性風格誌",
    "source": "www.twjinmedia.com",
    "published_at": "2026-12-02T01:34:00+08:00",
-   "event_key": "art:b29738463dcbfcb01c658ab9efc657bfefde8bd0eb3c9464369924d0df0fea5b",
-   "primary": false
+   "event_key": "art:71a81a702bdeed0ac2abe0b4f038aa33d538f42f37cee4d44aa535070dc6b5c6",
+   "primary": false,
+   "summary": "(中央社訊息服務[聯絡資訊已隱去] 16:57:19) 彰化縣政府1日在鹿港水資源中心旁舉辦港媽祖商圈新設2個平面停車場,包括鹿港水資源中心旁以及中央廣播電臺鹿港分臺北天線區聯合動土典禮,彰化縣長王惠美、經濟部產業園區管理局臺中分局分局長陳高尚、各級民代、各界貴賓等人與會。王縣長表示,不管是假日或是平日,各地遊客來鹿港",
+   "date_only": true
   },
   {
    "url": "https://www.kmdn.gov.tw/1117/1271/1272/592182",
@@ -389,8 +387,10 @@
    "title": "投入6,546萬元 解決停車塞車問題 鹿港媽祖商圈新設2停車場聯合動土",
    "source": "中央社",
    "published_at": "2026-12-02T00:00:00+08:00",
-   "event_key": "art:b29738463dcbfcb01c658ab9efc657bfefde8bd0eb3c9464369924d0df0fea5b",
-   "primary": false
+   "event_key": "art:71a81a702bdeed0ac2abe0b4f038aa33d538f42f37cee4d44aa535070dc6b5c6",
+   "primary": false,
+   "summary": "(中央社訊息服務[聯絡資訊已隱去] 16:57:19) 彰化縣政府1日在鹿港水資源中心旁舉辦港媽祖商圈新設2個平面停車場,包括鹿港水資源中心旁以及中央廣播電臺鹿港分臺北天線區聯合動土典禮,彰化縣長王惠美、經濟部產業園區管理局臺中分局分局長陳高尚、各級民代、各界貴賓等人與會。王縣長表示,不管是假日或是平日,各地遊客來鹿港",
+   "date_only": true
   },
   {
    "url": "https://n.yam.com/Article/20261202693268",

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T18:42:56+08:00",
+ "fetched_at": "2026-12-04T20:51:12+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-04T18:42+08:00",
@@ -216,539 +216,15 @@
    "status": 404,
    "error": "HTTP Error 404: Not Found"
   },
-  "https://n.yam.com/Article/20261128202532": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-28T19:40+08:00",
-   "site_name": "蕃新聞",
-   "description": "【今傳媒/記者李祖東報導】上周高雄演唱會吸引超過 15 萬歌迷湧入，高雄市政府推動「高雄紫愛你應援指",
-   "cities": {
-    "高雄市": 17,
-    "雲林縣": 1
-   },
-   "districts": [
-    "在地商圈（南投縣）",
-    "中央公園商圈（高雄市）"
-   ],
-   "body_chars": 1459,
-   "image": "https://ni.yam.com/20261128/1457853-a3525e7e78b83e80.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7240/9901375": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-25T15:43+08:00",
-   "site_name": "聯合新聞網",
-   "description": "在經濟部產業技術司支持下，工研院與資策會25日舉辦「智慧高球成果發表會暨運動科技交流」，攜手喬思齊科技打造「JustGolf智慧高球實驗室」，將原本應用於專業球場的AI動作分析、智慧感測與虛實互動技術帶進城市商圈，讓民眾在室內揮桿就能掌握球路、擊球數據，並取得AI分析的個人化訓練建議。現場並邀請旅美投手林昱珉、國家A級",
-   "cities": {
-    "新竹": 2,
-    "台南市": 1
-   },
-   "districts": [],
-   "body_chars": 2208,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/25/35552659.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-11-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://money.udn.com/money/story/5720/9901217": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-25T16:01+08:00",
-   "site_name": "經濟日報",
-   "description": "打高爾夫球不必前往專業球場，在城市商圈也能透過人工智慧（AI）掌握揮桿動作與擊球數據！在經濟部產業技術司支持下，工研院與資策會25日舉辦「智慧高球成果發表會暨運動科技交流」，攜手喬思齊科技打造「JustGolf智慧高球實驗室」，將AI動作分析、智慧感測及虛實互動技術導入三創商圈，提供個人化訓練建議，降低高爾夫運動參與門",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1939,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/25/35552320.jpg&M=1&s=Y&x=0&y=0&sw=850&sh=567&sl=W&fw=1050&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-11-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://ctinews.com/news/items/4OaZ6Gd4a6": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-25T14:50+08:00",
-   "site_name": "中天新聞網",
-   "description": "台南市中西區西門路一段703巷一棟建物1樓的麻辣燙店，中午疑似發生桶裝瓦斯氣爆並起火燃燒，巨響與火光嚇壞周邊民眾與遊客。消防局派出15車38人灌救，12時29分撲滅，所幸現場無人傷亡。",
-   "cities": {
-    "台南市": 8
-   },
-   "districts": [],
-   "body_chars": 421,
-   "image": null,
-   "image_checked": true,
-   "date_hint": "2026-11-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.taisounds.com/news/content/96/311755": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-25T14:36+08:00",
-   "site_name": "太報 TaiSounds",
-   "description": "驚傳氣爆！台南市中西區知名的國華商圈，附近都是美食店家，人潮絡繹不絕。消防表示，中西區西門路一段703巷一處麻辣燙店，中午時間疑似使用桶裝瓦斯操作不慎引燃，燃燒廚房部分面積，幸好無人受傷，火勢也立刻在20分鐘內撲滅。",
-   "cities": {
-    "台南市": 3
-   },
-   "districts": [],
-   "body_chars": 210,
-   "image": "https://cdn.taisounds.com/newsimages/img/2026/1125/e46e386552684b879eedc204f5bcdaaa.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E5%8F%B0%E5%8D%97%E5%9C%8B%E8%8F%AF%E8%A1%97%E5%95%86%E5%9C%88%E9%BA%BB%E8%BE%A3%E7%87%99%E5%BA%97-%E7%93%A6%E6%96%AF%E6%A1%B6%E6%B0%A3%E7%88%86-%E8%BD%9F-%E8%81%B2%E7%83%88%E7%84%B0%E7%8B%82%E7%87%83-065046170.html": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-25T14:50+08:00",
-   "site_name": "Yahoo News",
-   "description": "台南市中西區西門路一段703巷一棟建物1樓的麻辣燙店，中午疑似發生桶裝瓦斯氣爆並起火燃燒，巨響與火光嚇壞周邊民眾與遊客。消防局派出15車38人灌救，12時29分撲滅，所幸現場無人傷亡。",
-   "cities": {
-    "台北市": 6,
-    "台南市": 6,
-    "新北市": 3,
-    "雲林縣": 3,
-    "基隆市": 2
-   },
-   "districts": [],
-   "body_chars": 3382,
-   "image": "https://media.zenfs.com/en/gotv_ctitv_com_tw_678/34ea62c7820fc1e82b96c58d2f5ec8df.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://focusnews.com.tw/2026/11/736606/": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "今傳媒 JNEWS",
-   "description": "【今傳媒/記者李祖東報導】 上周高雄演唱會吸引超過 15 萬歌迷湧入，高雄市政府推動「高雄紫愛你應援指南」，掀 […]",
-   "cities": {
-    "高雄市": 17
-   },
-   "districts": [
-    "在地商圈（南投縣）",
-    "中央公園商圈（高雄市）"
-   ],
-   "body_chars": 1402,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://today.line.me/tw/v3/article/x26XVYG": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-25T14:36+08:00",
-   "site_name": "LINE TODAY",
-   "description": "古城驚傳氣爆！台南市中西區知名的國華商圈，附近都是美食店家，人潮絡繹不絕。消防表示，中西區西門路一段703巷一處麻辣燙店，中午時間疑似使用桶...",
-   "cities": {
-    "台南市": 4
-   },
-   "districts": [],
-   "body_chars": 358,
-   "image": "https://today-obs.line-scdn.net/0hKBddOqa0FG1ZHQkM3nBrOmFLGBxqew5keyxTA3saSwgjMVQzZX1HDnocTUEkeAQ4eS9dCHgYQw1yKQE7NQ/w1200",
-   "image_checked": true,
-   "date_hint": "2026-11-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261201517043": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-01T18:26+08:00",
-   "site_name": "蕃新聞",
-   "description": "【記者 林郁芯／彰化 報導】彰化縣政府今（1）日在鹿港水資源中心旁舉辦港媽祖商圈新設二個平面停車場，",
-   "cities": {
-    "彰化縣": 9,
-    "台北市": 3,
-    "台中市": 2
-   },
-   "districts": [
-    "鹿港老街商圈（彰化縣）"
-   ],
-   "body_chars": 1640,
-   "image": "https://ni.yam.com/20261201/d8e4a7847d81f4ffe36d6ea544c2b6ef-7f14e88177d4d050.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-01",
-   "date_hint_from": "原文時間"
-  },
-  "https://allnews.tw/news/97692": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "台灣民眾電子報 | 【本報記者鐘翠珠台北報導】台灣布克沃福(股)於12/1在台北最具代表性的年輕潮流聖地──西門町的北門商圈（延平南路38號）開設以買賣動漫與模型玩具為主的台灣1號店「BOOKOFF 動漫店」，店址距離台...",
-   "cities": {
-    "台北市": 5
-   },
-   "districts": [
-    "西門町商圈（台北市）",
-    "北門商圈（台南市）"
-   ],
-   "body_chars": 1275,
-   "image": "https://allnewstp.s3.ap-east-2.amazonaws.com/img/news/GlmR11sBnCgYIY13gawUfDakVjhJ2OdRdZiCFwkM.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://more-news.tw/782520/": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-01T18:58+08:00",
-   "site_name": "墨新聞 MORE News",
-   "description": "【焦點時報／記者林明佑報導】彰化縣政府今（1）日在鹿港水資源中心旁舉辦港媽祖商圈新設二個平面停車場，包括鹿港水 […]",
-   "cities": {
-    "彰化縣": 7,
-    "台北市": 3,
-    "台中市": 2,
-    "嘉義市": 2
-   },
-   "districts": [
-    "鹿港老街商圈（彰化縣）"
-   ],
-   "body_chars": 1524,
-   "image": "https://focus.586.com.tw/wp-content/uploads/2026/12/11%E9%B9%BF%E6%B8%AF%E6%B0%B4%E8%B3%87%E6%BA%90%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%E6%A8%A1%E6%93%AC%E5%9C%96.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-01",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cdns.com.tw/articles/1499058": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-01T18:01+08:00",
-   "site_name": "中華新聞雲 / China Daily News",
-   "description": "記者吳東興∕彰化報導 彰化縣政府一日在鹿港水資源中心旁舉辦鹿港媽祖商圈新設二個平面停車場，包括鹿港水資源中心旁以及中央廣播電臺鹿港分臺北天線區聯合動土典禮，縣長王惠美表示，完工後將新增三四八席停車位(二八四席小型車位、六十四席大型車位)，且服務鹿港壘球場、全民運動館停車、大型活動接駁、遊覽車停放與支援鹿港轉運站客運班次",
-   "cities": {
-    "彰化縣": 6,
-    "台北市": 4
-   },
-   "districts": [
-    "鹿港老街商圈（彰化縣）"
-   ],
-   "body_chars": 677,
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/01180124/L82004a-20261201144315886-1-1024x636.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-01",
-   "date_hint_from": "原文時間"
-  },
   "https://www.watchmedia01.com/archives/575743": {
    "checked_at": "2026-12-03T12:17+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
-  "https://news.ltn.com.tw/amp/news/politics/breakingnews/5652816": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-25T14:13+08:00",
-   "site_name": "自由時報電子報",
-   "description": "各候選人針對今年選舉，紛紛提出政見爭取支持，民進黨新北市議員第五選區（板橋）候選人陳俊諺提出「六大安心政見」，他在接受本報《自由最大聲》專訪中介紹，其中包括「交通安心」、「教育安心」部分，他將針對校園周邊的通學路進行整體盤點、改善，也將改善年久失修的人行道，以便嬰兒車、菜籃族等行人通行；「文化安心」部分，他將發展街區特",
-   "cities": {
-    "新北市": 5,
-    "彰化縣": 2,
-    "桃園市": 1,
-    "雲林縣": 1,
-    "屏東縣": 1
-   },
-   "districts": [],
-   "body_chars": 1079,
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/11/25/5652816_1_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.ettoday.net/news/20261125/3278265.htm": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-25T14:16+08:00",
-   "site_name": "ETtoday新聞雲",
-   "description": "台南市中西區今(25日)驚傳氣爆！一間鄰近國華街商圈與新天地商圈、位於西門路的麻辣燙店，今中午疑似民眾使用桶裝瓦斯操作不慎引燃，廚房雜物瞬間起火燃燒，濃煙狂竄。警消於12時13分受理報案，共出動15車38人，現場為6樓建物，1樓起火燃燒，火勢於12時29分撲滅，現場一片焦黑，燃燒面積約10平方公尺，所幸無人傷亡。詳細起",
-   "cities": {
-    "台南市": 6,
-    "台北市": 1
-   },
-   "districts": [],
-   "body_chars": 529,
-   "image": "https://cdn2.ettoday.net/images/9032/e9032836.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-25",
-   "date_hint_from": "原文時間"
-  },
   "https://news.housefun.com.tw/news/article/amp/564109491614.html": {
    "checked_at": "2026-12-03T12:17+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
-  },
-  "https://www.setn.com/news/1944613": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-25T20:55+08:00",
-   "site_name": "三立新聞網",
-   "description": "民進黨台北市長候選人沈伯洋競選經費有限且起步較晚，看板宣傳面臨極大挑戰。總幹事吳思瑤透露，天母商圈大型看板因合約撤下讓她大感懊惱。所幸她每日四處尋找，最終在上班途中幸運租下福林橋兵家必爭之地的看板點位，讓沈伯洋順利在天母街頭亮相。",
-   "cities": {
-    "台北市": 3,
-    "桃園市": 2,
-    "花蓮縣": 2,
-    "金門縣": 1
-   },
-   "districts": [
-    "天母商圈（台北市）"
-   ],
-   "body_chars": 1279,
-   "image": "https://attach.setn.com/newsimages/2026/11/25/5801950-PH.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.kingtop.com.tw/detail.php?type=catalog&catalog_id=14&id=56307": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "https://www.kingtop.com.tw/「鹿港媽祖商圈」新設二處平面停車場，王縣長和長官聯合動土。（照片縣府提供）",
-   "cities": {
-    "台北市": 3,
-    "台中市": 1
-   },
-   "districts": [],
-   "body_chars": 891,
-   "image": "https://www.kingtop.com.tw/uploadfiles/l/20261201155354_40824.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.ntdtv.com.tw/b5/20261201/video/412578.html?%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E8%A7%A3%E6%B1%BA%E5%81%9C%E8%BB%8A%E5%A1%9E%E8%BB%8A%E5%95%8F%E9%A1%8C%20%E6%96%B0%E8%A8%AD%E4%BA%8C%E5%81%9C%E8%BB%8A%E5%A0%B4%E8%81%AF%E5%90%88%E5%8B%95%E5%9C%9F%20%20": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "新唐人亞太電視台",
-   "description": "彰化縣府今（1）日在鹿港水資源中心旁舉辦港媽祖商圈新設二個平面停車場，包括鹿港水資源中心旁以及中央廣播電台鹿港分台北天線區聯合動土典禮，運用彰濱太陽光電的競價回饋金來新建停車場，落實回饋地方、回饋在地民眾。",
-   "cities": {
-    "彰化縣": 41,
-    "台北市": 5,
-    "台中市": 5,
-    "新北市": 1,
-    "高雄市": 1
-   },
-   "districts": [
-    "鹿港老街商圈（彰化縣）"
-   ],
-   "body_chars": 3291,
-   "image": "https://www.ntdtv.com.tw/public/uploads/assets/2026/12/01/2026-12-01-6b0ea979ef63b.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-01",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://newtalk.tw/news/view/2026-11-25/1073697": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-25T16:01+08:00",
-   "site_name": "Newtalk新聞",
-   "description": "台南市中西區知名的國華商圈發生氣壩，西門路一段703巷一處麻辣燙店，中午時間疑似使用桶裝瓦斯操作不慎，於中午用餐時段突然爆出巨響、火光四射，店家內部滿目瘡痍，所幸餐廳內人員均平安逃生，消防人員到場搶救，於12時29分撲滅火勢。台南市消防局今日中午12時13分接獲報案，中西區西門路一段703巷內一棟6",
-   "cities": {
-    "台南市": 6
-   },
-   "districts": [],
-   "body_chars": 520,
-   "image": "https://s.newtalk.tw/album/news/1074/6b0694c1c82cb.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E6%97%A5%E8%B6%85%E4%BA%BA%E6%B0%A3%E9%9B%9C%E8%B2%A83coins%E9%80%B2%E9%A7%90%E8%A5%BF%E9%96%80-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88-%E7%B6%B2%E6%9C%80%E6%8E%A8%E5%BF%85%E8%B2%B7%E5%95%86%E5%93%81top-10-094424182.html": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-01T17:44+08:00",
-   "site_name": "Yahoo News",
-   "description": "許多人飛東京或大阪旅行，行程表裡絕對少不了去3COINS逛街，今年台灣首間門市更落腳西門誠品武昌，2號店也火速插旗中山商圈的誠品生活南西，不少愛好者紛紛迫不及待前往挖寶。《網路溫度計DailyView",
-   "cities": {
-    "台北市": 3,
-    "基隆市": 2,
-    "新北市": 1
-   },
-   "districts": [
-    "中山商圈（台北市）"
-   ],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/news_ttv_com_tw_433/725db3e4af9716ecc35ca39b6455f081.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-01",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ltn.com.tw/amp/news/Tainan/breakingnews/5659382": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-01T13:26+08:00",
-   "site_name": "自由時報電子報",
-   "description": "瑞典居家品牌IKEA今日於南紡購物中心A2館B1開幕。IKEA進駐台南，不僅實現市民多年的期待，讓民眾不必再跨縣市選購家具家飾、品嚐瑞典美食，也為東區及周邊商圈注入新的消費動能。市長黃偉哲今日出席開幕典禮，與IKEA台灣董事總經理Sam Wratten、南紡購物中心總經理侯郁琳，以及瑞典貿易暨投資委員會台北辦事處代表古",
-   "cities": {
-    "台南市": 28,
-    "台北市": 2
-   },
-   "districts": [
-    "東區商圈（台北市）"
-   ],
-   "body_chars": 1328,
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/5659382_1_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-01",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/article/60mBye1?referral=TOPIC-newproduct": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-29T19:38+08:00",
-   "site_name": "LINE TODAY",
-   "description": "天氣轉冷，火鍋成為民眾暖身首選，台中近期出現兩種特色鍋物，分別是一中商圈的韓國風味章蝦鍋，以及大坑的東北鐵鍋燉，這兩種鍋雖然都不是以喝湯為主...",
-   "cities": {
-    "台中市": 4
-   },
-   "districts": [],
-   "body_chars": 837,
-   "image": "https://today-obs.line-scdn.net/0hcsfPUJjTPFxbKSE3WR9DC2N_MC1oTyZVeUxzO39-MTxwBSteZhxvP3x7ZXAlTHNde0t6ai4pZDgkSSwNNw/w1200",
-   "image_checked": true,
-   "date_hint": "2026-11-29",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/YarqMy8": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 獨家／一中商圈「安全帽」失竊熱點！ 慣竊竟是「躲債男」",
-   "cities": {},
-   "districts": [],
-   "body_chars": 121,
-   "image": "https://today-obs.line-scdn.net/0hXXJ6KV4kB3d3TxodEYV4IE8ZCwZEKR1-VXxJQQBNWhBcY0IgSy5UFFtIDFtSfhcpVy4cGQVJDUcPK0l1Qw/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://today.line.me/tw/v3/posts/list/article/60mBoQX": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 草屯聖誕煙火嘉年華推出「商圈消費抽大獎」商家串聯",
-   "cities": {},
-   "districts": [],
-   "body_chars": 118,
-   "image": "https://today-obs.line-scdn.net/0hYmPFDNcDBkJtPxsoKT95FVVpCjNeWRxLT1tJJUA7XiVGE0JEUV5VIUs2C25JChVETQ1OJk9oUHVECEUTAg/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.cna.com.tw/news/newsworld/20261201n005.aspx": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-01T13:11+08:00",
-   "site_name": "中央社 CNA",
-   "description": "台灣布克沃福股份有限公司在台北市北門商圈開設首家「BOOKOFF動漫店」，12月1日至4日試營運，每天上午10時至下午5時開放收購動漫周邊、模型及玩具。門市位於延平南路38號，12月5日上午正式開幕，屆時將販售日本直送商品及向台灣玩家收購的二手藏品。",
-   "cities": {
-    "台北市": 4
-   },
-   "districts": [
-    "北門商圈（台南市）"
-   ],
-   "body_chars": 752,
-   "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/2000x1500_wmkn_54361772800184_0.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-01",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.taisounds.com/news/content/75/312742": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T17:10+08:00",
-   "site_name": "太報 TaiSounds",
-   "description": "經濟部長龔明鑫今（30）日表示，因應中小微企業轉型升級方案加碼，明年將增加編列25.5億元用來改善商圈、市場及夜市的硬體設備。另外，也許諾明年得獎攤商能獲得「獎金」，不再空手而回。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 211,
-   "image": "https://cdn.taisounds.com/newsimages/img/2026/1130/2fa390e95d9949babb69863c3c037f76.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.storm.mg/lifestyle/11184317": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-25T15:00+08:00",
-   "site_name": null,
-   "description": "台灣各地保留了不少具有歷史特色的老街，不僅能看見早期街區的建築風貌，也能透過傳統小吃、特色店家與在地文化，認識不同地方的發展故事。根據《交通部觀光署》2026年1-9月的統計資料顯示，旅客最喜歡去的老街第一名為「鹿港老街及周邊地區」，有著1900萬的觀光人次位居冠軍，再來分別是「斗六太平老街及周邊地區」和「旗山老街」，",
-   "cities": {
-    "高雄市": 2,
-    "雲林縣": 2,
-    "彰化縣": 1
-   },
-   "districts": [
-    "桂花巷商圈（苗栗縣）",
-    "鹿港老街商圈（彰化縣）",
-    "太平老街商圈（嘉義縣）"
-   ],
-   "body_chars": 2727,
-   "image": "https://images.storm.mg/cloud/aa4b35a41534599e87440e648288f3121450c25f.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F1895096%2F20240417-064142_U20715_M947454_3ba8.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E7%87%9F%E6%A5%AD%E7%94%A8%E6%B2%99%E6%8B%89%E6%B2%B9%E5%9D%87%E5%83%B9%E7%AB%99%E4%B8%8A%E5%8D%83%E5%85%83-%E9%A4%90%E9%A3%B2%E8%88%87%E5%AE%B6%E5%BA%AD%E5%B0%8B%E6%9B%BF%E4%BB%A3%E7%94%A8%E6%B2%B9-%E9%A2%A8%E5%91%B3%E8%88%87%E8%80%90%E9%AB%98%E6%BA%AB%E6%88%90%E9%97%9C%E9%8D%B5-065110450.html": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-22T14:51+08:00",
-   "site_name": "Yahoo News",
-   "description": "生活中心／綜合報導 近期因國內大型油脂廠產線停工，國內沙拉油市場供應一度出現波動，連帶影響餐飲業進貨成本。據台中市政府11月公布的市場稽查結果顯示，18公升營業用食用油平均價格已由8月的925元攀升至約 […]",
-   "cities": {
-    "新北市": 5,
-    "台中市": 3,
-    "台北市": 2,
-    "基隆市": 2,
-    "花蓮縣": 2
-   },
-   "districts": [],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/lifetoutiao_news_333/ace94ebe806a4606284a7405b7eee93a.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.wennan.org.tw/uninews_view.php?new_sn=151499&lang=TS": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "台南市南區文南里 - 台灣村里",
-   "cities": {
-    "台南市": 22,
-    "台北市": 1
-   },
-   "districts": [
-    "東區商圈（台北市）"
-   ],
-   "body_chars": 1237,
-   "image": "https://uploads.posu.tw/1/1/202209211155302064.png",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.contentplatform.info/articles/596146/%E5%8D%97%E6%8A%95%E5%95%86%E5%9C%88%E8%81%AF%E5%90%88%E6%88%90%E6%9E%9C%E5%B1%95%E8%BB%8A%E5%9F%95%E7%99%BB%E5%A0%B4%E3%80%8011%E5%80%8B%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E8%A1%A8%E6%8F%9A/": {
-   "checked_at": "2026-12-01T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T12:52+08:00",
-   "site_name": "報新聞 Mega News",
-   "description": "南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」，全縣19個商圈齊聚一堂，分享特色市集、品牌塑造、青創培育及數位體驗等成果，並由副縣長王瑞德為11個獲得補助的商圈頒獎，現場也邀請旅行業者到場與商圈代表交流，期望旅行業者將在地店家、美食及文化體驗納入旅遊行程，為地方商圈拓展客源。",
-   "cities": {
-    "南投縣": 5
-   },
-   "districts": [
-    "水里坑商圈（南投縣）"
-   ],
-   "body_chars": 700,
-   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/11/30122529/nantou-169688-cover-261130042527634.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
   },
   "https://life.tw/article/%E5%8F%B0%E5%8D%97ikea%E4%BB%8A%E9%96%8B%E5%B9%95-400%E5%9D%AA%E7%A9%BA%E9%96%93%E5%BC%95%E9%80%B2%E4%B8%8A%E5%8D%83%E9%A0%85%E5%95%86%E5%93%81-%E9%82%84%E6%9C%892%E6%AC%BE%E9%99%90%E5%AE%9A-3243059": {
    "checked_at": "2026-12-02T00:19+08:00",
@@ -11311,6 +10787,506 @@
    "districts": [],
    "body_chars": 1,
    "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.ltn.com.tw/amp/news/Tainan/breakingnews/5659382": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-01T13:26+08:00",
+   "site_name": "自由時報電子報",
+   "description": "瑞典居家品牌IKEA今日於南紡購物中心A2館B1開幕。IKEA進駐台南，不僅實現市民多年的期待，讓民眾不必再跨縣市選購家具家飾、品嚐瑞典美食，也為東區及周邊商圈注入新的消費動能。市長黃偉哲今日出席開幕典禮，與IKEA台灣董事總經理Sam Wratten、南紡購物中心總經理侯郁琳，以及瑞典貿易暨投資委員會台北辦事處代表古",
+   "cities": {
+    "台南市": 30,
+    "台北市": 2
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 1310,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/5659382_1_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261128202532": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-28T19:40+08:00",
+   "site_name": "蕃新聞",
+   "description": "【今傳媒/記者李祖東報導】上周高雄演唱會吸引超過 15 萬歌迷湧入，高雄市政府推動「高雄紫愛你應援指",
+   "cities": {
+    "高雄市": 17,
+    "雲林縣": 2
+   },
+   "districts": [
+    "在地商圈（南投縣）",
+    "中央公園商圈（高雄市）"
+   ],
+   "body_chars": 1459,
+   "image": "https://ni.yam.com/20261128/1457853-a3525e7e78b83e80.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E6%97%A5%E8%B6%85%E4%BA%BA%E6%B0%A3%E9%9B%9C%E8%B2%A83coins%E9%80%B2%E9%A7%90%E8%A5%BF%E9%96%80-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88-%E7%B6%B2%E6%9C%80%E6%8E%A8%E5%BF%85%E8%B2%B7%E5%95%86%E5%93%81top-10-094424182.html": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-01T17:44+08:00",
+   "site_name": "Yahoo News",
+   "description": "許多人飛東京或大阪旅行，行程表裡絕對少不了去3COINS逛街，今年台灣首間門市更落腳西門誠品武昌，2號店也火速插旗中山商圈的誠品生活南西，不少愛好者紛紛迫不及待前往挖寶。《網路溫度計DailyView",
+   "cities": {
+    "台北市": 5,
+    "台南市": 2,
+    "台中市": 1,
+    "高雄市": 1
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/ko/news_ttv_com_tw_433/725db3e4af9716ecc35ca39b6455f081.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://allnews.tw/news/97692": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "台灣民眾電子報 | 【本報記者鐘翠珠台北報導】台灣布克沃福(股)於12/1在台北最具代表性的年輕潮流聖地──西門町的北門商圈（延平南路38號）開設以買賣動漫與模型玩具為主的台灣1號店「BOOKOFF 動漫店」，店址距離台...",
+   "cities": {
+    "台北市": 5
+   },
+   "districts": [
+    "西門町商圈（台北市）",
+    "北門商圈（台南市）"
+   ],
+   "body_chars": 1275,
+   "image": "https://allnewstp.s3.ap-east-2.amazonaws.com/img/news/GlmR11sBnCgYIY13gawUfDakVjhJ2OdRdZiCFwkM.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://money.udn.com/money/story/5720/9901217": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-25T16:01+08:00",
+   "site_name": "經濟日報",
+   "description": "打高爾夫球不必前往專業球場，在城市商圈也能透過人工智慧（AI）掌握揮桿動作與擊球數據！在經濟部產業技術司支持下，工研院與資策會25日舉辦「智慧高球成果發表會暨運動科技交流」，攜手喬思齊科技打造「JustGolf智慧高球實驗室」，將AI動作分析、智慧感測及虛實互動技術導入三創商圈，提供個人化訓練建議，降低高爾夫運動參與門",
+   "cities": {},
+   "districts": [],
+   "body_chars": 2026,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/25/35552320.jpg&M=1&s=Y&x=0&y=0&sw=850&sh=567&sl=W&fw=1050&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-11-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/story/7240/9901375": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-25T15:43+08:00",
+   "site_name": "聯合新聞網",
+   "description": "在經濟部產業技術司支持下，工研院與資策會25日舉辦「智慧高球成果發表會暨運動科技交流」，攜手喬思齊科技打造「JustGolf智慧高球實驗室」，將原本應用於專業球場的AI動作分析、智慧感測與虛實互動技術帶進城市商圈，讓民眾在室內揮桿就能掌握球路、擊球數據，並取得AI分析的個人化訓練建議。現場並邀請旅美投手林昱珉、國家A級",
+   "cities": {
+    "花蓮縣": 1
+   },
+   "districts": [],
+   "body_chars": 2206,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/25/35552659.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-11-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cna.com.tw/news/newsworld/20261201n005.aspx": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-01T13:11+08:00",
+   "site_name": "中央社 CNA",
+   "description": "台灣布克沃福股份有限公司在台北市北門商圈開設首家「BOOKOFF動漫店」，12月1日至4日試營運，每天上午10時至下午5時開放收購動漫周邊、模型及玩具。門市位於延平南路38號，12月5日上午正式開幕，屆時將販售日本直送商品及向台灣玩家收購的二手藏品。",
+   "cities": {
+    "台北市": 4
+   },
+   "districts": [
+    "北門商圈（台南市）"
+   ],
+   "body_chars": 744,
+   "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/2000x1500_wmkn_54361772800184_0.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.storm.mg/lifestyle/11184317": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-25T15:00+08:00",
+   "site_name": null,
+   "description": "台灣各地保留了不少具有歷史特色的老街，不僅能看見早期街區的建築風貌，也能透過傳統小吃、特色店家與在地文化，認識不同地方的發展故事。根據《交通部觀光署》2026年1-9月的統計資料顯示，旅客最喜歡去的老街第一名為「鹿港老街及周邊地區」，有著1900萬的觀光人次位居冠軍，再來分別是「斗六太平老街及周邊地區」和「旗山老街」，",
+   "cities": {
+    "高雄市": 2,
+    "雲林縣": 2,
+    "彰化縣": 1
+   },
+   "districts": [
+    "桂花巷商圈（苗栗縣）",
+    "鹿港老街商圈（彰化縣）",
+    "太平老街商圈（嘉義縣）"
+   ],
+   "body_chars": 2727,
+   "image": "https://images.storm.mg/cloud/aa4b35a41534599e87440e648288f3121450c25f.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F1895096%2F20240417-064142_U20715_M947454_3ba8.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cdns.com.tw/articles/1499058": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-01T18:01+08:00",
+   "site_name": "中華新聞雲 / China Daily News",
+   "description": "記者吳東興∕彰化報導 彰化縣政府一日在鹿港水資源中心旁舉辦鹿港媽祖商圈新設二個平面停車場，包括鹿港水資源中心旁以及中央廣播電臺鹿港分臺北天線區聯合動土典禮，縣長王惠美表示，完工後將新增三四八席停車位(二八四席小型車位、六十四席大型車位)，且服務鹿港壘球場、全民運動館停車、大型活動接駁、遊覽車停放與支援鹿港轉運站客運班次",
+   "cities": {
+    "彰化縣": 6,
+    "台北市": 4
+   },
+   "districts": [
+    "鹿港老街商圈（彰化縣）"
+   ],
+   "body_chars": 677,
+   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/01180124/L82004a-20261201144315886-1-1024x636.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://more-news.tw/782520/": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-01T18:58+08:00",
+   "site_name": "墨新聞 MORE News",
+   "description": "【焦點時報／記者林明佑報導】彰化縣政府今（1）日在鹿港水資源中心旁舉辦港媽祖商圈新設二個平面停車場，包括鹿港水 […]",
+   "cities": {
+    "彰化縣": 7,
+    "台北市": 3,
+    "台中市": 2,
+    "嘉義市": 2
+   },
+   "districts": [
+    "鹿港老街商圈（彰化縣）"
+   ],
+   "body_chars": 1524,
+   "image": "https://focus.586.com.tw/wp-content/uploads/2026/12/11%E9%B9%BF%E6%B8%AF%E6%B0%B4%E8%B3%87%E6%BA%90%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%E6%A8%A1%E6%93%AC%E5%9C%96.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E5%8F%B0%E5%8D%97%E5%9C%8B%E8%8F%AF%E8%A1%97%E5%95%86%E5%9C%88%E9%BA%BB%E8%BE%A3%E7%87%99%E5%BA%97-%E7%93%A6%E6%96%AF%E6%A1%B6%E6%B0%A3%E7%88%86-%E8%BD%9F-%E8%81%B2%E7%83%88%E7%84%B0%E7%8B%82%E7%87%83-065046170.html": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-25T14:50+08:00",
+   "site_name": "Yahoo News",
+   "description": "台南市中西區西門路一段703巷一棟建物1樓的麻辣燙店，中午疑似發生桶裝瓦斯氣爆並起火燃燒，巨響與火光嚇壞周邊民眾與遊客。消防局派出15車38人灌救，12時29分撲滅，所幸現場無人傷亡。",
+   "cities": {
+    "台南市": 18,
+    "台北市": 5,
+    "高雄市": 3,
+    "南投縣": 2,
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 3319,
+   "image": "https://media.zenfs.com/en/gotv_ctitv_com_tw_678/34ea62c7820fc1e82b96c58d2f5ec8df.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://newtalk.tw/news/view/2026-11-25/1073697": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-25T16:01+08:00",
+   "site_name": "Newtalk新聞",
+   "description": "台南市中西區知名的國華商圈發生氣壩，西門路一段703巷一處麻辣燙店，中午時間疑似使用桶裝瓦斯操作不慎，於中午用餐時段突然爆出巨響、火光四射，店家內部滿目瘡痍，所幸餐廳內人員均平安逃生，消防人員到場搶救，於12時29分撲滅火勢。台南市消防局今日中午12時13分接獲報案，中西區西門路一段703巷內一棟6",
+   "cities": {
+    "台南市": 6
+   },
+   "districts": [],
+   "body_chars": 520,
+   "image": "https://s.newtalk.tw/album/news/1074/6b0694c1c82cb.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://ctinews.com/news/items/4OaZ6Gd4a6": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-25T14:50+08:00",
+   "site_name": "中天新聞網",
+   "description": "台南市中西區西門路一段703巷一棟建物1樓的麻辣燙店，中午疑似發生桶裝瓦斯氣爆並起火燃燒，巨響與火光嚇壞周邊民眾與遊客。消防局派出15車38人灌救，12時29分撲滅，所幸現場無人傷亡。",
+   "cities": {
+    "台南市": 8
+   },
+   "districts": [],
+   "body_chars": 427,
+   "image": null,
+   "image_checked": true,
+   "date_hint": "2026-11-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.taisounds.com/news/content/96/311755": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-25T14:36+08:00",
+   "site_name": "太報 TaiSounds",
+   "description": "驚傳氣爆！台南市中西區知名的國華商圈，附近都是美食店家，人潮絡繹不絕。消防表示，中西區西門路一段703巷一處麻辣燙店，中午時間疑似使用桶裝瓦斯操作不慎引燃，燃燒廚房部分面積，幸好無人受傷，火勢也立刻在20分鐘內撲滅。",
+   "cities": {
+    "台南市": 3
+   },
+   "districts": [],
+   "body_chars": 210,
+   "image": "https://cdn.taisounds.com/newsimages/img/2026/1125/e46e386552684b879eedc204f5bcdaaa.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261201517043": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-01T18:26+08:00",
+   "site_name": "蕃新聞",
+   "description": "【記者 林郁芯／彰化 報導】彰化縣政府今（1）日在鹿港水資源中心旁舉辦港媽祖商圈新設二個平面停車場，",
+   "cities": {
+    "彰化縣": 9,
+    "台北市": 3,
+    "台中市": 2
+   },
+   "districts": [
+    "鹿港老街商圈（彰化縣）"
+   ],
+   "body_chars": 1645,
+   "image": "https://ni.yam.com/20261201/d8e4a7847d81f4ffe36d6ea544c2b6ef-7f14e88177d4d050.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/article/x26XVYG": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-25T14:36+08:00",
+   "site_name": "LINE TODAY",
+   "description": "古城驚傳氣爆！台南市中西區知名的國華商圈，附近都是美食店家，人潮絡繹不絕。消防表示，中西區西門路一段703巷一處麻辣燙店，中午時間疑似使用桶...",
+   "cities": {
+    "台南市": 4
+   },
+   "districts": [],
+   "body_chars": 358,
+   "image": "https://today-obs.line-scdn.net/0hKBddOqa0FG1ZHQkM3nBrOmFLGBxqew5keyxTA3saSwgjMVQzZX1HDnocTUEkeAQ4eS9dCHgYQw1yKQE7NQ/w1200",
+   "image_checked": true,
+   "date_hint": "2026-11-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.housefun.com.tw/news/article/amp/244877491549.html": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://www.kingtop.com.tw/detail.php?type=catalog&catalog_id=14&id=56307": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "https://www.kingtop.com.tw/「鹿港媽祖商圈」新設二處平面停車場，王縣長和長官聯合動土。（照片縣府提供）",
+   "cities": {
+    "台北市": 3,
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 891,
+   "image": "https://www.kingtop.com.tw/uploadfiles/l/20261201155354_40824.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://focusnews.com.tw/2026/11/736606/": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "今傳媒 JNEWS",
+   "description": "【今傳媒/記者李祖東報導】 上周高雄演唱會吸引超過 15 萬歌迷湧入，高雄市政府推動「高雄紫愛你應援指南」，掀 […]",
+   "cities": {
+    "高雄市": 17
+   },
+   "districts": [
+    "在地商圈（南投縣）",
+    "中央公園商圈（高雄市）"
+   ],
+   "body_chars": 1402,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://n.yam.com/Article/20261202323626": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T14:44+08:00",
+   "site_name": "蕃新聞",
+   "description": "記者莊漢昌／台南報導為減少餐飲油煙影響周遭住戶，讓民眾用餐、居住都能有更好的空氣品質，臺南市環保局",
+   "cities": {
+    "台南市": 7
+   },
+   "districts": [
+    "海安商圈（台南市）"
+   ],
+   "body_chars": 853,
+   "image": "https://ni.yam.com/20261202/medias-20261202-6b0fb7ea48ad4-f003a271e0367e65.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/q365B9": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 【挨轟雙標】曝案908老街足跡卻不揭醫院　陳時中：不可控的才公布",
+   "cities": {},
+   "districts": [],
+   "body_chars": 126,
+   "image": "https://today-obs.line-scdn.net/0hxRPjxMuMJ31tEzEN36JYKlRFJBJefzR-CSV2fi59eUpBI2Z4BiFvS05ALB8SdGAjAyFhHU9WeBhEITQsBHI/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://tw.news.yahoo.com/%E7%87%9F%E6%A5%AD%E7%94%A8%E6%B2%99%E6%8B%89%E6%B2%B9%E5%9D%87%E5%83%B9%E7%AB%99%E4%B8%8A%E5%8D%83%E5%85%83-%E9%A4%90%E9%A3%B2%E8%88%87%E5%AE%B6%E5%BA%AD%E5%B0%8B%E6%9B%BF%E4%BB%A3%E7%94%A8%E6%B2%B9-%E9%A2%A8%E5%91%B3%E8%88%87%E8%80%90%E9%AB%98%E6%BA%AB%E6%88%90%E9%97%9C%E9%8D%B5-065110450.html": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-22T14:51+08:00",
+   "site_name": "Yahoo News",
+   "description": "生活中心／綜合報導 近期因國內大型油脂廠產線停工，國內沙拉油市場供應一度出現波動，連帶影響餐飲業進貨成本。據台中市政府11月公布的市場稽查結果顯示，18公升營業用食用油平均價格已由8月的925元攀升至約 […]",
+   "cities": {
+    "台南市": 6,
+    "台中市": 3,
+    "高雄市": 2,
+    "雲林縣": 2,
+    "台北市": 1
+   },
+   "districts": [],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/ko/lifetoutiao_news_333/ace94ebe806a4606284a7405b7eee93a.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.pts.org.tw/article/838693": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T20:35+08:00",
+   "site_name": "公視新聞 PNN",
+   "description": "今（2026）年7月，中聯油脂出產的沙拉油被驗出苯駢芘超標，引爆國內油品食安問題，但由於中聯過去市占率超過3成，被勒令停工後，國內沙拉油出現缺貨、價格飆升，原本一桶不到1000元的桶裝油，如今均價在1100至1400元不等，讓業者吃不消。對此，行政院及經濟部表示將協調業者增產，補足缺口。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 671,
+   "image": "https://news-data.pts.org.tw/media/303903/conversions/ZfUquCMoDGHpomewiD8iR4MqzoRLU9wKUpNCJkGp-og_jpg.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.contentplatform.info/articles/604010/%E9%95%B7%E7%A6%8F%E6%A9%8B%E5%A4%9C%E9%96%93%E5%85%89%E9%9B%95%E7%99%BB%E5%A0%B4%E3%80%80%E4%B8%B2%E8%81%AF%E4%B8%89%E5%B3%BD%E8%80%81%E8%A1%97%E6%89%93%E9%80%A0%E6%B0%B4%E5%B2%B8%E6%96%B0%E4%BA%AE/": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T20:00+08:00",
+   "site_name": "報新聞 Mega News",
+   "description": "新北市三峽長福橋夜間光雕今〈4〉日晚間點燈！市長侯友宜出席點燈活動，宣布《光舞長福》、《水漾之光》兩大全彩動態光雕登場，結合橋梁不對稱雙拱造型及三峽河景，搭配既有《月虹琉璃》靜態光雕，讓長福橋白天展現橋梁建築之美，夜晚則以流動光影點亮水岸，增添三峽夜間觀光亮點。",
+   "cities": {
+    "新北市": 3
+   },
+   "districts": [],
+   "body_chars": 782,
+   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/04200024/%E6%B0%B4%E4%BE%AF%E5%8F%8B%E5%AE%9C%E4%B8%80.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ettoday.net/news/20261125/3278265.htm": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-25T14:16+08:00",
+   "site_name": "ETtoday新聞雲",
+   "description": "台南市中西區今(25日)驚傳氣爆！一間鄰近國華街商圈與新天地商圈、位於西門路的麻辣燙店，今中午疑似民眾使用桶裝瓦斯操作不慎引燃，廚房雜物瞬間起火燃燒，濃煙狂竄。警消於12時13分受理報案，共出動15車38人，現場為6樓建物，1樓起火燃燒，火勢於12時29分撲滅，現場一片焦黑，燃燒面積約10平方公尺，所幸無人傷亡。詳細起",
+   "cities": {
+    "台南市": 6,
+    "台北市": 1
+   },
+   "districts": [],
+   "body_chars": 525,
+   "image": "https://cdn2.ettoday.net/images/9032/e9032836.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://life.tw/article/%E8%8B%A6%E8%8C%B6%E6%B2%B9%E5%B9%B4%E4%BE%9B%E6%87%89%E9%87%8F%E5%83%85%E7%B4%84%E5%8D%83%E5%99%B8-%E7%B1%BD%E7%86%8A%E5%AF%B6%E7%9E%84%E6%BA%96%E9%AB%98%E5%96%AE%E5%83%B9%E6%A4%8D%E7%89%A9%E6%B2%B9%E5%B8%82%E5%A0%B4-%E5%BE%9E%E9%A3%9F%E7%94%A8%E6%B2%B9-3241348": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T14:56+08:00",
+   "site_name": "LIFE 生活網",
+   "description": "籽熊寶茶油創立於2024年，以台灣苦茶油切入市場，並延伸至南瓜籽油、紫蘇籽油等特色植物油產品。",
+   "cities": {
+    "台中市": 2
+   },
+   "districts": [],
+   "body_chars": 1563,
+   "image": "https://www.moneyweekly.com.tw/Photo/Article/S__101883915.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.pts.org.tw/article/838698": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T20:25+08:00",
+   "site_name": "公視新聞 PNN",
+   "description": "美國前陸軍少校哈桑，2009年在德州胡德堡軍事基地，犯下13人死亡、超過30人受傷的槍擊案，被軍事法庭判處死刑定讞。美國陸軍原本要在本（12）月3日執行死刑，卻因一連串的法律攻防，改期到5日執行。目前最新的進展是，哈桑的律師已再向美國最高法院，提出暫緩執行的緊急聲請，裁定尚未出爐。不過消息傳出，廢死團體已竟在基地外聚集",
+   "cities": {},
+   "districts": [],
+   "body_chars": 672,
+   "image": "https://news-data.pts.org.tw/media/303900/conversions/YGAziSCitT1Vb1GrPaGEYQdesdjeGOpSXDO6BfbD-og_jpg.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.contentplatform.info/articles/596146/%E5%8D%97%E6%8A%95%E5%95%86%E5%9C%88%E8%81%AF%E5%90%88%E6%88%90%E6%9E%9C%E5%B1%95%E8%BB%8A%E5%9F%95%E7%99%BB%E5%A0%B4%E3%80%8011%E5%80%8B%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E8%A1%A8%E6%8F%9A/": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T12:52+08:00",
+   "site_name": "報新聞 Mega News",
+   "description": "南投縣政府建設處29日下午在水里車埕舉辦「115年度商圈聯合成果展」，全縣19個商圈齊聚一堂，分享特色市集、品牌塑造、青創培育及數位體驗等成果，並由副縣長王瑞德為11個獲得補助的商圈頒獎，現場也邀請旅行業者到場與商圈代表交流，期望旅行業者將在地店家、美食及文化體驗納入旅遊行程，為地方商圈拓展客源。",
+   "cities": {
+    "南投縣": 5
+   },
+   "districts": [
+    "水里坑商圈（南投縣）"
+   ],
+   "body_chars": 700,
+   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/11/30122529/nantou-169688-cover-261130042527634.jpeg",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.wennan.org.tw/uninews_view.php?new_sn=151499&lang=TS": {
+   "checked_at": "2026-12-04T20:51+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "台南市南區文南里 - 台灣村里",
+   "cities": {
+    "台南市": 22,
+    "台北市": 1
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 1237,
+   "image": "https://uploads.posu.tw/1/1/202209211155302064.png",
    "image_checked": true,
    "date_hint": null,
    "date_hint_from": null

@@ -1,17 +1,29 @@
 {
- "fetched_at": "2026-12-04T18:42:46+08:00",
+ "fetched_at": "2026-12-04T20:51:03+08:00",
  "stats": {
-  "queries": 5,
-  "query_errors": [],
-  "raw": 127,
-  "kept": 43,
-  "resolved": 43,
-  "items": 43,
+  "queries": 4,
+  "query_errors": [
+   "商店街: 429"
+  ],
+  "raw": 92,
+  "kept": 39,
+  "resolved": 39,
+  "items": 39,
   "resolve_this_run": {
-   "online": 4
+   "online": 3
   }
  },
  "items": [
+  {
+   "title": "長福橋夜間光雕登場 串聯三峽老街打造水岸新亮點",
+   "google_url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOUXZVdkpPT2hORW5KQVdrOUxqTWVaa2pZd1d5cWxraVZjeE9HbHU1dk9NQWFETVVvZHI4WUJVLWFVWi03YWtEZVAxb3dXZFB1bjNRMnQ4RVZnblF6dEVtN3ktZGEtcDEySnhNZjU5dmZfV1hJNFNLLW05b0d5NjJhNWJVenRyQXZIZEI1R2xHdjRocmo3UmkzUHRLRU9CXzNVYlhHTGlGNHBkWGc2ODBaSTNCY2YzdjNwa3d1RDVWSzRhQlh1d3NWQkkxM0kxZzJST1d1UE1YMHJHeWJMY1FQM3N6dEhFZ09RMnQzTElWR3U2MVo2RjZvYkxoZXltbVdOUkw2TXZuLS1yYmJ0cXdFak9DNVdSUGZLaW1ydmVBUS1pRlNrTW92aFRCdWlJSkVUUUZVYUd5UW92ZlBjVFhZYnJmVDltVEY2NVdGR3VDT0xTQmJZWVljbHhGdHcyMEV1ZjdfLS1zaw?oc=5",
+   "source": "報新聞 Mega News",
+   "source_site": "https://www.contentplatform.info",
+   "published_at": "2026-12-04T20:00+08:00",
+   "query": "老街",
+   "url": "https://www.contentplatform.info/articles/604010/%E9%95%B7%E7%A6%8F%E6%A9%8B%E5%A4%9C%E9%96%93%E5%85%89%E9%9B%95%E7%99%BB%E5%A0%B4%E3%80%80%E4%B8%B2%E8%81%AF%E4%B8%89%E5%B3%BD%E8%80%81%E8%A1%97%E6%89%93%E9%80%A0%E6%B0%B4%E5%B2%B8%E6%96%B0%E4%BA%AE/",
+   "resolved": true
+  },
   {
    "title": "圖解》台北信義區以前竟有大型兵工廠！政府原本打算蓋國宅，為何最後變成百貨商圈？",
    "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vTmdYVHN3bV9zdUdkZ1RfQkdIREpabmNRZHZYTWtrbFVvbWVMbVdkR2swa0NVSDZ0Zk10RU5BaGREMzZaUTRMN2ZYUXp0c0FS?oc=5",
@@ -44,12 +56,12 @@
   },
   {
    "title": "別被演唱會假象騙　商圈投資小心三大盲點",
-   "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zVXA5czRoMF9RQ0c0eTJlU1VXOWZYNUVLRTRrZkhKeW1wamVhZTA4N081Y0pwQ0FEd1pOVzlNb1dFWXo4aktQbEwtWmE3SUNBa05keHRyY04yZEtCYjNFNkcyZk1BZVdtVEpZ0gFwQVVfeXFMT3kxdUVMUi1UTHV5VjRpZ1cwYmlYSnpYT05YYnA2cXJvTFJmWnF4VjR0SFB1bjJhU0F6RGlObk9UNF9udXE5cU5WdmxJQXh1Tmw4WE5DVWVDRFdmWDRQYWhURVhsWkZUR3REZlFaTE1YcA?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95MXVFTFItVEx1eVY0aWdXMGJpWEp6WE9OWGJwNnFyb0xSZlpxeFY0dEhQdW4yYVNBekRpTm5PVDRfbnVxOXFOVnZsSUF4dU5sOFhOQ1VlQ0RXZlg0UGFoVEVYbFpGVEd0RGZRWkxNWHDSAXBBVV95cUxPeTF1RUxSLVRMdXlWNGlnVzBiaVhKelhPTlhicDZxcm9MUmZacXhWNHRIUHVuMmFTQXpEaU5uT1Q0X251cTlxTlZ2bElBeHVObDhYTkNVZUNEV2ZYNFBhaFRFWGxaRlRHdERmUVpMTVhw?oc=5",
    "source": "好房網News",
    "source_site": "https://news.housefun.com.tw",
    "published_at": "2026-12-04T16:36+08:00",
    "query": "商圈",
-   "url": "https://news.housefun.com.tw/news/article/244877491549.html",
+   "url": "https://news.housefun.com.tw/news/article/amp/244877491549.html",
    "resolved": true
   },
   {
@@ -123,16 +135,6 @@
    "resolved": true
   },
   {
-   "title": "名古屋大須商店街12月15日開運日遊行 矢場とん、壽賀喜屋吉祥物齊聚撒糖果",
-   "google_url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNWk1PYTRZYktiU01KOFh0MEh3TXhiSXVWWS02UF9HNUJ3bFhhcG1jYXF5dGVpTzhTN0ZqdjFmMC1wN01RdHNTWHdGdE9ISUxEYjJjcS1xN25ucmQ4NFFPbkdLU042VnoyajhBeXFMQlpkcTA1dk9DeWctejVNcTZYbWp2Vm9FVVNNaDE2V2xickY4XzdNekVXYlJxNlRLVmZaUzhkU1dNcEdsaW45S2JIczFpMWV2dHhncWlXSUtmbzNNd0tBMWF0OUxyOHcxeTU0VnRjYi1sZkx4SUQxc3VMYWc5bUI2R2VBYkhhakZLaE1veDMxM1pnYm5mM3BDdFFnM3J3UjloamJCWGhqT2M1TXRYdWtwSUllQnczX0JJcDB3TVdLSTA3eUVOM0dKUmVSLWZNSVRJNkFUYnd4b0hacVNiOUd6OHhSYWdCMl9nOVIzUGczYjJWYVN0S1VoSXZJ?oc=5",
-   "source": "報新聞 Mega News",
-   "source_site": "https://www.contentplatform.info",
-   "published_at": "2026-12-04T12:05+08:00",
-   "query": "商店街",
-   "url": "https://www.contentplatform.info/articles/602969/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%A4%A7%E9%A0%88%E5%95%86%E5%BA%97%E8%A1%9712%E6%9C%8815%E6%97%A5%E9%96%8B%E9%81%8B%E6%97%A5%E9%81%8A%E8%A1%8C%E3%80%80%E7%9F%A2%E5%A0%B4%E3%81%A8%E3%82%93%E3%80%81/",
-   "resolved": true
-  },
-  {
    "title": "4.47億店面留給自家人　康是美砸4285萬卡位勤美商圈",
    "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SQ3YtZ1NLZjYyOFVTb2YzeGlfTDRyN3pSdTUyUk9xWTVVcWtvUEV6NFhsYWRJSW5YbWQ2TS1tbVNoejE0bnBfcFlUUDZQZ9IBTkFVX3lxTE1SQ3YtZ1NLZjYyOFVTb2YzeGlfTDRyN3pSdTUyUk9xWTVVcWtvUEV6NFhsYWRJSW5YbWQ2TS1tbVNoejE0bnBfcFlUUDZQZw?oc=5",
    "source": "ETtoday房產雲",
@@ -153,6 +155,16 @@
    "resolved": true
   },
   {
+   "title": "討論牆 | 【挨轟雙標】曝案908老街足跡卻不揭醫院 陳時中：不可控的才公布",
+   "google_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52WDFvQkE0M2dHQ005WjZPS1QzUEdXSjBnSTVUc0NPMV8xZm9iZ1E3TUgwSUt3bk93Zktqc2RzX3hNdFUzS1NRbE5RRnNSdFRCQmNYWU1GMTdNWTk3aEFsYWI2Zw?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-04T11:15+08:00",
+   "query": "老街",
+   "url": "https://today.line.me/tw/v3/posts/list/article/q365B9",
+   "resolved": true
+  },
+  {
    "title": "台東新地標！康橋慢旅5亮點：平價商旅、文青建築鄰近鐵花商圈",
    "google_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFNtVmZsSDRfMlFDN2dLZ3dVZV9nX2owdE1xYl8temhCU2todVJoUTl2OHoteEtNM1VoWExPSlhEbUpaV2QtaW54U08yanVKVWVPMGJpeHkwb0hlVl9SaUVyamdwY09vVGEwOXU3X3IxRlVZczNkNXpNLUhiVFB1UWs4dExDUE1kSXZJVzc5QTJqZkxTVlJMSlBheGFPcThOMXQ2T21QbWxCb0U?oc=5",
    "source": "Bella.tw儂儂",
@@ -160,26 +172,6 @@
    "published_at": "2026-12-04T08:30+08:00",
    "query": "商圈",
    "url": "https://www.bella.tw/articles/travel&foodies/61462/taitung-new-landmark-affordable-hotel-kindness-day-hotel",
-   "resolved": true
-  },
-  {
-   "title": "討論牆 | 師大商圈轎車直撞! 婦倒地一度無呼吸心跳 麻醉師救援",
-   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VRFpkYjVwdklmQ1UxUGRuazBMd3pwWUlfM1JGd2pKVmRydG9oUEJIU0VQMUI0STQ4N1dUV01kN3RaalExOWJROVNsTXNZVGplOU93bEluQkFTRmJVbVBpMWtvUzQ?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-04T05:50+08:00",
-   "query": "商圈",
-   "url": "https://today.line.me/tw/v3/posts/list/article/EXOyPWa",
-   "resolved": true
-  },
-  {
-   "title": "討論牆 | 高雄一日遊｜旗津不只逛老街！爆漿蕃薯椪、隱藏版老宅咖啡廳、燈塔限定甜點必收",
-   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuSXBrbzYxSjA4VFV6dFRkanZlSmdlMU9zZFNfZk5kTk5zUDR6eGlPbXhYNk45TzgxT2R2UU1iNGp6dkhQQjI4MkZheXlESzhrVVpIMjNjZ2NnTExIU21jY0tTalc?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-04T03:02+08:00",
-   "query": "老街",
-   "url": "https://today.line.me/tw/v3/posts/list/article/yzGjjrB",
    "resolved": true
   },
   {
@@ -200,16 +192,6 @@
    "published_at": "2026-12-04T02:08+08:00",
    "query": "老街",
    "url": "https://finance.ftvnews.com.tw/news/detail/2026C03W0186",
-   "resolved": true
-  },
-  {
-   "title": "討論牆 | 拒檳宣導走入廟宇商圈 奪獎",
-   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5dGhHMzgxYkJJaDBwR3VyLW03c1ZNdTFFY0d5Q2xUekkyczBsOFdrT21EdUt0dzY5cDdaVi1TWlhvVXE0TGZkNkVUcDZyS1ZISHg1YWZfOGFMSVZ2b2FmbUg4TUg?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-03T22:44+08:00",
-   "query": "商圈",
-   "url": "https://today.line.me/tw/v3/posts/list/article/9mwgJje",
    "resolved": true
   },
   {
@@ -420,26 +402,6 @@
    "published_at": "2026-12-02T23:00+08:00",
    "query": "老街",
    "url": "https://www3.nhk.or.jp/nhkworld/zt/shows/5109008/",
-   "resolved": true
-  },
-  {
-   "title": "桃園捷運綠線首波通車，對藝文特區周邊商圈有何影響？",
-   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHN6ZWdqd0F5NWdFN3Q4ekdTelpTVFRWLW5UX2RTN0VfRzkyeGpKcnAwZnhtU2N4aXBhODU2Y2hNMTVlMDEtb0dZb1dKRTJfbVQ4dHpGVXNfOHg0aUNqbVdkY09XTEdfSVJfa3JMSWh0WDNZM0xBemNWQ2JHaTdNdGVGbXdqeEZRYTNqNWVNS3A1TjVKWnE0c0s3aVhnQ1hJV1Q5cWE5SWs?oc=5",
-   "source": "Bella.tw儂儂",
-   "source_site": "https://www.bella.tw",
-   "published_at": "2026-12-02T19:32+08:00",
-   "query": "商圈",
-   "url": "https://www.bella.tw/articles/aigc/answer/%E6%A1%83%E5%9C%92%E6%8D%B7%E9%81%8B%E7%B6%A0%E7%B7%9A-60750518",
-   "resolved": true
-  },
-  {
-   "title": "西門in89豪華影城變身成「日新威秀」 公平會：刺激商圈發展！不禁止結合| 產業",
-   "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xa0Nkekt4dXNHLWw1VUJkNngxNHhFaEE3YkhranVoYmFJQWJqR1ZpYmNlVUg2SUxScC1ObmNfMjJQYXJCbWd0aXUwM3lCbEliUGxoRllvU2U4X0VK?oc=5",
-   "source": "太報 TaiSounds",
-   "source_site": "https://www.taisounds.com",
-   "published_at": "2026-12-02T19:03+08:00",
-   "query": "商圈",
-   "url": "https://www.taisounds.com/news/content/77/313166",
    "resolved": true
   }
  ]
