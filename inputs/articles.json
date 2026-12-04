@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T07:17:28+08:00",
+ "fetched_at": "2026-12-04T09:15:34+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-04T05:02+08:00",
@@ -11073,6 +11073,67 @@
    "image": "https://mknews.com.tw/wp-content/uploads/2024/04/cropped-%E7%B0%A1%E5%A0%B11-1.jpg",
    "image_checked": true,
    "date_hint": "2026-12-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://life.tw/article/大葉高島屋暖聚聖誕登場-巨型聖誕樹與dozo寶寶列車亮相-3247552": {
+   "checked_at": "2026-12-04T09:15+08:00",
+   "status": "error",
+   "error": "'ascii' codec can't encode characters in position 13-23: ordinal not in range(128)"
+  },
+  "https://www.msn.com/zh-tw/travel/%E9%85%92%E5%90%A7%E8%88%87%E9%A4%90%E5%BB%B3/%E6%B7%A1%E6%B0%B4%E7%B4%AB%E8%97%A4%E8%8A%B1%E6%B5%B7%E8%88%87%E8%80%81%E8%A1%97%E7%BE%8E%E9%A3%9F%E4%B8%80%E6%97%A5%E9%81%8A/vi-AA1FUJEA": {
+   "checked_at": "2026-12-04T09:15+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.bella.tw/articles/travel&foodies/61462/taitung-new-landmark-affordable-hotel-kindness-day-hotel": {
+   "checked_at": "2026-12-04T09:15+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://money.udn.com/money/story/5638/9913892": {
+   "checked_at": "2026-12-04T09:15+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T10:01+08:00",
+   "site_name": "經濟日報",
+   "description": "百年傳奇西門町可謂完美地域，集各項優勢和繁華於一身，工商業地產相當活絡，尢其商辦大樓更是水漲高。西門町新世界大樓更是著名和具指標性的門戶地標。此次業主委託戴德梁行辦理公開標售作業，稀有完整產權、絕版全棟釋出。未演先轟動、眾所矚目的西門町新世界大樓震撼登場，將於116年1月29日進行開標作業，歡迎有意買家踴躍投標。 台北",
+   "cities": {
+    "台北市": 8
+   },
+   "districts": [
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 1573,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35572593.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=714&sl=W&fw=1050&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://mknews.com.tw/2026/11/1025638/": {
+   "checked_at": "2026-12-04T09:15+08:00",
+   "status": 200,
+   "published_at": "2026-11-28T20:09+08:00",
+   "site_name": "天天上新聞",
+   "description": "【今傳媒/記者李祖東報導】 上周高雄演唱會吸引超過 15 萬 … Read More",
+   "cities": {
+    "高雄市": 15
+   },
+   "districts": [
+    "在地商圈（南投縣）",
+    "中央公園商圈（高雄市）"
+   ],
+   "body_chars": 1327,
+   "image": "https://mknews.com.tw/wp-content/uploads/2024/04/cropped-%E7%B0%A1%E5%A0%B11-1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-28",
    "date_hint_from": "原文時間"
   }
  }
