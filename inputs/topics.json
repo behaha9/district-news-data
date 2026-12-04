@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T12:17:19+08:00",
+ "updated_at": "2026-12-04T16:50:27+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -9,12 +9,66 @@
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
     {
+     "title": "叫10桶來2桶！大桶沙拉油仍缺貨價格飆 卓榮泰：超過1200元不合理要查",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwd1BsdndQUHZYNzM4d1dKUzVWUldtNGlrTXQ5OFpval9TMlViNGZQLUgxbjNHODc3Vi1wSElUMkdSbWhGYTJ1YjgwcVJQTFFSRlZaX1Q1N0Y1emFqRGVWM3NQTDc4Zw?oc=5",
+     "source": "鏡週刊Mirror Media",
+     "published_at": "2026-12-04T15:32+08:00",
+     "url": "https://www.mirrormedia.mg/story/20261204-181fin-153250",
+     "resolved": true
+    },
+    {
+     "title": "自助餐用的竟是棕櫚油？外食族心梗風險恐增",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNZ3R3SjFvdU1iVGl1dVRvcUN3WkFBaXFNWmlYcHZqUnJSRXNyMGl6dU1SRzBPQXRrUmU0WjFFLU42ZVRUS1JZWEJiZktoblphN3pZakFtRWFRMmJoQThIbUtqblRORGljb3ZPa2E0MmtEdl9YNVZwajhUWHp4NXhlUUwxRTJPdWZOOW5KVEhoc01DczgzSG83UVlKR0pIWEhvcjBTaElnWUtDTWM5YU0yOG9jTFFMTEFlRm5aWlRjQ1lyUHNnZHQ0U3BGZ1J3djh1enh2MWs0NGV5bGcxaDBnZ1ZPVW10d1d6dEVnMFVyRFZfWE10ZTl2LU9tSjM2NTdlb1JscUIyU00ydFp2OEI0NWNxSS1HYk16MmNRUFphQkpSUy1YdWxUcC1UQmJRMW4wSlVPNzVhci0?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-04T15:21+08:00",
+     "url": "https://tw.news.yahoo.com/%E8%87%AA%E5%8A%A9%E9%A4%90%E7%94%A8%E7%9A%84%E7%AB%9F%E6%98%AF%E6%A3%95%E6%AB%9A%E6%B2%B9-%E5%A4%96%E9%A3%9F%E6%97%8F%E5%BF%83%E6%A2%97%E9%A2%A8%E9%9A%AA%E6%81%90%E5%A2%9E-070658771.html",
+     "resolved": true
+    },
+    {
+     "title": "沙拉油缺貨大桶裝漲至1300元 卓榮泰要求查價：超過1200元不合理",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMigANBVV95cUxOUkhMd3d2ZmoycmYzbmlSWWI0UGtyUmNhMVNKdXZHN3g4T3lxMXZVSDNFclI5WWlYcDF1U2JCZHpTR3JBZE0zdC1ha1dFbk4yU3Bub2lmdG5iLVRlMk1HbGY0ajAxOTJGUVgyVUxyTGNWNUtBdFd3VUtMQ3RTUDhXYVRBS3ZPeDVDX05QRnpUMmFTbFRCRU5FVHdiVXIzQzFNQnBucGJHN2l2cjAzd19WQ09EUGMzLV9RSU5QajhWUGtKQmE4cVp2dzNQR2FXTHNoUzJYbUp6YVgzLXRsMDFPQWF1V2ZjZUhHWWcyTFpXSHVoWW1POGIzZXNOUFBBT2thRy14Zzc3dUtnT01IdTdwYnpYblZGZXpjTVh4MEZvSDQ5ZFV3NmhvcVJmWXJmd3RuNG9nTHpyR3ZhbndBY2FlalpDLTd2aHlpeXdzV3Z5cXFsdTg0RDZMenRBM0g4Q0RGMFhoOVNHcUpuRmpjbkgzX0lsaWlUdGR0ZkNpZ2xSaHU?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-04T15:08+08:00",
+     "url": "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E5%A4%A7%E6%A1%B6%E8%A3%9D%E6%BC%B2%E8%87%B31300%E5%85%83-%E5%8D%93%E6%A6%AE%E6%B3%B0%E8%A6%81%E6%B1%82%E6%9F%A5%E5%83%B9-%E8%B6%85%E9%81%8E1200%E5%85%83%E4%B8%8D%E5%90%88%E7%90%86-065106056.html",
+     "resolved": true
+    },
+    {
+     "title": "大桶沙拉油缺貨飆1300元 卓榮泰：破1200元不合理 請公平會查處",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PWG5tNXJWaTFLMk80Y3JMOUh5Smp3YThDYWpCVWE2aXJWamhYOUdYTUtKZllwb2VtcDN5VkVGODZJRjR0SnZXRVpJdzN0TXZvendhQ1NR0gFWQVVfeXFMUHFQU3FOeDhuTUtkdDMwQ2hocHpYZzd1VU5ETmxrVTFrUVNSOVBWeXJVd1FPQkE0OGlqWVk4RmdGSmZxUm5JcVJjV1FfM3JYUWpTbVpVS2c?oc=5",
+     "source": "UDN",
+     "published_at": "2026-12-04T13:57+08:00",
+     "url": "https://udn.com/vote2026/story/6656/9920203",
+     "resolved": true
+    },
+    {
      "title": "業者指沙拉油價升 卓榮泰：供應量足夠 籲業者採分批進貨",
      "kind": "店家相關",
      "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yRzFQckkyQW1TNVZmR2xUaGowbFZ3SmlESUpINW5uZHZsTHl5RkJzam81UTVFSUw1a01XTmVPLXExaDhweWRfdmc0bkVqcnpmSTJ2bUcwY20?oc=5",
      "source": "Rti 中央廣播電臺",
      "published_at": "2026-12-04T11:44+08:00",
      "url": "https://www.rti.org.tw/news?uid=3&pid=1055506",
+     "resolved": true
+    },
+    {
+     "title": "討論牆 | 中聯沙拉油「苯駢芘」超標原因？ 台大教授：恐和進口黃豆有關",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yVnVkTktjZmM2WnBuYm9hZU5BblQybEhTM09aeDdUdDBHZERIYW5ER19Vc2M1N3VTN0ViMmktcE1Ud2FsR195aWt5UjZRMElfTVloYnp4Z1J0VjZEcTI4d0RkWEM?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-04T05:13+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/7N1rv5m",
+     "resolved": true
+    },
+    {
+     "title": "討論牆| 沙拉油價格降不下來！換個角度想，我們該投資黃豆嗎？｜芷娟、峰哥｜人人都能學會ETF",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kdFBrMENWa0M2b25QSkQ2bzl3YnZhOGYwMVN5VnJUSllRSUpHUGt4U3Q1ZnhSZVRGWldBZFYwZEVBb1dvZUU1czlsQWR2UXptX3c0UlZDNGlNWkczbGlHV21hLUU?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-03T21:01+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/Vx6w1wB",
      "resolved": true
     },
     {
