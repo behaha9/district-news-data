@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-04T20:57:22+08:00",
+  "updated_at": "2026-12-05T07:30:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -39,7 +39,11 @@
             "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E5%A4%A7%E6%A1%B6%E8%A3%9D%E6%BC%B2%E8%87%B31300%E5%85%83-%E5%8D%93%E6%A6%AE%E6%B3%B0%E8%A6%81%E6%B1%82%E6%9F%A5%E5%83%B9-%E8%B6%85%E9%81%8E1200%E5%85%83%E4%B8%8D%E5%90%88%E7%90%86-065106056.html",
             "https://udn.com/vote2026/story/6656/9920203",
             "https://udn.com/news/story/6656/9920080",
-            "https://money.udn.com/money/story/7307/9920080?from=edn_related_storybottom"
+            "https://money.udn.com/money/story/7307/9920080?from=edn_related_storybottom",
+            "https://www.chinatimes.com/newspapers/20261205000405-260121",
+            "https://n.yam.com/Article/20261204772962",
+            "https://today.line.me/tw/v3/posts/list/article/Vx6QGN1",
+            "https://www.ctwant.com/article/509899/"
           ]
         },
         {
@@ -98,7 +102,8 @@
           "representative": "https://www.ftvnews.com.tw/news/detail/2026B14F04M1",
           "urls": [
             "https://www.ftvnews.com.tw/news/detail/2026B14F04M1",
-            "https://today.line.me/tw/v3/article/vXLRQ2j"
+            "https://today.line.me/tw/v3/article/vXLRQ2j",
+            "https://today.line.me/tw/v3/posts/list/article/vXLRQ2j"
           ]
         },
         {
@@ -640,6 +645,22 @@
             "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qWWdNNWF5bjBpV2d0WmoxdEtqOHpBRGNkTl9JeTJ2SnlzTGl1RVpNb2tOZk1YVVJzOFdyQ1c3alN6b09MTHFPU0RKeWRVS3FpcF9zM0xzeVR6c3Z5NnQw?oc=5",
             "https://www.chinatimes.com/realtimenews/20261124002956-260405"
           ]
+        },
+        {
+          "id": "20261204-legislator-tu-supply",
+          "representative": "https://n.yam.com/Article/20261204309704",
+          "note": "立委涂權吉要求緊盯食用油調度，確保年節前價格回歸合理",
+          "urls": [
+            "https://n.yam.com/Article/20261204309704"
+          ]
+        },
+        {
+          "id": "20261204-chunglien-resume-rejected-cause",
+          "representative": "https://today.line.me/tw/v3/posts/list/article/DRmv7mp",
+          "note": "中聯油脂復工申請遭駁回，中市府指苯駢芘超標原因未明、欠缺成效驗證",
+          "urls": [
+            "https://today.line.me/tw/v3/posts/list/article/DRmv7mp"
+          ]
         }
       ],
       "exclude": [
@@ -734,6 +755,10 @@
         {
           "url": "https://life.tw/article/%E8%8B%A6%E8%8C%B6%E6%B2%B9%E5%B9%B4%E4%BE%9B%E6%87%89%E9%87%8F%E5%83%85%E7%B4%84%E5%8D%83%E5%99%B8-%E7%B1%BD%E7%86%8A%E5%AF%B6%E7%9E%84%E6%BA%96%E9%AB%98%E5%96%AE%E5%83%B9%E6%A4%8D%E7%89%A9%E6%B2%B9%E5%B8%82%E5%A0%B4-%E5%BE%9E%E9%A3%9F%E7%94%A8%E6%B2%B9-3241348",
           "reason": "單一業者植物油品牌經營報導，與食用油供應議題無關"
+        },
+        {
+          "url": "https://today.line.me/tw/v3/posts/list/article/j7Kgo9L",
+          "reason": "國外新聞（俄羅斯油荒），與食用油議題無關"
         }
       ]
     }
