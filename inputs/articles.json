@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T20:51:12+08:00",
+ "fetched_at": "2026-12-04T21:34:53+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-04T18:42+08:00",
@@ -11290,6 +11290,103 @@
    "image_checked": true,
    "date_hint": null,
    "date_hint_from": null
+  },
+  "https://n.yam.com/Article/20261204309704": {
+   "checked_at": "2026-12-04T21:34+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T21:18+08:00",
+   "site_name": "蕃新聞",
+   "description": "【記者葉志成 ／桃園報導】中聯油脂因食安問題自今年 7 月停工至今已超過 5 個月，由於該廠原本供應",
+   "cities": {
+    "桃園市": 2,
+    "雲林縣": 2
+   },
+   "districts": [],
+   "body_chars": 1205,
+   "image": "https://ni.yam.com/20261204/f_29939511_1-da129261d3b03a62.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.bnext.com.tw/article/93325/shin-kong-mitsukoshi-nanxi-strategy": {
+   "checked_at": "2026-12-04T21:34+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T15:38+08:00",
+   "site_name": "數位時代 BusinessNext",
+   "description": "新光三越南西店為全台第一家分店，開業超過 30 年卻繼續成長，且主業種坪效在新光體系名列前茅，怎麼做到？",
+   "cities": {
+    "台北市": 6,
+    "台中市": 2,
+    "台南市": 1
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 4000,
+   "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-11/n7ts-1796007469.jpg?w=1200&output=webp",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.fountmedia.io/article/451393": {
+   "checked_at": "2026-12-04T21:34+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "放言Fount Media",
+   "description": "（中央社記者黃旭昇新北4日電）新北市三峽區長福橋光雕點燈活動今天晚間登場，市府表示，長福橋串聯河濱自行車道、清水祖師廟及三峽老街等景點，點燈後豐富夜間觀光與體驗三峽之美，盼帶動周邊商圈夜經濟。",
+   "cities": {
+    "新北市": 10
+   },
+   "districts": [],
+   "body_chars": 485,
+   "image": "https://fountmedia.s3.ap-northeast-1.amazonaws.com/article/03/93/451393_1234.webp?v=1796388425",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.cna.com.tw/news/aloc/202612040284.aspx": {
+   "checked_at": "2026-12-04T21:34+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T20:47+08:00",
+   "site_name": "中央社 CNA",
+   "description": "新北市三峽區長福橋光雕點燈活動今天晚間登場，市府表示，長福橋串聯河濱自行車道、清水祖師廟及三峽老街等景點，點燈後豐富夜間觀光與體驗三峽之美，盼帶動周邊商圈夜經濟。",
+   "cities": {
+    "新北市": 7
+   },
+   "districts": [],
+   "body_chars": 625,
+   "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261204/1349x900_wmkn_0_C20261204000145.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.pts.org.tw/article/838697": {
+   "checked_at": "2026-12-04T21:34+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T21:06+08:00",
+   "site_name": "公視新聞 PNN",
+   "description": "中東戰火留下的創傷，持續影響當地兒童的生活與受教權。黎巴嫩境內的敘利亞難民，因為家園遭到摧毀，加上返鄉路費高昂，即使政權更迭2年，仍不敢輕易回家，孩子們被迫失學，甚至得打工分擔家計。而在加薩，戰火讓學童中斷學習超過3年，儘管超過95%的校舍受損，新學年開始，家長仍牽著孩子走進校園或臨時教室。歷經漫長等待，終於能再次背起",
+   "cities": {},
+   "districts": [],
+   "body_chars": 902,
+   "image": "https://news-data.pts.org.tw/media/303910/conversions/KVl5vQhyGIDSsXljhX8ELGRrIRCqEpw6r4TXaDEZ-og_jpg.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
+  },
+  "https://utravel.com.hk/news/detail/20122400/%E6%97%A5%E6%9C%AC%E6%93%AC%E6%96%A5%E6%95%B8%E7%99%BE%E5%84%84%E6%97%A5%E5%9C%93%E6%95%91%E9%A4%90%E9%A3%B2%E6%A5%AD-%E5%9B%A0%E6%87%89%E5%A0%82%E9%A3%9F%E7%A8%85%E7%8E%87%E7%B6%AD%E6%8C%81-%E6%8E%A8%E5%95%86%E5%BA%97%E8%A1%97%E5%84%AA%E6%83%A0%E5%88%B8%E5%90%B8%E5%AE%A2": {
+   "checked_at": "2026-12-04T21:34+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T12:54+08:00",
+   "site_name": "UTravel 旅遊網站",
+   "description": "因應日本飲食料品擬減消費稅，堂食稅率仍維持10%恐削弱競爭力。日本政府計劃撥款數百億日圓，資助商店街舉辦活動及派發優惠券以刺激消費。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 573,
+   "image": "https://resource02.ulifestyle.com.hk/ulcms/content/article/thumbnail/1280x720/2026/12/20261204125319_ec516c3572d4c9afee706a91269303ddf96c2fee.png",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
   }
  }
 }
