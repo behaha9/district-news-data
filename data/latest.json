@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T12:18:24+08:00",
+ "generated_at": "2026-12-04T16:56:39+08:00",
  "items": [
   {
    "id": "20261204-qinmei-cosmed",
@@ -23,6 +23,11 @@
      "outlet": "富比士地產王",
      "url": "https://www.fbs168.com/news/11398-uni-president-leases-taichung-store-to-cosmed-for-decade",
      "published_at": "2026-12-04T12:05:00+08:00"
+    },
+    {
+     "outlet": "ETtoday房產雲",
+     "url": "https://house.ettoday.net/news/3283307",
+     "published_at": "2026-12-04T11:39:00+08:00"
     },
     {
      "outlet": "ETtoday房產雲",
@@ -57,6 +62,30 @@
     }
    ],
    "image": "https://2024-dailyview.s3.ap-northeast-1.amazonaws.com/shared_image/2026/11/a186c75ec2167f597448ad553f6fdfe2a718f6e50bc584b66971e571e0271f3a.webp"
+  },
+  {
+   "id": "20261204-xinpu-tile-fall",
+   "title": "板橋新埔捷運站旁大樓外牆磁磚掉落，險砸中人車",
+   "summary": "新北市板橋新埔捷運站商圈一棟大樓7樓外牆磁磚突然掉落，警方獲報到場確認無人受傷。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-04T00:00:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "新埔捷運站商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "EBC 東森新聞",
+     "url": "https://www.msn.com/zh-tw/news/other/%E6%9C%80%E6%96%B0-%E6%96%B0%E5%9F%94%E6%8D%B7%E9%81%8B%E7%AB%99%E5%95%86%E5%9C%88%E4%BA%BA%E6%BD%AE%E5%A4%9A-%E5%A4%A7%E6%A8%93%E7%A3%81%E7%A3%9A%E5%B4%A9-%E9%9A%AA%E7%A0%B8%E4%BA%BA%E8%BB%8A-newsebc/vi-AA2iQKgW",
+     "published_at": "2026-12-04T00:00:00+08:00"
+    }
+   ]
   },
   {
    "id": "20261203-yingge-center-renovation",
@@ -2742,31 +2771,6 @@
    ],
    "admin_note": "中央公園商圈為115年補助名單，演唱會期間店家串聯活動可留意作為執行佐證或成效參考。",
    "image": "https://allnewstp.s3.ap-east-2.amazonaws.com/img/news/aFlkOVsmGqvpLif9zyIQ1QcC0SFSb2qVkPOOcTBA.jpg"
-  },
-  {
-   "id": "20261120-chiayi-chuiyang-pokemon-tree",
-   "title": "嘉義垂楊商圈出現9米高寶可夢耶誕樹，百貨業者營造節慶氛圍",
-   "summary": "嘉義市百貨業者在垂楊商圈打造9米高寶可夢耶誕樹，以燈飾與精靈球裝飾為商圈增添節慶氣氛。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-11-20T12:21:00+08:00",
-   "cities": [
-    "嘉義市"
-   ],
-   "districts": [
-    {
-     "name": "垂楊商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5647352",
-     "published_at": "2026-11-20T12:21:00+08:00"
-    }
-   ],
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/11/20/5647352_1_1.jpg"
   }
  ],
  "discussions": []

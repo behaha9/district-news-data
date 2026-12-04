@@ -1,16 +1,27 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-04T12:25:00+08:00",
+  "updated_at": "2026-12-04T16:56:39+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
         {
+          "id": "20261204-bap-cause-ntu",
+          "note": "台大教授談中聯沙拉油苯駢芘超標原因，指恐與進口黃豆有關",
+          "representative": "https://today.line.me/tw/v3/posts/list/article/7N1rv5m",
+          "urls": [
+            "https://today.line.me/tw/v3/posts/list/article/7N1rv5m"
+          ]
+        },
+        {
           "id": "20261204-premier-oil-supply",
-          "note": "行政院長卓榮泰回應沙拉油價升，稱供應量足夠，籲業者分批進貨",
+          "note": "行政院長卓榮泰回應沙拉油價升，稱供應量足夠、籲分批進貨，並指大桶逾1200元不合理要查",
           "representative": "https://www.rti.org.tw/news?uid=3&pid=1055506",
           "urls": [
-            "https://www.rti.org.tw/news?uid=3&pid=1055506"
+            "https://www.rti.org.tw/news?uid=3&pid=1055506",
+            "https://www.mirrormedia.mg/story/20261204-181fin-153250",
+            "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E5%A4%A7%E6%A1%B6%E8%A3%9D%E6%BC%B2%E8%87%B31300%E5%85%83-%E5%8D%93%E6%A6%AE%E6%B3%B0%E8%A6%81%E6%B1%82%E6%9F%A5%E5%83%B9-%E8%B6%85%E9%81%8E1200%E5%85%83%E4%B8%8D%E5%90%88%E7%90%86-065106056.html",
+            "https://udn.com/vote2026/story/6656/9920203"
           ]
         },
         {
@@ -693,6 +704,14 @@
         {
           "url": "https://www.chinatimes.com/realtimenews/20261203001876-260418",
           "reason": "一般健康飲食提醒，與食用油供應議題無關"
+        },
+        {
+          "url": "https://tw.news.yahoo.com/%E8%87%AA%E5%8A%A9%E9%A4%90%E7%94%A8%E7%9A%84%E7%AB%9F%E6%98%AF%E6%A3%95%E6%AB%9A%E6%B2%B9-%E5%A4%96%E9%A3%9F%E6%97%8F%E5%BF%83%E6%A2%97%E9%A2%A8%E9%9A%AA%E6%81%90%E5%A2%9E-070658771.html",
+          "reason": "飲食健康衛教，與本次食用油供應事件無關"
+        },
+        {
+          "url": "https://today.line.me/tw/v3/posts/list/article/Vx6w1wB",
+          "reason": "理財節目討論，與事件無關"
         }
       ]
     }
