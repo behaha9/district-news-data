@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T21:34:50+08:00",
+ "updated_at": "2026-12-05T07:17:26+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,33 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "大桶沙拉油漲至1300元 卓揆喊查",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84UkZvdXdxQkVUMFdFQ1g2UUhSamRqY3FBU0xrOXBwZWtVdzMxZjQ2ZGh2SFNacGQtOXpHWXRMY2RGTzhDS1NWdklJd0RwYUliOHM5Y3laVU9MYmhpOE5Qc2ZSeXR1cW9BMmNn?oc=5",
+     "source": "中時新聞網",
+     "published_at": "2026-12-05T04:10+08:00",
+     "url": "https://www.chinatimes.com/newspapers/20261205000405-260121",
+     "resolved": true
+    },
+    {
+     "title": "討論牆 | 得油者得天下!桶裝沙拉油漲又缺 便當店哀號:只能撐4天",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrQ3BTdU9oVlZNZGZzdHZ0RE4wd1JiZFhkMURyV2k2dUVjRVFKc01CWFV3QzJVdTFISVdtOFFDSnRUMGllWHJ1aUxkcnM2RHRweXBCTkktdXdqLVhQbVh4VnBNZ2g?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-05T00:23+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/vXLRQ2j",
+     "resolved": true
+    },
+    {
+     "title": "桶裝沙拉油漲到1300元？卓榮泰：提供資料一定查",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtMlRZMzJocXJrN0NSME1OLWZLZzdZc2s0QlZfTFZzeEwtT1l0UTBOM1FmclVfWHRENkg1MVp1SU0tU2NhbGtuZFNrU25GSFdhRWc?oc=5",
+     "source": "蕃新聞",
+     "published_at": "2026-12-04T23:35+08:00",
+     "url": "https://n.yam.com/Article/20261204772962",
+     "resolved": true
+    },
     {
      "title": "食安危機不該由基層買單！立委涂權吉緊盯食用油調度 確保年節前價格回歸合理",
      "kind": "價格動態",
@@ -24,6 +51,15 @@
      "source": "公視新聞",
      "published_at": "2026-12-04T20:35+08:00",
      "url": "https://news.pts.org.tw/article/838693",
+     "resolved": true
+    },
+    {
+     "title": "討論牆 | 叫10桶來2桶！大桶沙拉油仍缺貨價格飆 卓榮泰：超過1200元不合理要查",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQMnRjTEk2RUwtWVJrRURzSGw5Zk1ydkRNZzJLSmhzbFR6TUtOQm1rdVFXcEQteTc1MnBMU2lYYjgtOWdiS2YwWlRZRk9oWDRMSHZLN1ZBUDIwWFFTREMzektjOXo?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-04T17:11+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/Vx6QGN1",
      "resolved": true
     },
     {
@@ -60,6 +96,24 @@
      "source": "Yahoo新聞",
      "published_at": "2026-12-04T15:08+08:00",
      "url": "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E5%A4%A7%E6%A1%B6%E8%A3%9D%E6%BC%B2%E8%87%B31300%E5%85%83-%E5%8D%93%E6%A6%AE%E6%B3%B0%E8%A6%81%E6%B1%82%E6%9F%A5%E5%83%B9-%E8%B6%85%E9%81%8E1200%E5%85%83%E4%B8%8D%E5%90%88%E7%90%86-065106056.html",
+     "resolved": true
+    },
+    {
+     "title": "沙拉油缺貨大桶裝漲至1300元　卓榮泰要求查價：超過1200元不合理 | 政治 | CTWANT",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyVWU2QXg1cy1FZlEweTNvUFBBb2FXQzlyTmlkTmRTUHBuczJqRm5sWmtvSUhZT1VkaGVMUnR2dXVQaERrRUNRalVHS0IyRnPSAVRBVV95cUxQdUU0UENGS29uZ3E0QzB2VGItS0hKYmRjS1UtMmNseGVPdkdrR09yQnB2OWhXelNJcDU3OUVjU1B3M0N3TFVHZVB2cU5iQlBFcW01aE4?oc=5",
+     "source": "CTWANT",
+     "published_at": "2026-12-04T14:51+08:00",
+     "url": "https://www.ctwant.com/article/509899/",
+     "resolved": true
+    },
+    {
+     "title": "討論牆 | 中聯油脂申請復工遭駁回 中市府：苯駢芘超標原因未明、欠缺成效驗證",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwMk9NVXZUdFRtRTlIbi13N1lBTGdIWWJDTXpBQmx3bFVnd0dJNTNVNHliVFltYXhDcFh4YWNJWXZ4VzQ0S2RyVnd3NGc1OS14dENONzFnaFV0eDF1akhFblg1N0o?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-04T14:34+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/DRmv7mp",
      "resolved": true
     },
     {
@@ -105,6 +159,15 @@
      "source": "LINE TODAY",
      "published_at": "2026-12-04T05:13+08:00",
      "url": "https://today.line.me/tw/v3/posts/list/article/7N1rv5m",
+     "resolved": true
+    },
+    {
+     "title": "討論牆 | 烏軍狂轟煉油廠！俄羅斯鬧油荒擬進口燃料 克里米亞宵禁",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tVlM4VDdDc3F1VlJUZTRKLV9fc3FlN3l1bmFweldDaFFIcHNRUEZjS2NjV1FuU2gtRUh4LVkyQTU0VHBRbnlVNTJVTGktVk5YVXp3aGNzM29YSDFvQkxIZ2pxckg?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-04T03:37+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/j7Kgo9L",
      "resolved": true
     },
     {
