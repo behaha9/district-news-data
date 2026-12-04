@@ -1,7 +1,63 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T07:23:37+08:00",
+ "generated_at": "2026-12-04T12:18:24+08:00",
  "items": [
+  {
+   "id": "20261204-qinmei-cosmed",
+   "title": "台中勤美商圈藥妝店換手，統一超自有店面租予康是美",
+   "summary": "報導指台中勤美商圈美村路一段原屈臣氏撤出，統一超2023年購入的店面改由旗下康是美承租進駐。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-04T12:05:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    {
+     "name": "勤美商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "富比士地產王",
+     "url": "https://www.fbs168.com/news/11398-uni-president-leases-taichung-store-to-cosmed-for-decade",
+     "published_at": "2026-12-04T12:05:00+08:00"
+    },
+    {
+     "outlet": "ETtoday房產雲",
+     "url": "https://www.msn.com/zh-tw/money/%E4%B8%80%E8%88%AC/4-47%E5%84%84%E5%BA%97%E9%9D%A2%E7%95%99%E7%B5%A6%E8%87%AA%E5%AE%B6%E4%BA%BA-%E5%BA%B7%E6%98%AF%E7%BE%8E%E7%A0%B84285%E8%90%AC%E5%8D%A1%E4%BD%8D%E5%8B%A4%E7%BE%8E%E5%95%86%E5%9C%88/ar-AA2iPPkm",
+     "published_at": "2026-12-04T00:00:00+08:00"
+    }
+   ],
+   "image": "https://storage.googleapis.com/inhom-b2b-tools-fbs-assets/uploads/news/IMG_9582_1796357117_og.jpg"
+  },
+  {
+   "id": "20261204-dailyview-district-rank",
+   "title": "網路聲量調查：全臺十大熱門商圈排名出爐，逢甲居首",
+   "summary": "網路溫度計調查指臺中逢甲商圈以逾15萬筆網路聲量居首，淡水老街等亦入榜。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-04T11:38:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    {
+     "name": "逢甲商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "逢甲商圈為115年補助名單，網路聲量排名報導可留意作為活動成效參考。",
+   "sources": [
+    {
+     "outlet": "網路溫度計",
+     "url": "https://dailyview.tw/popular/detail/34234",
+     "published_at": "2026-12-04T11:38:00+08:00"
+    }
+   ],
+   "image": "https://2024-dailyview.s3.ap-northeast-1.amazonaws.com/shared_image/2026/11/a186c75ec2167f597448ad553f6fdfe2a718f6e50bc584b66971e571e0271f3a.webp"
+  },
   {
    "id": "20261203-yingge-center-renovation",
    "title": "鶯歌同慶市民活動中心改造啟用，盼活化老街城市美學",
@@ -248,6 +304,11 @@
      "outlet": "太報 TaiSounds",
      "url": "https://www.taisounds.com/news/content/96/313038",
      "published_at": "2026-12-02T10:46:00+08:00"
+    },
+    {
+     "outlet": "經濟日報",
+     "url": "https://money.udn.com/money/story/5638/9913892",
+     "published_at": "2026-12-02T10:01:00+08:00"
     },
     {
      "outlet": "蕃新聞",
@@ -1144,6 +1205,11 @@
     {
      "outlet": "今傳媒 JNEWS",
      "url": "https://focusnews.com.tw/2026/11/736606/",
+     "published_at": "2026-11-28T00:00:00+08:00"
+    },
+    {
+     "outlet": "天天上新聞",
+     "url": "https://mknews.com.tw/2026/11/1025638/",
      "published_at": "2026-11-28T00:00:00+08:00"
     },
     {
@@ -2701,30 +2767,6 @@
     }
    ],
    "image": "https://img.ltn.com.tw/Upload/news/600/2026/11/20/5647352_1_1.jpg"
-  },
-  {
-   "id": "20261120-yilan-shennong-expand",
-   "title": "宜蘭神農商圈謀擴大範圍，張勝德提出四項會勘結論",
-   "summary": "宜蘭新聞網報導神農商圈爭取擴大範圍，張勝德就會勘提出四項結論（內文未能讀取，依標題整理）。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-11-20T09:39:00+08:00",
-   "cities": [
-    "宜蘭縣"
-   ],
-   "districts": [
-    {
-     "name": "神農商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "宜蘭新聞網",
-     "url": "https://www.travelnews.tw/news/%E7%A5%9E%E8%BE%B2%E5%95%86%E5%9C%88%E6%8B%9A%E6%93%B4%E5%8D%80%E3%80%80%E5%BC%B5%E5%8B%9D%E5%BE%B7%E6%8F%90%E5%9B%9B%E9%A0%85%E6%9C%83%E5%8B%98%E7%B5%90%E8%AB%96/",
-     "published_at": "2026-11-20T09:39:00+08:00"
-    }
-   ]
   }
  ],
  "discussions": []
