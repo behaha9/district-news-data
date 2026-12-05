@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T10:57:17+08:00",
+ "updated_at": "2026-12-05T16:07:10+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,15 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "卓榮泰要求查大桶沙拉油價格 (圖)",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQejJXb3lmczZHbVJnZjJQN0haNndiMC01b25QVTRGdDRPcTdveGZwMGZpTEY1cUxkaUtSNXpnRXJSc3gzSWxpQllxajd1S1NBZWctRWtjZHpqTXdVZFBuSFJpcHI5Z3NIZEEtcUJSbTlzcUN6ekt2dzhxdnA0ekdrTW9vQXBlNFktV25iMDF1N01wUl9IZHJHLTg4cHNVYlRqS1h6eTFadjExaUpGamxvLWRnbTlSZV91OU42bjBFVi0tUzdvODZuX3pQQXY3dWQtMS1IU2VLSlh0RHpPTEVmcnJhamVUb1IwUHNFUVp3RndqSHZoR2pQcTEwS28?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-05T11:57+08:00",
+     "url": "https://tw.news.yahoo.com/%E5%8D%93%E6%A6%AE%E6%B3%B0%E8%A6%81%E6%B1%82%E6%9F%A5%E5%A4%A7%E6%A1%B6%E6%B2%99%E6%8B%89%E6%B2%B9%E5%83%B9%E6%A0%BC-%E5%9C%96-034150496.html",
+     "resolved": true
+    },
     {
      "title": "大桶沙拉油漲至1300元 卓揆喊查",
      "kind": "價格動態",

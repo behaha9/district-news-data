@@ -1,25 +1,150 @@
 {
- "fetched_at": "2026-12-05T10:57:08+08:00",
+ "fetched_at": "2026-12-05T16:07:02+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 113,
-  "kept": 50,
-  "resolved": 50,
-  "items": 50,
+  "raw": 116,
+  "kept": 56,
+  "resolved": 54,
+  "items": 56,
   "resolve_this_run": {
-   "online": 7
+   "online": 15,
+   "error": 2,
+   "examples": [
+    "error:429",
+    "error:429"
+   ]
   }
  },
  "items": [
   {
-   "title": "全臺十大熱門商圈排名揭曉！逢甲聲量飆破15萬筆奪冠 臺中購物節助攻觀光消費熱潮",
-   "google_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NNFlYZkxReXdRa1lwaVFIZm9GMkpNNHVnR3NWYVVUcmszRTZtM0U0bmEzSDQtaktEdEU4cGpIa2lzYkJqX1FxM1o5dmlhTl9qZXYwU1pwSnllendCZHFieF9pZHBDdUQzU0RRYQ?oc=5",
-   "source": "觸mii",
-   "source_site": "https://truemii.chinatimes.com",
-   "published_at": "2026-12-05T09:46+08:00",
+   "title": "失智者齊聚逛老街！400人聚集淡水 Run伴十周年大會師",
+   "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jejNBN08xcEYzSTdCOEhpV3lkZEExQ2ctV0xYMGprcDFsUS1rQnZWVlRNRGNxVHlYeFFrTWkxMEgxOWdPNDM5MUVsUWdPZmt0cnlhYmdGcm9PNkh2TVJwa3loQ0R1WFBMdG1JclVR?oc=5",
+   "source": "中時新聞網",
+   "source_site": "https://www.chinatimes.com",
+   "published_at": "2026-12-05T15:57+08:00",
+   "query": "老街",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jejNBN08xcEYzSTdCOEhpV3lkZEExQ2ctV0xYMGprcDFsUS1rQnZWVlRNRGNxVHlYeFFrTWkxMEgxOWdPNDM5MUVsUWdPZmt0cnlhYmdGcm9PNkh2TVJwa3loQ0R1WFBMdG1JclVR?oc=5",
+   "resolved": false
+  },
+  {
+   "title": "台中耶誕嘉年華結合美食地圖 白天逛商圈夜晚賞燈趣",
+   "google_url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNTXB5TEIyTGlaTGZYOExDeF9FWV9pOUFLdmVaTTNVQUlFMmlmWDFNMUdCUTgyUXlqcERDNDVuMml5MVdlQ19ETTNMcXlZRXd2c0hnODlhd2k4eFUweHI1MDJYYWEydmNqRFVwcHZTWUthbkFfQURzNkhudEZmc08yanN1Qzlzb0NJb1pjQ0JpTkI4aXU0ODd6Q1BQdmJ1RTBYd2R4bGpVQjFLRENLOW9yZ0QzajV0OC1pSFFSSnc0OU8yaVdfbERPVm5mRDJoWl9vWTZLV0FyeXRaWkVLazJtWUp0TmtlWml0VmkzVmtXX3NHbGRTVk5TYW1fNmhzZjk5UWZHa3pCc0dvdlRKWlA5SEY3T08tRklOUU5uZGZRdDJHbU5WaWEwWUJleG5La3U0RUFkY3laLXBmUTFJeGdjTnp6cTNUNGpPZzFRZlY2aGV6X3VlTW1GaTkzbEQ0dWJYRVByUlVzMHg?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-05T15:30+08:00",
    "query": "商圈",
-   "url": "https://truemii.chinatimes.com/content/20261205000907-265003",
+   "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E8%80%B6%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF%E7%B5%90%E5%90%88%E7%BE%8E%E9%A3%9F%E5%9C%B0%E5%9C%96-%E7%99%BD%E5%A4%A9%E9%80%9B%E5%95%86%E5%9C%88%E5%A4%9C%E6%99%9A%E8%B3%9E%E7%87%88%E8%B6%A3-072546387.html",
+   "resolved": true
+  },
+  {
+   "title": "Run伴Taiwan十週年大會師 逾400人齊走淡水老街傳遞失智友善",
+   "google_url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOX0xZS0JKZnVGVWIzandWcTJzVXJKeFNoYk5sUXBncVBPUE9sa0NteW1MbjFoSlpMSnZjbV84aHlIcnJlWmZhMTRHd2h4SENEaTZnT2lMdEx2amhHbFl5UVdCY2IwSmE5WTVJN2JYX2xtX0U1Yjh6aThoalU1MXRQdng3dnhiSERrQ1lnTDVtNHNMbUNqdlVUVTZoNDZjV1M3a2Rpc2Y0TTJKUHNGamFkOC1pYzNhV0dLcWs5b0p0Ymw0Wkp5WjdmLXd6N1MzZlI1dnhoekJ2X1RVaUpiXzJOTUkxWEI4eldhcm5FbVkxZ3NLdXlWdHVMVmxxNHFGdzNJTy04aXB0eG5YR3ZJanNiSlJrRXlKSFZPeTZqRmVwUU5ZdnVjdEhabTJKRTZKbHpkUjdERmNOU1BJLWItSWxPcmFhUnJVVUx1ZC1MNW5WLS1CZGs1QzVRMG1MUy1heUhT?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-05T15:30+08:00",
+   "query": "老街",
+   "url": "https://tw.news.yahoo.com/run%E4%BC%B4taiwan%E5%8D%81%E9%80%B1%E5%B9%B4%E5%A4%A7%E6%9C%83%E5%B8%AB-%E9%80%BE400%E4%BA%BA%E9%BD%8A%E8%B5%B0%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97%E5%82%B3%E9%81%9E%E5%A4%B1%E6%99%BA%E5%8F%8B%E5%96%84-071855857.html",
+   "resolved": true
+  },
+  {
+   "title": "失智也能安心逛老街 新北打造失智友善商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQZXVLc1dBVmdGbnJKWHlIM3ZvRzZUS0NxSEdtZE1YYW9iNnpDbDVqaEdMLUJIRFFFTzBUdFl1TzJCd2tIeTYtRl9zNlhjNDBTNzRLaG1UQmJoaHlKQTZoRlNUQnlDcS1IZ3VPelNpRlIyU3ZpRDBYc0dCZk9pSnB3M01hTkI5ZTVvVEgxc1FpbnE4MEtpa2hwNFFyZDZuaW93cHhWTDdLQ3RPd1RUSWRieDF3SEtVNHBmcmMzTmIyRFVMY1FJRVRqT0FxZlVxZ2kxOGtCUTIwWnpuQUdwakhlTE84MmN0dGh2TVZKVXc3WkNNNUxaT2p6QVF3cHRCbVZkR0tldmgySmduLUhBQmQ0MGZ2eEZyWjNSckY5TGtCSkVwc21zMnJjTVZ6WEJwQnZRZjRHWXlB?oc=5",
+   "source": "台灣好新聞",
+   "source_site": "https://www.taiwanhot.net",
+   "published_at": "2026-12-05T15:07+08:00",
+   "query": "商圈",
+   "url": "https://www.taiwanhot.net/news/1156267/%E5%A4%B1%E6%99%BA%E4%B9%9F%E8%83%BD%E5%AE%89%E5%BF%83%E9%80%9B%E8%80%81%E8%A1%97+%E6%96%B0%E5%8C%97%E6%89%93%E9%80%A0%E5%A4%B1%E6%99%BA%E5%8F%8B%E5%96%84%E5%95%86%E5%9C%88",
+   "resolved": true
+  },
+  {
+   "title": "斗南商圈攜手斗六高中彩繪變電箱 張麗善肯定青年創意",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ERWYxSmwweXA4WW91QldJWGJadWlJSmttQzF3bGJTZ3lTNFdSRC1XdGliV2dMV0NMS1hOajBfUlh4RVNBZjh0ZlJER2Mwc09sSlE?oc=5",
+   "source": "蕃新聞",
+   "source_site": "https://n.yam.com",
+   "published_at": "2026-12-05T15:06+08:00",
+   "query": "商圈",
+   "url": "https://n.yam.com/Article/20261205930582",
+   "resolved": true
+  },
+  {
+   "title": "雲林縣政府推動斗南商圈彩繪計畫 變電箱轉化景觀美學 豐富地方文化",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vMGhlMDIyalFFdW1YNjkxZl9xV2tyLW9yczRGbm9HLWZSd1pmcTdJcUhfNWNoNUtpY29tcHZ1VThEeVY0ekE1aUcyZC1QbjlkVVE?oc=5",
+   "source": "蕃新聞",
+   "source_site": "https://n.yam.com",
+   "published_at": "2026-12-05T15:00+08:00",
+   "query": "商圈",
+   "url": "https://n.yam.com/Article/20261205913183",
+   "resolved": true
+  },
+  {
+   "title": "粉紅超跑出動！白沙屯媽祖贊境三峽 鑾轎走進老街巡境",
+   "google_url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOUUt2ZlFDNHk0R05tMm9DNFM4QXNBYWp5NTRDelhvRzYyR2hXTXJMODVsc28tUmxNMkl5cDRKQ3Q0YV9FMFFzaUdRY3M2d245MDJYMzluWFJXaUhJbmY2TThocW1pOWVrbmJpalRLTXZJUUxUbVljNmJ0TFFxbjFCdkVzMjB3RjlOWl96cmlOOXdTSDhYN05rWGxNbkVraFVIRXhjaHVrY1dGWE5pRksyOGZhSE1oUGxyeXZEMVB4ZDRrd2RkblIzaHJRMHBGRDREaFl1OXVOUWFjUnA3eFBWMHNpZjloZVJUV0ZJaGtjbG9MNVMxaXpoaExmSThKXzJMX0VSendUQWl4cUxKTUdjUWIydVVQWXN2OVBkWi1qd0VyZWxGNHQwY1pXRU54cEplU19scHBvUDdLWWtGdENtVDFCQVZVcVJYSzZVaE1xeExQUE9GU3Z0R0NsZFV4d2RteHliYWU2dW5TZw?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-05T14:51+08:00",
+   "query": "老街",
+   "url": "https://tw.news.yahoo.com/%E7%B2%89%E7%B4%85%E8%B6%85%E8%B7%91%E5%87%BA%E5%8B%95-%E7%99%BD%E6%B2%99%E5%B1%AF%E5%AA%BD%E7%A5%96%E8%B4%8A%E5%A2%83%E4%B8%89%E5%B3%BD-%E9%91%BE%E8%BD%8E%E8%B5%B0%E9%80%B2%E8%80%81%E8%A1%97%E5%B7%A1%E5%A2%83-065152932.html",
+   "resolved": true
+  },
+  {
+   "title": "「動漫迷來尋寶」BOOKOFF台灣首店12/5於北門商圈開幕 吸引大批玩家到場",
+   "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Mdnh2WVViYjRPMmhBNGdfUGgzbExWbmRCdDBPTlZ1RHFFSnBzOGMzZTJZcE9pel9OMl9PblBiYkZjZWszc21QTW9xNl9Qc0RmQWZTUkVlelRXZw?oc=5",
+   "source": "警政時報",
+   "source_site": "https://www.tcpttw.com",
+   "published_at": "2026-12-05T14:47+08:00",
+   "query": "商圈",
+   "url": "https://www.tcpttw.com/life/2026/12/05/346078/",
+   "resolved": true
+  },
+  {
+   "title": "蔣萬安出席2026條通祭記者會 市府規劃90場商圈活動",
+   "google_url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPZGVZdlFrYUNqcWhxVG1EV09rZWxtTWk0Mm9ackNqZGNaLVUwTTNXMFRZMUM2TDN4NGR4aXVoN1B1RzUtRmVkZ0R2RGM2OXZwbnJSUFVqUjVUNUVOaVlUSUV4U0FzTTVMejR2NUVCMGFWRkY2NWY1MUItbHdqdnVzY2tqbUFEUi1wSmpCMDc1UGdaWnE3QmFsZFNMQ1J5N09YMDlmTmZUUU4waHhEcWk0cndtQzJMNjRzaEJtM01oODdOQS1neFhPUFlVZGRGV0lxZnRMdUxmd3U5bDRweFJNRXoyb3l0UVdWNy0ya1pwc2FIZ0FWaE5nU2JrOUV2VVJiZDZPZEhSMnFJZU9BVDgwSU9oLXhoMGdtSVJiWXJFWldka1RuR240REF3OXpIMmhad283OWtSQTBjZzhlRi1nTTBrLTRUS0lLa0xtekgwMGZwczlvV3ZneUVDQ1I4ZmZIc1dZ?oc=5",
+   "source": "報新聞 Mega News",
+   "source_site": "https://www.contentplatform.info",
+   "published_at": "2026-12-05T14:37+08:00",
+   "query": "商圈",
+   "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPZGVZdlFrYUNqcWhxVG1EV09rZWxtTWk0Mm9ackNqZGNaLVUwTTNXMFRZMUM2TDN4NGR4aXVoN1B1RzUtRmVkZ0R2RGM2OXZwbnJSUFVqUjVUNUVOaVlUSUV4U0FzTTVMejR2NUVCMGFWRkY2NWY1MUItbHdqdnVzY2tqbUFEUi1wSmpCMDc1UGdaWnE3QmFsZFNMQ1J5N09YMDlmTmZUUU4waHhEcWk0cndtQzJMNjRzaEJtM01oODdOQS1neFhPUFlVZGRGV0lxZnRMdUxmd3U5bDRweFJNRXoyb3l0UVdWNy0ya1pwc2FIZ0FWaE5nU2JrOUV2VVJiZDZPZEhSMnFJZU9BVDgwSU9oLXhoMGdtSVJiWXJFWldka1RuR240REF3OXpIMmhad283OWtSQTBjZzhlRi1nTTBrLTRUS0lLa0xtekgwMGZwczlvV3ZneUVDQ1I4ZmZIc1dZ?oc=5",
+   "resolved": false
+  },
+  {
+   "title": "LIVE／「粉紅超跑」贊境新北D2　將走進三峽老街",
+   "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wM0FwNXpuRWM3RDNnV3BJa05yUElMNTk4RWVRUUdIV2R6RVdBVS1YbjJsa3BfQi1PNHNqNk5fQ1RNZ085aV85ZlBkREF2eVRvRlVOMzJGOGxhU3B1UlHSAUtBVV95cUxOYV8tU2xPeEUyZHRUMVhHdmVPRm5OSENIZmZnZHUyVzY2MVZLU0ppZ1Etam9lbXhsUmFQcW5wZ05zc3lxcWJaM0FqUW8?oc=5",
+   "source": "ETtoday新聞雲",
+   "source_site": "https://www.ettoday.net",
+   "published_at": "2026-12-05T13:52+08:00",
+   "query": "老街",
+   "url": "https://www.ettoday.net/news/20261205/3283619.htm",
+   "resolved": true
+  },
+  {
+   "title": "通祭首結合聖誕城！盧廣仲、陳珊妮獻唱　蔣萬安：持續支持商圈活動",
+   "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CZnZsNlEyYjl1cHQ0ZGtVaklnNm9mNDhaMWF0LS1DWjFFeGV1LVl2c2paZVk0TlVfa3ZsS0NSQTkwT29hWmJVRDVrVmVhOC1nTkVCY0lad3JTeDRFbFHSAUtBVV95cUxQYkI5STBPbnpIOVVjNk9nNWwwS3NBY1Y0NDNjT2ZXZnJmQ0xueXRPaDQxYktMMWNxSlhqT192U0ZURnFDLWVldWtGSWs?oc=5",
+   "source": "ETtoday新聞雲",
+   "source_site": "https://www.ettoday.net",
+   "published_at": "2026-12-05T13:22+08:00",
+   "query": "商圈",
+   "url": "https://www.ettoday.net/news/20261205/3283906.htm",
+   "resolved": true
+  },
+  {
+   "title": "「童遊台北.嗨玩商圈」 北市商圈嘉年華歡慶十週年",
+   "google_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fd1RmQjBoRmxTYjBxU2o4LXFLN2YtLUhNc1ZQZzN2M2dDTzJvN2ZfOE9PaV9tNXFzX2l0dVhpYzlkNlQwUUdUa1hPbnZDeFhhQkJpMlh4ZkdKYTRrWDhIdlY2SmJBaFMxQ3dMb1l6RV9UM2VFZVpTQ0h4Ymo?oc=5",
+   "source": "台視全球資訊網",
+   "source_site": "https://www.ttv.com.tw",
+   "published_at": "2026-12-05T11:41+08:00",
+   "query": "商圈",
+   "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=873344&sid=5&from=707",
+   "resolved": true
+  },
+  {
+   "title": "蔣萬安赴晴光商圈掃街！ 支持者熱情要求簽名合照",
+   "google_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GMzVacU9lQkZhT0xkUWt4c09FcjFfalQ3Q2RnVkRxNUlQWnJpOXF0T1dJOWZHUDdPSUtaU0tCMzdsZmE5bXViSjlrZFlNUFgtWkY0d2tqWmVfRGJWM055a1ZIdTdabGFtdWRBVWhfb1lWWkVB?oc=5",
+   "source": "台視全球資訊網",
+   "source_site": "https://www.ttv.com.tw",
+   "published_at": "2026-12-05T09:59+08:00",
+   "query": "商圈",
+   "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=956548&from=613",
    "resolved": true
   },
   {
@@ -34,12 +159,12 @@
   },
   {
    "title": "用鏡頭說台語！宜蘭「台語攝影訓練營」12月頭城老街登場",
-   "google_url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPajFoNWk5dUc4NHR1QUMyTmVFWUJYdDZzWER4V1hBZl92R2ZQa2xldC1yYjFfNU9qVkFKbVRidTVzb0RkTEh1c2FaeC0wVnZyX1JWV29Xa25ZdUFUVkZDQk8xbkJ5WnM2R3VBekxLbTV3QU5JZnlLSkh0cElFVklYU3B0dkhpaXNKUGczY20wT2k5WFV4RVpSek1FZGk4bVlsbkR3Y2VmMTRGVm5CRmtWX2ZHX2EtZVBTeHlMR0hKbW9DRHJaMTZFbF9obC1uZ1F0a21FcG1UWGRTZWdWcjBDamNTTXQ3b182Tm9WRnpZNm9JUU5iOXVSclZ1aGMxR2EtTl8tQzZFcTdtVi1aUnRCUUtmRVptZVhBZTY3c1dMdVJHVzZuR0JFb1l0enBDdGRnWXFwRkJac004clhoeWFvSFo1Vl9XcV8tYUhVaWNIZFYtczNYbHRaM2JhdEdvZEtfUHc?oc=5",
-   "source": "Yahoo新聞",
-   "source_site": "https://tw.news.yahoo.com",
-   "published_at": "2026-12-05T09:12+08:00",
+   "google_url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQVnpXZFRqM2MyQjM1OXIwN0dFa19SQklhWnc4bFhjSDhLNUtOakJ6ZWRXWWZNcEVqQUYwNnlvV1pDaW5mQ1FqQUJXVnhtUGNjckFjb050bVM0Q3pPanFiSDlJeVViU1pnSGJWZHB6empySXpNMmUzOHJMcERjRUZWZEI0cHZjbldUZXF6NExFVGgxZnBSV2FYS2tmQ05ZYkJVazRRR1ZvaGJQUUZVUF9kNGJsOFpKYUNHVFBoNVFnYjBmYkdPZnZVSWppNUR5bVQ5UFVvYWhQQndzeVRoTW56elBTb05qT0dKb01FSjVVWmtSVDRyRGV1dkJSdXJWVFMyRnVFeEMxRDZHV25Dd19nOEQtc0QzelN3ZGowd2l1SGJTUFVyWURTMk10VmYyb2ZoSEplT3JtbHgtazd3a1pGd09JMDhKQjBlS2kteXZWNlZQdGR5Vk03TnZkNEVhVWd0Qjdsa0ZULURBdw?oc=5",
+   "source": "報新聞 Mega News",
+   "source_site": "https://www.contentplatform.info",
+   "published_at": "2026-12-05T09:15+08:00",
    "query": "老街",
-   "url": "https://tw.news.yahoo.com/%E7%94%A8%E9%8F%A1%E9%A0%AD%E8%AA%AA%E5%8F%B0%E8%AA%9E-%E5%AE%9C%E8%98%AD-%E5%8F%B0%E8%AA%9E%E6%94%9D%E5%BD%B1%E8%A8%93%E7%B7%B4%E7%87%9F-12%E6%9C%88%E9%A0%AD%E5%9F%8E%E8%80%81%E8%A1%97%E7%99%BB%E5%A0%B4-010601182.html",
+   "url": "https://www.contentplatform.info/articles/604371/%E7%94%A8%E9%8F%A1%E9%A0%AD%E8%AA%AA%E5%8F%B0%E8%AA%9E%EF%BC%81%E5%AE%9C%E8%98%AD%E3%80%8C%E5%8F%B0%E8%AA%9E%E6%94%9D%E5%BD%B1%E8%A8%93%E7%B7%B4%E7%87%9F%E3%80%8D12%E6%9C%88%E9%A0%AD%E5%9F%8E%E8%80%81/",
    "resolved": true
   },
   {
@@ -50,6 +175,16 @@
    "published_at": "2026-12-05T09:11+08:00",
    "query": "商圈",
    "url": "https://tcnn.org.tw/archives/294068",
+   "resolved": true
+  },
+  {
+   "title": "全臺十大熱門商圈排名揭曉！逢甲聲量飆破15萬筆奪冠臺中購物節助攻觀光消費熱潮| 流行消費| 生活",
+   "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Yb1dzc2FrSkttSVM2cHJzNnZUYjR4TGpwZkNIQVFQajhJNWt6S2d5NFJmZXBfTXJiUnhwY21hXzFsNWl6Sjl6WG54Mkw3TlpLS2JJTFRDNk1TTmhqTlZHX09Wb0pPWWhOdTdDV1hIYmNsNUgwUmhCZEU2V1Z6Q1U?oc=5",
+   "source": "UDN",
+   "source_site": "http://udn.com",
+   "published_at": "2026-12-05T08:05+08:00",
+   "query": "商圈",
+   "url": "http://udn.com/news/story/7270/9921531?from=udn-ch1_breaknews-1-cate9-news",
    "resolved": true
   },
   {
@@ -70,6 +205,16 @@
    "published_at": "2026-12-05T01:55+08:00",
    "query": "商圈",
    "url": "https://money.udn.com/money/story/5930/9921009",
+   "resolved": true
+  },
+  {
+   "title": "新北深坑老街辦桌飄香 多福宴12/4開放報名|藝文臺灣",
+   "google_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ESkJZSnZiX1JjTmYwblVyU2lmV1NCMGpQZHhQbEJvdi0zZzl5ajN0WWlEYmJDb2tGeHpWdm9fN2pDTkNHVEJEV1huSQ?oc=5",
+   "source": "僑新聞",
+   "source_site": "https://ocacnews.net",
+   "published_at": "2026-12-05T00:00+08:00",
+   "query": "老街",
+   "url": "https://ocacnews.net/article/434578",
    "resolved": true
   },
   {
@@ -180,16 +325,6 @@
    "published_at": "2026-12-04T16:35+08:00",
    "query": "商圈",
    "url": "https://news.housefun.com.tw/news/article/165480491778.html",
-   "resolved": true
-  },
-  {
-   "title": "大溪老街木器行別有洞天國宴級現滷豆干藏身百年老屋| 生活",
-   "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zRnJHa283LVcxa1QxLUNKM01icUNNdTR0Rk9FSXRld0d4Q0llMG56Tnhya2E2Y2M5T1lEWkVFSmNrcGZCSXNpam5VVGZGLVB6UHlnYXpfNFE2RWxPLVc3dQ?oc=5",
-   "source": "非凡新聞台",
-   "source_site": "https://news.ustv.com.tw",
-   "published_at": "2026-12-04T15:37+08:00",
-   "query": "老街",
-   "url": "https://news.ustv.com.tw/newsdetail/20261102A001023",
    "resolved": true
   },
   {
@@ -363,6 +498,16 @@
    "resolved": true
   },
   {
+   "title": "曼谷不只有BlackPink Lisa 皇室香氛、Spa醫美、最酷老街變身新奢華實驗場",
+   "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HTDNyUy1KV1dibFh5SjhNX2JjSElpU0szQUNuSUd0X085b2FZaGEtOWR6bEl1ekQtN0RKa2tQZHJWVTdfNGtURkk0XzFNQQ?oc=5",
+   "source": "天下雜誌",
+   "source_site": "https://www.cw.com.tw",
+   "published_at": "2026-12-03T20:03+08:00",
+   "query": "老街",
+   "url": "https://www.cw.com.tw/article/5145502",
+   "resolved": true
+  },
+  {
    "title": "神秘買家豪擲6380萬現金！ 當高醫商圈小7房東",
    "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByM1hhazd0cHlWLU9tQi1odGFSZXoxcnFReURSaTNzUGlQN19oMUwwYVE3ZzM1eXVxeU9VQ1FubFJsdllJakh5cE0yRnU0aTBz?oc=5",
    "source": "自由時報",
@@ -430,86 +575,6 @@
    "published_at": "2026-12-03T16:11+08:00",
    "query": "商圈",
    "url": "https://travel.ettoday.net/article/3282956.htm",
-   "resolved": true
-  },
-  {
-   "title": "鶯歌老街新亮點！同慶市民活動中心改造啟用 2757萬打造公共美學空間",
-   "google_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54c1VfNjNFWkJiUU5YdXJ5cDM0M0tSZGJUMzFaY0FrTzVQaHZWdllkWnE3UXc3VVAtSjRPa0pnaG1QUG91TmtxYXVRMEpDZWdzS1pBV0tWYkZYMExNOTJEMXlOMUdlT294T09YQktjNS1IMlROTTZBU0RXOWtKQQ?oc=5",
-   "source": "壹蘋新聞網",
-   "source_site": "https://news.nextapple.com",
-   "published_at": "2026-12-03T15:20+08:00",
-   "query": "老街",
-   "url": "https://news.nextapple.com/life/20261203/AFB80825994DEF6AC7C73BDC6753FB8E",
-   "resolved": true
-  },
-  {
-   "title": "結合鶯歌老街觀光與教育需求 同慶市民活動中心多功能亮相",
-   "google_url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNSmhjMTRxc25SOVcyS04xcS11LXRqcjgtNWQ5d2RxSWFKS19PREQwVGlzNGZwaWRaVVBvZjM0YkRucUtSUFVZZTZad0liNXpPa0xYSk54Q1RzWWtGVnRUWHc0YUlKRnI2VFR1dDl5aFI5allqM0RWRnZ6NEhmZlhnSmt1LWlwcWxuT21ERnp2d25IOW52VDNQR2hsWXBtdnZFMUJGSWVkUERIOGtqc1RjalUxdjNyQ0FPZkxwSlVFdi1vYzRjdXBjak1DM25yc25JYUFDSGtfSGtkdnh1WkFkU0NIb3J4RlI2bkZrN05DUWI0czYtekVXVE5FdnVwZTVubkdNb3VsN3d3dDhMb0swaVVtdUJkeVVsZVZ3NDNBMW50dW9FOFNnVGg3Mk9Rc1RjWUw4di1tZGtfeDZYR1ZaR3hYN2hOdU9hT215VkhsY2tTVWVYRUhMLXQ5Zm04Yjl6NGIwN1dRRURQVlZyS0xTbjhlZ1dxSUdkOE1zWi1fUnpsQ3JnaktmYjF6bWM?oc=5",
-   "source": "Yahoo新聞",
-   "source_site": "https://tw.news.yahoo.com",
-   "published_at": "2026-12-03T15:11+08:00",
-   "query": "老街",
-   "url": "https://tw.news.yahoo.com/%E7%B5%90%E5%90%88%E9%B6%AF%E6%AD%8C%E8%80%81%E8%A1%97%E8%A7%80%E5%85%89%E8%88%87%E6%95%99%E8%82%B2%E9%9C%80%E6%B1%82-%E5%90%8C%E6%85%B6%E5%B8%82%E6%B0%91%E6%B4%BB%E5%8B%95%E4%B8%AD%E5%BF%83%E5%A4%9A%E5%8A%9F%E8%83%BD%E4%BA%AE%E7%9B%B8-065508166.html",
-   "resolved": true
-  },
-  {
-   "title": "金正恩訪中最後一天行程滿檔！再赴中南海會習近平 逛天津老街、夜遊海河後專列返朝",
-   "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWaV8zNHZmQUFuNUVKbi1lTW5NbkNIZjJXUXlqT3JuZzUzYjdpR19iWkh5aS14U3VocmZrc0V1SnNsRUdvb2hpUzNJN0NuQTNRUGt0WHJrVE4?oc=5",
-   "source": "梅花新聞網",
-   "source_site": "https://www.i-meihua.com",
-   "published_at": "2026-12-03T14:50+08:00",
-   "query": "老街",
-   "url": "https://www.i-meihua.com/Article/Detail/60474",
-   "resolved": true
-  },
-  {
-   "title": "新北深坑老街辦桌飄香多福宴12/4開放報名| 地方",
-   "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5scVlpd2xUMEc5Z3MySFMwRC1zMDcxU2RpZUQ5SGZxMmxsb3lMOE5XbTQ2anVfb3BNWk5kLTVrUW9ma1JhNWVKeGFEV3N1UW54N0Q2UTZpZFhxMnR5YmF3?oc=5",
-   "source": "中央社 CNA",
-   "source_site": "https://www.cna.com.tw",
-   "published_at": "2026-12-03T12:22+08:00",
-   "query": "老街",
-   "url": "https://www.cna.com.tw/news/aloc/202612030113.aspx",
-   "resolved": true
-  },
-  {
-   "title": "3252 海灣 - 深坑多福宴18日老街開桌限量52桌贈2千元伴手禮- 股市爆料同學會",
-   "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hbnFRbkItRENDWW5hVkFvQ3poNWRlSW1JTXJQNk5KVE5GVUVZcGwzU1RpYnZtLUFFMUxSUUllVmhYeE5ZRjBFdjZrMzZaNmpialVYUzBoTDU?oc=5",
-   "source": "CMoney",
-   "source_site": "https://www.cmoney.tw",
-   "published_at": "2026-12-03T12:21+08:00",
-   "query": "老街",
-   "url": "https://www.cmoney.tw/forum/article/190398087",
-   "resolved": true
-  },
-  {
-   "title": "深坑多福宴18日老街開桌 限量52桌贈2千元伴手禮",
-   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwWWk2MHpzcnVsdG5CS1k4Z3dlU241c19UeVJDaTBSWmJUcExUZV9vd3Rrb3FuMzd0SzRyTk1SMnlqU1hoa01BRl9wdWJjVGl60gFWQVVfeXFMTkY4NEhXbEt5elh0bWI4UzJfWjhvOVZ0dHVWX3NteG56cmNFdmlIRGhST01jcVFmRklkZUlzaHBRZ29QRU9ycFpMVkxHa0RBNXM5WkV2bkE?oc=5",
-   "source": "UDN",
-   "source_site": "https://udn.com",
-   "published_at": "2026-12-03T12:05+08:00",
-   "query": "老街",
-   "url": "https://udn.com/news/story/7270/9917618",
-   "resolved": true
-  },
-  {
-   "title": "新北鶯歌活動中心華麗變身活化老街城市美學| 地方",
-   "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OVnNCbU1wbWE4a2VWNGhuS0R0SGZ5NjJCY012eVhqZllIc01mQ0oycTVGUzFoTTFLcVJmdGpjT0ExVzVHc2gxcmdRWEc4ejk1V1I3bVVzZnBhLTUwSmZV?oc=5",
-   "source": "中央社 CNA",
-   "source_site": "https://www.cna.com.tw",
-   "published_at": "2026-12-03T11:52+08:00",
-   "query": "老街",
-   "url": "https://www.cna.com.tw/news/aloc/202612030097.aspx",
-   "resolved": true
-  },
-  {
-   "title": "瑞芳慢活尋味之旅！走進石讓咖啡，老宅咖啡香與私房海鮮米粉交織在地風情從火車站後站老街出發，邂逅巷弄藝術、礦業記憶與手作咖啡，還有職人低溫冷榨植物油，品味瑞芳不一樣的慢活日常",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00dDRJaHZVWFJzWVNrOURzTUNXRVNlbC0yN3hUXzQzV0l4T1loWUVtNmVETEo2OWFNTjJBc01qQkg1ODlPbk5BeFgyVURRWFBIQVE?oc=5",
-   "source": "蕃新聞",
-   "source_site": "https://n.yam.com",
-   "published_at": "2026-12-03T11:43+08:00",
-   "query": "老街",
-   "url": "https://n.yam.com/Article/20261203264564",
    "resolved": true
   }
  ]
