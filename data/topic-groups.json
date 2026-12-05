@@ -1,10 +1,18 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-05T17:00:00+08:00",
+  "updated_at": "2026-12-05T20:56:49+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
+        {
+          "id": "20261205-oil-price-70pct",
+          "representative": "https://today.line.me/tw/v3/posts/list/article/YappeX8",
+          "note": "報導指沙拉油價暴漲逾7成，網友憂小吃價格跟漲",
+          "urls": [
+            "https://today.line.me/tw/v3/posts/list/article/YappeX8"
+          ]
+        },
         {
           "id": "20261204-bakery-ingredient-cost",
           "note": "堅果、雞蛋漲價且沙拉油到貨不足，烘焙業者經營吃緊",
