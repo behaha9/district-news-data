@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-05T20:56:49+08:00",
+  "updated_at": "2026-12-06T07:18:23+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -52,7 +52,9 @@
             "https://n.yam.com/Article/20261204772962",
             "https://today.line.me/tw/v3/posts/list/article/Vx6QGN1",
             "https://www.ctwant.com/article/509899/",
-            "https://tw.news.yahoo.com/%E5%8D%93%E6%A6%AE%E6%B3%B0%E8%A6%81%E6%B1%82%E6%9F%A5%E5%A4%A7%E6%A1%B6%E6%B2%99%E6%8B%89%E6%B2%B9%E5%83%B9%E6%A0%BC-%E5%9C%96-034150496.html"
+            "https://tw.news.yahoo.com/%E5%8D%93%E6%A6%AE%E6%B3%B0%E8%A6%81%E6%B1%82%E6%9F%A5%E5%A4%A7%E6%A1%B6%E6%B2%99%E6%8B%89%E6%B2%B9%E5%83%B9%E6%A0%BC-%E5%9C%96-034150496.html",
+            "https://today.line.me/tw/v3/posts/list/article/NvMNOaO",
+            "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6381065001&PU=0050"
           ]
         },
         {

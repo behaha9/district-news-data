@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T20:56:49+08:00",
+ "generated_at": "2026-12-06T07:18:23+08:00",
  "items": [
   {
    "id": "20261205-tiaotong-festival",
@@ -44,12 +44,57 @@
    "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/05200032/73334a-20261205142614398-1-1024x683.jpg"
   },
   {
+   "id": "20261205-bookoff-beimen-open",
+   "title": "BOOKOFF動漫店台灣首店12/5於北門商圈開幕",
+   "summary": "BOOKOFF台灣首家動漫店12月5日在台北北門商圈開幕，吸引大批玩家到場。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-05T19:59:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "北門商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "壹電視",
+     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-05/2547186.html",
+     "published_at": "2026-12-05T19:59:00+08:00"
+    },
+    {
+     "outlet": "睿傳媒",
+     "url": "https://www.right-media.news/archives/249127",
+     "published_at": "2026-12-05T18:00:00+08:00"
+    },
+    {
+     "outlet": "商傳媒",
+     "url": "https://sunmedia.tw/news/collaborative/66CvdNfgDPQ01qa296sQ65f26c0lcUb5z1OKckTnupdJGyqV8FtLldhp8YmDI",
+     "published_at": "2026-12-05T14:58:00+08:00"
+    },
+    {
+     "outlet": "警政時報",
+     "url": "https://www.tcpttw.com/life/2026/12/05/346078/",
+     "published_at": "2026-12-05T14:47:00+08:00"
+    },
+    {
+     "outlet": "台灣民眾電子報",
+     "url": "https://allnews.tw/news/97857",
+     "published_at": "2026-12-05T00:00:00+08:00"
+    }
+   ],
+   "image": "https://image.nexttv.com.tw/material/news/img/2026/12/202612051958499hjg.png"
+  },
+  {
    "id": "20261205-tamsui-dementia-friendly",
    "title": "Run伴大會師逾400人走淡水老街，新北推失智友善商圈",
    "summary": "新北市府與台灣居家服務策略聯盟於淡水舉辦Run伴十週年大會師，逾400人健走傳遞失智友善。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-05T18:46:00+08:00",
+   "published_at": "2026-12-05T18:50:00+08:00",
    "cities": [
     "新北市"
    ],
@@ -61,6 +106,11 @@
    ],
    "sources": [
     {
+     "outlet": "報新聞",
+     "url": "https://www.contentplatform.info/articles/605570/%E5%A4%B1%E6%99%BA%E4%B9%9F%E8%83%BD%E5%AE%89%E5%BF%83%E9%80%9B%E8%80%81%E8%A1%97%E3%80%80run%E4%BC%B4taiwan%E5%8D%81%E9%80%B1%E5%B9%B4%E5%A4%A7%E6%9C%83%E5%B8%AB%E3%80%80%E6%96%B0%E5%8C%97%E6%89%93/",
+     "published_at": "2026-12-05T18:50:00+08:00"
+    },
+    {
      "outlet": "民眾新聞網",
      "url": "https://mypeoplevol.com/2026/local/122736/",
      "published_at": "2026-12-05T18:46:00+08:00"
@@ -69,6 +119,11 @@
      "outlet": "蕃新聞",
      "url": "https://n.yam.com/Article/20261205862224",
      "published_at": "2026-12-05T17:25:00+08:00"
+    },
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20261205002269-260421",
+     "published_at": "2026-12-05T15:57:00+08:00"
     },
     {
      "outlet": "Yahoo新聞",
@@ -82,7 +137,7 @@
     }
    ],
    "admin_note": "淡水老街商圈為115年補助名單，失智友善活動可能與街區營運相關，可留意。",
-   "image": "https://img.pressunion.net/wp-content/uploads/2026/12/3975-4.jpg"
+   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/05185012/3974-1024x582.jpg"
   },
   {
    "id": "20261205-taichung-xmas-food-map",
@@ -90,12 +145,17 @@
    "summary": "2026台中耶誕嘉年華12月14日至明年1月3日舉行，串聯舊台中火車站、綠川與柳川展區並推出耶誕美食地圖。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-05T15:25:00+08:00",
+   "published_at": "2026-12-05T15:56:00+08:00",
    "cities": [
     "台中市"
    ],
    "districts": [],
    "sources": [
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261205716062",
+     "published_at": "2026-12-05T15:56:00+08:00"
+    },
     {
      "outlet": "Yahoo新聞",
      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E8%80%B6%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF%E7%B5%90%E5%90%88%E7%BE%8E%E9%A3%9F%E5%9C%B0%E5%9C%96-%E7%99%BD%E5%A4%A9%E9%80%9B%E5%95%86%E5%9C%88%E5%A4%9C%E6%99%9A%E8%B3%9E%E7%87%88%E8%B6%A3-072546387.html",
@@ -107,7 +167,7 @@
      "published_at": "2026-12-05T15:25:00+08:00"
     }
    ],
-   "image": "https://media.zenfs.com/ko/hoomedia_675/0851ee22b26e9f6da4987200d2cbcdab.jpg_up.jpg"
+   "image": "https://ni.yam.com/20261205/2026-1-5a05e5515555c46d.webp"
   },
   {
    "id": "20261204-douliu-dounan-boxart",
@@ -137,6 +197,11 @@
      "published_at": "2026-12-05T15:00:00+08:00"
     },
     {
+     "outlet": "雲林縣政府",
+     "url": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&sms=9662&s=616034",
+     "published_at": "2026-12-04T23:32:00+08:00"
+    },
+    {
      "outlet": "大宇宙新聞",
      "url": "https://macrocosm.tw/%E8%A1%97%E8%A7%92%E6%8F%9B%E4%B8%8A%E6%96%B0%E8%A1%A3%E6%96%97%E5%8D%97%E4%BA%AE%E5%87%BA%E5%85%89%E8%8A%92-%E6%96%97%E5%8D%97%E5%95%86%E5%9C%88%E6%94%9C%E6%89%8B%E6%96%97%E5%85%AD%E9%AB%98%E4%B8%AD/",
      "published_at": "2026-12-04T21:53:00+08:00"
@@ -148,36 +213,6 @@
     }
    ],
    "image": "https://ni.yam.com/20261205/yunlin-cover-261205055859184-74a858d5bee38293.webp"
-  },
-  {
-   "id": "20261205-bookoff-beimen-open",
-   "title": "BOOKOFF動漫店台灣首店12/5於北門商圈開幕",
-   "summary": "BOOKOFF台灣首家動漫店12月5日在台北北門商圈開幕，吸引大批玩家到場。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-05T14:58:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "北門商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "商傳媒",
-     "url": "https://sunmedia.tw/news/collaborative/66CvdNfgDPQ01qa296sQ65f26c0lcUb5z1OKckTnupdJGyqV8FtLldhp8YmDI",
-     "published_at": "2026-12-05T14:58:00+08:00"
-    },
-    {
-     "outlet": "警政時報",
-     "url": "https://www.tcpttw.com/life/2026/12/05/346078/",
-     "published_at": "2026-12-05T14:47:00+08:00"
-    }
-   ],
-   "image": "https://d3h0lptj307thd.cloudfront.net/tcpttw/tcpttw//2707f1b6-f78e-4cb0-b217-731badf5c9ae.jpg"
   },
   {
    "id": "20261203-guguan-shopping-festival",
@@ -451,6 +486,24 @@
     }
    ],
    "image": "https://today-obs.line-scdn.net/0hotvnwlpSMFtLFyxZPqtPDHNBPCp4cSpSaXYtP24Sam01O3UOdXJjOGpEandvInZda3MsNGwTPmNidHQJcA/w1200"
+  },
+  {
+   "id": "20261204-district-ecosystem-oped",
+   "title": "投書：商圈經營新戰略，談超生態系競爭力",
+   "summary": "作者投書桃園電子報，以「超生態系競爭力」為題，探討商圈經營的新策略。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-04T09:00:00+08:00",
+   "cities": [],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "桃園電子報",
+     "url": "https://tyenews.com/2026/12/1436858/",
+     "published_at": "2026-12-04T09:00:00+08:00"
+    }
+   ],
+   "image": "https://i0.wp.com/tyenews.com/wp-content/uploads/2026/12/1000086764_result.webp"
   },
   {
    "id": "20261204-xinpu-tile-fall",
@@ -3034,76 +3087,6 @@
     }
    ],
    "image": "https://images.chinatimes.com/newsphoto/2026-11-22/1600/20261122001497.jpg"
-  },
-  {
-   "id": "20261121-shilin-yam-festival",
-   "title": "陽明山山藥季11月21日登場，與士林商圈合作推限定聯名美食",
-   "summary": "陽明山山藥季將於11月21日登場，並與士林商圈跨界合作推出限定聯名美食。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-11-21T22:10:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "士林商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "天晴報媒體",
-     "url": "https://news.fclnews.com/60722",
-     "published_at": "2026-11-21T22:10:00+08:00"
-    },
-    {
-     "outlet": "台灣新聞雲報",
-     "url": "https://www.fclnews.com/239060/",
-     "published_at": "2026-11-21T20:36:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261121130714",
-     "published_at": "2026-11-21T00:00:00+08:00"
-    },
-    {
-     "outlet": "匯流新聞網",
-     "url": "https://cnews.com.tw/204261120a04/",
-     "published_at": "2026-11-20T18:36:00+08:00"
-    },
-    {
-     "outlet": "臺北旅遊網",
-     "url": "https://www.travel.taipei/zh-tw/news/details/68386",
-     "published_at": "2026-11-19T00:00:00+08:00"
-    },
-    {
-     "outlet": "墨新聞",
-     "url": "https://more-news.tw/771481/",
-     "published_at": "2026-11-18T12:39:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261118895404",
-     "published_at": "2026-11-18T00:00:00+08:00"
-    },
-    {
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/article/11182056",
-     "published_at": "2026-11-16T20:54:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E9%99%BD%E6%98%8E%E5%B1%B1%E5%B1%B1%E8%97%A5%E5%AD%A311%E6%9C%8821%E6%97%A5%E7%99%BB%E5%A0%B4-%E6%94%9C%E6%89%8B%E5%A3%AB%E6%9E%97%E5%95%86%E5%9C%88%E6%8E%A8%E9%99%90%E5%AE%9A%E8%81%AF%E5%90%8D%E7%BE%8E%E9%A3%9F-100458625.html",
-     "published_at": "2026-11-16T18:04:00+08:00"
-    },
-    {
-     "outlet": "PChome Online 新聞",
-     "url": "https://news.pchome.com.tw/travel/thehubnews/20261116/index-79482349836682306009.html",
-     "published_at": "2026-11-16T18:04:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261121/Obmpy7lk4DoeqL7slRSk-dfc615c2a0019b44.webp"
   }
  ],
  "discussions": []
