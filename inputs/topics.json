@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T01:17:45+08:00",
+ "updated_at": "2026-12-07T07:17:13+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,33 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "食用油漲價風暴2／進口沙拉油關稅降到0仍無解 揭油荒「遠水難救近火」原因",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Wdm11bWNHOG1YOE9zRzVrNElsa2ZiVTAwQnZCRkdrdy15UGFzQkVjOGE4ekEzemF5Y0pWYUxqTWpoLW4wakt0VHNzQlNyeG90bHlyNkJ6anpUV28?oc=5",
+     "source": "鏡週刊Mirror Media",
+     "published_at": "2026-12-07T06:28+08:00",
+     "url": "https://www.mirrormedia.mg/story/20261204fin004",
+     "resolved": true
+    },
+    {
+     "title": "食用油漲價風暴／苯駢芘癌油後遺症 食用油荒銅板美食回不去了",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3LTNPUnZaSE04cXNjRUk4dXdoaUdHVUZTUzhJUGFzT1ZDWGFCQmhKVkVzYUJ5eTlsOS10NXluZDB0U1FEN3VHSWRvelRlTWF0M09IOXQtTjk3WGM?oc=5",
+     "source": "鏡週刊Mirror Media",
+     "published_at": "2026-12-07T06:28+08:00",
+     "url": "https://www.mirrormedia.mg/story/20261204fin002",
+     "resolved": true
+    },
+    {
+     "title": "食用油漲價風暴1／食用油一日三價有錢未必買得到 全校動員排隊才保住營養午餐",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82V1RIQVpTZmlELXFORDBtLTNnbnZManpWVWdwZEJFX1Z0UmdfM1NLTlVaUnhYNWRiLTE3a1NibkM2czdsN1RpelNWZmR2U2xtclFRdC1pVFdfRWM?oc=5",
+     "source": "鏡週刊Mirror Media",
+     "published_at": "2026-12-07T06:28+08:00",
+     "url": "https://www.mirrormedia.mg/story/20261204fin003",
+     "resolved": true
+    },
     {
      "title": "討論牆 | 中聯油脂案第三方獨立調查結果 食藥署揭「3大關鍵缺失」",
      "kind": "價格動態",
