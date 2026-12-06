@@ -1,7 +1,108 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T16:50:10+08:00",
+ "generated_at": "2026-12-06T20:52:33+08:00",
  "items": [
+  {
+   "id": "20261206-yongkang-mrt-sign",
+   "title": "永康商圈捷運指標英文用語遭網友指出拼音與用法有誤",
+   "summary": "報導指永康商圈捷運指標的英文翻譯被網友揪出拼音與用法錯誤。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-06T19:34:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "永康商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "NextTV",
+     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-06/2547940.html",
+     "published_at": "2026-12-06T19:34:00+08:00"
+    }
+   ],
+   "image": "https://image.nexttv.com.tw/material/news/img/2026/12/afe8b5ebe6e4332368a01d5b838e27e6.jpg"
+  },
+  {
+   "id": "20261206-kinmen-shigang-cleanup",
+   "title": "金門市港商圈辦理淨街活動，改善街道環境",
+   "summary": "報導指金門市港商圈辦理淨街活動，改善商圈街道環境。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-06T18:20:00+08:00",
+   "cities": [
+    "金門縣"
+   ],
+   "districts": [
+    {
+     "name": "金門山外市港商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "金門GO資訊網",
+     "url": "https://www.gokinmentour.com/street-cleanup-event-held-in-the-city-port-commercial-district/",
+     "published_at": "2026-12-06T18:20:00+08:00"
+    }
+   ],
+   "admin_note": "金門山外市港商圈為115年補助名單，淨街活動可作為執行佐證參考。"
+  },
+  {
+   "id": "20261206-yujing-oldstreet-procession",
+   "title": "玉井北極殿與兄弟廟遶境，老街湧現大批信眾人潮",
+   "summary": "報導指台南玉井大武壠北極殿與下營上帝廟、彰化三玄宮舉辦兄弟會親遶境，老街人潮相當熱鬧。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-06T18:14:00+08:00",
+   "cities": [
+    "台南市"
+   ],
+   "districts": [
+    {
+     "name": "玉井商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5664834",
+     "published_at": "2026-12-06T18:14:00+08:00"
+    }
+   ],
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/06/5664834_1_1.jpg"
+  },
+  {
+   "id": "20261206-taoyuan-station-attraction",
+   "title": "桃園站前商圈入榜桃園最強景點，報導指吸引1142萬人次",
+   "summary": "風傳媒報導桃園站前商圈名列桃園景點人氣榜首，遊客稱好吃好逛、交通便利。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-06T14:30:00+08:00",
+   "cities": [
+    "桃園市"
+   ],
+   "districts": [
+    {
+     "name": "桃園站前商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "風傳媒",
+     "url": "https://www.storm.mg/lifestyle/11188194",
+     "published_at": "2026-12-06T14:30:00+08:00"
+    }
+   ],
+   "admin_note": "桃園站前商圈為115年補助名單，人氣排名可作為成效參考。",
+   "image": "https://images.storm.mg/cloud/2251fb5ccf794ab6b0cda829ebe8de09802f39e4.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2198725%2Fl0lfxgzKtptZH6CaQXger7VO3teerU5AN6Den3nx.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+  },
   {
    "id": "20261206-xinyi-trees",
    "title": "信義商圈115年補植132株行道樹，串聯綠色廊道",
@@ -41,6 +142,61 @@
     }
    ],
    "image": "https://ni.yam.com/20261206/taipei-cover-261206044834729-7a16dd9569549f31.webp"
+  },
+  {
+   "id": "20261206-yongkang-business-circle-sign",
+   "title": "永康街地下道路標「商圈」被直譯，新工處12/20前更換",
+   "summary": "報導指永康街地下道路標將「商圈」直譯為business circle，台北市新工處表示12/20前完成更換。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-06T10:25:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "永康商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "華視新聞網（MSN）",
+     "url": "https://www.msn.com/zh-tw/money/%E4%B8%80%E8%88%AC/%E5%95%86%E5%9C%88%E7%AB%9F%E7%9B%B4%E7%BF%BBbusiness-circle-%E6%96%B0%E5%B7%A5%E8%99%95-12-20%E5%89%8D%E6%9B%B4%E6%8F%9B/ar-AA2iY5tf",
+     "published_at": "2026-12-06T10:25:00+08:00"
+    },
+    {
+     "outlet": "華視新聞網",
+     "url": "https://news.cts.com.tw/cts/general/202612/202612063109086.html",
+     "published_at": "2026-12-06T04:25:00+08:00"
+    }
+   ],
+   "admin_note": "永康商圈為115年補助名單，路標更換屬商圈周邊友善環境，可留意是否影響計畫內相關導覽或宣傳用語。"
+  },
+  {
+   "id": "20261206-shenkeng-oldstreet-crowd",
+   "title": "好天氣深坑老街湧人潮，臭豆腐與香腸小吃生意旺",
+   "summary": "東森新聞報導連日好天氣，深坑老街湧入大批遊客，小吃店生意相當好。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-06T06:54:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "深坑老街商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "東森新聞（MSN影音）",
+     "url": "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E6%9C%80%E6%96%B0-%E5%A5%BD%E5%A4%A9%E6%B0%A3-%E6%B7%B1%E5%9D%91%E8%80%81%E8%A1%97%E6%B9%A7%E4%BA%BA%E6%BD%AE-%E7%83%A4%E8%87%AD%E8%B1%86%E8%85%90-%E9%A6%99%E8%85%B8%E7%94%9F%E6%84%8F%E6%97%BA-newsebc/vi-AA2iXgsE",
+     "published_at": "2026-12-06T06:54:00+08:00"
+    }
+   ],
+   "admin_note": "深坑老街商圈為115年補助名單，報導指人潮與生意佳，可作為活動成效參考。"
   },
   {
    "id": "20261205-tiaotong-festival",
@@ -113,6 +269,11 @@
     {
      "outlet": "商傳媒",
      "url": "https://sunmedia.tw/news/collaborative/66CvdNfgDPQ01qa296sQ65f26c0lcUb5z1OKckTnupdJGyqV8FtLldhp8YmDI",
+     "published_at": "2026-12-05T14:58:00+08:00"
+    },
+    {
+     "outlet": "Yahoo奇摩新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8B%95%E6%BC%AB%E8%BF%B7%E4%BE%86%E5%B0%8B%E5%AF%B6-bookoff%E5%8F%B0%E7%81%A3%E9%A6%96%E5%BA%97%E9%96%8B%E5%B9%95-%E9%80%B2%E9%A7%90%E5%8F%B0%E5%8C%97%E5%8C%97%E9%96%80%E5%95%86%E5%9C%88-065822222.html",
      "published_at": "2026-12-05T14:58:00+08:00"
     },
     {
@@ -255,6 +416,47 @@
    "image": "https://ni.yam.com/20261205/yunlin-cover-261205055859184-74a858d5bee38293.webp"
   },
   {
+   "id": "20261204-baishatun-sanxia-oldstreet",
+   "title": "白沙屯媽祖連3天贊境三峽鶯歌，鑾轎走進三峽老街",
+   "summary": "報導指苗栗白沙屯媽祖12/4至12/6到新北三峽、鶯歌贊境，粉紅超跑走進老街，信眾人潮擠滿街道。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-05T14:51:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "三峽民權老街商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "中天新聞網",
+     "url": "https://ctinews.com/news/items/GVxoMDKQW8",
+     "published_at": "2026-12-05T14:51:00+08:00"
+    },
+    {
+     "outlet": "TEEPR 亮新聞",
+     "url": "https://www.teepr.com/1963336/teepr/%E7%99%BD%E6%B2%99%E5%B1%AF%E5%AA%BD%E7%A5%96%E7%9B%B4%E6%92%AD/",
+     "published_at": "2026-12-05T09:32:00+08:00"
+    },
+    {
+     "outlet": "ETtoday新聞雲（MSN）",
+     "url": "https://www.msn.com/zh-tw/travel/%E4%B8%80%E8%88%AC/live-%E7%B2%89%E7%B4%85%E8%B6%85%E8%B7%91-%E8%B4%8A%E5%A2%83%E6%96%B0%E5%8C%97d2-%E5%B0%87%E8%B5%B0%E9%80%B2%E4%B8%89%E5%B3%BD%E8%80%81%E8%A1%97/ar-AA2iUwlr",
+     "published_at": "2026-12-05T00:00:00+08:00"
+    },
+    {
+     "outlet": "中天新聞網",
+     "url": "https://ctinews.com/news/items/BexXQDw7nb",
+     "published_at": "2026-12-04T16:56:00+08:00"
+    }
+   ],
+   "admin_note": "三峽民權老街商圈為115年補助名單，遶境帶來人潮，可留意商圈活動成效與交通安排。",
+   "image": "https://media.teepr.com/wp-content/uploads/2026/12/1963336.jpg"
+  },
+  {
    "id": "20261203-guguan-shopping-festival",
    "title": "台中購物節谷關場登場，谷關商圈活動延續至明年3月底",
    "summary": "台中市政府12月5日於和平區谷關舉辦台中購物節活動，鼓勵遊客泡湯遊山城；報導指商圈活動延續至明年3月底。",
@@ -284,6 +486,25 @@
     }
    ],
    "image": "https://ni.yam.com/20261203/taichung-3424730-1-2df708ea39e5ad6b.webp"
+  },
+  {
+   "id": "20261205-taipei-district-carnival-10th",
+   "title": "「童遊台北．嗨玩商圈」北市商圈嘉年華歡慶十週年",
+   "summary": "台視報導台北市商圈嘉年華以「童遊台北．嗨玩商圈」為主題歡慶十週年。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-05T11:41:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "台視",
+     "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=873344&sid=5",
+     "published_at": "2026-12-05T11:41:00+08:00"
+    }
+   ]
   },
   {
    "id": "20261204-dailyview-district-rank",
@@ -350,6 +571,57 @@
     }
    ],
    "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/05091515/2026120501.jpg"
+  },
+  {
+   "id": "20261203-shenkeng-duofu-banquet",
+   "title": "2026深坑多福宴12/18於深坑老街開桌，限量52桌",
+   "summary": "新北市深坑區公所舉行記者會公布菜色與伴手禮，多福宴12月18日晚間6時30分在深坑老街開桌，限量52桌。",
+   "category": "活動與街區",
+   "alert": null,
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "深坑老街商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "深坑老街商圈為115年補助名單，活動辦理情形可能可作為執行佐證參考。",
+   "sources": [
+    {
+     "outlet": "僑新聞",
+     "url": "https://ocacnews.net/articleRandom",
+     "published_at": "2026-12-05T06:29:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261203911680",
+     "published_at": "2026-12-03T17:24:00+08:00"
+    },
+    {
+     "outlet": "客新聞",
+     "url": "https://hakkanews.tw/2026/12/03/315923/",
+     "published_at": "2026-12-03T17:05:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7323/9917700",
+     "published_at": "2026-12-03T12:35:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/aloc/202612030113.aspx",
+     "published_at": "2026-12-03T12:22:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7270/9917618",
+     "published_at": "2026-12-03T12:05:00+08:00"
+    }
+   ],
+   "published_at": "2026-12-05T06:29:00+08:00",
+   "image": "https://ni.yam.com/20261203/EYVO2CtzR4ZnIlgsYTfC-123d96596830dcee.webp"
   },
   {
    "id": "20261205-wulai-oldstreet-quiet",
@@ -644,52 +916,6 @@
     }
    ],
    "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/03172924/86009a-20261203134825619-2-1024x655.jpg"
-  },
-  {
-   "id": "20261203-shenkeng-duofu-banquet",
-   "title": "2026深坑多福宴12/18於深坑老街開桌，限量52桌",
-   "summary": "新北市深坑區公所舉行記者會公布菜色與伴手禮，多福宴12月18日晚間6時30分在深坑老街開桌，限量52桌。",
-   "category": "活動與街區",
-   "alert": null,
-   "cities": [
-    "新北市"
-   ],
-   "districts": [
-    {
-     "name": "深坑老街商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "深坑老街商圈為115年補助名單，活動辦理情形可能可作為執行佐證參考。",
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261203911680",
-     "published_at": "2026-12-03T17:24:00+08:00"
-    },
-    {
-     "outlet": "客新聞",
-     "url": "https://hakkanews.tw/2026/12/03/315923/",
-     "published_at": "2026-12-03T17:05:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7323/9917700",
-     "published_at": "2026-12-03T12:35:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/news/aloc/202612030113.aspx",
-     "published_at": "2026-12-03T12:22:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7270/9917618",
-     "published_at": "2026-12-03T12:05:00+08:00"
-    }
-   ],
-   "published_at": "2026-12-03T17:24:00+08:00",
-   "image": "https://ni.yam.com/20261203/EYVO2CtzR4ZnIlgsYTfC-123d96596830dcee.webp"
   },
   {
    "id": "20261202-fengjia-roroduo",
@@ -3077,36 +3303,6 @@
     }
    ],
    "image": "https://i0.wp.com/twline365.com/wp-content/uploads/img_1794443520_5712.jpg"
-  },
-  {
-   "id": "20261122-hualien-streetdance",
-   "title": "花蓮市長盃街舞錦標賽在鐵道行人徒步區登場，舞者齊聚鐵道商圈",
-   "summary": "報導指2026市長盃街舞錦標賽21日在花蓮鐵道行人徒步區舉行，吸引青年與舞蹈好手參賽。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-11-22T18:58:00+08:00",
-   "cities": [
-    "花蓮縣"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "墨新聞",
-     "url": "https://more-news.tw/775454/",
-     "published_at": "2026-11-22T18:58:00+08:00"
-    },
-    {
-     "outlet": "台灣新聞雲報",
-     "url": "https://www.fclnews.com/239249/",
-     "published_at": "2026-11-22T18:42:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E5%B8%82%E9%95%B7%E7%9B%83%E8%A1%97%E8%88%9E%E9%8C%A6%E6%A8%99%E8%B3%BD%E7%86%B1%E5%8A%9B%E7%99%BB%E5%A0%B4-%E8%8A%B1%E8%93%AE%E8%88%9E%E8%B9%88%E5%A5%BD%E6%89%8B%E9%BD%8A%E8%81%9A%E9%90%B5%E9%81%93%E5%95%86%E5%9C%88%E5%B1%95%E7%8F%BE%E9%9D%92%E6%98%A5%E6%B4%BB%E5%8A%9B-091008379.html",
-     "published_at": "2026-11-22T17:10:00+08:00"
-    }
-   ],
-   "image": "https://img1.fclnews.com/wp-content/uploads/2026/11/20261122182418_21.jpg"
   }
  ],
  "discussions": []
