@@ -1,7 +1,38 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T20:52:33+08:00",
+ "generated_at": "2026-12-07T07:18:16+08:00",
  "items": [
+  {
+   "id": "20261206-kinmen-shigang-cleanup",
+   "title": "金門市港商圈辦理淨街活動，改善街道環境",
+   "summary": "報導指金門市港商圈辦理淨街活動，改善商圈街道環境。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-07T00:02:00+08:00",
+   "cities": [
+    "金門縣"
+   ],
+   "districts": [
+    {
+     "name": "金門山外市港商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "金門日報",
+     "url": "https://www.kmdn.gov.tw/1117/1271/1272/592325",
+     "published_at": "2026-12-07T00:02:00+08:00"
+    },
+    {
+     "outlet": "金門GO資訊網",
+     "url": "https://www.gokinmentour.com/street-cleanup-event-held-in-the-city-port-commercial-district/",
+     "published_at": "2026-12-06T18:20:00+08:00"
+    }
+   ],
+   "admin_note": "金門山外市港商圈為115年補助名單，淨街活動可作為執行佐證參考。",
+   "image": "https://www.kmdn.gov.tw/media/114284801/1151207c4.jpg"
+  },
   {
    "id": "20261206-yongkang-mrt-sign",
    "title": "永康商圈捷運指標英文用語遭網友指出拼音與用法有誤",
@@ -28,29 +59,24 @@
    "image": "https://image.nexttv.com.tw/material/news/img/2026/12/afe8b5ebe6e4332368a01d5b838e27e6.jpg"
   },
   {
-   "id": "20261206-kinmen-shigang-cleanup",
-   "title": "金門市港商圈辦理淨街活動，改善街道環境",
-   "summary": "報導指金門市港商圈辦理淨街活動，改善商圈街道環境。",
+   "id": "20261206-hsinchu-old-city-market",
+   "title": "新竹市舊城老店輔導成果市集 20家攤商在大遠百廣場登場",
+   "summary": "新竹市政府6日於大遠百一樓廣場辦理「風漫遊 城有味」成果市集，集結20家特色攤商，展現老店轉型輔導與舊城復興成果。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-06T18:20:00+08:00",
+   "published_at": "2026-12-06T19:19:00+08:00",
    "cities": [
-    "金門縣"
+    "新竹市"
    ],
-   "districts": [
-    {
-     "name": "金門山外市港商圈",
-     "priority": true
-    }
-   ],
+   "districts": [],
    "sources": [
     {
-     "outlet": "金門GO資訊網",
-     "url": "https://www.gokinmentour.com/street-cleanup-event-held-in-the-city-port-commercial-district/",
-     "published_at": "2026-12-06T18:20:00+08:00"
+     "outlet": "波新聞",
+     "url": "https://www.bo6s.com.tw/news_detail.php?NewsID=119641",
+     "published_at": "2026-12-06T19:19:00+08:00"
     }
    ],
-   "admin_note": "金門山外市港商圈為115年補助名單，淨街活動可作為執行佐證參考。"
+   "image": "https://www.bo6s.com.tw/images/newsimg/small/20261206191947.jpg"
   },
   {
    "id": "20261206-yujing-oldstreet-procession",
@@ -72,6 +98,11 @@
     {
      "outlet": "自由時報",
      "url": "https://news.ltn.com.tw/news/life/breakingnews/5664834",
+     "published_at": "2026-12-06T18:14:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E7%9A%87%E9%9D%88%E5%90%8C%E8%84%88-%E7%8E%84%E5%A4%A9%E4%B8%8A%E5%B8%9D%E5%9C%A8%E8%8A%92%E6%9E%9C%E6%95%85%E9%84%89%E5%85%84%E5%BC%9F%E6%9C%83%E8%A6%AA-%E9%81%B6%E5%A2%83%E4%BA%BA%E6%BD%AE%E6%93%A0%E7%88%86%E8%80%81%E8%A1%97-101437691.html",
      "published_at": "2026-12-06T18:14:00+08:00"
     }
    ],
@@ -317,6 +348,11 @@
      "published_at": "2026-12-05T18:46:00+08:00"
     },
     {
+     "outlet": "商傳媒",
+     "url": "https://sunmedia.tw/news/collaborative/37PnoorVSa5f1LfRamI1dz8T5RdLr89LmvJUoCXGBJxMqz44iYTF0WMOUc40pjbKjjFeCYZbduXfTkXA1oej",
+     "published_at": "2026-12-05T18:46:00+08:00"
+    },
+    {
      "outlet": "蕃新聞",
      "url": "https://n.yam.com/Article/20261205862224",
      "published_at": "2026-12-05T17:25:00+08:00"
@@ -330,6 +366,11 @@
      "outlet": "Yahoo新聞",
      "url": "https://tw.news.yahoo.com/run%E4%BC%B4taiwan%E5%8D%81%E9%80%B1%E5%B9%B4%E5%A4%A7%E6%9C%83%E5%B8%AB-%E9%80%BE400%E4%BA%BA%E9%BD%8A%E8%B5%B0%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97%E5%82%B3%E9%81%9E%E5%A4%B1%E6%99%BA%E5%8F%8B%E5%96%84-071855857.html",
      "published_at": "2026-12-05T15:18:00+08:00"
+    },
+    {
+     "outlet": "台灣好新聞",
+     "url": "https://www.taiwanhot.net/news/focus/1156267/%E5%A4%B1%E6%99%BA%E4%B9%9F%E8%83%BD%E5%AE%89%E5%BF%83%E9%80%9B%E8%80%81%E8%A1%97+%E6%96%B0%E5%8C%97%E6%89%93%E9%80%A0%E5%A4%B1%E6%99%BA%E5%8F%8B%E5%96%84%E5%95%86%E5%9C%88/72/%E6%96%B0%E5%8C%97",
+     "published_at": "2026-12-05T15:10:00+08:00"
     },
     {
      "outlet": "台灣好新聞",
@@ -647,6 +688,32 @@
     }
    ],
    "image": "https://www.ttv.com.tw/group/15/images/TOUCHTTV.png"
+  },
+  {
+   "id": "20261205-shenkeng-duofu-feast",
+   "title": "深坑老街18日辦「多福宴」 4日起開放報名",
+   "summary": "新北市深坑區公所公布多福宴特色佳餚與伴手禮，將於18日晚間在深坑老街開桌，4日起開放報名。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-05T00:00:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "深坑老街商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "僑新聞",
+     "url": "https://ocacnews.net/article/434578",
+     "published_at": "2026-12-05T00:00:00+08:00"
+    }
+   ],
+   "admin_note": "深坑老街商圈為115年補助名單，活動公開報名，可作為執行佐證參考。",
+   "image": "https://ocacnews.net/storage/articleImages/20261203/M2_3d4Z0Rdp1fkMTy3qz2REoqKKBYgiVD4qQHhYmQ2y.jpg"
   },
   {
    "id": "20261204-sanxia-changfu-light",

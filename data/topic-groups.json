@@ -1,10 +1,42 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-06T21:10:00+08:00",
+  "updated_at": "2026-12-07T07:40:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
+        {
+          "id": "20261206-chunglien-third-party",
+          "note": "食藥署公布中聯油脂案第三方獨立調查三大關鍵缺失",
+          "representative": "https://today.line.me/tw/v3/posts/list/article/2DqyO9P",
+          "urls": [
+            "https://today.line.me/tw/v3/posts/list/article/2DqyO9P"
+          ]
+        },
+        {
+          "id": "20261207-mirror-school-lunch",
+          "note": "鏡週刊專題：油價一日三價、校園營養午餐動員買油",
+          "representative": "https://www.mirrormedia.mg/story/20261204fin003",
+          "urls": [
+            "https://www.mirrormedia.mg/story/20261204fin003"
+          ]
+        },
+        {
+          "id": "20261207-mirror-bap-aftermath",
+          "note": "鏡週刊專題：苯駢芘事件後遺症與銅板美食",
+          "representative": "https://www.mirrormedia.mg/story/20261204fin002",
+          "urls": [
+            "https://www.mirrormedia.mg/story/20261204fin002"
+          ]
+        },
+        {
+          "id": "20261207-mirror-tariff-zero",
+          "note": "鏡週刊專題：進口沙拉油關稅降為0仍無解的原因",
+          "representative": "https://www.mirrormedia.mg/story/20261204fin004",
+          "urls": [
+            "https://www.mirrormedia.mg/story/20261204fin004"
+          ]
+        },
         {
           "id": "20261205-oil-price-70pct",
           "representative": "https://today.line.me/tw/v3/posts/list/article/YappeX8",
