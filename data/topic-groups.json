@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-07T12:35:00+08:00",
+  "updated_at": "2026-12-07T16:55:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -26,7 +26,8 @@
           "note": "鏡週刊專題：苯駢芘事件後遺症與銅板美食",
           "representative": "https://www.mirrormedia.mg/story/20261204fin002",
           "urls": [
-            "https://www.mirrormedia.mg/story/20261204fin002"
+            "https://www.mirrormedia.mg/story/20261204fin002",
+            "https://today.line.me/tw/v3/posts/list/article/WBOJVVv"
           ]
         },
         {
@@ -712,6 +713,15 @@
           "representative": "https://www.mnews.tw/story/amp/20261207nm004",
           "urls": [
             "https://www.mnews.tw/story/amp/20261207nm004"
+          ]
+        },
+        {
+          "id": "20261207-mnews-supply-gap",
+          "note": "鏡新聞：全台每月食用油短少8千噸，加上基本工資調漲衝擊荷包",
+          "representative": "https://www.mnews.tw/story/amp/20261207sot1240001",
+          "urls": [
+            "https://www.mnews.tw/story/amp/20261207sot1240001",
+            "https://tw.news.yahoo.com/%E5%85%A8%E5%8F%B0%E6%AF%8F%E6%9C%88%E9%A3%9F%E7%94%A8%E6%B2%B9-%E5%B0%918%E5%8D%83%E5%99%B8-%E5%9F%BA%E6%9C%AC%E5%B7%A5%E8%B3%87%E8%AA%BF%E6%BC%B2-%E5%A4%BE%E6%AE%BA%E6%B0%91%E7%9C%BE%E8%8D%B7%E5%8C%85-%E9%8F%A1%E6%96%B0%E8%81%9E-052458919.html"
           ]
         }
       ],
