@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-07T07:40:00+08:00",
+  "updated_at": "2026-12-07T12:35:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -704,6 +704,14 @@
           "note": "中聯油脂復工申請遭駁回，中市府指苯駢芘超標原因未明、欠缺成效驗證",
           "urls": [
             "https://today.line.me/tw/v3/posts/list/article/DRmv7mp"
+          ]
+        },
+        {
+          "id": "20261207-mnews-restaurant-price",
+          "note": "鏡新聞：食用油荒帶動石二鍋、壽司郎等連鎖餐飲調價",
+          "representative": "https://www.mnews.tw/story/amp/20261207nm004",
+          "urls": [
+            "https://www.mnews.tw/story/amp/20261207nm004"
           ]
         }
       ],
