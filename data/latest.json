@@ -1,7 +1,56 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T16:50:18+08:00",
+ "generated_at": "2026-12-07T20:52:44+08:00",
  "items": [
+  {
+   "id": "20261207-chiayi-county-shopping-fest",
+   "title": "嘉義縣商圈聯合購物節直播抽獎，140項好禮總值350萬",
+   "summary": "嘉義縣政府為帶動地方商圈消費舉辦商圈聯合購物節，以直播方式抽出140項好禮，總值350萬元。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-07T19:13:00+08:00",
+   "cities": [
+    "嘉義縣"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261207950692",
+     "published_at": "2026-12-07T19:13:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/postwrite/chi/452264",
+     "published_at": "2026-12-07T05:36:00+08:00"
+    }
+   ],
+   "image": "https://ni.yam.com/20261207/d46dd5a5c2bf25568e12f47a4c902939-9bb14cef76eda8d2.webp"
+  },
+  {
+   "id": "20261207-yingge-tongqing-center",
+   "title": "鶯歌同慶市民活動中心改造啟用，區公所盼帶動老街人潮",
+   "summary": "新北市鶯歌區同慶市民活動中心改造啟用，區公所表示盼民眾藉此走訪鶯歌老街、欣賞陶瓷文化。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-07T18:05:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "鶯歌老街",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7323/9917588",
+     "published_at": "2026-12-07T18:05:00+08:00"
+    }
+   ]
+  },
   {
    "id": "20261205-tamsui-dementia-friendly",
    "title": "Run伴大會師逾400人走淡水老街，新北推失智友善商圈",
@@ -94,6 +143,11 @@
      "outlet": "FTNN 新聞網",
      "url": "https://www.ftnn.com.tw/news/603102",
      "published_at": "2026-12-07T13:53:00+08:00"
+    },
+    {
+     "outlet": "ETtoday新聞雲臉書",
+     "url": "https://www.facebook.com/ETtoday/posts/%E4%B8%8D%E8%BC%B8%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%8F%B0%E5%8C%971%E5%95%86%E5%9C%88%E8%AE%8A%E5%A5%BD%E9%80%9B%E4%BA%86-%E7%B6%B2%E8%AE%9A%E5%B9%B4%E8%BC%95%E4%BA%BA%E7%B4%84%E6%9C%83%E9%A6%96%E9%81%B8-%E9%80%99%E4%B8%80%E5%8D%80%E5%A5%BD%E5%90%83%E4%B9%9F%E5%A5%BD%E9%80%9B-01j/1661266882699057/",
+     "published_at": "2026-12-07T12:36:00+08:00"
     },
     {
      "outlet": "ETtoday新聞雲",
@@ -3257,96 +3311,6 @@
     }
    ],
    "image": "https://www.kingtop.com.tw/uploadfiles/l/20261122231040_69083.jpg"
-  },
-  {
-   "id": "20261113-heimaowu-nanjing",
-   "title": "黑毛屋插旗台北南京復興商圈開慶城店，主打夜經濟營業至晚間11點",
-   "summary": "日式鍋物品牌黑毛屋在南京復興商圈開設慶城店，為全台第21家門市，主打夜經濟並營業至晚間11點。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-11-23T19:00:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "南京復興商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "Niusnews妞新聞",
-     "url": "https://www.niusnews.com/=P2cyd5e70",
-     "published_at": "2026-11-23T19:00:00+08:00"
-    },
-    {
-     "outlet": "上報",
-     "url": "https://www.upmedia.mg/tw/lifestyle/food/274610",
-     "published_at": "2026-11-18T14:00:00+08:00"
-    },
-    {
-     "outlet": "經濟日報",
-     "url": "https://money.udn.com/money/story/7843/9877384",
-     "published_at": "2026-11-16T10:01:00+08:00"
-    },
-    {
-     "outlet": "ZEEK玩家誌",
-     "url": "https://zeekmagazine.com/archives/266545",
-     "published_at": "2026-11-15T00:00:00+08:00"
-    },
-    {
-     "outlet": "民視新聞網",
-     "url": "https://www.ftvnews.com.tw/news/detail/2026B13W0472",
-     "published_at": "2026-11-13T16:14:00+08:00"
-    },
-    {
-     "outlet": "工商時報",
-     "url": "https://www.ctee.com.tw/news/20261113700662-431401",
-     "published_at": "2026-11-13T10:11:00+08:00"
-    },
-    {
-     "outlet": "中華新聞雲",
-     "url": "https://www.cdns.com.tw/articles/1489888",
-     "published_at": "2026-11-13T08:48:00+08:00"
-    }
-   ],
-   "image": "https://imgs.niusnews.com/upload/posts/posts_image3_142796_1795431629.jpg"
-  },
-  {
-   "id": "20261123-beitou-after-carnival",
-   "title": "評論：北投商圈嘉年華散場後，人潮能否轉為商圈後續效益",
-   "summary": "評論文章指商圈嘉年華的成效要看活動結束後，人潮是否能為各商圈帶來實際的後續效益。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-11-23T17:32:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261123458922",
-     "published_at": "2026-11-23T17:32:00+08:00"
-    },
-    {
-     "outlet": "方格子",
-     "url": "https://vocus.cc/article/amp/6b04050afd8978000140c461",
-     "published_at": "2026-11-23T17:27:00+08:00"
-    },
-    {
-     "outlet": "LIFE 生活網",
-     "url": "https://life.tw/article/%E5%8C%97%E6%8A%95%E6%95%A3%E5%A0%B4%E5%BE%8C-%E8%AA%B0%E6%9C%83%E5%86%8D%E8%B5%B0%E9%80%B2%E5%95%86%E5%9C%88-3231054",
-     "published_at": "2026-11-23T17:18:00+08:00"
-    },
-    {
-     "outlet": "創新聞",
-     "url": "https://pronews.tw/2026/11/23/335661/",
-     "published_at": "2026-11-23T00:00:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261123/S__215302417_0-9d1a1f235aa04372.webp"
   }
  ],
  "discussions": []

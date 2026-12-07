@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-07T16:50:18+08:00",
+ "updated_at": "2026-12-07T20:52:46+08:00",
  "reviewed": {
   "https://ctinews.com/news/items/BexXQ7Vrnb": {
    "decision": "kept",
@@ -221,6 +221,11 @@
    "decision": "hidden",
    "reason": "業配遊記",
    "at": "2026-12-04"
+  },
+  "https://n.yam.com/Article/20261207859028": {
+   "decision": "hidden",
+   "reason": "房地產",
+   "at": "2026-12-07"
   },
   "https://new-reporter.com/news/334608/": {
    "decision": "kept",
@@ -691,6 +696,11 @@
    "decision": "kept",
    "item": "20261201-lukang-mazu-parking",
    "at": "2026-12-02"
+  },
+  "https://yuanfengmedia.tw/detail.php?type=gallery&id=63929": {
+   "decision": "kept",
+   "item": "20261205-bookoff-beimen-open",
+   "at": "2026-12-07"
   }
  }
 }
