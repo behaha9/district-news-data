@@ -1,16 +1,14 @@
 {
- "fetched_at": "2026-12-07T16:39:24+08:00",
+ "fetched_at": "2026-12-07T20:51:21+08:00",
  "stats": {
-  "queries": 4,
-  "query_errors": [
-   "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業: 429"
-  ],
-  "raw": 100,
+  "queries": 5,
+  "query_errors": [],
+  "raw": 107,
   "kept": 31,
   "resolved": 31,
   "items": 29,
   "resolve_this_run": {
-   "online": 10
+   "online": 7
   },
   "dropped_old": [
    "高雄三多商圈沒落　店家爆出走潮！他精闢分析主因（原文日期 2018-07-08）",
@@ -18,6 +16,26 @@
   ]
  },
  "items": [
+  {
+   "title": "郭子乾模仿翁章梁逗趣同台 嘉縣商圈聯合購物節140項好禮總值350萬直播抽出",
+   "google_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lUmp1bERaSjVkbnB1UnJ0U0N1QXJkNUxKdGJlQmxzMWx2amNCaGd0YVo1emRYRnFXTlE0ZTZsMHc1VGMwUy1MNUx4THRkRW9Ba1NB?oc=5",
+   "source": "台灣好報",
+   "source_site": "https://newstaiwan.net",
+   "published_at": "2026-12-07T18:35+08:00",
+   "query": "商圈",
+   "url": "https://newstaiwan.net/2026/12/07/509004/",
+   "resolved": true
+  },
+  {
+   "title": "【不輸信義區！台北「1商圈」變好逛了 網讚：年輕人約會首選】\n這一區好吃也好逛～  （#01J）",
+   "google_url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOamozMk0zNVNsS2FIV1lJMUtfekpUaWdXbENzcHpJSWtvMnE3QkliOG1WTnlCb192cnFLTU40UXExWDllaDJaWjhjWTdpMGMwcWcxcEcyRDhoVlgzWXM5aTdfZG82V1lzRE1xd3g5dmtGNzRhclhUOVVGR2NKZ2tnczVKR2pmVlJJV29nU2FzaUlqUXA1eG43WGliNFFnTDFCaDUxaU1EMVFoWGN4Z1JSbS1jX0F6VEpZTDNWemo3NUVJcGdRUFZIaDA0TFU2ODExZy04bE1ZZ0R4aWRTVzU0TzRFVUFDek5zUm45U05ZTXpUajBrdlhaS1hlb0EwWllZcGhqYW9YWVc4R0Q5bXJoV2hKUHptRzYtYlRyNGZsRnVFSktCbVJLczlCbElYNUhaUVhvbEE2Z3FwdnpxbURhbFN3eEoyMHNKV19TdEMxZDFlTnhpblpBTXRPVDdERUVjWmhmQXdycnA4eXJPWTg5N0t6ZWdRd2tuNDdmX3pRTThiQlpCR09uR29VZWl6NVk2cXRabm9lZEJjTl8ybWVBZGFGVnhsN2pwdzczanBZUWRrNTB1dTNwN3IwQnlqR3U2U2R5OEdjc2IzS243eWktN2xXNDZxN3ZLT1E?oc=5",
+   "source": "Facebook",
+   "source_site": "https://www.facebook.com",
+   "published_at": "2026-12-07T18:32+08:00",
+   "query": "商圈",
+   "url": "https://www.facebook.com/ETtoday/posts/%E4%B8%8D%E8%BC%B8%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%8F%B0%E5%8C%971%E5%95%86%E5%9C%88%E8%AE%8A%E5%A5%BD%E9%80%9B%E4%BA%86-%E7%B6%B2%E8%AE%9A%E5%B9%B4%E8%BC%95%E4%BA%BA%E7%B4%84%E6%9C%83%E9%A6%96%E9%81%B8-%E9%80%99%E4%B8%80%E5%8D%80%E5%A5%BD%E5%90%83%E4%B9%9F%E5%A5%BD%E9%80%9B-01j/1661266882699057/",
+   "resolved": true
+  },
   {
    "title": "【Bella On Holiday】曾敬驊帶路嘉義｜美術館、文創園區、老街美食、私藏景點一次看",
    "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oZnM4OU1TVXJyMEV2bVNIeGFmYnoxbGtYUHp6dm8wMkZFVzhqSDVCdWdqU09YMWNPVHBwS0tsS2VPYUZjbXNobjdCZmZTZw?oc=5",
@@ -39,43 +57,33 @@
    "resolved": true
   },
   {
-   "title": "他讚中山商圈「大翻身」不輸信義區　網提貪婪隱憂：不知道能撐多久",
-   "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sajdrb002Q2h3UkxOb2w0VnpWRENwRDNWa1psOVhpNU9hTlJmS2VNRjFxb2hqZEI0UWthbWk1VzI4R0pkQ2lpZWt2aDZMdGhQdDRmWl9vaVk4SWxH0gFcQVVfeXFMTmxqN2tvTTZDaHdSTE5vbDRWelZEQ3BEM1ZrWmw5WGk1T2FOUmZLZU1GMXFvaGpkQjRRa2FtaTVXMjhHSmRDaWlla3ZoNkx0aFB0NGZaX29pWThJbEc?oc=5",
-   "source": "鏡新聞",
-   "source_site": "https://www.mnews.tw",
-   "published_at": "2026-12-07T14:00+08:00",
+   "title": "他讚中山商圈「大翻身」不輸信義區 網提貪婪隱憂：不知道能撐多久",
+   "google_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1relplX1BqNTE4dTRlOHMwd0kwME9xT2FiWk9qMzdBc3hHY1FDaWRMRW8xdVBVQzB3QlhqM25PUkdoU0E3Mkl4WVZwOTk4b3c5WWxrX3B4UWowU2s?oc=5",
+   "source": "鏡週刊Mirror Media",
+   "source_site": "https://www.mirrormedia.mg",
+   "published_at": "2026-12-07T13:53+08:00",
    "query": "商圈",
-   "url": "https://www.mnews.tw/story/amp/mm-20261207edi037",
+   "url": "https://www.mirrormedia.mg/story/20261207edi037",
    "resolved": true
   },
   {
-   "title": "【不輸信義區！台北「1商圈」變好逛了 網讚：年輕人約會首選】 這一區好吃也好逛～ （#01J）",
-   "google_url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOamozMk0zNVNsS2FIV1lJMUtfekpUaWdXbENzcHpJSWtvMnE3QkliOG1WTnlCb192cnFLTU40UXExWDllaDJaWjhjWTdpMGMwcWcxcEcyRDhoVlgzWXM5aTdfZG82V1lzRE1xd3g5dmtGNzRhclhUOVVGR2NKZ2tnczVKR2pmVlJJV29nU2FzaUlqUXA1eG43WGliNFFnTDFCaDUxaU1EMVFoWGN4Z1JSbS1jX0F6VEpZTDNWemo3NUVJcGdRUFZIaDA0TFU2ODExZy04bE1ZZ0R4aWRTVzU0TzRFVUFDek5zUm45U05ZTXpUajBrdlhaS1hlb0EwWllZcGhqYW9YWVc4R0Q5bXJoV2hKUHptRzYtYlRyNGZsRnVFSktCbVJLczlCbElYNUhaUVhvbEE2Z3FwdnpxbURhbFN3eEoyMHNKV19TdEMxZDFlTnhpblpBTXRPVDdERUVjWmhmQXdycnA4eXJPWTg5N0t6ZWdRd2tuNDdmX3pRTThiQlpCR09uR29VZWl6NVk2cXRabm9lZEJjTl8ybWVBZGFGVnhsN2pwdzczanBZUWRrNTB1dTNwN3IwQnlqR3U2U2R5OEdjc2IzS243eWktN2xXNDZxN3ZLT1E?oc=5",
-   "source": "Facebook",
-   "source_site": "https://www.facebook.com",
-   "published_at": "2026-12-07T12:36+08:00",
-   "query": "商圈",
-   "url": "https://www.facebook.com/ETtoday/posts/%E4%B8%8D%E8%BC%B8%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%8F%B0%E5%8C%971%E5%95%86%E5%9C%88%E8%AE%8A%E5%A5%BD%E9%80%9B%E4%BA%86-%E7%B6%B2%E8%AE%9A%E5%B9%B4%E8%BC%95%E4%BA%BA%E7%B4%84%E6%9C%83%E9%A6%96%E9%81%B8-%E9%80%99%E4%B8%80%E5%8D%80%E5%A5%BD%E5%90%83%E4%B9%9F%E5%A5%BD%E9%80%9B-01j/1661266882699057/",
-   "resolved": true
-  },
-  {
-   "title": "66萬票是地板還是天花板？苗博雅告訴周玉蔻：沈伯洋要再往上走，得讓宮廟、商圈、里鄰的人一再看見他",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xam43Mi1PcmJWWXpiYktHM2stS25rNkR6TGMteXVkOXdwcEtPVU4zbkZDVWM0X0w2SDZlX2xNQl9uSFFSQVRIdzdfRTl4cjRjNXc?oc=5",
-   "source": "放言Fount Media",
-   "source_site": "https://www.fountmedia.io",
-   "published_at": "2026-12-07T12:13+08:00",
-   "query": "商圈",
-   "url": "https://www.fountmedia.io/article/451899",
+   "title": "旗山老街、義大樂園輸了！高雄最強景點吸873萬人：好吃好逛應有盡有、風景絕美像國外度假| 王浩三| 風生活",
+   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBGNGtIaFp1RDM5N2VoWnhrYVFPZENzM09VOUhJcG1rblhidXJGYXpzYV9fZkpJN2F4UHluZXZ2c0dHWlk2aDh1NXFxRFBPV0Uy?oc=5",
+   "source": "風傳媒",
+   "source_site": "https://www.storm.mg",
+   "published_at": "2026-12-07T12:57+08:00",
+   "query": "老街",
+   "url": "https://www.storm.mg/lifestyle/11184591",
    "resolved": true
   },
   {
    "title": "是誰趕走了商圈的光彩？",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iLV9EbkxQYTh0U3g1NVJ5U3l4QmJsMDJkQ0UwNXpCNXJhWDdZcUdyZ1lvUFljaTl0Q0RwUDRKaXNFcTdOdl9aaFZadnNuMktYVlE?oc=5",
-   "source": "蕃新聞",
-   "source_site": "https://n.yam.com",
+   "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4QllnQTVrakJIRVdpUWpyWnBwVmp3WUlzYnh6M2FBV3dtenJiaWxtTExKMXc5cUJDQ2kydnhnTnJQRTByTnJCWGhGcUJsU1dpYWZUXw?oc=5",
+   "source": "住展雜誌",
+   "source_site": "https://www.myhousing.com.tw",
    "published_at": "2026-12-07T12:00+08:00",
    "query": "商圈",
-   "url": "https://n.yam.com/Article/20261207859028",
+   "url": "https://www.myhousing.com.tw/c/c01/311536/",
    "resolved": true
   },
   {
@@ -109,13 +117,33 @@
    "resolved": true
   },
   {
+   "title": "討論牆 | 心中山、迪化商圈8月起全面禁菸！ 北市再新增6處負壓式吸菸區",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tbVExZHpITDhZT0N2OTB6S2JkNzBUOXZGZGJFaEtiUkhYRGdQNXVsQUVSdnRpd0ZxRVM2NmxpTWwtTkNqcVdkN3g3UGpMbWpCUjJKcWZzZ0xZUWMwWlFDQm41MEw?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-07T04:54+08:00",
+   "query": "商圈",
+   "url": "https://today.line.me/tw/v3/posts/list/article/DR6gPw5",
+   "resolved": true
+  },
+  {
+   "title": "失智也能安心逛老街 Run伴Taiwan十週年大會師 新北打造失智友善商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lSGRJSGV2Z2hQMWtXeXRzU1NhWVBTOFkteklLM1hjYlppSE8zN2FLendKblhaNXNOQ0FrbEh5NmtmRkNGZlVZX1AzQ3NqQUk?oc=5",
+   "source": "品傳媒",
+   "source_site": "https://pinnews.com.tw",
+   "published_at": "2026-12-07T01:46+08:00",
+   "query": "老街",
+   "url": "https://pinnews.com.tw/archives/152576",
+   "resolved": true
+  },
+  {
    "title": "-市港商圈動員淨街清出12.1公斤菸蒂 以行動擦亮山外街景",
-   "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEdEtkelJuQjB5V2gxU05Ma1VWTzhQTVo3MXBMaHFQQmU3bFBKamg3Nzc4SU9waHQyVmNhSTFtR1pub2RVNTJqd2l5MjVLTEdlcnNiVmYzYWQ?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IXy1WMURFWC15dGNTUHRmVHcxNDNIMExxdTFhRXdlRzhHMU1SamMzWUwzbmRDLUhZTnN3T3JrdjJ2MFU3Wm5uUGY3ZEF5cHVuSnpsdXJfVnJnQQ?oc=5",
    "source": "金門日報",
    "source_site": "https://www.kmdn.gov.tw",
    "published_at": "2026-12-07T00:02+08:00",
    "query": "商圈",
-   "url": "https://www.kmdn.gov.tw/1117/1271/1272/592325",
+   "url": "https://www.kmdn.gov.tw/1117/1271/1272/592325/",
    "resolved": true
   },
   {
@@ -276,36 +304,6 @@
    "published_at": "2026-12-05T21:23+08:00",
    "query": "商圈",
    "url": "https://news.pchome.com.tw/living/m00363/20261205/index-79647662066349363009.html",
-   "resolved": true
-  },
-  {
-   "title": "失智也能安心逛老街 Run伴Taiwan十週年大會師 新北打造失智友善商圈",
-   "google_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUnp4dXRfMGdzSHJlT3ByZU14R0QzcGtDNVA2NFhaS3AzR3I1a3dhMDYyQUR5NU52WEpSejdmYnlhVEVpVFYxdF9pV0FQd0VhcWk2X1UzUERld1k1cTU2dWxJNUswRWNONVQxbGkyMTRjdE9Cd05SQWhFWUotLVdsWWN2a1ZnMlRSZEM2bnJxYWh1OU5kWExiM2xNdlpScUEwdjFzSlZJQ25YTGt1UW1rejViVkZjaG9HYzNSaVdqSDg?oc=5",
-   "source": "商傳媒",
-   "source_site": "https://sunmedia.tw",
-   "published_at": "2026-12-05T18:46+08:00",
-   "query": "商圈",
-   "url": "https://sunmedia.tw/news/collaborative/37PnoorVSa5f1LfRamI1dz8T5RdLr89LmvJUoCXGBJxMqz44iYTF0WMOUc40pjbKjjFeCYZbduXfTkXA1oej",
-   "resolved": true
-  },
-  {
-   "title": "失智友善走入淡水老街 400人響應Run伴十週年",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJbm9oOThYNWx6cmVlMzNSU0hsZXdaRzVrbHhET0I4eElmSEwzbFhUZXdheGVrbU9wbHIyLTJFaE1Wd0NfbXBNanVjNTRyWHZOaFE?oc=5",
-   "source": "蕃新聞",
-   "source_site": "https://n.yam.com",
-   "published_at": "2026-12-05T17:25+08:00",
-   "query": "老街",
-   "url": "https://n.yam.com/Article/20261205862224",
-   "resolved": true
-  },
-  {
-   "title": "BOOKOFF台灣動漫1號店台北北門商圈12/5盛大開幕",
-   "google_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SQjNQdkktMURRMXhYbXBIaWtuS29RcUtMVE1GOWU2X3ZhMU5PUWxoWTEyaGdjYkdBTHJidDZ5c3N1d2g0TUstMThiTk5NcHdpNXhnbWlNR05zbmhBVHVLRTJxY0tWbU1B?oc=5",
-   "source": "元丰傳媒",
-   "source_site": "https://yuanfengmedia.tw",
-   "published_at": "2026-12-05T16:55+08:00",
-   "query": "商圈",
-   "url": "https://yuanfengmedia.tw/detail.php?type=gallery&id=63929",
    "resolved": true
   }
  ]

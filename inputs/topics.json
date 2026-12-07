@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T16:39:30+08:00",
+ "updated_at": "2026-12-07T20:51:28+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,87 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "沙拉油每桶1300元屬異常上漲 經部配合稽查哄抬廠商",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPaDdwRnJpZXI2UXVOMkpLMzRNMnpjQnhmaV9CTXkzTnZSSzZua3FrT1dWRDk1SW4ycDNpMERCUDBqNWI1UVEwUjlwQWpZYUtMMzRSeVowX2pnZEtXbVJ3?oc=5",
+     "source": "自由財經",
+     "published_at": "2026-12-07T19:48+08:00",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5665841",
+     "resolved": true
+    },
+    {
+     "title": "攤商叫苦！大桶裝沙拉油飆破1300元 官方劃「1200元查價線」聯手追異常通路",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PRXJXNmZQczBGV1RtYm14VnFwbHljVThIbjZPVjZJLW0ycnA3N1pwUTNqSzliRjJUZVo4aWZkazBDdllxelJkNmdTcWZQYmVfbjlwNDVfekd6aWlpQVZ0M2NPc3ZyalN0QzA4OGlrZw?oc=5",
+     "source": "知新聞",
+     "published_at": "2026-12-07T19:46+08:00",
+     "url": "https://www.knews.com.tw/news/F95113036B0B8B65D4D47B461BA67517",
+     "resolved": true
+    },
+    {
+     "title": "獨家／全台鬧油荒！外燴辦桌叫不到沙拉油 尾牙桌菜貴5%｜#鏡新聞",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQMkRpZ0tIaU1MTmR3MVFsNVFXWHlmay1TbzlQMW1rTjlWTE9JUU9lTU1JbUhMSi1kUWJqMUxRLXhwUng3OWZQZTVOVmcyNWg1N19sWDZUSHg1NV95ZGlKQnQ4dXpiNXRQNnIteFZ1UjUwTnJuQ3dXX0VSMC1tQ0pPMTRrUW9zNXdLWXo5LVRBa2ZGVXdGRE1OZ2JlMHR2SUF0M2I2RGdtM2c3TjcwUHVOZjNCQWJPc2ZVU3VJdDBUeXBvTEpnbmd4S2ZkWTNnNlVDVHB0WHFxejJjSE9zNzI0d05iRWE1Ulo2OWxtVEV3WmZvMXBQRVBQaFRVd1FvbWpNd2NhMU9OcEoxalR1X05GczR5SzFBLU9ybnB3TkF1M25VdWxQODY4N05OUFdqUHYzS2NvV0dtMmtiZE00UDdmMHZRZ3pkT1JXV0k4eTd2aWNHWDFjYWRteWFHUEtpeFRjd2c3aGJKVmh6b19PY3pEV19NUGtfVGhYbXQ2ampLa2EzcTItaGc?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-07T19:23+08:00",
+     "url": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E5%85%A8%E5%8F%B0%E9%AC%A7%E6%B2%B9%E8%8D%92-%E5%A4%96%E7%87%B4%E8%BE%A6%E6%A1%8C%E5%8F%AB%E4%B8%8D%E5%88%B0%E6%B2%99%E6%8B%89%E6%B2%B9-%E5%B0%BE%E7%89%99%E6%A1%8C%E8%8F%9C%E8%B2%B45-%E9%8F%A1%E6%96%B0%E8%81%9E-112351997.html",
+     "resolved": true
+    },
+    {
+     "title": "經濟部密切關注 沙拉油價格出廠價格均未超過每桶1,100元價格基準",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxNS2thQkk3Vm9VMTd4bmxpOTZ6eFpCckFXT0ZWeGZsSlY1N25JdmhENkNyc0dBN2NoVlFUZ2VEM2pNQVJHX1hsNllkMU1VZG5xTzRUN3pfM3M1Y2NWalVKR256dFQzRE13RGFZTDRmQU5ENDc4NGxqUUxlVGFZZDdhLTQzVk1MUERhTmZXSG1lSEFNdXUxQnpiN1pXWnRLSjdJbHpleGk0QmczR1k3QS1tWjlVX1Y5Q1RWaTNKV2xZNFpUUjlXaWZzTncxb0hXUmlXRTlLYzZyU0RJSkNfaWdtQlJnZkduaWhYbnZOYXQtOUFJNTFSSVhOMHRKdFJGRWlyZlJPZnlXOXpobkV0UnRMblR2UzZsbG9hMy10YW4xTmRuUnlGenBEaHJ4ZFVaSGZ1SEl1Zm1yMG9abTN3bkNTLWcwT011U1RZSnZCX0pQZW5sMmZ2czJqMkR2dGpzcDVYT2hLdnV4WFktdmpfVnJQcEVQOElDcm1DOEE0TDhjZVZyUkVRY0swZkF0Qkt6N1c0dUJIenlPU1gxbHIzaXFZ?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-07T18:48+08:00",
+     "url": "https://tw.news.yahoo.com/%E7%B6%93%E6%BF%9F%E9%83%A8%E5%AF%86%E5%88%87%E9%97%9C%E6%B3%A8-%E6%B2%99%E6%8B%89%E6%B2%B9%E5%83%B9%E6%A0%BC%E5%87%BA%E5%BB%A0%E5%83%B9%E6%A0%BC%E5%9D%87%E6%9C%AA%E8%B6%85%E9%81%8E%E6%AF%8F%E6%A1%B61-100%E5%85%83%E5%83%B9%E6%A0%BC%E5%9F%BA%E6%BA%96-104838401.html",
+     "resolved": true
+    },
+    {
+     "title": "獨家／全台鬧油荒！外燴辦桌叫不到沙拉油　尾牙桌菜貴5%",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jbjI1ajlBY2k3WEZROHZUN0FiMUFsVzhmbk8xbmo4eS1lTGhQbUdSNnFvSU81Mld1cVBoNkJra2pkWEgyNld1YlFySFo4YmxmVG5uSmJfRnrSAV5BVV95cUxOVEh2b0R1V0VkdFRldDlvWkRpaXRra0RBZUpuSlQyWUJYNGxieUs3QlF2UE4xT3VRM1c5VHhseFZsTDhNb2RqMmFUNm9SblZKUmx3NTFuY0xlVGUxTF9R?oc=5",
+     "source": "鏡新聞",
+     "published_at": "2026-12-07T18:42+08:00",
+     "url": "https://www.mnews.tw/story/20261207sot1842001",
+     "resolved": true
+    },
+    {
+     "title": "快新聞／食用油短缺？傳業者、攤商抱怨「沙拉油價大漲」 政府揭真相",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzWUdnSmx0VzRZSmhNMVdLNXAyMXF5ZVNqT0x5REp0QTk4V0taOWVzY250VDBXTERfY0Uxam9TaVJzdUVoX29UQUdTbEoyWDJHcjhBMm5aMGVNblQ2VHJJLQ?oc=5",
+     "source": "民視新聞網",
+     "published_at": "2026-12-07T18:41+08:00",
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C07W0618",
+     "resolved": true
+    },
+    {
+     "title": "沙拉油漲價？經部：大統益、長輝及台糖等3業者出貨未超過每桶1,100元",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YRS1Kay1yUTN5X2NhRFBRNTAtOFBsbVlDM2hJelREX2VZNG5oQXhkU3RaYkp3VVJCenY5VTM3bi1TTXhXa3VYMmphV0V3MXYyTS1xTGh6dUlUUjkycGZ1clhBSVpSckhJYlM5RTZEaEVrUdIBVkFVX3lxTE14b3d3bnEyNVVYaW1EWTFNa1l5YXQ3VTExSk8yRzloYUJCVERRclVxX3RxaUlUQUZhd1RDdEVjZGRrQ0NqQWZFYkMzd21qNy1BbXZLdDR3?oc=5",
+     "source": "UDN",
+     "published_at": "2026-12-07T18:27+08:00",
+     "url": "https://udn.com/news/story/7238/9925561?from=udn-relatednews_ch2",
+     "resolved": true
+    },
+    {
+     "title": "沙拉油一桶飆1300元！　經濟部：已盯上異常漲價業者",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YY1RzclItQUVmX0ZpX19sRXllek84Z2ZSQkEzb19CXzZidUNja2tMNUUxVUl1OENCRnF2TkxVV1BNQmo2Q3A0MXdHVFZrRHowMmfSAVBBVV95cUxOUzRPSmo4MF80d1hycWQxOFBCWktDWFhjdG9VRXV4eUd5NmZpZ0x4bzVsOVFiYllWSXE2UnltOXFTazM5Q0tYRFVfUHg4VkhpbA?oc=5",
+     "source": "ETtoday財經雲",
+     "published_at": "2026-12-07T18:18+08:00",
+     "url": "https://finance.ettoday.net/news/3284903",
+     "resolved": true
+    },
+    {
+     "title": "沙拉油價每桶漲破1300元 經濟部：已掌握異常廠商名單",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WYmJUYThfNlFoY1lnd2xrblFiVF9neG02aDNadHNmbDZIMHk5RmxHVTZ6dS1BOVoxaEhXTjlmMFg2TTFzQ05kRGtNQWpMVEdWcTVXUmo0SWg?oc=5",
+     "source": "Rti 中央廣播電臺",
+     "published_at": "2026-12-07T18:14+08:00",
+     "url": "https://www.rti.org.tw/news?uid=3&pid=1056053",
+     "resolved": true
+    },
     {
      "title": "全台每月食用油「少8千噸」+基本工資調漲 夾殺民眾荷包｜#鏡新聞",
      "kind": "價格動態",
