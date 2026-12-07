@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-07T20:52:46+08:00",
+ "updated_at": "2026-12-08T07:17:50+08:00",
  "reviewed": {
   "https://ctinews.com/news/items/BexXQ7Vrnb": {
    "decision": "kept",
@@ -236,11 +236,6 @@
    "decision": "hidden",
    "reason": "選舉",
    "at": "2026-11-30"
-  },
-  "https://news.cts.com.tw/cts/general/202611/202611223104038.html": {
-   "decision": "hidden",
-   "reason": "非商圈",
-   "at": "2026-11-23"
   },
   "https://news.ebc.net.tw/news/society/583241": {
    "decision": "hidden",
@@ -511,6 +506,11 @@
    "decision": "hidden",
    "reason": "非商圈",
    "at": "2026-12-02"
+  },
+  "https://www.kmdn.gov.tw/1117/1271/1272/592325/": {
+   "decision": "kept",
+   "item": "20261206-kinmen-shigang-cleanup",
+   "at": "2026-12-08"
   },
   "https://www.msn.cn/zh-cn/news/other/%E7%89%B9%E8%89%B2%E5%95%86%E5%9C%88%E5%8A%A8%E8%83%BD%E5%85%85%E6%B2%9B/ar-AA2iZcOH": {
    "decision": "hidden",
