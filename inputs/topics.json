@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T10:41:48+08:00",
+ "updated_at": "2026-12-07T16:39:30+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,33 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "全台每月食用油「少8千噸」+基本工資調漲 夾殺民眾荷包｜#鏡新聞",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPSVF1NHV0MTZIYWJDU0dWMXdDa0d2TmRQWlhKTVZXcVFRVUgtMF9CTXNMWnpmSXl0bU42ck5kdDAwMTBIU1hxRmlYdVVWYlpVbW15bFpyVUR1UHFXby1kSlNpd3Q1cGpRaFJMYzVVUVMyZVQzQnRxa2lWSkdpUDA5R3ZBdTgtcEY2NW8zYUFXWkxjTGxCYllwT2ctV3QzcHhwaEVKdlZ1Zkp1SThySnpNczBtMGt1WDQ3bFRwVkpxMHBLVkdxSm9sVkF3U05kS2UzSlZVd296OFlabjB1bTBKaWNYdmJ3Tkl2ZXRTYWhIOGc4Rm5HVVZjSVN5bkhoMlFXZTJoVHhjNlY1RWRmZE5QN2JBT3BuelZnVHFxblI1WThDLU1JcVhVRy1nMXVfWlZoRzI1b05GeHQ4UW9EblNIa0hqZnlNNGtGM0p5dlVfT0drUjlLc0FlZ1ZEMXdub0E0eXZXTHNIQWY1Rm1BTV9CVkRRbDZfcExQMWxrX2pDaUZqZGdsNVE?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-07T13:35+08:00",
+     "url": "https://tw.news.yahoo.com/%E5%85%A8%E5%8F%B0%E6%AF%8F%E6%9C%88%E9%A3%9F%E7%94%A8%E6%B2%B9-%E5%B0%918%E5%8D%83%E5%99%B8-%E5%9F%BA%E6%9C%AC%E5%B7%A5%E8%B3%87%E8%AA%BF%E6%BC%B2-%E5%A4%BE%E6%AE%BA%E6%B0%91%E7%9C%BE%E8%8D%B7%E5%8C%85-%E9%8F%A1%E6%96%B0%E8%81%9E-052458919.html",
+     "resolved": true
+    },
+    {
+     "title": "全台每月食用油「少8千噸」+基本工資調漲　夾殺民眾荷包",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAydXZCOXRYT3hGMW01bDBsWWJITGdFYjdFUjNKN3RvZjdoTDlqbDVoQ1hxM3dNUTRFakE0WENONDB5Z3VEY3ZFTzBHcEExZHhjcUExMWtWd1JZa3lNZ2fSAV5BVV95cUxQMnV2Qjl0WE94RjFtNWwwbFliSExnRWI3RVIzSjd0b2Y3aEw5amw1aENYcTN3TVE0RWpBNFhDTjQweWd1RGN2RU8wR3BBMWR4Y3FBMTFrVndSWWt5TWdn?oc=5",
+     "source": "鏡新聞",
+     "published_at": "2026-12-07T12:40+08:00",
+     "url": "https://www.mnews.tw/story/amp/20261207sot1240001",
+     "resolved": true
+    },
+    {
+     "title": "討論牆 | 食用油漲價風暴／苯駢芘癌油後遺症 食用油荒銅板美食回不去了",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kSkg5anBkQV9IdE5sbnZjdHZyZnZMOVdCMlk3dUlFTnJWRmNRdVFJLTFidjhLb3A1S2FGV211ZGRPZHJxQ0NaZTZMbkNWUmNrWmFBTXFxU0xCbEgwZGp5X0RNNHQ?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-07T08:22+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/WBOJVVv",
+     "resolved": true
+    },
     {
      "title": "食用油荒引爆漲價潮！石二鍋、壽司郎接力調價　外食族荷包失血",
      "kind": "價格動態",
