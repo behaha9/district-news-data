@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T07:17:20+08:00",
+ "updated_at": "2026-12-08T12:17:12+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,24 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "食用油漲價風暴／三大油企旺季仍大虧 官方設價格紅線已開始抓哄抬業者",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15bEZLQUtiMHZoUFVTb1ZrQUt3TnY0S2ZlRWdYNFFwSUZ0S2dheVh3YV9yUnpnZnFJcEdtOU1CNUNyVjUxZzZYcC04YUNsTEdiS3Z6N1ljYkJsNXJJMUVNeHhoaEpJdw?oc=5",
+     "source": "鏡週刊Mirror Media",
+     "published_at": "2026-12-08T10:07+08:00",
+     "url": "https://www.mirrormedia.mg/story/20261208-181fin-100751",
+     "resolved": true
+    },
+    {
+     "title": "討論牆 | 傳大桶沙拉油漲破1300元 經濟部：配合法務部及公平會啟動聯合稽查",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tenRUYkJ0alhPSHBTdTQ1Tk52RVpFbTl4aHdicW1ycXpxUXRMd0lWYzhtaE5wTl9zeDFSWm9Xa0RUNVdkRDl0dmNaV1gzOXA1d1dyazczZWY5S2xvUlo0U01CYTk?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-07T22:03+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/PGYroy7",
+     "resolved": true
+    },
     {
      "title": "討論牆 | 桶裝沙拉油700元飆破1450元！餐飲業喊漲「尾牙桌菜貴5％」 揭免關稅仍缺油殘酷真相",
      "kind": "店家相關",

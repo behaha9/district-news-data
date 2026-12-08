@@ -1,24 +1,111 @@
 {
- "fetched_at": "2026-12-08T07:17:12+08:00",
+ "fetched_at": "2026-12-08T12:17:04+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 97,
-  "kept": 28,
-  "resolved": 28,
-  "items": 27,
+  "raw": 103,
+  "kept": 34,
+  "resolved": 31,
+  "items": 32,
   "resolve_this_run": {
-   "online": 5
+   "online": 6,
+   "error": 3,
+   "examples": [
+    "error:429",
+    "error:429",
+    "error:429"
+   ]
   },
   "dropped_old": [
-   "高雄三多商圈沒落　店家爆出走潮！他精闢分析主因（原文日期 2018-07-08）"
+   "高雄三多商圈沒落　店家爆出走潮！他精闢分析主因（原文日期 2018-07-08）",
+   "台北商圈空置率走低！劉佩真：遠東Garden City將考驗東區消費力（原文日期 2026-10-14）"
   ]
  },
  "items": [
   {
+   "title": "誠品書店明年插旗九州福岡、大阪難波商圈 董座吳旻潔：2028年營收300億元目標不變",
+   "google_url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxNTjE3eDJVUUNBSk4teWNaa2htQlc5ZGFDXzhZSUJTaElwZXZZS2tJRHdGbS1HU2lRVnFTVkZsWFljM2lDd0dBVjd6N0ZwQ2UyS0k0RXFPSFJJakh6aDZITmQzc1lsRkp0VmJVUVZGTkY2NER1U0JwTUtTeUVBLV9MVWFjRk5PcHkydTRsR193WGRRbGszSF9wYUlUUk9mdHhOX0gyYlFxOXRHakJLOTZIM0NTbk1YcFZlU2Vocjd1VFZldkp4dnBicnlRbjhFcUVxRG5oN1BHeElNWkFpaC03b0I4SnplTnJ5bldOdjc3a3RtY1ZrbGhycVhpTElnY250NGZRcElWSUtXWko5QUk3TXFzTjRybHg5bzRNclJNTDBnbmFvc1FkVnYxaGdjclhFemFVVWpKUDVlZlVTaU9hUXFERlE1X0E2bTNIUTlhVmtUV2Y0VkpQSzJUamlBRmhUNGVSV2Zya3pSMlBkYWVwQU5MeFBWRmNpSG84a0xVODcwV2NuamR3bzJSa0NORWFocmQyaGJGX0lyYloyTGdLa1FpdU9YejlEaWVaQlZvTC1TeUNRRlowQzU1MjNsOU5VcHZrYlNmSmdYVHd3eDVKdWE4M0d5Z0pKTjJsak1TR2VGSmdTbi1DcnhiYktucFNvNEFMbU9GSUUwNFZhVVE?oc=5",
+   "source": "Yahoo股市",
+   "source_site": "https://tw.stock.yahoo.com",
+   "published_at": "2026-12-08T12:14+08:00",
+   "query": "商圈",
+   "url": "https://tw.stock.yahoo.com/news/%E8%AA%A0%E5%93%81%E6%9B%B8%E5%BA%97%E6%98%8E%E5%B9%B4%E6%8F%92%E6%97%97%E4%B9%9D%E5%B7%9E%E7%A6%8F%E5%B2%A1%E3%80%81%E5%A4%A7%E9%98%AA%E9%9B%A3%E6%B3%A2%E5%95%86%E5%9C%88-%E8%91%A3%E5%BA%A7%E5%90%B3%E6%97%BB%E6%BD%94%EF%BC%9A2028%E5%B9%B4%E7%87%9F%E6%94%B6300%E5%84%84%E5%85%83%E7%9B%AE%E6%A8%99%E4%B8%8D%E8%AE%8A-041312593.html",
+   "resolved": true
+  },
+  {
+   "title": "擴大日本布局 誠品明年進駐九州福岡、大阪難波商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ld2VXRnZCQ1NsNU5maGxHdVRTU19CUVl6bWYyS3pnWmRYTlRhWm9XbzZJeW9FY0JEcDBiVXJka2hPVTZsWlNXbFdDZE1NaUZu0gFWQVVfeXFMTlQ5WWsyZXlIYTF2bk9ocEh3M3VCUlRybVFrVXlVU0tDaDNydExJOGlnZ3RlRHZmcG03bFZoOUpXNlVULUxyYTktQm40X3JnQ3RtU3hHT1E?oc=5",
+   "source": "UDN",
+   "source_site": "https://udn.com",
+   "published_at": "2026-12-08T11:55+08:00",
+   "query": "商圈",
+   "url": "https://udn.com/news/story/7241/9926853",
+   "resolved": true
+  },
+  {
+   "title": "曼谷 7 大人氣景點：全球最酷老街嵩越路、廢棄商場改造基地與綠色藝術生活圈 One Bangkok",
+   "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HQU53b0QzRXltMTVBMUNvTHJRcDdwRXpHeXhJNUhWZmNoc1FwejJxSHlPd1FJc2VtUWliRzNXaDNtQV9SM3lNQUplVzJRN0dzVmxvVnlWSVB0VVktQjdkcUd4NjBkTm9tU0VNblJn?oc=5",
+   "source": "GQ Hong Kong",
+   "source_site": "https://gqhongkong.com",
+   "published_at": "2026-12-08T11:32+08:00",
+   "query": "老街",
+   "url": "https://gqhongkong.com/uncategorized/bangkok-travel-hot-spots",
+   "resolved": true
+  },
+  {
+   "title": "北市信義商圈深夜傳墜樓！　20多歲女用餐後「從14樓掉下4樓露台」喪命 | 社會 | CTWANT",
+   "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sbTZpSGI5Qk5jV2piUG84OHY4M3U4ZWdvSXJUZ2d6MTBVclNzZ2xnY0t4VFJQUzNYQlNvemh6Ykk4aWFXbnRabnhzRy1lUVXSAVRBVV95cUxQdTA3RVprS0x2RE4tcEVwQUczZ2YzTnlKQk0wLTYzR1dvVzlEZ1FLSmEzdHNDT3pyQlZUT1BpOWppaXo5Ynd3ZkgzcVQ3TVF4bkJOdWg?oc=5",
+   "source": "CTWANT",
+   "source_site": "https://www.ctwant.com",
+   "published_at": "2026-12-08T10:05+08:00",
+   "query": "商圈",
+   "url": "https://www.ctwant.com/article/510401/",
+   "resolved": true
+  },
+  {
+   "title": "北市信義區影城商圈出人命！知名美式餐廳「女子14樓墜下慘死」",
+   "google_url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQaGNMYV80bWRnMkFYMXh6Q1ZiZmhoVXRlR1pRVUZmeDFXdUtQV0wzT3hHb3VBTTc0N05tcXZQYlRQNVFHUkE0dkQxNHloa0dCQXloNVBNbXZCenVyMWVKU1Y4d0tGYUwxWmZOcHhCRFlxbDlYYnJUcDJBNnR0SlZ4N1hJYWZhRWtQR2w5dmI2S0ltbXdOVE5nUldYd0N1NkFhNkFuOXllY2tfVlAzWFVQWTlPeVY0MkxaLUlqU21ENEYtcFVwQTJaNVVzbDNFOTBfNkdMRDZDdmVtNWtnVTkxMWE1UFZNSjdQM2JfNW9uSUF4d0FqZEFPYTJWY1hLT2lvSWVfUWtZQXVfVzBvTHIwdEotZFVkRUNxLVZZeGM1NHVBZVZCVkRpS3luaThLSzY5YmRqak5oUi0yZXNMSGRFQXNJN1RrOFhYVFQ2ZV9jenJBbXZOeUU1bXF3TzI1bEpZSWU3a0dnRTI2RWluVzBpSVpGSUlpMEg4aVFWbDJIWmFkWEVP?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-08T09:33+08:00",
+   "query": "商圈",
+   "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%BD%B1%E5%9F%8E%E5%95%86%E5%9C%88%E5%87%BA%E4%BA%BA%E5%91%BD-%E7%9F%A5%E5%90%8D%E7%BE%8E%E5%BC%8F%E9%A4%90%E5%BB%B3-%E5%A5%B3%E5%AD%9014%E6%A8%93%E5%A2%9C%E4%B8%8B%E6%85%98%E6%AD%BB-002733038.html",
+   "resolved": true
+  },
+  {
+   "title": "寵物旅館「ワンルーク」第134家店12月8日大阪都島開幕 鄰京橋站商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10cnA2TGcwbEF3S3NSVWg5T25LOU5VdHpZanNuSmNXcVNvUUlyTjEzS0JwZ1ZPSmVxVDNKeTE1M2FmQVpsSUF1bUFmUm5peU5RLVE?oc=5",
+   "source": "蕃新聞",
+   "source_site": "https://n.yam.com",
+   "published_at": "2026-12-08T08:54+08:00",
+   "query": "商圈",
+   "url": "https://n.yam.com/Article/20261208941191",
+   "resolved": true
+  },
+  {
+   "title": "機捷預售屋、成屋價差曝光！老街溪每坪差27.6萬　山鼻僅差4.9萬「3字頭買新屋」",
+   "google_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZbVBtVTRSSWY5eTNlQmRwRXZQZ1djWTVSNDJXYTBGVnktUFloV1FZSTNSb01YMGgtV0RQWHIxN3lHUDlUODA4ZEhTUXB4TEo4OUhoOXViazkxUm96ZUxaRnE5ZVdCbk13clNZdW9jSXTSAXBBVV95cUxQWW1QbVU0UklmOXkzZUJkcEV2UGdXY1k1UjQyV2EwRlZ5LVBZaFdRWUkzUm9NWDBoLVdEUFhyMTd5R1A5VDgwOGRIU1FweExKODlIaDl1Yms5MVJvemVMWkZxOWVXQm5Nd3JTWXVvY0l0?oc=5",
+   "source": "好房網News",
+   "source_site": "https://news.housefun.com.tw",
+   "published_at": "2026-12-08T08:35+08:00",
+   "query": "老街",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZbVBtVTRSSWY5eTNlQmRwRXZQZ1djWTVSNDJXYTBGVnktUFloV1FZSTNSb01YMGgtV0RQWHIxN3lHUDlUODA4ZEhTUXB4TEo4OUhoOXViazkxUm96ZUxaRnE5ZVdCbk13clNZdW9jSXTSAXBBVV95cUxQWW1QbVU0UklmOXkzZUJkcEV2UGdXY1k1UjQyV2EwRlZ5LVBZaFdRWUkzUm9NWDBoLVdEUFhyMTd5R1A5VDgwOGRIU1FweExKODlIaDl1Yms5MVJvemVMWkZxOWVXQm5Nd3JTWXVvY0l0?oc=5",
+   "resolved": false
+  },
+  {
+   "title": "雲林西螺老街變身藝術展場！16家藝廊進駐9處特色空間學生憑證免費參觀- 生活新聞",
+   "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWE1oSXZjVEVqUmlQNVNVRXFaeFYzbENpamwtX3VieFpXX2p5Y3dxZ0lfV2dyVnBSaXdlckxaUjZjVFMtTUF6aWFqNjFuUlBLODRhSmdsb2xsSXc5Z05QdWM3eTVVODY5TzZDa2VrclZyenM0c052NkhXYlM5UlN4RFM1ZkhtbmlS?oc=5",
+   "source": "PChome Online 新聞",
+   "source_site": "https://news.pchome.com.tw",
+   "published_at": "2026-12-08T07:49+08:00",
+   "query": "老街",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWE1oSXZjVEVqUmlQNVNVRXFaeFYzbENpamwtX3VieFpXX2p5Y3dxZ0lfV2dyVnBSaXdlckxaUjZjVFMtTUF6aWFqNjFuUlBLODRhSmdsb2xsSXc5Z05QdWM3eTVVODY5TzZDa2VrclZyenM0c052NkhXYlM5UlN4RFM1ZkhtbmlS?oc=5",
+   "resolved": false
+  },
+  {
    "title": "老街尋奇 金門金湖走訪家鄉文化",
    "google_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wcnhZdTUyUlU1VVp2TjZxdmVaRVJhd254Tk5LMV9jakJqZTN1VG9ldVlSdDY2VWI3S1dXS2RCTFd5UUkxUFRwQkhHTTd0UjM1SkM3YXVtWDJ0ZUNfSGY5YlJBOTFtU2dscnRVek5kbHlJZw?oc=5",
-   "source": "國語日報社",
+   "source": "國語日報",
    "source_site": "https://www.mdnkids.com",
    "published_at": "2026-12-08T05:02+08:00",
    "query": "老街",
@@ -104,6 +191,16 @@
    "query": "商圈",
    "url": "https://www.ettoday.net/news/20261207/3284578.htm",
    "resolved": true
+  },
+  {
+   "title": "信義商圈更多林蔭了!!聖誕與歲末最佳漫步景點",
+   "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43UzNGSDU5SkJLNnRJc1RBemRnYWtaOEtmeVRkMzhmLS1SVzlQWTkzLXNXT1NGWnFzMXYwbUhXOUI3a1czb0VMS1Qya0pnRFBJYWNBZ0dvUTNhRG42XzFZ?oc=5",
+   "source": "臺北旅遊網",
+   "source_site": "https://www.travel.taipei",
+   "published_at": "2026-12-07T10:10+08:00",
+   "query": "商圈",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43UzNGSDU5SkJLNnRJc1RBemRnYWtaOEtmeVRkMzhmLS1SVzlQWTkzLXNXT1NGWnFzMXYwbUhXOUI3a1czb0VMS1Qya0pnRFBJYWNBZ0dvUTNhRG42XzFZ?oc=5",
+   "resolved": false
   },
   {
    "title": "台北人曝1商圈不輸信義區「連菸味都聞不到」 大票讚這幾年變化大- 生活",
@@ -243,46 +340,6 @@
    "published_at": "2026-12-06T13:00+08:00",
    "query": "老街",
    "url": "https://utravel.com.hk/news/detail/20122157/%E6%B7%B1%E5%9C%B3%E7%BE%85%E6%B9%96%E5%A4%A7%E7%A2%BC%E5%A5%B3%E8%A3%9D%E5%BA%97%E8%BF%91%E6%9D%B1%E9%96%80%E8%80%81%E8%A1%97-%E5%B0%88%E7%82%BA%E5%BE%AE%E8%83%96%E5%A5%B3%E7%94%9F%E8%80%8C%E8%A8%AD-kg%E9%83%BD%E5%95%B1%E8%91%97",
-   "resolved": true
-  },
-  {
-   "title": "信義商圈迎冬日美景 落羽松與櫸木交織浪漫氛圍",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43bnQ4d01rQUhDZGdmbzVDQ3hMYVpwVWpVVXg5STBaV1cwQ1pROEZJVFJXbmFIUVBHNkRUaHpEcHpWMTFrbDk1ZlZ3RV9VcDJmREE?oc=5",
-   "source": "蕃新聞",
-   "source_site": "https://n.yam.com",
-   "published_at": "2026-12-06T11:49+08:00",
-   "query": "商圈",
-   "url": "https://n.yam.com/Article/20261206537817",
-   "resolved": true
-  },
-  {
-   "title": "台北信義商圈115年補植132株行道樹 串聯城市綠色廊道",
-   "google_url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQWHYzLTFjVlltTDJ0NTkzU01sNTZ0ZERYSUliMV92RC1qT3FGWU5yd2lFOU5IVmg1endlU3lNNEF2cEREUTdOTWNYc0RsbDZ2VjZNeGk2Q0JlT29MNXBDbi1JTmVlcnpscm1weGhqZGNaelZWYXI1QlZLX1lpN1JvQjRRZnpZak1IYjEwaUVpRXd2cGtNMHJxRFFBTFFRTVE3VFNPMnEyaG1yT194MlQyU2RzQ3hHQTctVzZBa3NveDhZRk4teXFVQ0dKbDNMLUlzX0lGS2hRT3hYUVZ5MWc2MDhiNHoyZHFpTVpSV3RaTlM0R0R6N0s0eWZ6c1ZYMko5QnZ1aHBpUHlPY0VuVXRGaUNmaklWaEhBVjNTUVBGTGxhTEtWLW9DNU04UEVsUmFHZWNCY3VmVWYwRlBEUHIxZ1JxeTQ3bHRUQ01LcQ?oc=5",
-   "source": "LIFE 生活網",
-   "source_site": "https://life.tw",
-   "published_at": "2026-12-06T10:04+08:00",
-   "query": "商圈",
-   "url": "https://life.tw/article/%E5%8F%B0%E5%8C%97%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88115%E5%B9%B4%E8%A3%9C%E6%A4%8D132%E6%A0%AA%E8%A1%8C%E9%81%93%E6%A8%B9-%E4%B8%B2%E8%81%AF%E5%9F%8E%E5%B8%82%E7%B6%A0%E8%89%B2%E5%BB%8A%E9%81%93-3250896",
-   "resolved": true
-  },
-  {
-   "title": "信義商圈更多林蔭了!!聖誕與歲末最佳漫步景點",
-   "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3g5RGpMcl90d2tFY0dWN09WUjB6S0FYbzVFTnFRc092MXRxUllQX1Vna2NMM3JBTGpUSWdCXy1BZVZtbmp1aTdySnhNSks2Sy1UaVZnUDlxOHRvcXc2enRyT3ZRVk1uN3gxSGpRZlF1ekdoejJlOWhsZlF6czB3WTBfaGJ2dGVJTzM0S1ZHQkNMTDZtcFRTYUdtVFVnQXlO?oc=5",
-   "source": "臺北市政府全球資訊網",
-   "source_site": "https://www.gov.taipei",
-   "published_at": "2026-12-06T09:59+08:00",
-   "query": "商圈",
-   "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=6040FEB228D60DB1",
-   "resolved": true
-  },
-  {
-   "title": "房市交易情報／迎接機捷通車十周年！永慶房屋盤點沿線房市變化沿線9站漲逾五成！青埔漲幅突出老街溪仍見2字頭",
-   "google_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xNk1ZMjZMTkY1VWdaaGlOeXFQYVdtSUhhcWpvRm1mUm5vUE1Mc19ON1NjcXNTQkZEWE04NnBiOXVLQ3JlUm9INW1CV1pwN3ZtM2FTSEtELUoyMUU?oc=5",
-   "source": "鏡週刊Mirror Media",
-   "source_site": "https://www.mirrormedia.mg",
-   "published_at": "2026-12-06T07:30+08:00",
-   "query": "老街",
-   "url": "https://www.mirrormedia.mg/story/20261206mkt002",
    "resolved": true
   }
  ]
