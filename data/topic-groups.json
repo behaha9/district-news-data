@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-08T17:00:00+08:00",
+  "updated_at": "2026-12-09T07:28:43+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -18,7 +18,8 @@
           "note": "鏡週刊：三大油企旺季仍大虧，官方設價格紅線並抓哄抬業者",
           "representative": "https://www.mirrormedia.mg/story/20261208-181fin-100751",
           "urls": [
-            "https://www.mirrormedia.mg/story/20261208-181fin-100751"
+            "https://www.mirrormedia.mg/story/20261208-181fin-100751",
+            "https://today.line.me/tw/v3/posts/list/article/MLGJa7w"
           ]
         },
         {
@@ -767,6 +768,37 @@
             "https://www.mnews.tw/story/20261207sot1842001",
             "https://today.line.me/tw/v3/posts/list/article/1DzwjO2"
           ]
+        },
+        {
+          "id": "20261208-oil-price-1450-moea",
+          "representative": "https://www.nownews.com/news/6899227",
+          "urls": [
+            "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%8B%82%E6%BC%B21%E5%80%8D-%E7%B6%93%E6%BF%9F%E9%83%A8%E9%95%B7%E5%96%8A%E8%A9%B1%E8%A6%81%E6%9F%A5-%E8%88%87%E6%94%BF%E5%BA%9C%E6%8E%8C%E6%8F%A1%E6%83%85%E6%B3%81%E6%9C%89%E6%98%8E%E9%A1%AF%E8%90%BD%E5%B7%AE-143150343.html",
+            "https://cmnews.com.tw/article/forumnews-2959f759-f302-11f1-98a9-af5f34baa5e5",
+            "https://finance.biggo.com.tw/news/c9eeb5ec-5f53-4997-8406-7a4d4657399c",
+            "https://money.udn.com/money/amp/story/5612/9927985",
+            "https://finance.ftvnews.com.tw/news/detail/2026C08F01M1",
+            "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B41400%E5%85%83-%E9%A4%90%E9%A3%B2%E5%87%8D%E6%9C%AA%E6%A2%9D-%E5%85%AC%E5%B9%B3%E6%9C%83-%E6%B3%95%E5%8B%99%E9%83%A8%E8%BF%BD%E6%9F%A5-103104541.html",
+            "https://www.nownews.com/news/6899227"
+          ],
+          "note": "桶裝沙拉油傳漲至1400～1450元，經長稱與掌握價格有落差，公平會與法務部追查"
+        },
+        {
+          "id": "20261209-chinatimes-oil-editorial",
+          "representative": "https://www.chinatimes.com/newspapers/20261209000641-260109",
+          "urls": [
+            "https://www.chinatimes.com/newspapers/20261209000641-260109"
+          ],
+          "note": "中時評論：政府失職引爆油荒"
+        },
+        {
+          "id": "20261208-ftv-price-taxi",
+          "representative": "https://finance.ftvnews.com.tw/news/detail/2026C08F08M1",
+          "urls": [
+            "https://www.ftvnews.com.tw/shortvideo/detail/J8R5T83oBaQ",
+            "https://finance.ftvnews.com.tw/news/detail/2026C08F08M1"
+          ],
+          "note": "民視：沙拉油翻倍漲，北北基計程車起跳價明年調漲的物價報導"
         }
       ],
       "exclude": [
