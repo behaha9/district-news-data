@@ -1,10 +1,18 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-08T12:30:00+08:00",
+  "updated_at": "2026-12-08T17:00:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
+        {
+          "id": "20261208-changhua-oil-removal",
+          "note": "中聯致癌沙拉油流入彰化，衛生局查156家業者並下架",
+          "representative": "https://today.line.me/tw/v3/posts/list/article/kEK1EZL",
+          "urls": [
+            "https://today.line.me/tw/v3/posts/list/article/kEK1EZL"
+          ]
+        },
         {
           "id": "20261208-mirror-oil-makers-loss",
           "note": "鏡週刊：三大油企旺季仍大虧，官方設價格紅線並抓哄抬業者",
