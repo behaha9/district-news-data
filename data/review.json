@@ -1,11 +1,16 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-08T07:17:50+08:00",
+ "updated_at": "2026-12-08T12:23:08+08:00",
  "reviewed": {
   "https://ctinews.com/news/items/BexXQ7Vrnb": {
    "decision": "kept",
    "item": "20261124-taipei-smokefree-districts",
    "at": "2026-11-25"
+  },
+  "https://ctinews.com/news/items/pRnYPKXJxY": {
+   "decision": "hidden",
+   "reason": "治安車禍",
+   "at": "2026-12-08"
   },
   "https://dailyview.tw/top100/item/27771": {
    "decision": "hidden",
@@ -251,6 +256,11 @@
    "decision": "hidden",
    "reason": "治安車禍",
    "at": "2026-12-06"
+  },
+  "https://news.ltn.com.tw/amp/news/life/breakingnews/5664834": {
+   "decision": "kept",
+   "item": "20261206-yujing-oldstreet-procession",
+   "at": "2026-12-08"
   },
   "https://news.ltn.com.tw/amp/news/politics/breakingnews/5652816": {
    "decision": "hidden",
@@ -571,6 +581,11 @@
    "decision": "hidden",
    "reason": "治安車禍",
    "at": "2026-11-24"
+  },
+  "https://www.msn.com/zh-tw/news/other/%E8%B6%85%E5%A4%9A%E6%B3%A1%E6%B3%A1-%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E6%B0%B4%E6%BA%9D%E8%93%8B%E5%86%92%E6%B3%A1-%E6%B0%91%E7%9C%BE%E5%82%BB%E7%9C%BC%E5%9C%8D%E8%A7%80-newsebc/vi-AA2j449p": {
+   "decision": "hidden",
+   "reason": "非商圈",
+   "at": "2026-12-08"
   },
   "https://www.nexttv.com.tw/NextTV/News/Home/Politics/2026-11-25/2536803.html": {
    "decision": "hidden",
