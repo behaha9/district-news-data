@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T19:03:34+08:00",
+ "updated_at": "2026-12-09T07:17:13+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,105 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "政府失職 引爆油荒",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05SWt3eDNFaWxnclRBVzMyMTFYZ3BSc29jQzh2a2luallWQmdOSFlBS0w2NWhXV08wQlA3eDVDdmRjVnQ4bjdTdVJtbUVBa2NpN0lraWJBYl9USUdFZ2Y1elZTU1lKZThpQlFN?oc=5",
+     "source": "中時新聞網",
+     "published_at": "2026-12-09T04:10+08:00",
+     "url": "https://www.chinatimes.com/newspapers/20261209000641-260109",
+     "resolved": true
+    },
+    {
+     "title": "沙拉油狂漲1倍！經濟部長喊話要查：與政府掌握情況有明顯落差",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPWV81Zjl2X3NRVkQxb0hZbF9GbW5PbEthQVRPblhJdy1LWUVsTG9CR3h3bE5QSnh6b3ZJVWF3RTYzQnlQaURqVXVvUXhtVmFmOHVlYW91VzRLcENHXzFmUjBiekdGMTFMWC1ZanlPMTNlZ3FndFNwZDlTclpSbnUwZ1FSTmF3TERNLVFJN2R2NVROcm9hS2pmODVIU2Z4WmtpeHVBM2llYlQ2Tk9oM0tncUo2d3VndmNtZ0pmQUJrb2pVVl9zanRicVppVXhsaTdNbmRIbURZNTl3SnJoLTFzalVxZVBCUEVSMEFzZzRoQzhUM3htc3R5QVZzWmxUZGJjcTRlSTJ0eDhSakh5TGxYOHdCeUwyMHBYaFZVQ3I2ckljUHVfYzFHb0dfMkZBZ0lROHlGSE5vSkZ4RzVuSnd4TkJsTkdyWkVQUjE1ZTFEM1hjd0FGSzRNaFRzei1KMVpzcE0zVUlMdGdKT0VBclNFZGVFVEM1THVvNmd6OGJCWnJJMGlZV2hqbklfTmp6dFk?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-08T22:31+08:00",
+     "url": "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%8B%82%E6%BC%B21%E5%80%8D-%E7%B6%93%E6%BF%9F%E9%83%A8%E9%95%B7%E5%96%8A%E8%A9%B1%E8%A6%81%E6%9F%A5-%E8%88%87%E6%94%BF%E5%BA%9C%E6%8E%8C%E6%8F%A1%E6%83%85%E6%B3%81%E6%9C%89%E6%98%8E%E9%A1%AF%E8%90%BD%E5%B7%AE-143150343.html",
+     "resolved": true
+    },
+    {
+     "title": "桶裝沙拉油傳飆漲超過1400元，經濟部與公平會介入追查-財經焦點情報站",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2xZNlNTa2JGRG93ZFZQVVRfSmRZdVEyQlQ4Rkw2d1hhLWRjRGdvM3h0SnU1a1F4TGJpaTR2MG43ZENFLWxEZmNXQXR6VGxUejl0bmdlWTVaT3dPcGl2VGRqZURhQU92MTZuYzh0UElXaVFCNDR3Wjl2WUlHOEhwd1JR?oc=5",
+     "source": "CMoney投資網誌",
+     "published_at": "2026-12-08T20:23+08:00",
+     "url": "https://cmnews.com.tw/article/forumnews-2959f759-f302-11f1-98a9-af5f34baa5e5",
+     "resolved": true
+    },
+    {
+     "title": "18公升沙拉油飆破1400元 公平會、法務部追查中盤商囤油疑雲",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KM1djamNBbE40LUd0SXJwLXVmZkY0U2tnNm11OWxlZjA4b3ExV3FKODk4M0pLdzc4bGxwcE1QUW5oU0xRaW1wRkx6VUZoTUI1dU51QmZwVmJIcjVwQlhKUWlUOGI0WEN5eHp0MkkzMTFVNHF1MHItNjR3?oc=5",
+     "source": "BigGo 財經",
+     "published_at": "2026-12-08T19:55+08:00",
+     "url": "https://finance.biggo.com.tw/news/c9eeb5ec-5f53-4997-8406-7a4d4657399c",
+     "resolved": true
+    },
+    {
+     "title": "桶裝沙拉油傳漲至1450元　經長：與掌握價格有落差",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PVG9SZjhuUnMwUVcyVDZqdFVIcG1ueFlITFUwbVB1dGVaX3N4SThPOHFHRGtLVkZ3Y0w1YVliNzFaajR5SlB2WmtfM05ZZ3pxQ3M5MktaUHBiYm40NzdB0gFfQVVfeXFMTk9Ub1JmOG5SczBRVzJUNmp0VUhwbW54WUhMVTBtUHV0ZVpfc3hJOE84cUdEa0tWRndjTDVhWWI3MVpqNHlKUHZaa18zTllnenFDczkyS1pQcGJibjQ3N0E?oc=5",
+     "source": "經濟日報",
+     "published_at": "2026-12-08T19:36+08:00",
+     "url": "https://money.udn.com/money/amp/story/5612/9927985",
+     "resolved": true
+    },
+    {
+     "title": "討論牆 | 食用油漲價風暴／三大油企旺季仍大虧 官方設價格紅線已開始抓哄抬業者",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jTTdFeXBic2FYekNBM3JoREtWSFNEX2Z4aGtzUGlNSUpGTENtb2M1aEw4czFqcjl4U0ZBaWUwQ3pVaDNzZkRVVDBGVUpKaV9ocUhDZmszSFBrWDh0YWRKUkpWZjI?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-08T18:51+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/MLGJa7w",
+     "resolved": true
+    },
+    {
+     "title": "桶裝沙拉油漲破1450元！餐飲業凍未條 公平會及法務部追查中",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3V0RaMFIyNmhzd2VoN2dwazVmd0JQU0xqUHNvT2hCYUNkX05NVGRCcjU2UlNva3pZV3ZBSUFaRHZTUFA1U2hzbEdCamJCSHJzY3pqOTVoenBtdVRWVjZuLWlGUVAxUQ?oc=5",
+     "source": "民視財經網",
+     "published_at": "2026-12-08T18:31+08:00",
+     "url": "https://finance.ftvnews.com.tw/news/detail/2026C08F01M1",
+     "resolved": true
+    },
+    {
+     "title": "桶裝沙拉油漲破1400元! 餐飲凍未條 公平會.法務部追查",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNaWY3Rl95OHJTZ1ZWeHZyOVk1alNISGJUckliWVo2d3BLcGtnVkY5a2VPM0xiUHNBNzhkLWJzdGxRbnlKQklweDdkYktFcFhBSUhhXzVBTVg1WnZWSFRWSjE1N25kazd0djZFZzlKcndHRldFX0oxby1QQTN3UmNScTU4U1NQQUljVkxwOEhzN3B6QXpGSlhBTFVCdUlfSjRUc0JoSXYwbFd3N3A1QjNJU1pKQWxJejlVZ2ZvYzhmUXE1TExDclA1cm1kYVFDRWprQkVRQldDTEhiRXU1T1d0bmVObFhUcUtYWDZUMXhnZ1VjMlVKbE1IYUI0Zi1XMTBlOVVYbkxBUlpGMjA1R2c1YVpUbjBhSDlRNVh0YWNJakdHR0FvLThoTEVERFUycXBqN2M3c2l3ZDJLbUlGUEtTZWdwbUFuTEFnZkRfWndzUWVRVGl0THpHQg?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-08T18:31+08:00",
+     "url": "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B41400%E5%85%83-%E9%A4%90%E9%A3%B2%E5%87%8D%E6%9C%AA%E6%A2%9D-%E5%85%AC%E5%B9%B3%E6%9C%83-%E6%B3%95%E5%8B%99%E9%83%A8%E8%BF%BD%E6%9F%A5-103104541.html",
+     "resolved": true
+    },
+    {
+     "title": "沙拉油每桶漲到1450元？龔明鑫：與實際掌握價格有落差",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8ybVFWb0FhTUxiVEZTWVRpV0dBbWZzM1h1SVRDbjlld0x2blNpTUhTS1NYdVROdEI3bVRjeTZfT3hQMHFxUEpfQS1UT3nSAVJBVV95cUxNM0pLM0NYTFZ6a0l1YXB5SElwYjBvalRCQm0yVDI5Skp4X3ZHaXJXYU5XV0hlZFFUUlR5cnpvMzUxaGdRM0NkUDZJNzlOOWl1Mi1n?oc=5",
+     "source": "NOWnews今日新聞",
+     "published_at": "2026-12-08T18:13+08:00",
+     "url": "https://www.nownews.com/news/6899227",
+     "resolved": true
+    },
+    {
+     "title": "沙拉油缺貨翻倍漲! 北北基小黃明年4月\"起跳價漲至100元\"－民視新聞- 民視新聞網",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yZkw0WWcwcjQwZ05rcFdVbUx6bHhHRTBwM3ZpaHFvTEpFTlNCZ1h6Q2ZUR3VFaUdXRV8wWjRxWkVpYm9JOGQxbTA4ZzEzQ1hDc3ViQjFRZkVOR1piNnR2U3lzR2l0SGM?oc=5",
+     "source": "民視新聞網",
+     "published_at": "2026-12-08T17:29+08:00",
+     "url": "https://www.ftvnews.com.tw/shortvideo/detail/J8R5T83oBaQ",
+     "resolved": true
+    },
+    {
+     "title": "什麼都在漲！沙拉油翻倍漲破千元 小黃起跳價明年漲至100元",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OUUpmU1U4eTE4WDlId19tVmExTG9WVThPa3AxN3BiaDNXRzljbFYtUl93V1hmTDlwS3dtQjgxLVJra3dySTRvZExnak1oLVpBMXduWkZDNnIwTnBydG5sREZLYVZ3UQ?oc=5",
+     "source": "民視財經網",
+     "published_at": "2026-12-08T17:23+08:00",
+     "url": "https://finance.ftvnews.com.tw/news/detail/2026C08F08M1",
+     "resolved": true
+    },
     {
      "title": "討論牆 | 中聯致癌沙拉油流竄彰化 衛生局急赴156家業者破千斤油全數下架",
      "kind": "店家相關",
