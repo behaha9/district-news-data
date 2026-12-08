@@ -1,7 +1,37 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T16:55:10+08:00",
+ "generated_at": "2026-12-08T20:50:05+08:00",
  "items": [
+  {
+   "id": "20261208-taichung-shopfest-video",
+   "title": "臺中購物節推「台中人都是玩大的」影片，介紹在地特色店家",
+   "summary": "台中市經發局推出臺中購物節主題影片，走訪在地特色店家，展現店家創新經營，盼帶動商圈消費。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-08T18:07:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/life/4062570",
+     "published_at": "2026-12-08T18:07:00+08:00"
+    },
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261208701585-431207",
+     "published_at": "2026-12-08T16:53:00+08:00"
+    },
+    {
+     "outlet": "風傳媒",
+     "url": "https://www.storm.mg/article/11188907",
+     "published_at": "2026-12-08T16:29:00+08:00"
+    }
+   ],
+   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a2551e-62ba-7f81-b5c6-72080c37b349.jpg?t=16x9&c=0,128,1567,1009&w=1200&h=675"
+  },
   {
    "id": "20261208-xinyi-foam",
    "title": "信義商圈徒步區污水孔冒大量白沫，衛工處指違規排放最高罰1萬元",
@@ -43,6 +73,46 @@
    "image": "https://images.chinatimes.com/newsphoto/2026-12-08/1600/20261208003007.jpg"
   },
   {
+   "id": "20261207-chiayi-county-shopping-fest",
+   "title": "嘉義縣商圈聯合購物節直播抽獎，140項好禮總值350萬",
+   "summary": "嘉義縣政府為帶動地方商圈消費舉辦商圈聯合購物節，以直播方式抽出140項好禮，總值350萬元。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-08T14:21:00+08:00",
+   "cities": [
+    "嘉義縣"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261208342598",
+     "published_at": "2026-12-08T14:21:00+08:00"
+    },
+    {
+     "outlet": "台灣華報",
+     "url": "https://www.kingtop.com.tw/detail.php?type=lastest&id=56506",
+     "published_at": "2026-12-07T23:48:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261207950692",
+     "published_at": "2026-12-07T19:13:00+08:00"
+    },
+    {
+     "outlet": "台灣好報",
+     "url": "https://newstaiwan.net/2026/12/07/509004/",
+     "published_at": "2026-12-07T18:35:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/postwrite/chi/452264",
+     "published_at": "2026-12-07T05:36:00+08:00"
+    }
+   ],
+   "image": "https://ni.yam.com/20261208/chiayi-cover-261208052817586-9663d10ef2794fc4.webp"
+  },
+  {
    "id": "20261207-taipei-district-praise",
    "title": "網友分享台北一商圈近年翻身，氣氛佳且不輸信義區",
    "summary": "中時報導網友分享台北市一處商圈近年人潮與氣氛改善，比較板橋府中、東區商圈人潮減少的情形。",
@@ -62,6 +132,11 @@
     {
      "outlet": "聯合新聞網",
      "url": "https://udn.com/news/story/120912/9926928",
+     "published_at": "2026-12-08T13:50:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網旅遊",
+     "url": "https://travel.udn.com/travel/story/7205/9926928",
      "published_at": "2026-12-08T13:50:00+08:00"
     },
     {
@@ -127,41 +202,6 @@
     }
    ],
    "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/s-184500232-0_6883.jpg"
-  },
-  {
-   "id": "20261207-chiayi-county-shopping-fest",
-   "title": "嘉義縣商圈聯合購物節直播抽獎，140項好禮總值350萬",
-   "summary": "嘉義縣政府為帶動地方商圈消費舉辦商圈聯合購物節，以直播方式抽出140項好禮，總值350萬元。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-07T23:48:00+08:00",
-   "cities": [
-    "嘉義縣"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "台灣華報",
-     "url": "https://www.kingtop.com.tw/detail.php?type=lastest&id=56506",
-     "published_at": "2026-12-07T23:48:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261207950692",
-     "published_at": "2026-12-07T19:13:00+08:00"
-    },
-    {
-     "outlet": "台灣好報",
-     "url": "https://newstaiwan.net/2026/12/07/509004/",
-     "published_at": "2026-12-07T18:35:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/postwrite/chi/452264",
-     "published_at": "2026-12-07T05:36:00+08:00"
-    }
-   ],
-   "image": "https://www.kingtop.com.tw/uploadfiles/l/20261207234603_47826.jpg"
   },
   {
    "id": "20261207-yingge-tongqing-center",
@@ -1011,8 +1051,7 @@
      "published_at": "2026-12-05T00:00:00+08:00"
     }
    ],
-   "admin_note": "深坑老街商圈為115年補助名單，活動公開報名，可作為執行佐證參考。",
-   "image": "https://ocacnews.net/storage/articleImages/20261203/M2_3d4Z0Rdp1fkMTy3qz2REoqKKBYgiVD4qQHhYmQ2y.jpg"
+   "admin_note": "深坑老街商圈為115年補助名單，活動公開報名，可作為執行佐證參考。"
   },
   {
    "id": "20261204-sanxia-changfu-light",
@@ -3015,71 +3054,6 @@
      "published_at": "2026-11-25T00:00:00+08:00"
     }
    ]
-  },
-  {
-   "id": "20261124-taipei-smokefree-districts",
-   "title": "北市衛生局：臺北無菸城市三處禁菸商圈支持度逾9成5、滿意度逾9成",
-   "summary": "北市衛生局表示無菸城市已設267處指定吸菸區，三處禁菸商圈的支持度超過95%，滿意度超過9成。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-11-24T18:32:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/realtimenews/20261124004505-260405",
-     "published_at": "2026-11-24T18:32:00+08:00"
-    },
-    {
-     "outlet": "工商時報",
-     "url": "https://www.ctee.com.tw/news/20261124701881-431401",
-     "published_at": "2026-11-24T18:32:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E5%8C%97%E7%84%A1%E8%8F%B8%E5%9F%8E%E5%B8%82%E6%BC%B8%E6%88%90%E5%BD%A2-3%E5%A4%A7%E7%A6%81%E8%8F%B8%E5%95%86%E5%9C%88%E6%94%AF%E6%8C%81-%E6%BB%BF%E6%84%8F%E5%BA%A6%E5%9D%87%E7%A0%B49%E6%88%90-055621315.html",
-     "published_at": "2026-11-24T13:56:00+08:00"
-    },
-    {
-     "outlet": "經濟日報",
-     "url": "https://money.udn.com/money/story/12622/9898536",
-     "published_at": "2026-11-24T13:29:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/6656/9898536",
-     "published_at": "2026-11-24T13:28:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7323/9898187",
-     "published_at": "2026-11-24T11:38:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/news/aloc/202611240066.aspx",
-     "published_at": "2026-11-24T11:24:00+08:00"
-    },
-    {
-     "outlet": "CTWANT",
-     "url": "https://www.ctwant.com/article/508215/",
-     "published_at": "2026-11-24T10:37:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261124851336",
-     "published_at": "2026-11-24T08:45:00+08:00"
-    },
-    {
-     "outlet": "LIFE 生活網",
-     "url": "https://life.tw/article/%E8%87%BA%E5%8C%97%E5%B8%82%E6%8E%A8%E5%8B%95%E7%84%A1%E8%8F%B8%E5%9F%8E%E5%B8%82%E6%94%BF%E7%AD%96-%E7%A6%81%E8%8F%B8%E5%95%86%E5%9C%88%E6%94%AF%E6%8C%81%E5%BA%A6%E8%88%87%E6%BB%BF%E6%84%8F%E5%BA%A6%E5%9D%87%E8%B6%85%E9%81%8E9%E6%88%90-3231746",
-     "published_at": "2026-11-24T08:38:00+08:00"
-    }
-   ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-11-24/1600/20261124004506.jpg"
   }
  ],
  "discussions": []
