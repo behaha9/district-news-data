@@ -1,20 +1,61 @@
 {
- "fetched_at": "2026-12-09T16:50:09+08:00",
+ "fetched_at": "2026-12-09T19:44:36+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 166,
-  "kept": 65,
-  "resolved": 59,
-  "items": 64,
+  "raw": 177,
+  "kept": 71,
+  "resolved": 66,
+  "items": 69,
   "resolve_this_run": {
-   "online": 11
+   "online": 6
   },
   "dropped_old": [
-   "一中商圈被米粉擠爆！小米之家台中店開幕　明星商品一折（原文日期 2017-11-18）"
+   "一中商圈被米粉擠爆！小米之家台中店開幕　明星商品一折（原文日期 2017-11-18）",
+   "台北商圈空置率走低！劉佩真：遠東Garden City將考驗東區消費力（原文日期 2026-10-14）"
   ]
  },
  "items": [
+  {
+   "title": "臺南魔法聖誕節週末吸引4.5萬人次！超過200攤聖誕市集進駐 親子家庭擠爆大東橋商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tWmVjNlhHQTFWRWVKNzVDZXFnNGVLVXRWVHZzd0x2TE5nSDhFcDBXekRXY1UwS0NEeHFrT0ZyMFNQb29EZGFrWlVpZkdKcUhnM1E?oc=5",
+   "source": "蕃新聞",
+   "source_site": "https://n.yam.com",
+   "published_at": "2026-12-09T18:20+08:00",
+   "query": "商圈",
+   "url": "https://n.yam.com/Article/20261209442598",
+   "resolved": true
+  },
+  {
+   "title": "公館商圈深夜巨大噪音! 北水處:新大樓消防排煙設備異常",
+   "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WZHBkUmttc203MUp6Z1BBYTFPbVU5a3haaDllSWVtbXdoRC1jNmpWM3A5NXdyMGYzVjVkT1ZsX1ZtVC1TWDJBd0Zja1JrUDl6Ql9vVDBHdi1kMTZNbU1nRg?oc=5",
+   "source": "民視新聞網",
+   "source_site": "https://www.ftvnews.com.tw",
+   "published_at": "2026-12-09T17:53+08:00",
+   "query": "商圈",
+   "url": "https://www.ftvnews.com.tw/news/detail/2026C09L03M1",
+   "resolved": true
+  },
+  {
+   "title": "入手張員瑛同款美靴 UGG HOLIDAY薑餅屋南西商圈限時登場",
+   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IbHZDTFZqbFNGUjM2d2R1Q2xXODRHdnUwQVFzTDYtbDJ3QVdJWi1ZQTJ2TENsNnJSaFl5TUNmWW9uUUJIOTlIVEwzSTFxVUd50gFWQVVfeXFMTThTN1F0ZG9laHpLUFQ1anh5aGZPQUZSSXNjc2JvS3BOQW94dmkyRkFyWjZ0R1BNWmtwcEpFZmtKeFBQZGZ1UHZFSEw1ZWhCbnJSbncyV1E?oc=5",
+   "source": "UDN",
+   "source_site": "https://udn.com",
+   "published_at": "2026-12-09T17:11+08:00",
+   "query": "商圈",
+   "url": "https://udn.com/news/story/7270/9930091",
+   "resolved": true
+  },
+  {
+   "title": "全臺十大熱門商圈排名揭曉！逢甲聲量飆破15萬筆奪冠　臺中購物節助攻觀光消費熱潮",
+   "google_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tQnh0MW1ybFlHVXpiQzNxZFNyaTF2V3lzTlVlU0NjbmZPREJhMXZ2SGlDWFFmVFA4U3U4b29NeU1xS0xTTFVyZkl4T0toMk4wc0xLMjFYLUJrb19wTDJJbmFVN2JXNWhZal96Zm44OC05d2ttaGU5M2VZNjFKZ9IBYkFVX3lxTE1ENTV1OXRPYXBYNmRpeGtUS2R4T0J6VDFRT1RNYl81eFp0aWZlT0hLU3FfNVhnWVVfb3RldDZpeENUOWJ3a2RCSzRGa2lUZ3ZIUHpLcm9iX3JHTzFZSFdkSXBR?oc=5",
+   "source": "udn 女子漾",
+   "source_site": "https://woman.udn.com",
+   "published_at": "2026-12-09T17:02+08:00",
+   "query": "商圈",
+   "url": "https://woman.udn.com/woman/story/123162/9921531?from=udn-listnews_ch4087",
+   "resolved": true
+  },
   {
    "title": "台鐵精華物件公開招商！高雄車站旅館大樓營運移轉案實現「住宿一站式服務」重新活絡站前商圈",
    "google_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41N3V3cmdhMnJjajZTMUdlXzUtdkMwY0x4NG5ZcXE0bGNuNF8ySWFNUG9XN0VZcEtoWXIyUFgwcmktdEdpR1dtRTZpUQ?oc=5",
@@ -546,6 +587,16 @@
    "resolved": true
   },
   {
+   "title": "MAZDA 北台中旗艦展示暨服務中心正式啟用 全台首座全新品牌識別據點進駐洲際商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByQ2pPNnF4ZEVNV0lHQ2NJNmxkTDJDSGYxX0RDM0l4ei1mNjhrYWdaQ1RRMWVrS0Zabi14Y2Q4N0t3M2pMY2VsTGZMT1RQUXVGRlRJ?oc=5",
+   "source": "SUPERMOTO8",
+   "source_site": "https://www.supermoto8.com",
+   "published_at": "2026-12-08T12:39+08:00",
+   "query": "商圈",
+   "url": "https://www.supermoto8.com/articles/17394",
+   "resolved": true
+  },
+  {
    "title": "擴大日本布局 誠品明年進駐九州福岡、大阪難波商圈",
    "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ld2VXRnZCQ1NsNU5maGxHdVRTU19CUVl6bWYyS3pnWmRYTlRhWm9XbzZJeW9FY0JEcDBiVXJka2hPVTZsWlNXbFdDZE1NaUZu0gFWQVVfeXFMTlQ5WWsyZXlIYTF2bk9ocEh3M3VCUlRybVFrVXlVU0tDaDNydExJOGlnZ3RlRHZmcG03bFZoOUpXNlVULUxyYTktQm40X3JnQ3RtU3hHT1E?oc=5",
    "source": "UDN",
@@ -616,6 +667,16 @@
    "resolved": true
   },
   {
+   "title": "中山商圈翻轉的關鍵因素是什麼？",
+   "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNDNJZnl4cTZPSERGczI4QUlNWGxFZnNSeW1NTW90RVY4QnRJWldhT2JGMjRhNDg4WEY5NUFjYk0zc3JhSXRUeFJHb2d0QzNLUUowQ1l3UzFYcDNnZmtJX2FwdlF1Y2tqNUt1S29GRk5oVVV0QWhtXzVfOWh4QktnOXkzRlZBNlRLSWR3S1ZMd2FiQzZRNFVCVXJn?oc=5",
+   "source": "UDN",
+   "source_site": "https://udn.com",
+   "published_at": "2026-12-08T05:51+08:00",
+   "query": "商圈",
+   "url": "https://udn.com/news/ai/answer/%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E7%BF%BB%E8%BD%89-60837442",
+   "resolved": true
+  },
+  {
    "title": "老街尋奇 金門金湖走訪家鄉文化",
    "google_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wcnhZdTUyUlU1VVp2TjZxdmVaRVJhd254Tk5LMV9jakJqZTN1VG9ldVlSdDY2VWI3S1dXS2RCTFd5UUkxUFRwQkhHTTd0UjM1SkM3YXVtWDJ0ZUNfSGY5YlJBOTFtU2dscnRVek5kbHlJZw?oc=5",
    "source": "國語日報社",
@@ -644,16 +705,6 @@
    "query": "老街",
    "url": "https://www.guandian.hk/article/20261207/10092601.html",
    "resolved": true
-  },
-  {
-   "title": "他讚中山商圈「大翻身」不輸信義區網提貪婪隱憂：不知道能撐多久| 生活",
-   "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9MUGw1bHpydUxqNHdnVmpDWmQtcC00T1JzTU42UXBPWTdkZ1FPQXZUbTZMZ3dsd1ZRdGkxUjdMMU5ENEE4UV9EUg?oc=5",
-   "source": "三立新聞",
-   "source_site": "https://www.setn.com",
-   "published_at": "2026-12-07T18:44+08:00",
-   "query": "商圈",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9MUGw1bHpydUxqNHdnVmpDWmQtcC00T1JzTU42UXBPWTdkZ1FPQXZUbTZMZ3dsd1ZRdGkxUjdMMU5ENEE4UV9EUg?oc=5",
-   "resolved": false
   }
  ]
 }

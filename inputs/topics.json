@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T16:50:16+08:00",
+ "updated_at": "2026-12-09T19:44:44+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -9,12 +9,102 @@
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
     {
+     "title": "防範食用油異常囤貨法務部啟動聯合稽查| 社會",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lc1NNTnFiS3VtZExsZV9ybU1ZbkZ4YkRJc1k4eFNoaE5UOVo5MHNZS0d4ay1FMzFsWjR6Z2xEVXhTcE93ZG1nZXdsQmVhejVhSTNPQ0t2XzgzVlhuRHo0?oc=5",
+     "source": "中央社 CNA",
+     "published_at": "2026-12-09T18:27+08:00",
+     "url": "https://www.cna.com.tw/news/asoc/202612090281.aspx",
+     "resolved": true
+    },
+    {
+     "title": "桶裝沙拉油傳短缺「大漲價」 高雄地檢衝台糖小港廠查庫存",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1N05NUkNBZnNtZDZXVGRLb0tQTkd2cFRFbXZManFLcC1iRlI1dDZGZUg0WGpwMVlMREZ5OUEwZFhLSWZMQXd5UmN6S3hqa0lTNjF4ZU80bko5VURTVVhseWxaeE5VWjhHY19SaDVn?oc=5",
+     "source": "中時新聞網",
+     "published_at": "2026-12-09T18:06+08:00",
+     "url": "https://www.chinatimes.com/realtimenews/20261209004249-260402",
+     "resolved": true
+    },
+    {
+     "title": "桶裝沙拉油漲價又缺貨桃檢直搗新屋市場查囤油、哄抬物價| 法律前線| 社會",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAybi10REptUVdoYkstNTh6cTQ4SThTSkxKYlRTUk5BVTFyWVZST08wYnJiS2pIcWM1OHRjSjR3YnhsYnNXX3ZtdVJKdlYxOGtQZ1Y5QkxJbWxfN2drUDlxNUV4aS1nX2pydGhGUG5IZTZfUQ?oc=5",
+     "source": "UDN",
+     "published_at": "2026-12-09T18:01+08:00",
+     "url": "https://udn.com/news/story/7321/9930218?from=udn-relatednews_ch2",
+     "resolved": true
+    },
+    {
+     "title": "桶裝沙拉油傳短缺漲價 雄檢衝台糖小港廠查庫存",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKbmRfSVhzeVYybElubHNoazluZVkxUUJIM3IycmdZNkhoOUJwMDBUbWk5TkJXUXdTVFVQdWJpam5sNkNsM3h4QTR0Vms5ZjNoWWdKRVR2dzZkc056LUpoWjlGZVfSAWpBVV95cUxPTjJ3a21NUnpmZ0ZiWmJoT0EzcW5CTEwyUHhRdVZZMG5uQTRRVXNkZDA1dFI0WnBwTkdyMXpXNXowdDRyVTYyT2RyeXQ0QVd5LU42dE8xSjRJc1hSSFRrbVhzZnMwRUJneUp3?oc=5",
+     "source": "自由時報",
+     "published_at": "2026-12-09T17:49+08:00",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5668024",
+     "resolved": true
+    },
+    {
+     "title": "嚴防囤積！桶裝沙拉油飆漲　桃園檢調赴公有零售市場查訪",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0czVsLUF3Tlh6QVJMdW9UYW5OMUdlLXJWMzdwTHI5a2xMeFFnZmdzb05WMGhwZTBzWjZLMTZrWGwzMGdZVW5Ycm5hUmNFOFJxeDcxczQ1MjY5bUhLbmfSAUtBVV95cUxQTmh6U3JtYUZ4Y0NmQVMwaEk5ZVFIby1uNWJEM2x0Q3FiaTNzdEdvaG9wSGFfTDlXTGZsNXRUMUc0OG0yZ2tGLTBpems?oc=5",
+     "source": "ETtoday新聞雲",
+     "published_at": "2026-12-09T17:27+08:00",
+     "url": "https://www.ettoday.net/news/20261209/3286132.htm",
+     "resolved": true
+    },
+    {
+     "title": "吃飯又要變貴了？「桶裝沙拉油」漲價 桃檢聯合稽查結果出爐",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxaXhBanV1SkJleU1BelZIemNDS2tyS29OS3B4TTVCd0FiVlhOVTdFWW81Mm9wdGNsSXJwQ1ZkYjVWdzRXazRRTTVqSTM?oc=5",
+     "source": "TVBS新聞",
+     "published_at": "2026-12-09T17:18+08:00",
+     "url": "http://news.tvbs.com.tw/life/4063073",
+     "resolved": true
+    },
+    {
+     "title": "嚴防食用油品囤積哄抬 調查局啟動跨部會展開聯合稽查",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lbnBwbkNzcEc5b1ptbk1LVnlmNmdhSk11TzdzbUk0MGRwWVZGTXZ3SnYzdnpuUWdWOTZzSmdJY2N4VThabDZ0WXlITFdURWR6ZVRwQjJmdHQ1YlE?oc=5",
+     "source": "鏡週刊Mirror Media",
+     "published_at": "2026-12-09T16:56+08:00",
+     "url": "https://www.mirrormedia.mg/story/20261209edi064",
+     "resolved": true
+    },
+    {
      "title": "低價芥花油混少量橄欖油冒充義大利進口 2公司負責人一審判刑",
      "kind": "價格動態",
      "google_url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQcmxzSy1BTEdTeE8xYTN1ZDQ4eTFJeVNEN1Q2OXJpZDA2MkYxSUZ2QXIyalpNWW9JT3hOSUpQSlV3VG1vR0VSZkYzci1lYTIzMmF5WlE3akNwV21xZ1RVT1ZjQU9EdHpOUmFfSVZ2RmZUVmcyU0pXVkxzWmtFbF9NMDBJck9hY2ZQOE1uMHZoVXg5eVNnMlduTVVrZTQwS2s0M3Q5MHpLUmJxc2x1aDE5NnUwTmk2QlR1V2RzNWwyWUY1b3A4M2NrSmJvSnVhWHpabnFNeU8zOFM4dkNqMkZCb3JtbWI3WE5lWi14QzJobEdJOUdXbTFWYTlNY0pKN2RScTUtX1dpUUxkaDl1Z1g0QjYxek5nbGduRy1iazRiM2g0RDBUWW9aTk5vQzYxeGlpcmdTX3pNMUgyUXl0d2FTLVZueWxjRnNMYzFzeGNSWTV6R3VwakpWcENaeHJpbmNod2lLbFV0SV9HQy1kdVUtS09uSzdULW1YOGxoSURoRFI0X0pOcWtwREVKUmkyVE0?oc=5",
      "source": "Yahoo新聞",
      "published_at": "2026-12-09T16:26+08:00",
      "url": "https://tw.news.yahoo.com/%E4%BD%8E%E5%83%B9%E8%8A%A5%E8%8A%B1%E6%B2%B9%E6%B7%B7%E5%B0%91%E9%87%8F%E6%A9%84%E6%AC%96%E6%B2%B9%E5%86%92%E5%85%85%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%80%B2%E5%8F%A3-2%E5%85%AC%E5%8F%B8%E8%B2%A0%E8%B2%AC%E4%BA%BA-%E5%AF%A9%E5%88%A4%E5%88%91-082600767.html",
+     "resolved": true
+    },
+    {
+     "title": "芥花油混橄欖油冒充進口 2業者一審判刑",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyLUk1MUJkRC1KZVJTWTBfRmJzWUkzcEF0X0wtd09MNXRudnB6QUN4blZscEx4ZVpnX1pOUW05UWNCZVlUV2xNV21XZDY3S0RqZ0VhV0RoVnM0QzZzcUE?oc=5",
+     "source": "鏡週刊Mirror Media",
+     "published_at": "2026-12-09T16:21+08:00",
+     "url": "https://www.mirrormedia.mg/external/setn_1952166/",
+     "resolved": true
+    },
+    {
+     "title": "防範哄抬食用油價格 跨部會稽查小組突擊5縣市查緝",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNQ2p2Q2tscC1mVlFNWG5ELVVUX3FxVi1WSWhDY0VMMVdleW9uMjljY0huUEd6Y3N1ZHM1alR4Y3V3V1g1Smx3R3Nnd3cwVTIwM0t6ZVdsU096ekZoVHN2UmFJTmU3R2JGaE9JSlZXcXg2bGRQNlEtQVdabUdBMGN2TzE2WGMxb0hzRkxjN0pyWXRvbkdmVFVnd0UtdDBqWFJCeXZ6R1pRWUxYNG90SFo3aU54aHRNVVlkQ215aFpMTGJCVm55UkhMV1N1Q2ZLN01YcVRacV9VdEN6LWhPbF9GV1Vyc3I2bGd3R3BtWFZkUmtBdm9uVWVGdVpaYk1pOVJJTDR3dy1SbGotYUdFb3VSWmtHcmhDZUdGSG0wX2taSlp6b2NXSU9wRzdKVENNLS1CbXNnbUM4alNLVVpVb1ZtYy1nOVpOZ3NCYm9LTUtZSnZWQlRlYTlpNllmMV9pQQ?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-09T16:15+08:00",
+     "url": "https://tw.news.yahoo.com/%E9%98%B2%E7%AF%84%E5%93%84%E6%8A%AC%E9%A3%9F%E7%94%A8%E6%B2%B9%E5%83%B9%E6%A0%BC-%E8%B7%A8%E9%83%A8%E6%9C%83%E7%A8%BD%E6%9F%A5%E5%B0%8F%E7%B5%84%E7%AA%81%E6%93%8A5%E7%B8%A3%E5%B8%82%E6%9F%A5%E7%B7%9D-074650368.html",
+     "resolved": true
+    },
+    {
+     "title": "食用油漲不停！法務部兵分5縣市火速查價　查有無哄抬價格",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vUnNFYzY2dVZEeFpoMUJfa21zRm1ZRlcyekFOMFhXOWlUYVBpVmh5ai10VlQ0RVAxUnRzYnNMWkVuUEVuWHMtdHVGUkdIQnVuWHlyZWF4c1o2OG1WN2fSAUtBVV95cUxPV1RpMzJId1pxX2ZTUGVQUENZU2hIMG14cHhFN0o0U3dOX3ZoR3VkSmlMVkxEc3pjMDlYM3BWVkdITmZYOEJXSW1fSmc?oc=5",
+     "source": "ETtoday新聞雲",
+     "published_at": "2026-12-09T16:02+08:00",
+     "url": "https://www.ettoday.net/news/20261209/3286025.htm",
      "resolved": true
     },
     {
@@ -42,6 +132,15 @@
      "source": "LINE TODAY",
      "published_at": "2026-12-09T15:47+08:00",
      "url": "https://today.line.me/tw/v3/article/KwvXnna",
+     "resolved": true
+    },
+    {
+     "title": "嚴防桶裝沙拉油漲價囤積 桃檢率隊赴新屋市場稽查",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPa09nRXJFNFVyOFZud3ZSUTRTZEVwYWJaQjlsejY1SllFWkd3OXNXNjFDLTJlNWxHSlFTN1BXTFBVSktpRWRoVUxfcE05QjM4cDBkLW0zUFFPZU43NFhTUWlleXpIOVk3QlhLN2pLZkZRUVhTMnk3Z1piYVltTGlWNjNZYjNTQUNmc2g2S0VKUFNmdU9YVHB0enRhQWlhckpOZVdJR0toOXhaZ3FoVHlnc0lQaWR0QTdZSTUtY3lMZ1pYejFrcUc4SkZhUXp0M1lRSkEwLTBaSXN2ejdmdUdiYjB5SHNLTE4xQVRCU1FZaU5YVUdfN2tHUEpLcjd1aGNYRE5JaS1CWWZ2V3BGN1FGY055bmxFczMtdFplU3BmVGNwLUY2SXJYWUF3Z0dRYTlhTS1IUEh2UmlDT29PQjU1LVM0S0hLMnUwbkp4Q2VMVVJhaEJyV1JTeUVpNHA?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-09T15:40+08:00",
+     "url": "https://tw.news.yahoo.com/%E5%9A%B4%E9%98%B2%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E5%83%B9%E5%9B%A4%E7%A9%8D-%E6%A1%83%E6%AA%A2%E7%8E%87%E9%9A%8A%E8%B5%B4%E6%96%B0%E5%B1%8B%E5%B8%82%E5%A0%B4%E7%A8%BD%E6%9F%A5-071422039.html",
      "resolved": true
     },
     {
