@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T19:44:44+08:00",
+ "updated_at": "2026-12-10T07:17:21+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,60 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "低價油混充進口橄欖油 母子檔負責人判5年、4年8月／偽標產地義大利 9年不法獲利3760萬",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2ZnZvZmFjaFFLWUhWcGpLQlhQcTY1c3YzelkxQ1lIT1dFUFBjajd3c1BKUGoxVjZCNUNPclFXTWRBbXNiTENOd0V5cHZuWXZ5bzJ4YUY1cDZULVHSAWBBVV95cUxQTTdlZF8tSzhMQi1RV1RKSW5CV3VsajVRbmxEMXZ6T0tqNkx2cE5pd2w4cUpnWi1VazllWHJNMGRVQlNrQVlYVXczSVZ2QWxPLUsxUDgzNVRmYk5Ydmp3eWo?oc=5",
+     "source": "自由時報",
+     "published_at": "2026-12-10T05:30+08:00",
+     "url": "https://news.ltn.com.tw/news/life/paper/1781645",
+     "resolved": true
+    },
+    {
+     "title": "食用油價暴漲 檢調廉稽查5縣市",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzclU3TGktaVB6MTByaExOVlVNTW03a013bUZTdVFEUENQSWF1WVU2MUQ4SGRuRW0wUGhtODB1blhkM2dudWwzaGgzYWZfYVA1OVVtVDZ0M2hsM3pSYnlhd0V4QjFhajRnQU5j?oc=5",
+     "source": "中時新聞網",
+     "published_at": "2026-12-10T04:10+08:00",
+     "url": "https://www.chinatimes.com/newspapers/20261210000583-260106",
+     "resolved": true
+    },
+    {
+     "title": "台北福華五大餐廳端年菜 龍蝦豬油飯與慢燉羊腿同桌迎新春 | 陳又嘉 | 地方新聞",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vYWFQc1BoRDFXRUpoR3VKMGtpcFg0a2JpejM0Z3YwRUowODlDelVVMERlbWJobFRJa2RkdDlfVnUyS3NQcU5JUG51VVZuZw?oc=5",
+     "source": "風傳媒",
+     "published_at": "2026-12-09T22:22+08:00",
+     "url": "https://www.storm.mg/article/11189434",
+     "resolved": true
+    },
+    {
+     "title": "討論牆 | 法務部召集跨部會小組 稽查食用油價格(圖)",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUdUt1eEVhR2JfOTF1eC0yTW9HdXU2UHpxNTlYWm51WE9RdjJsVktaUWl1Z09FYUpfQWpuVHF3bGxpTk0zNzN0eTlNNlhoUVJBaGJvZE1oenRfeFd1LXFQN3NSZkM?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-09T20:47+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/kE19DKw",
+     "resolved": true
+    },
+    {
+     "title": "影/食用油漲價缺貨引爆稽查！調查局聯手多部會赴四縣市查囤貨商",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XTlZtTUZkUDFKSVV3cmNtUC0wU19HRTRrWFAyNXZnNEJfMm9tM05ZUWFMLXVVZjZfQ2dGbTNMRlpGcFlva2RXTGJyS1FMaXFBNmY4?oc=5",
+     "source": "中天新聞網",
+     "published_at": "2026-12-09T20:19+08:00",
+     "url": "https://ctinews.com/news/items/JpnqMDplnM",
+     "resolved": true
+    },
+    {
+     "title": "芥花油混充進口橄欖油海削3760萬 母子遭判4年8月及5年",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPRXViYk1Cb0tkazlGVEtsNC1pZnBmTW81eFEzbnpoOWlpX1gxVTc0R2pSdXdPRHo2cGhEX19MWkQ1MVR3T1lSNGtiOXVDS1NxUWVMdEpZT0swUDdnbzFFRlNiN0VDMkF5c3kyNkVKQTYxb2U1VmJVaVB4R3kwNzVNUGtWMVhqMkFjNDlKcmVid0hwYzhyZ29sYVg2M20zZVcyaFhNU1BVRDZkekt0NGJPTFBESEU4dE91NVQ5TnNyYTJWNmFyR3NSVmZBb1VIUF9sLXdHX29jWjdfRzJFVk9fT2xGWjNlS2IxWEloVlNMemJKOGtYaXl3eVlNbEUyeWpkVE0tOXZNaGoyN1oyX1EzZzZuN1g1NU5jUy1kQko0N3EwLVNaRVAwaTFVOWZUNi1LcVprZFQ0V0tqUm4xNEtNaGd2RW01X3RqcUdRbDhR?oc=5",
+     "source": "LIFE 生活網",
+     "published_at": "2026-12-09T20:01+08:00",
+     "url": "https://life.tw/article/%E8%8A%A5%E8%8A%B1%E6%B2%B9%E6%B7%B7%E5%85%85%E9%80%B2%E5%8F%A3%E6%A9%84%E6%AC%96%E6%B2%B9%E6%B5%B7%E5%89%8A3760%E8%90%AC-%E6%AF%8D%E5%AD%90%E9%81%AD%E5%88%A44%E5%B9%B48%E6%9C%88%E5%8F%8A5%E5%B9%B4-3256785",
+     "resolved": true
+    },
     {
      "title": "防範食用油異常囤貨法務部啟動聯合稽查| 社會",
      "kind": "價格動態",
@@ -432,6 +486,15 @@
      "resolved": true
     },
     {
+     "title": "食用油漲價風暴2／進口沙拉油關稅降到0仍無解 揭油荒「遠水難救近火」原因 | 鏡週刊",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSnJIOHYtWXRtRzBYdG9GT0xBbXdKNDFIVEpQd1RRWURMMTFrMUVxRzJjc1VoMFVRUlE0dnE3dFp4WDdWNllrUTVoWUY3YUVJNmxRQW12OU5Fbjc2RE40bUlGWDNWQVV1NTVoN0ZaRGRIV2JxSl9xZ2hvNml2dVBYa0hibmdNVksxS0RzSA?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-07T10:45+08:00",
+     "url": "https://today.line.me/tw/v3/article/8njODDK?view=topic&referral=TOPIC-2025worldtopic",
+     "resolved": true
+    },
+    {
      "title": "討論牆 | 食用油漲價風暴／苯駢芘癌油後遺症 食用油荒銅板美食回不去了",
      "kind": "價格動態",
      "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kSkg5anBkQV9IdE5sbnZjdHZyZnZMOVdCMlk3dUlFTnJWRmNRdVFJLTFidjhLb3A1S2FGV211ZGRPZHJxQ0NaZTZMbkNWUmNrWmFBTXFxU0xCbEgwZGp5X0RNNHQ?oc=5",
@@ -573,6 +636,15 @@
      "source": "公視新聞",
      "published_at": "2026-12-04T20:35+08:00",
      "url": "https://news.pts.org.tw/article/838693",
+     "resolved": true
+    },
+    {
+     "title": "叫10桶來2桶！大桶沙拉油仍缺貨價格飆卓榮泰：超過1200元不合理要查| 生活",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04M2p0S1FfSWIybEFHc3R1UEZPUjhPeVh4S3ZkTW0wMzc4bXpGbkRUd3VIOHNONnVSYWFjTjVKRkdDZ1c3TXNQXw?oc=5",
+     "source": "三立新聞",
+     "published_at": "2026-12-04T20:04+08:00",
+     "url": "https://www.setn.com/news/1949734",
      "resolved": true
     },
     {
