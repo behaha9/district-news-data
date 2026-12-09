@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T13:56:39+08:00",
+ "updated_at": "2026-12-09T16:50:16+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,60 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "低價芥花油混少量橄欖油冒充義大利進口 2公司負責人一審判刑",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQcmxzSy1BTEdTeE8xYTN1ZDQ4eTFJeVNEN1Q2OXJpZDA2MkYxSUZ2QXIyalpNWW9JT3hOSUpQSlV3VG1vR0VSZkYzci1lYTIzMmF5WlE3akNwV21xZ1RVT1ZjQU9EdHpOUmFfSVZ2RmZUVmcyU0pXVkxzWmtFbF9NMDBJck9hY2ZQOE1uMHZoVXg5eVNnMlduTVVrZTQwS2s0M3Q5MHpLUmJxc2x1aDE5NnUwTmk2QlR1V2RzNWwyWUY1b3A4M2NrSmJvSnVhWHpabnFNeU8zOFM4dkNqMkZCb3JtbWI3WE5lWi14QzJobEdJOUdXbTFWYTlNY0pKN2RScTUtX1dpUUxkaDl1Z1g0QjYxek5nbGduRy1iazRiM2g0RDBUWW9aTk5vQzYxeGlpcmdTX3pNMUgyUXl0d2FTLVZueWxjRnNMYzFzeGNSWTV6R3VwakpWcENaeHJpbmNod2lLbFV0SV9HQy1kdVUtS09uSzdULW1YOGxoSURoRFI0X0pOcWtwREVKUmkyVE0?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-09T16:26+08:00",
+     "url": "https://tw.news.yahoo.com/%E4%BD%8E%E5%83%B9%E8%8A%A5%E8%8A%B1%E6%B2%B9%E6%B7%B7%E5%B0%91%E9%87%8F%E6%A9%84%E6%AC%96%E6%B2%B9%E5%86%92%E5%85%85%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%80%B2%E5%8F%A3-2%E5%85%AC%E5%8F%B8%E8%B2%A0%E8%B2%AC%E4%BA%BA-%E5%AF%A9%E5%88%A4%E5%88%91-082600767.html",
+     "resolved": true
+    },
+    {
+     "title": "大桶食用油零售價格合理？調查局、廉政署今全國聯合大稽查",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CZmpiVmplajk5OGd2UDcwajB2cGdTeGlvOWM4ZnZRaG1OZjNqSFdWRllSODlUVGhLaTVlYWRKMUxIb3dRdENxRzdxcHg1ZU5k0gFWQVVfeXFMUDlwejkwdk1WTXJuOW1nMU5pemV4UlpzX3VqSXkwbDNCNWxwdnljanpjYnJjMldPV2RjQ28yS3RlWUxaUVZnaS1LVkY0ZWE3NFZUWm9fRmc?oc=5",
+     "source": "UDN",
+     "published_at": "2026-12-09T15:52+08:00",
+     "url": "https://udn.com/news/story/7266/9929876",
+     "resolved": true
+    },
+    {
+     "title": "快訊》食用油價格暴漲 法務部指示檢調廉同步稽查5縣市",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZbnZReFZPeE4tRDBscGhucGRHd2JyVjRxSTJ6V1hsOS1mdHJjNzRaZVBObDhPWE5rRTV5Qmh6NXVqc2VwbVBDYzZVV2JET3ROa08xNG1kSVlINms2TTFDZmdWYkVES28wWlJUUjh3?oc=5",
+     "source": "中時新聞網",
+     "published_at": "2026-12-09T15:50+08:00",
+     "url": "https://www.chinatimes.com/realtimenews/20261209003520-260402",
+     "resolved": true
+    },
+    {
+     "title": "防範哄抬食用油價格跨部會稽查小組突擊5縣市查緝| 太報",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16bFBSZUp2SDJjS1dJc1VIbHQ0c1Fnam01UkRBU2k3ZDNLRTUyQ3JhdTlOODI2R0VsMGVmTXluZERVbnlGWk84TVloZ09mc2d1MUZnTE53?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-09T15:47+08:00",
+     "url": "https://today.line.me/tw/v3/article/KwvXnna",
+     "resolved": true
+    },
+    {
+     "title": "防範食用油品異常囤貨 物價聯合稽查小組實地稽查穩定國內民生物價- 政治新聞",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ05ZSTFDUTg2eG9NVEJuN0c1Tm9OR09lRVVpODR0ZDRDUS1BVm5Ub0Exckd6UnlVejlScVBHb1llUHViX1A1WEF5SzB6VV83bXdkYWY0YW1TQnFGcllETGUwOXI2Nk5sakFtRmpGb1gtZmJySURVdEktREc2Q1NHX3d6SHBKYTJBYWc?oc=5",
+     "source": "PChome Online 新聞",
+     "published_at": "2026-12-09T15:37+08:00",
+     "url": "https://news.pchome.com.tw/politics/cnews/20261209/index-79680183622500227001.html",
+     "resolved": true
+    },
+    {
+     "title": "桃檢啟動「查緝民生犯罪聯繫平台」 稽查桶裝沙拉油價格與供貨",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHYVg0MFNwMW80OVNXUjV2TGNteW9TNlZjdlNLWE1vaVhXbTR0UkRaSTBJNUc0WGtnY19lcHBicDZxTmJpdEdDV2dyQnBZcHhSX3E0ZDdMTWQ5NTFnLXpib05VVU3SAWpBVV95cUxQb3Yyd3dSemd3Q21MM3dwc0tqMmtYZnpTWDZGMHc5UFpXcnJfY25rMXNPbXBIUlJHQmMwVXk0eGlHbEd6VHZsZ3F4LS1vQm85TlhYUTc1bFh6eEpvcWRlanRtVzFPc2FhbThR?oc=5",
+     "source": "自由時報",
+     "published_at": "2026-12-09T15:29+08:00",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5667796",
+     "resolved": true
+    },
     {
      "title": "政府失職 引爆油荒",
      "kind": "價格動態",
