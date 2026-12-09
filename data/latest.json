@@ -1,14 +1,34 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T12:23:17+08:00",
+ "generated_at": "2026-12-09T16:52:00+08:00",
  "items": [
+  {
+   "id": "20261209-kaohsiung-station-hotel",
+   "title": "台鐵公開招商高雄車站旅館大樓營運移轉案，盼重新活絡站前商圈",
+   "summary": "台鐵公司啟動高雄車站旅館大樓營運移轉案招商，報導指期望結合站區人潮，重新活絡站前商圈。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-09T16:34:00+08:00",
+   "cities": [
+    "高雄市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "FTNN新聞網",
+     "url": "https://www.ftnn.com.tw/news/603669",
+     "published_at": "2026-12-09T16:34:00+08:00"
+    }
+   ],
+   "image": "https://i01.ftnn.com.tw/a/26/342/26342111343426970cab58.png"
+  },
   {
    "id": "20261208-xinyi-foam",
    "title": "信義商圈徒步區污水孔冒大量白沫，衛工處指違規排放最高罰1萬元",
    "summary": "12月7日晚間信義商圈徒步區旁冒出大量泡沫，衛工處研判可能與耶誕活動剩餘藥劑倒入下水道有關。",
    "category": "商圈動向",
    "alert": null,
-   "published_at": "2026-12-08T20:48:00+08:00",
+   "published_at": "2026-12-09T14:29:00+08:00",
    "cities": [
     "台北市"
    ],
@@ -19,6 +39,11 @@
     }
    ],
    "sources": [
+    {
+     "outlet": "報新聞",
+     "url": "https://www.contentplatform.info/articles/610658/%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E6%B1%A1%E6%B0%B4%E4%BA%BA%E5%AD%94%E5%86%92%E6%B3%A1%E3%80%80%E8%A1%9B%E5%B7%A5%E8%99%95%E5%AE%8C%E6%88%90%E6%B8%85%E7%90%86%E3%80%81%E6%9C%83%E5%8B%98%E6%8E%A1/",
+     "published_at": "2026-12-09T14:29:00+08:00"
+    },
     {
      "outlet": "公視新聞網",
      "url": "https://news.pts.org.tw/article/839177",
@@ -55,7 +80,122 @@
      "published_at": "2026-12-08T00:00:00+08:00"
     }
    ],
-   "image": "https://news-data.pts.org.tw/media/304279/conversions/h8P65Eqh7VvSgsb3EQrXehwY6cwbTKtk6EgJ95He-og_jpg.jpg"
+   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/09123444/taipei-cover-261209043408105.jpeg"
+  },
+  {
+   "id": "20261209-taichung-happiness-video",
+   "title": "臺中購物節推「幸福之都」主題影片，邀民眾感受城市魅力",
+   "summary": "中市經發局推出臺中購物節「幸福之都」影片，以市民故事為主軸，並結合消費抽獎活絡商圈。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-09T14:29:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "經濟日報",
+     "url": "https://money.udn.com/money/story/5635/9929305",
+     "published_at": "2026-12-09T14:29:00+08:00"
+    }
+   ],
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35595377.jpg&M=1&s=Y&x=0&y=0&sw=1209&sh=869&sl=W&fw=1050&exp=3600"
+  },
+  {
+   "id": "20261209-gongguan-noise",
+   "title": "公館商圈深夜出現巨大噪音，北水處指新大樓消防排煙設備異常",
+   "summary": "民視報導公館商圈深夜傳出巨大噪音，北水處表示與新大樓消防排煙設備異常有關。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-09T12:40:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "公館商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "民視新聞網",
+     "url": "https://www.ftvnews.com.tw/shortvideo/detail/1EGHNq4QGA8",
+     "published_at": "2026-12-09T12:40:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "20261209-wufenpu-sinkhole",
+   "title": "五分埔商圈路面塌陷，北市預防性撤離8戶",
+   "summary": "LINE TODAY 轉載標題指五分埔商圈發生路面塌陷，市長表示預防性撤離8戶，預估當天可返家。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-09T02:07:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "五分埔商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "LINE TODAY",
+     "url": "https://today.line.me/tw/v3/posts/list/article/DR60VEW",
+     "published_at": "2026-12-09T02:07:00+08:00"
+    }
+   ],
+   "image": "https://today-obs.line-scdn.net/0h1xCnE13Nbld-F3IPCLkRAEZBYiZNcXReXHAoM19CMjVWOylUSnM9NF9EYntbISFRXnEnZVoXZWNWJ30JRg/w1200"
+  },
+  {
+   "id": "20261203-kaohsiung-xmas-lineup",
+   "title": "高雄聖誕生活節黃金週12/19至27日登場，公布首波8組演出卡司",
+   "summary": "高雄市經發局公布，聖誕黃金週12月19日至27日在中央公園舉行，首波卡司包括許富凱、滅火器、宇宙人等。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-09T00:00:00+08:00",
+   "cities": [
+    "高雄市"
+   ],
+   "districts": [
+    {
+     "name": "中央公園商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "中央公園商圈為115年補助名單，大型節慶活動可能帶動周邊人潮，可留意商圈參與情形。",
+   "sources": [
+    {
+     "outlet": "fion.ikh",
+     "url": "https://fion.ikh.tw/?pn=vw&id=zvc2xg1mlsth",
+     "published_at": "2026-12-09T00:00:00+08:00"
+    },
+    {
+     "outlet": "天天上新聞",
+     "url": "https://mknews.com.tw/2026/12/1027996/",
+     "published_at": "2026-12-03T20:09:00+08:00"
+    },
+    {
+     "outlet": "中華新聞雲",
+     "url": "https://www.cdns.com.tw/articles/1500076",
+     "published_at": "2026-12-03T17:29:00+08:00"
+    },
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261203700868-431401",
+     "published_at": "2026-12-03T10:24:00+08:00"
+    },
+    {
+     "outlet": "PChome Online新聞",
+     "url": "https://news.pchome.com.tw/public/kcg/20261203/index-79628258097072128016.html",
+     "published_at": "2026-12-03T00:00:00+08:00"
+    }
+   ],
+   "image": "https://img3.ikh.tw/fion/t_fion_zvc2xg1mlsth_.jpg"
   },
   {
    "id": "20261208-taichung-shopfest-video",
@@ -290,6 +430,28 @@
    "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/s-184500232-0_6883.jpg"
   },
   {
+   "id": "20261207-who-dimmed-districts",
+   "title": "專欄探問：是誰讓商圈失去光彩？",
+   "summary": "住展雜誌刊出以「是誰趕走了商圈的光彩？」為題的文章，關注商圈榮景變化。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-08T09:51:00+08:00",
+   "cities": [],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "好房網News",
+     "url": "https://news.housefun.com.tw/news/article/amp/169641491858.html",
+     "published_at": "2026-12-08T09:51:00+08:00"
+    },
+    {
+     "outlet": "住展雜誌",
+     "url": "https://www.myhousing.com.tw/c/c01/311536/",
+     "published_at": "2026-12-07T12:00:00+08:00"
+    }
+   ]
+  },
+  {
    "id": "20261207-yingge-tongqing-center",
    "title": "鶯歌同慶市民活動中心改造啟用，區公所盼帶動老街人潮",
    "summary": "新北市鶯歌區同慶市民活動中心改造啟用，區公所表示盼民眾藉此走訪鶯歌老街、欣賞陶瓷文化。",
@@ -438,23 +600,6 @@
    ],
    "admin_note": "淡水老街商圈為115年補助名單，失智友善活動可能與街區營運相關，可留意。",
    "image": "https://www.ntpc.gov.tw/ch/images/inside/tree01.png"
-  },
-  {
-   "id": "20261207-who-dimmed-districts",
-   "title": "專欄探問：是誰讓商圈失去光彩？",
-   "summary": "住展雜誌刊出以「是誰趕走了商圈的光彩？」為題的文章，關注商圈榮景變化。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-07T12:00:00+08:00",
-   "cities": [],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "住展雜誌",
-     "url": "https://www.myhousing.com.tw/c/c01/311536/",
-     "published_at": "2026-12-07T12:00:00+08:00"
-    }
-   ]
   },
   {
    "id": "20261207-qingguang-chuansheng",
@@ -708,7 +853,8 @@
      "published_at": "2026-12-06T04:25:00+08:00"
     }
    ],
-   "admin_note": "永康商圈為115年補助名單，路標更換屬商圈周邊友善環境，可留意是否影響計畫內相關導覽或宣傳用語。"
+   "admin_note": "永康商圈為115年補助名單，路標更換屬商圈周邊友善環境，可留意是否影響計畫內相關導覽或宣傳用語。",
+   "image": "https://www.cts.com.tw/data/news/photo/cts/202612/202612063109086.jpg"
   },
   {
    "id": "20261206-shenkeng-oldstreet-crowd",
@@ -1426,47 +1572,6 @@
     }
    ],
    "image": "https://images.ctee.com.tw/newsphoto/2026-12-03/1024/20261203702256.jpg"
-  },
-  {
-   "id": "20261203-kaohsiung-xmas-lineup",
-   "title": "高雄聖誕生活節黃金週12/19至27日登場，公布首波8組演出卡司",
-   "summary": "高雄市經發局公布，聖誕黃金週12月19日至27日在中央公園舉行，首波卡司包括許富凱、滅火器、宇宙人等。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-03T20:09:00+08:00",
-   "cities": [
-    "高雄市"
-   ],
-   "districts": [
-    {
-     "name": "中央公園商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "中央公園商圈為115年補助名單，大型節慶活動可能帶動周邊人潮，可留意商圈參與情形。",
-   "sources": [
-    {
-     "outlet": "天天上新聞",
-     "url": "https://mknews.com.tw/2026/12/1027996/",
-     "published_at": "2026-12-03T20:09:00+08:00"
-    },
-    {
-     "outlet": "中華新聞雲",
-     "url": "https://www.cdns.com.tw/articles/1500076",
-     "published_at": "2026-12-03T17:29:00+08:00"
-    },
-    {
-     "outlet": "工商時報",
-     "url": "https://www.ctee.com.tw/news/20261203700868-431401",
-     "published_at": "2026-12-03T10:24:00+08:00"
-    },
-    {
-     "outlet": "PChome Online新聞",
-     "url": "https://news.pchome.com.tw/public/kcg/20261203/index-79628258097072128016.html",
-     "published_at": "2026-12-03T00:00:00+08:00"
-    }
-   ],
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/03172924/86009a-20261203134825619-2-1024x655.jpg"
   },
   {
    "id": "20261203-district-boundary-oped",
@@ -2954,56 +3059,6 @@
     }
    ],
    "image": "https://images.ctee.com.tw/newsphoto/2026-11-25/1024/20261125701482.jpg"
-  },
-  {
-   "id": "20261125-tainan-guohua-gas-blast",
-   "title": "台南國華街商圈附近麻辣燙店疑似瓦斯氣爆起火，無人傷亡",
-   "summary": "台南市中西區西門路一段麻辣燙店25日中午疑因桶裝瓦斯操作不慎氣爆起火，消防撲滅火勢，現場無人傷亡。",
-   "category": "商圈動向",
-   "alert": "商圈受災",
-   "published_at": "2026-11-25T16:01:00+08:00",
-   "cities": [
-    "台南市"
-   ],
-   "districts": [
-    {
-     "name": "國華街商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "Newtalk新聞",
-     "url": "https://newtalk.tw/news/view/2026-11-25/1073697",
-     "published_at": "2026-11-25T16:01:00+08:00"
-    },
-    {
-     "outlet": "LINE TODAY",
-     "url": "https://today.line.me/tw/v3/article/x26XVYG",
-     "published_at": "2026-11-25T15:08:00+08:00"
-    },
-    {
-     "outlet": "中天新聞網",
-     "url": "https://ctinews.com/news/items/4OaZ6Gd4a6",
-     "published_at": "2026-11-25T14:50:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E5%8D%97%E5%9C%8B%E8%8F%AF%E8%A1%97%E5%95%86%E5%9C%88%E9%BA%BB%E8%BE%A3%E7%87%99%E5%BA%97-%E7%93%A6%E6%96%AF%E6%A1%B6%E6%B0%A3%E7%88%86-%E8%BD%9F-%E8%81%B2%E7%83%88%E7%84%B0%E7%8B%82%E7%87%83-065046170.html",
-     "published_at": "2026-11-25T14:50:00+08:00"
-    },
-    {
-     "outlet": "太報",
-     "url": "https://www.taisounds.com/news/content/96/311755",
-     "published_at": "2026-11-25T14:36:00+08:00"
-    },
-    {
-     "outlet": "ETtoday新聞雲",
-     "url": "https://www.ettoday.net/news/20261125/3278265.htm",
-     "published_at": "2026-11-25T14:16:00+08:00"
-    }
-   ],
-   "image": "https://s.newtalk.tw/album/news/1074/6b0694c1c82cb.jpg"
   }
  ],
  "discussions": []
