@@ -1,7 +1,92 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T20:50:37+08:00",
+ "generated_at": "2026-12-10T07:18:38+08:00",
  "items": [
+  {
+   "id": "20261205-bookoff-beimen-open",
+   "title": "BOOKOFF動漫店台灣首店12/5於北門商圈開幕",
+   "summary": "BOOKOFF台灣首家動漫店12月5日在台北北門商圈開幕，吸引大批玩家到場。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-10T03:00:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "北門商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261210700209-439901",
+     "published_at": "2026-12-10T03:00:00+08:00"
+    },
+    {
+     "outlet": "經濟日報",
+     "url": "https://money.udn.com/money/story/5637/9922474",
+     "published_at": "2026-12-07T17:12:00+08:00"
+    },
+    {
+     "outlet": "壹電視",
+     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-05/2547186.html",
+     "published_at": "2026-12-05T19:59:00+08:00"
+    },
+    {
+     "outlet": "睿傳媒",
+     "url": "https://www.right-media.news/archives/249127",
+     "published_at": "2026-12-05T18:00:00+08:00"
+    },
+    {
+     "outlet": "商傳媒",
+     "url": "https://sunmedia.tw/news/collaborative/66CvdNfgDPQ01qa296sQ65f26c0lcUb5z1OKckTnupdJGyqV8FtLldhp8YmDI",
+     "published_at": "2026-12-05T14:58:00+08:00"
+    },
+    {
+     "outlet": "Yahoo奇摩新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8B%95%E6%BC%AB%E8%BF%B7%E4%BE%86%E5%B0%8B%E5%AF%B6-bookoff%E5%8F%B0%E7%81%A3%E9%A6%96%E5%BA%97%E9%96%8B%E5%B9%95-%E9%80%B2%E9%A7%90%E5%8F%B0%E5%8C%97%E5%8C%97%E9%96%80%E5%95%86%E5%9C%88-065822222.html",
+     "published_at": "2026-12-05T14:58:00+08:00"
+    },
+    {
+     "outlet": "警政時報",
+     "url": "https://www.tcpttw.com/life/2026/12/05/346078/",
+     "published_at": "2026-12-05T14:47:00+08:00"
+    },
+    {
+     "outlet": "台灣民眾電子報",
+     "url": "https://allnews.tw/news/97857",
+     "published_at": "2026-12-05T00:00:00+08:00"
+    }
+   ],
+   "image": "https://images.ctee.com.tw/newsphoto/2026-12-10/1024/A18AA16_PictureItem_Clipping_02_3.jpg"
+  },
+  {
+   "id": "20261209-taichung-happiness-video",
+   "title": "臺中購物節推「幸福之都」主題影片，邀民眾感受城市魅力",
+   "summary": "中市經發局推出臺中購物節「幸福之都」影片，以市民故事為主軸，並結合消費抽獎活絡商圈。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-09T20:19:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/life/4063179",
+     "published_at": "2026-12-09T20:19:00+08:00"
+    },
+    {
+     "outlet": "經濟日報",
+     "url": "https://money.udn.com/money/story/5635/9929305",
+     "published_at": "2026-12-09T14:29:00+08:00"
+    }
+   ],
+   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a25abb-5a08-78bc-9343-b8bdeebed1a3.jpg?t=4x3&c=25,0,1174,862&w=1200&h=675"
+  },
   {
    "id": "20261209-tainan-magic-xmas-crowd",
    "title": "臺南魔法聖誕節週末吸引4.5萬人次，大東橋商圈聖誕市集人潮擠爆",
@@ -24,9 +109,84 @@
      "outlet": "蕃新聞",
      "url": "https://n.yam.com/Article/20261209442598",
      "published_at": "2026-12-09T18:20:00+08:00"
+    },
+    {
+     "outlet": "墨新聞",
+     "url": "https://more-news.tw/789035/",
+     "published_at": "2026-12-09T18:20:00+08:00"
     }
    ],
    "image": "https://ni.yam.com/20261209/scaled-c4d7ec54fa38ffc9.webp"
+  },
+  {
+   "id": "20261209-gongguan-noise",
+   "title": "公館商圈深夜出現巨大噪音，北水處指新大樓消防排煙設備異常",
+   "summary": "民視報導公館商圈深夜傳出巨大噪音，北水處表示與新大樓消防排煙設備異常有關。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-09T17:53:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "公館商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "民視新聞網",
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C09L03M1",
+     "published_at": "2026-12-09T17:53:00+08:00"
+    },
+    {
+     "outlet": "民視新聞網",
+     "url": "https://www.ftvnews.com.tw/shortvideo/detail/1EGHNq4QGA8",
+     "published_at": "2026-12-09T12:40:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "20261204-dailyview-district-rank",
+   "title": "網路聲量調查：全臺十大熱門商圈排名出爐，逢甲居首",
+   "summary": "網路溫度計調查指臺中逢甲商圈以逾15萬筆網路聲量居首，淡水老街等亦入榜。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-09T17:02:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    {
+     "name": "逢甲商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "逢甲商圈為115年補助名單，網路聲量排名報導可留意作為活動成效參考。",
+   "sources": [
+    {
+     "outlet": "udn 女子漾",
+     "url": "https://woman.udn.com/woman/story/123162/9921531",
+     "published_at": "2026-12-09T17:02:00+08:00"
+    },
+    {
+     "outlet": "觸mii",
+     "url": "https://truemii.chinatimes.com/content/20261205000907-265003",
+     "published_at": "2026-12-05T09:46:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7270/9921531",
+     "published_at": "2026-12-04T18:05:00+08:00"
+    },
+    {
+     "outlet": "網路溫度計",
+     "url": "https://dailyview.tw/popular/detail/34234",
+     "published_at": "2026-12-04T11:38:00+08:00"
+    }
+   ],
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35583846.jpg&M=1&s=Y&x=0&y=0&sw=1079&sh=719&sl=W&fw=800&exp=3600"
   },
   {
    "id": "20261209-kaohsiung-station-hotel",
@@ -109,50 +269,6 @@
    "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/09123444/taipei-cover-261209043408105.jpeg"
   },
   {
-   "id": "20261209-taichung-happiness-video",
-   "title": "臺中購物節推「幸福之都」主題影片，邀民眾感受城市魅力",
-   "summary": "中市經發局推出臺中購物節「幸福之都」影片，以市民故事為主軸，並結合消費抽獎活絡商圈。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-12-09T14:29:00+08:00",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "經濟日報",
-     "url": "https://money.udn.com/money/story/5635/9929305",
-     "published_at": "2026-12-09T14:29:00+08:00"
-    }
-   ],
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35595377.jpg&M=1&s=Y&x=0&y=0&sw=1209&sh=869&sl=W&fw=1050&exp=3600"
-  },
-  {
-   "id": "20261209-gongguan-noise",
-   "title": "公館商圈深夜出現巨大噪音，北水處指新大樓消防排煙設備異常",
-   "summary": "民視報導公館商圈深夜傳出巨大噪音，北水處表示與新大樓消防排煙設備異常有關。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-09T12:40:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "公館商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "民視新聞網",
-     "url": "https://www.ftvnews.com.tw/shortvideo/detail/1EGHNq4QGA8",
-     "published_at": "2026-12-09T12:40:00+08:00"
-    }
-   ]
-  },
-  {
    "id": "20261209-wufenpu-sinkhole",
    "title": "五分埔商圈路面塌陷，北市預防性撤離8戶",
    "summary": "LINE TODAY 轉載標題指五分埔商圈發生路面塌陷，市長表示預防性撤離8戶，預估當天可返家。",
@@ -222,6 +338,25 @@
     }
    ],
    "image": "https://img3.ikh.tw/fion/t_fion_zvc2xg1mlsth_.jpg"
+  },
+  {
+   "id": "20261209-jiji-line-workshop",
+   "title": "集集線復駛後沿線商圈辦公民審議工作坊，盤點如何聚集人氣",
+   "summary": "集集線全線恢復通車後，沿線各站商圈協會在南投縣府文化局協助下舉辦公民審議工作坊，盤點問題並研議帶動人氣的方案。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-09T00:00:00+08:00",
+   "cities": [
+    "南投縣"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "TDN台灣生活新聞",
+     "url": "https://news.st-media.com.tw/news/65002",
+     "published_at": "2026-12-09T00:00:00+08:00"
+    }
+   ]
   },
   {
    "id": "20261208-taichung-shopfest-video",
@@ -500,61 +635,6 @@
      "published_at": "2026-12-07T18:05:00+08:00"
     }
    ]
-  },
-  {
-   "id": "20261205-bookoff-beimen-open",
-   "title": "BOOKOFF動漫店台灣首店12/5於北門商圈開幕",
-   "summary": "BOOKOFF台灣首家動漫店12月5日在台北北門商圈開幕，吸引大批玩家到場。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-07T17:12:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "北門商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "經濟日報",
-     "url": "https://money.udn.com/money/story/5637/9922474",
-     "published_at": "2026-12-07T17:12:00+08:00"
-    },
-    {
-     "outlet": "壹電視",
-     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-05/2547186.html",
-     "published_at": "2026-12-05T19:59:00+08:00"
-    },
-    {
-     "outlet": "睿傳媒",
-     "url": "https://www.right-media.news/archives/249127",
-     "published_at": "2026-12-05T18:00:00+08:00"
-    },
-    {
-     "outlet": "商傳媒",
-     "url": "https://sunmedia.tw/news/collaborative/66CvdNfgDPQ01qa296sQ65f26c0lcUb5z1OKckTnupdJGyqV8FtLldhp8YmDI",
-     "published_at": "2026-12-05T14:58:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8B%95%E6%BC%AB%E8%BF%B7%E4%BE%86%E5%B0%8B%E5%AF%B6-bookoff%E5%8F%B0%E7%81%A3%E9%A6%96%E5%BA%97%E9%96%8B%E5%B9%95-%E9%80%B2%E9%A7%90%E5%8F%B0%E5%8C%97%E5%8C%97%E9%96%80%E5%95%86%E5%9C%88-065822222.html",
-     "published_at": "2026-12-05T14:58:00+08:00"
-    },
-    {
-     "outlet": "警政時報",
-     "url": "https://www.tcpttw.com/life/2026/12/05/346078/",
-     "published_at": "2026-12-05T14:47:00+08:00"
-    },
-    {
-     "outlet": "台灣民眾電子報",
-     "url": "https://allnews.tw/news/97857",
-     "published_at": "2026-12-05T00:00:00+08:00"
-    }
-   ],
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35585478.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=721&sl=W&fw=1050&exp=3600"
   },
   {
    "id": "20261205-tamsui-dementia-friendly",
@@ -1148,42 +1228,6 @@
      "published_at": "2026-12-05T11:41:00+08:00"
     }
    ]
-  },
-  {
-   "id": "20261204-dailyview-district-rank",
-   "title": "網路聲量調查：全臺十大熱門商圈排名出爐，逢甲居首",
-   "summary": "網路溫度計調查指臺中逢甲商圈以逾15萬筆網路聲量居首，淡水老街等亦入榜。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-05T09:46:00+08:00",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    {
-     "name": "逢甲商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "逢甲商圈為115年補助名單，網路聲量排名報導可留意作為活動成效參考。",
-   "sources": [
-    {
-     "outlet": "觸mii",
-     "url": "https://truemii.chinatimes.com/content/20261205000907-265003",
-     "published_at": "2026-12-05T09:46:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7270/9921531",
-     "published_at": "2026-12-04T18:05:00+08:00"
-    },
-    {
-     "outlet": "網路溫度計",
-     "url": "https://dailyview.tw/popular/detail/34234",
-     "published_at": "2026-12-04T11:38:00+08:00"
-    }
-   ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-05/1024/20261205001203.jpg"
   },
   {
    "id": "20261205-toucheng-taigi-photo",
@@ -2002,7 +2046,7 @@
      "published_at": "2026-12-01T12:03:00+08:00"
     }
    ],
-   "image": "https://focus.586.com.tw/wp-content/uploads/2026/12/11%E9%B9%BF%E6%B8%AF%E6%B0%B4%E8%B3%87%E6%BA%90%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%E6%A8%A1%E6%93%AC%E5%9C%96.jpg"
+   "image": "https://www.kingtop.com.tw/uploadfiles/l/20261201155354_40824.jpg"
   },
   {
    "id": "20261201-3coins-ximen-zhongshan",
@@ -2036,7 +2080,7 @@
      "published_at": "2026-12-01T17:23:00+08:00"
     }
    ],
-   "image": "https://media.zenfs.com/ko/news_ttv_com_tw_433/725db3e4af9716ecc35ca39b6455f081.jpg_up.jpg"
+   "image": "https://cdn.ttv.com.tw/manasystem/FileData/News/f9bd0ae4-a732-40c8-8b70-ed05ae959358.jpg"
   },
   {
    "id": "20261201-xinzhuang-oldshop-revamp",
@@ -2152,7 +2196,7 @@
      "published_at": "2026-11-30T09:54:00+08:00"
     }
    ],
-   "image": "https://ytimg.yam.com/img/blob/20261130/1200x630/10341513.jpg"
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/30/35567944.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=800&exp=3600"
   },
   {
    "id": "20261130-moea-district-market-budget",
@@ -2996,44 +3040,6 @@
     }
    ],
    "image": "https://images.chinatimes.com/newsphoto/2026-11-25/1024/20261125000170.jpg"
-  },
-  {
-   "id": "20261125-itri-smart-golf",
-   "title": "工研院與資策會推AI智慧高球，進駐商圈拓展運動商機",
-   "summary": "經濟部產業技術司支持工研院、資策會與喬思齊科技打造智慧高球實驗室，讓民眾在城市商圈以AI分析揮桿動作。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-11-26T06:45:00+08:00",
-   "cities": [],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "天天上新聞",
-     "url": "https://mknews.com.tw/2026/11/1024169/",
-     "published_at": "2026-11-26T06:45:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261125208672",
-     "published_at": "2026-11-25T21:50:00+08:00"
-    },
-    {
-     "outlet": "工商時報",
-     "url": "https://www.ctee.com.tw/news/20261125701892-430502",
-     "published_at": "2026-11-25T18:11:00+08:00"
-    },
-    {
-     "outlet": "經濟日報",
-     "url": "https://money.udn.com/money/story/5720/9901217",
-     "published_at": "2026-11-25T16:01:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7240/9901375",
-     "published_at": "2026-11-25T15:43:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261125/20261125_65_--1b996105c22147f7.webp"
   }
  ],
  "discussions": []
