@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-09T07:28:43+08:00",
+  "updated_at": "2026-12-09T12:23:17+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -779,7 +779,8 @@
             "https://money.udn.com/money/amp/story/5612/9927985",
             "https://finance.ftvnews.com.tw/news/detail/2026C08F01M1",
             "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B41400%E5%85%83-%E9%A4%90%E9%A3%B2%E5%87%8D%E6%9C%AA%E6%A2%9D-%E5%85%AC%E5%B9%B3%E6%9C%83-%E6%B3%95%E5%8B%99%E9%83%A8%E8%BF%BD%E6%9F%A5-103104541.html",
-            "https://www.nownews.com/news/6899227"
+            "https://www.nownews.com/news/6899227",
+            "https://today.line.me/tw/v3/posts/list/article/kE199Jw"
           ],
           "note": "桶裝沙拉油傳漲至1400～1450元，經長稱與掌握價格有落差，公平會與法務部追查"
         },
