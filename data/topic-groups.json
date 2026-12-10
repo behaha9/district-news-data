@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-10T21:05:00+08:00",
+  "updated_at": "2026-12-11T07:40:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -769,7 +769,8 @@
             "https://www.rti.org.tw/news?uid=3&pid=1056053",
             "https://news.ebc.net.tw/news/business/584385",
             "https://tw.news.yahoo.com/%E5%A4%A7%E6%A1%B6%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B41300%E5%85%83%E5%8D%93%E6%8F%86%E5%96%8A%E6%9F%A5-%E7%B6%93%E6%BF%9F%E9%83%A8-%E5%B7%B2%E6%8E%8C%E6%8F%A1%E5%83%B9%E6%A0%BC%E7%95%B0%E5%B8%B8%E5%BB%A0%E5%95%86-102426684.html",
-            "https://today.line.me/tw/v3/posts/list/article/PGYroy7"
+            "https://today.line.me/tw/v3/posts/list/article/PGYroy7",
+            "https://today.line.me/tw/v3/article/Yark2vQ"
           ]
         },
         {
@@ -850,7 +851,9 @@
             "https://tw.news.yahoo.com/%E5%9A%B4%E9%98%B2%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E5%83%B9%E5%9B%A4%E7%A9%8D-%E6%A1%83%E6%AA%A2%E7%8E%87%E9%9A%8A%E8%B5%B4%E6%96%B0%E5%B1%8B%E5%B8%82%E5%A0%B4%E7%A8%BD%E6%9F%A5-071422039.html",
             "http://news.tvbs.com.tw/life/4063073",
             "https://today.line.me/tw/v3/posts/list/article/l2L1xmX",
-            "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B4%E5%8D%83%E5%85%83%E9%82%84%E7%BC%BA%E8%B2%A8-%E6%A1%83%E6%AA%A2%E8%B5%B4%E6%96%B0%E5%B1%8B%E5%B8%82%E5%A0%B4%E7%A8%BD%E6%9F%A5%E5%9B%A4%E8%B2%A8%E5%93%84%E6%8A%AC-061137331.html"
+            "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B4%E5%8D%83%E5%85%83%E9%82%84%E7%BC%BA%E8%B2%A8-%E6%A1%83%E6%AA%A2%E8%B5%B4%E6%96%B0%E5%B1%8B%E5%B8%82%E5%A0%B4%E7%A8%BD%E6%9F%A5%E5%9B%A4%E8%B2%A8%E5%93%84%E6%8A%AC-061137331.html",
+            "https://udn.com/news/story/7321/9930218",
+            "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E5%83%B9%E5%BC%95%E9%97%9C%E6%B3%A8-%E6%A1%83%E6%AA%A2%E8%B7%A8%E9%83%A8%E6%9C%83%E5%95%9F%E5%8B%95%E7%A8%BD%E6%9F%A5-%E5%9C%96-085126659.html"
           ]
         },
         {
@@ -862,7 +865,8 @@
             "https://news.ltn.com.tw/news/life/breakingnews/5668024",
             "https://today.line.me/tw/v3/posts/list/article/1DzGv28",
             "https://tw.news.yahoo.com/%E6%8E%8C%E6%8F%A1%E6%B2%99%E6%8B%89%E6%B2%B9%E5%87%BA%E8%B2%A8%E8%88%87%E5%83%B9%E6%A0%BC%E6%B5%81%E5%90%91-%E9%9B%84%E6%AA%A2%E5%AF%A6%E5%9C%B0%E8%A8%AA%E6%9F%A5%E5%8F%B0%E7%B3%96%E5%B0%8F%E6%B8%AF%E5%BB%A0-122401478.html",
-            "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E5%83%B9%E6%BC%B2-%E9%9B%84%E6%AA%A2%E5%95%9F%E5%8B%95%E9%98%B2%E5%88%B6%E5%9B%A4%E7%A9%8D%E5%93%84%E6%8A%AC%E8%81%AF%E7%B9%AB%E5%B9%B3%E5%8F%B0-045731392.html"
+            "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E5%83%B9%E6%BC%B2-%E9%9B%84%E6%AA%A2%E5%95%9F%E5%8B%95%E9%98%B2%E5%88%B6%E5%9B%A4%E7%A9%8D%E5%93%84%E6%8A%AC%E8%81%AF%E7%B9%AB%E5%B9%B3%E5%8F%B0-045731392.html",
+            "https://today.line.me/tw/v3/posts/list/article/RB2QO1W"
           ]
         },
         {
@@ -883,7 +887,8 @@
           "urls": [
             "https://news.ebc.net.tw/news/society/584918",
             "https://www.cna.com.tw/news/aloc/202612100313.aspx",
-            "https://www.chinatimes.com/realtimenews/20261210004450-260402"
+            "https://www.chinatimes.com/realtimenews/20261210004450-260402",
+            "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E8%BF%912%E6%9C%88%E9%80%B2%E5%83%B9%E6%BC%B21%E6%88%90-%E6%96%B0%E5%8C%97%E6%AA%A2%E7%A8%BD%E6%9F%A5-%E4%BE%9B%E6%87%89%E6%BC%B8%E7%A9%A9-%E6%9C%AA%E8%A6%8B%E5%9B%A4%E7%A9%8D%E5%93%84%E6%8A%AC-155500425.html"
           ]
         },
         {
@@ -891,7 +896,9 @@
           "representative": "https://news.ltn.com.tw/news/life/breakingnews/5669118",
           "note": "屏東地檢署稽查桶裝沙拉油供貨與價格",
           "urls": [
-            "https://news.ltn.com.tw/news/life/breakingnews/5669118"
+            "https://news.ltn.com.tw/news/life/breakingnews/5669118",
+            "https://udn.com/news/story/7321/9933191",
+            "https://www.ettoday.net/news/20261210/3286846.htm"
           ]
         },
         {
@@ -900,6 +907,14 @@
           "note": "經濟部協調增產補貨，台糖2公升沙拉油已上架",
           "urls": [
             "https://www.chinatimes.com/realtimenews/20261210003917-260410"
+          ]
+        },
+        {
+          "id": "20261211-yilan-prosecutor-oil",
+          "representative": "https://news.ltn.com.tw/news/Yilan/paper/1781855",
+          "note": "宜蘭地檢署稽查沙拉油價格，防範囤積哄抬",
+          "urls": [
+            "https://news.ltn.com.tw/news/Yilan/paper/1781855"
           ]
         }
       ],
@@ -1023,6 +1038,10 @@
         {
           "url": "https://www.storm.mg/article/11189434",
           "reason": "飯店年菜介紹，與食用油荒議題無關"
+        },
+        {
+          "url": "https://news.tvbs.com.tw/health/4059880",
+          "reason": "健康資訊（油品飽和脂肪），與油荒供貨議題無關"
         }
       ]
     }

@@ -1,7 +1,43 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T20:51:44+08:00",
+ "generated_at": "2026-12-11T07:21:04+08:00",
  "items": [
+  {
+   "id": "20261209-tainan-magic-xmas-crowd",
+   "title": "臺南魔法聖誕節週末吸引4.5萬人次，大東橋商圈聖誕市集人潮擠爆",
+   "summary": "報導指臺南魔法聖誕節週末吸引約4.5萬人次，超過200攤聖誕市集進駐，親子家庭湧入大東橋商圈。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-10T20:03:00+08:00",
+   "cities": [
+    "台南市"
+   ],
+   "districts": [
+    {
+     "name": "大東橋商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "大東橋商圈為115年補助名單，報導指活動吸引4.5萬人次，可作為活動成效佐證參考。",
+   "sources": [
+    {
+     "outlet": "新頭條新聞",
+     "url": "https://www.thehubnews.net/archives/694253",
+     "published_at": "2026-12-10T20:03:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261209442598",
+     "published_at": "2026-12-09T18:20:00+08:00"
+    },
+    {
+     "outlet": "墨新聞",
+     "url": "https://more-news.tw/789035/",
+     "published_at": "2026-12-09T18:20:00+08:00"
+    }
+   ],
+   "image": "https://www.thehubnews.net/wp-content/uploads/2026/12/jv3GZFwAFhBsAfkO02EU.jpg"
+  },
   {
    "id": "20261210-taichung-shopping-capital-video",
    "title": "臺中購物節推「購物之都」影片，結合百貨週年慶帶動商圈消費",
@@ -26,6 +62,46 @@
     }
    ],
    "image": "https://images.storm.mg/cloud/4b4a94d9e9e4b3380fbfc0cccca869016a3ab9a3.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2270608%2FGhAReY5m0oEgIo5OmtMDuZJu4Wl32FPIMgfaGwSD.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+  },
+  {
+   "id": "20261202-xiluo-oldstreet-art",
+   "title": "西螺老街藝術節12/11、12/12登場，加入「阿嬤的家」當代藝術博覽會",
+   "summary": "2026西螺老街藝術節將於12月11、12日展開，除街頭表演、藝術展覽與創意市集外，並邀集16家畫廊參與藝術博覽會。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-10T18:05:00+08:00",
+   "cities": [
+    "雲林縣"
+   ],
+   "districts": [
+    {
+     "name": "西螺老街",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Marie Claire 美麗佳人",
+     "url": "https://www.marieclaire.com.tw/lifestyle/art/97592",
+     "published_at": "2026-12-10T18:05:00+08:00"
+    },
+    {
+     "outlet": "PChome Online新聞",
+     "url": "https://news.pchome.com.tw/living/m00363/20261208/index-79671512084686363009.html",
+     "published_at": "2026-12-08T15:33:00+08:00"
+    },
+    {
+     "outlet": "大紀元",
+     "url": "https://www.epochtimes.com/b5/26/12/1/n14898857.htm",
+     "published_at": "2026-12-02T06:48:00+08:00"
+    },
+    {
+     "outlet": "TDN台灣生活新聞",
+     "url": "https://news.st-media.com.tw/news/64780",
+     "published_at": "2026-12-01T00:00:00+08:00"
+    }
+   ],
+   "image": "https://ia.marieclaire.com.tw/assets/mc/202612/6B1A78B4994421796896948.jpeg"
   },
   {
    "id": "20261210-tamsui-shanbian-mazu",
@@ -341,43 +417,17 @@
      "published_at": "2026-12-09T20:19:00+08:00"
     },
     {
+     "outlet": "風傳媒",
+     "url": "https://www.storm.mg/article/11189312",
+     "published_at": "2026-12-09T15:58:00+08:00"
+    },
+    {
      "outlet": "經濟日報",
      "url": "https://money.udn.com/money/story/5635/9929305",
      "published_at": "2026-12-09T14:29:00+08:00"
     }
    ],
    "image": "https://news-images.tvbs.com.tw/api/v1/image/01a25abb-5a08-78bc-9343-b8bdeebed1a3.jpg?t=4x3&c=25,0,1174,862&w=1200&h=675"
-  },
-  {
-   "id": "20261209-tainan-magic-xmas-crowd",
-   "title": "臺南魔法聖誕節週末吸引4.5萬人次，大東橋商圈聖誕市集人潮擠爆",
-   "summary": "報導指臺南魔法聖誕節週末吸引約4.5萬人次，超過200攤聖誕市集進駐，親子家庭湧入大東橋商圈。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-09T18:20:00+08:00",
-   "cities": [
-    "台南市"
-   ],
-   "districts": [
-    {
-     "name": "大東橋商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "大東橋商圈為115年補助名單，報導指活動吸引4.5萬人次，可作為活動成效佐證參考。",
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261209442598",
-     "published_at": "2026-12-09T18:20:00+08:00"
-    },
-    {
-     "outlet": "墨新聞",
-     "url": "https://more-news.tw/789035/",
-     "published_at": "2026-12-09T18:20:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261209/scaled-c4d7ec54fa38ffc9.webp"
   },
   {
    "id": "20261209-gongguan-noise",
@@ -814,41 +864,6 @@
     }
    ],
    "image": "https://images.chinatimes.com/newsphoto/2026-12-06/1024/20261206003063.jpg"
-  },
-  {
-   "id": "20261202-xiluo-oldstreet-art",
-   "title": "西螺老街藝術節12/11、12/12登場，加入「阿嬤的家」當代藝術博覽會",
-   "summary": "2026西螺老街藝術節將於12月11、12日展開，除街頭表演、藝術展覽與創意市集外，並邀集16家畫廊參與藝術博覽會。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-08T15:33:00+08:00",
-   "cities": [
-    "雲林縣"
-   ],
-   "districts": [
-    {
-     "name": "西螺老街",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "PChome Online新聞",
-     "url": "https://news.pchome.com.tw/living/m00363/20261208/index-79671512084686363009.html",
-     "published_at": "2026-12-08T15:33:00+08:00"
-    },
-    {
-     "outlet": "大紀元",
-     "url": "https://www.epochtimes.com/b5/26/12/1/n14898857.htm",
-     "published_at": "2026-12-02T06:48:00+08:00"
-    },
-    {
-     "outlet": "TDN台灣生活新聞",
-     "url": "https://news.st-media.com.tw/news/64780",
-     "published_at": "2026-12-01T00:00:00+08:00"
-    }
-   ],
-   "image": "https://i.epochtimes.com/assets/uploads/2026/12/id14898873-888350-1200x951.jpg"
   },
   {
    "id": "20261208-baihe-food-truck-fest",
@@ -2103,7 +2118,7 @@
     }
    ],
    "admin_note": "西門町商圈為115年補助名單，影城重新營運可能帶動人潮，可留意商圈消費動能。",
-   "image": "https://cdn.taisounds.com/newsimages/img/2026/1202/695dcdb2e82247539a049860b47de7fc.jpg"
+   "image": "https://media.zenfs.com/ko/taisounds_com_380/eb1a83bc0a236257a5935ccfaded2b3c.jpg_up.jpg"
   },
   {
    "id": "20261202-tianmu-beishike-sogo",
@@ -2227,7 +2242,7 @@
      "published_at": "2026-12-01T13:26:00+08:00"
     }
    ],
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/01/35572699.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1050&exp=3600"
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/01/5659382_1_1.jpg"
   },
   {
    "id": "20261202-kaohsiung-xmas-district",
@@ -2293,7 +2308,7 @@
      "published_at": "2026-11-24T09:26:00+08:00"
     }
    ],
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/01201541/U91017a-20261201155952317-0-1024x576.jpg"
+   "image": "https://www.thehubnews.net/wp-content/uploads/2026/11/wtfUHLKgxTVGTEwPpDw8.jpeg"
   },
   {
    "id": "20261201-lukang-mazu-parking",
@@ -2438,7 +2453,7 @@
      "published_at": "2026-12-01T14:09:00+08:00"
     }
    ],
-   "image": "https://ni.yam.com/20261201/1024x768-b8372528c3a6c63e.webp"
+   "image": "https://img.pressunion.net/wp-content/uploads/2026/12/%E9%9D%92%E8%80%81%E5%BA%97%E4%B8%80.jpg"
   },
   {
    "id": "20261201-bookoff-beimen",
@@ -3107,109 +3122,6 @@
     }
    ],
    "image": "https://3kingtw.com/wp-content/uploads/2026/11/649213c65e9a397.webp"
-  },
-  {
-   "id": "20261126-yunlin-excellence-award",
-   "title": "雲林虎尾魅力商圈、斗南青創商圈獲全國卓越商圈評選肯定",
-   "summary": "2026全國卓越商圈評選中，虎尾魅力商圈獲「魅力特色獎」、斗南青創商圈入選「優選商圈」，雲林縣府致贈紅榜祝賀。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-11-27T01:14:00+08:00",
-   "cities": [
-    "雲林縣"
-   ],
-   "districts": [
-    {
-     "name": "雲林縣虎尾鎮魅力商圈",
-     "priority": true
-    },
-    {
-     "name": "雲林縣斗南青創商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "虎尾鎮魅力商圈、斗南青創商圈為115年補助名單，獲獎資訊可作為執行成效參考。",
-   "sources": [
-    {
-     "outlet": "LINE TODAY",
-     "url": "https://today.line.me/tw/v3/posts/list/article/MLGLrRy",
-     "published_at": "2026-11-27T01:14:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261126405991",
-     "published_at": "2026-11-26T19:01:00+08:00"
-    },
-    {
-     "outlet": "新頭條",
-     "url": "https://www.thehubnews.net/archives/689296",
-     "published_at": "2026-11-26T19:01:00+08:00"
-    },
-    {
-     "outlet": "天天上新聞",
-     "url": "https://mknews.com.tw/2026/11/1024527/",
-     "published_at": "2026-11-26T18:49:00+08:00"
-    },
-    {
-     "outlet": "樂聯網",
-     "url": "https://leho.com.tw/archives/437249",
-     "published_at": "2026-11-26T18:15:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261126739287",
-     "published_at": "2026-11-26T17:53:00+08:00"
-    },
-    {
-     "outlet": "睿傳媒",
-     "url": "https://www.right-media.news/archives/247473",
-     "published_at": "2026-11-26T17:53:00+08:00"
-    },
-    {
-     "outlet": "墨新聞",
-     "url": "https://more-news.tw/779048/",
-     "published_at": "2026-11-26T17:53:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E8%A9%95%E9%81%B8%E5%82%B3%E6%8D%B7%E5%A0%B1-%E9%9B%B2%E6%9E%97%E8%99%8E%E5%B0%BE-%E6%96%97%E5%8D%97%E5%85%A9%E5%95%86%E5%9C%88%E9%9B%99%E9%9B%99%E7%8D%B2%E7%8D%8E-092043513.html",
-     "published_at": "2026-11-26T17:20:00+08:00"
-    },
-    {
-     "outlet": "中華日報",
-     "url": "https://www.cdns.com.tw/articles/1496853",
-     "published_at": "2026-11-26T17:20:00+08:00"
-    }
-   ],
-   "image": "https://today-obs.line-scdn.net/0hX4ZXSM57BxtnIRp7kf54TF93C2pURx0SRUJAeUF2CX8fDUMZWBVUeEAmDTcaGBUZR0ROKUUpDHkfGEMfCA/w1200"
-  },
-  {
-   "id": "20261127-kaohsiung-nanhua-councilor",
-   "title": "高雄市議員談玉竹、南華等老商圈環境改善與安全",
-   "summary": "高雄市議員湯詠瑜表示，玉竹商圈、南華商圈與新興第一公有市場是高雄重要的在地生活圈，並談老商圈的環境與安全。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-11-27T00:00:00+08:00",
-   "cities": [
-    "高雄市"
-   ],
-   "districts": [
-    {
-     "name": "南華商圈",
-     "priority": true
-    },
-    {
-     "name": "玉竹商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "今傳媒",
-     "url": "https://focusnews.com.tw/2026/11/731714/",
-     "published_at": "2026-11-27T00:00:00+08:00"
-    }
-   ]
   }
  ],
  "discussions": []
