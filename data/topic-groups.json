@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-10T12:30:00+08:00",
+  "updated_at": "2026-12-10T17:05:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -43,7 +43,8 @@
           "note": "鏡週刊專題：油價一日三價、校園營養午餐動員買油",
           "representative": "https://www.mirrormedia.mg/story/20261204fin003",
           "urls": [
-            "https://www.mirrormedia.mg/story/20261204fin003"
+            "https://www.mirrormedia.mg/story/20261204fin003",
+            "https://today.line.me/tw/v3/posts/list/article/BE5nZZ6"
           ]
         },
         {
@@ -828,7 +829,9 @@
             "https://today.line.me/tw/v3/posts/list/article/kE19DKw",
             "https://ctinews.com/news/items/JpnqMDplnM",
             "https://news.cts.com.tw/cts/general/202612/202612093110433.html",
-            "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6386689001&PU=0050"
+            "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6386689001&PU=0050",
+            "https://tw.news.yahoo.com/%E9%A3%9F%E7%94%A8%E6%B2%B9%E7%8B%82%E6%BC%B2%E6%94%A4%E5%95%86%E5%96%8A%E8%8B%A6-%E6%B3%95%E5%8B%99%E9%83%A8%E5%B8%B6%E9%9A%8A%E7%A8%BD%E6%9F%A55%E7%B8%A3%E5%B8%82-054056281.html",
+            "https://www.mjib.gov.tw/news/Details/1/1230"
           ]
         },
         {
@@ -841,7 +844,8 @@
             "https://www.ettoday.net/news/20261209/3286132.htm",
             "https://tw.news.yahoo.com/%E5%9A%B4%E9%98%B2%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E5%83%B9%E5%9B%A4%E7%A9%8D-%E6%A1%83%E6%AA%A2%E7%8E%87%E9%9A%8A%E8%B5%B4%E6%96%B0%E5%B1%8B%E5%B8%82%E5%A0%B4%E7%A8%BD%E6%9F%A5-071422039.html",
             "http://news.tvbs.com.tw/life/4063073",
-            "https://today.line.me/tw/v3/posts/list/article/l2L1xmX"
+            "https://today.line.me/tw/v3/posts/list/article/l2L1xmX",
+            "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B4%E5%8D%83%E5%85%83%E9%82%84%E7%BC%BA%E8%B2%A8-%E6%A1%83%E6%AA%A2%E8%B5%B4%E6%96%B0%E5%B1%8B%E5%B8%82%E5%A0%B4%E7%A8%BD%E6%9F%A5%E5%9B%A4%E8%B2%A8%E5%93%84%E6%8A%AC-061137331.html"
           ]
         },
         {
@@ -852,7 +856,27 @@
             "https://www.chinatimes.com/realtimenews/20261209004249-260402",
             "https://news.ltn.com.tw/news/life/breakingnews/5668024",
             "https://today.line.me/tw/v3/posts/list/article/1DzGv28",
-            "https://tw.news.yahoo.com/%E6%8E%8C%E6%8F%A1%E6%B2%99%E6%8B%89%E6%B2%B9%E5%87%BA%E8%B2%A8%E8%88%87%E5%83%B9%E6%A0%BC%E6%B5%81%E5%90%91-%E9%9B%84%E6%AA%A2%E5%AF%A6%E5%9C%B0%E8%A8%AA%E6%9F%A5%E5%8F%B0%E7%B3%96%E5%B0%8F%E6%B8%AF%E5%BB%A0-122401478.html"
+            "https://tw.news.yahoo.com/%E6%8E%8C%E6%8F%A1%E6%B2%99%E6%8B%89%E6%B2%B9%E5%87%BA%E8%B2%A8%E8%88%87%E5%83%B9%E6%A0%BC%E6%B5%81%E5%90%91-%E9%9B%84%E6%AA%A2%E5%AF%A6%E5%9C%B0%E8%A8%AA%E6%9F%A5%E5%8F%B0%E7%B3%96%E5%B0%8F%E6%B8%AF%E5%BB%A0-122401478.html",
+            "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E5%83%B9%E6%BC%B2-%E9%9B%84%E6%AA%A2%E5%95%9F%E5%8B%95%E9%98%B2%E5%88%B6%E5%9B%A4%E7%A9%8D%E5%93%84%E6%8A%AC%E8%81%AF%E7%B9%AB%E5%B9%B3%E5%8F%B0-045731392.html"
+          ]
+        },
+        {
+          "id": "20261210-mjib-joint-inspection-2",
+          "representative": "https://news.pts.org.tw/article/839422",
+          "note": "調查局12/10再度執行食用油品價格聯合稽查，跨部會稽查41家業者及盤商",
+          "urls": [
+            "https://news.pts.org.tw/article/839422",
+            "https://www.mjib.gov.tw/news/Details/1/1231",
+            "https://udn.com/news/story/7321/9931842",
+            "https://yuanfengmedia.tw/detail.php?type=gallery&id=64112"
+          ]
+        },
+        {
+          "id": "20261210-newtaipei-prosecutor-oil",
+          "representative": "https://news.ebc.net.tw/news/society/584918",
+          "note": "新北地檢署赴大賣場稽查食用油供貨，防範囤積哄抬",
+          "urls": [
+            "https://news.ebc.net.tw/news/society/584918"
           ]
         }
       ],
