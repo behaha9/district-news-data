@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T16:50:28+08:00",
+ "updated_at": "2026-12-10T17:49:22+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,24 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "嚴防食用油趁勢囤積哄抬 宜檢率警調消保突擊稽查供應商",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SVm9CRGFsdlpCQzlfR3R3Y2tZOXVQRGN0am9yQ3JmZ3BERjl2WjF3RnpWSjBCdllJZXktSURGUkNPSWlBZHRfY2xpZ0NIN1NPSXc?oc=5",
+     "source": "中華新聞雲／中華日報",
+     "published_at": "2026-12-10T17:44+08:00",
+     "url": "https://www.cdns.com.tw/articles/1503519",
+     "resolved": true
+    },
+    {
+     "title": "桶裝沙拉油供貨吃緊價格波動 屏檢今稽查",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5oV2xLLUktQzR2ZXhqa0RVSUpZV0ZHQ05oWEpRRFhaWl9yOF8xcmhTaGluemFETDV2NE5xd1cwVnhvUXN6aGNaOG10OU9OcTlzdTZwVXFwN2N4SV9QZzJLNDV3Ri3SAWpBVV95cUxOeDJReVRrWTRTdXZYS1RLNWstd1V4U1RXakdwckpLQkpTWkhtWkhkM1ZYTlRTQ0d4bEZyRWI3b3RhcXAtQkRsdWRtcm5vbURzU1BDaG1PMVRzY01sNkxnamNmclcyZHl6YzZB?oc=5",
+     "source": "自由時報",
+     "published_at": "2026-12-10T17:08+08:00",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5669118",
+     "resolved": true
+    },
     {
      "title": "食用油供貨吃緊！防範囤積哄抬價格 新北檢赴大賣場稽查",
      "kind": "價格動態",
@@ -105,6 +123,15 @@
      "source": "華視新聞網",
      "published_at": "2026-12-10T10:35+08:00",
      "url": "https://news.cts.com.tw/cts/general/202612/202612093110433.html",
+     "resolved": true
+    },
+    {
+     "title": "食用油缺貨小攤等炸物成本恐再漲 宜檢嚴查哄抬",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNSXJ3Q2VweFJjVjFtYWpVTElpTkpPSXAtSVAtN05neFhZM2I5R3N4N3l2TllQRjNiWnBLZTNuSnFFN0U1ZV81NTAxOWxkNVl3Q2F0eFhELUhwQ1RNbEVZZkRXa0pmR3JDVkZhNmM3Rk51VGQ1ZUhqbU8ydXRTazlOXzhTSjRROUJuNW5jR1NtdDIzZnlGbUtGX0YtaTdhQTRyZ3JFZEk4TFhBTTdheGtVOEtXU3BwaC1uai1wUlU5UVoxRS1hbFhSVmJHeTU1WEhaaDMxdUlrYjhJMVlZNDhaVHNZM1FLUXcwaXdLWm0xWGx2bEJJQl9fdkotdm52XzFya1N6TUU2OS1KVXh5bm83OExWdVRlSnNXY1gzUHdUcnc4dVJjRW5IQV9reHg2T2RIR3VhWHcxMFdUOFBsdEZNRkY2UVY?oc=5",
+     "source": "宜蘭新聞網",
+     "published_at": "2026-12-10T09:27+08:00",
+     "url": "https://www.travelnews.tw/news/%E9%A3%9F%E7%94%A8%E6%B2%B9%E7%BC%BA%E8%B2%A8%E5%B0%8F%E6%94%A4%E7%AD%89%E7%82%B8%E7%89%A9%E6%88%90%E6%9C%AC%E6%81%90%E5%86%8D%E6%BC%B2-%E5%AE%9C%E6%AA%A2%E5%9A%B4%E6%9F%A5%E5%93%84%E6%8A%AC/",
      "resolved": true
     },
     {
