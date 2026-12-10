@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T07:17:21+08:00",
+ "updated_at": "2026-12-10T12:17:22+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,33 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "桶裝沙拉油缺貨飆漲 宜檢率隊稽查油品供應商嚴防囤積",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WWGtHZjJaWXN5Rzltd0NIN2dfWU1McnNob0dXblBNNV8wV2x2Rjk1TnllaXRVT0Q3NGNaNlR5TENBU2NwZjdXc05zS09Qc1VQTklKa2VMbFdITmVGQmIyWEYyQjZIbmZFQUFn0gFrQVVfeXFMTVZYa0dmMlpZc3lHOW13Q0g3Z19ZTUxyc2hvR1duUE01XzBXbHZGOTVOeWVpdFVPRDc0Y1o2VHlMQ0FTY3BmN1dzTnNLT1BzVVBOSUprZUxsV0hOZUZCYjJYRjJCNkhuZkVBQWc?oc=5",
+     "source": "自由時報",
+     "published_at": "2026-12-10T11:32+08:00",
+     "url": "https://news.ltn.com.tw/amp/news/Yilan/breakingnews/5668619",
+     "resolved": true
+    },
+    {
+     "title": "防範食用油廠商異常囤貨.聯合漲價法務部啟動稽查- 綜合",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zdElvYUtZZTZ3OC1DV1BteHZrR2hSbXppLU82SVF4dTFlV3VxUFprNHdtc0xIWFd1X3JqTzA5cFZhbXRtUGt6MjM4WU5ZWEMzYlo3bWU3TjhjTk9Xa3FIa0V5dUJBZWtJdmZWTWpRZ2Q?oc=5",
+     "source": "華視新聞網",
+     "published_at": "2026-12-10T10:35+08:00",
+     "url": "https://news.cts.com.tw/cts/general/202612/202612093110433.html",
+     "resolved": true
+    },
+    {
+     "title": "《社會》食用油價暴漲 檢調廉稽查5縣市",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQXF1OS1BRURlNmVsbWhfV3E3YVdILUJsR256eENrTkd0SHFTVFVaMmUyVzduVzJ1dTAwanFWTHZKcl9SRXB6THdiWkdhdksxY1pRRXkzZEpFRjZkZktIaDBSWFhvdXpiUlVmUjFYMlloOHJLWVI2elg0ODRkMDNXcURQdkg0T0Jw?oc=5",
+     "source": "富聯網",
+     "published_at": "2026-12-10T08:42+08:00",
+     "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6386689001&PU=0050",
+     "resolved": true
+    },
     {
      "title": "低價油混充進口橄欖油 母子檔負責人判5年、4年8月／偽標產地義大利 9年不法獲利3760萬",
      "kind": "價格動態",
@@ -27,6 +54,24 @@
      "resolved": true
     },
     {
+     "title": "討論牆 | 嚴防桶裝沙拉油漲價囤積 桃檢率隊赴新屋市場稽查",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54RTdCQktXdmVjenEwZW1zbDhoOWhxZy1acGVNcUZoUDUxMGl3b1ZxeXRnMXIwNGtZOFZ3aFJ0SENBZWNWMHhSd1AzRFJ1UzdGN1lhd2N0QXZEdFYtMUtjRkRpc2o?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-09T23:28+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/l2L1xmX",
+     "resolved": true
+    },
+    {
+     "title": "討論牆 | 掌握沙拉油出貨與價格流向 雄檢實地訪查台糖小港廠",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pTXhzUmJHYW05LXR5MTgwTVYwYnpXeUgtcHBiQ1p3SWhoVFp0TzhDQl9DWUVjNk0zbmNwckhVWnVjNEZvd1FCWUMwQ1dMb1ZoZ3JxbEFVaWViM1hXS2RVTUFTcVA?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-09T22:47+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/1DzGv28",
+     "resolved": true
+    },
+    {
      "title": "台北福華五大餐廳端年菜 龍蝦豬油飯與慢燉羊腿同桌迎新春 | 陳又嘉 | 地方新聞",
      "kind": "店家相關",
      "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vYWFQc1BoRDFXRUpoR3VKMGtpcFg0a2JpejM0Z3YwRUowODlDelVVMERlbWJobFRJa2RkdDlfVnUyS3NQcU5JUG51VVZuZw?oc=5",
@@ -42,6 +87,15 @@
      "source": "LINE TODAY",
      "published_at": "2026-12-09T20:47+08:00",
      "url": "https://today.line.me/tw/v3/posts/list/article/kE19DKw",
+     "resolved": true
+    },
+    {
+     "title": "掌握沙拉油出貨與價格流向 雄檢實地訪查台糖小港廠",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPSmVwZkZRaU5YWW55THhLaFlKYl94M0k2QzVtcmpUeDVSZVFoTTdUVFRQY1lOTkxEVGNWNnZkdGNkZlR6TnJlOFJPcThKN3VsNi05NHVRUzJjbTVaNXZOb0hrQ1ZHZXhNWTBJVk45SzJtT1JKUmo2ME44UW0wcVM0WlFjTU1sbkdBeDZua0hZWnZuNnVCeXAyN3ZuS3B4MlVsUmQ1Tm5hN0NRczNuU280Mml2QVF1UXRuMk4ybEdKdDhFbVhTMkl2bGtMbXJQNklSUHhKM1ZEOE16RExFcnBJQnNzS2tzNWxuQ1hDZHVNenFrUUNYNElRaWVWTmQwWlZIeTJDd295bkdtZ0RJQlVqQlFTb2VReGVxemRubXF1enVySnZydmF1Sy1wNTM5QTNJSGJIczJVZWNpVFZ1cHZjenNfYnNidGN5TURUQ29nTUdEYVp0VFNkUWU2aHRSc1FpcHZMclJSYU8?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-09T20:24+08:00",
+     "url": "https://tw.news.yahoo.com/%E6%8E%8C%E6%8F%A1%E6%B2%99%E6%8B%89%E6%B2%B9%E5%87%BA%E8%B2%A8%E8%88%87%E5%83%B9%E6%A0%BC%E6%B5%81%E5%90%91-%E9%9B%84%E6%AA%A2%E5%AF%A6%E5%9C%B0%E8%A8%AA%E6%9F%A5%E5%8F%B0%E7%B3%96%E5%B0%8F%E6%B8%AF%E5%BB%A0-122401478.html",
      "resolved": true
     },
     {
