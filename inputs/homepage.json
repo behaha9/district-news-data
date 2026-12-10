@@ -1,10 +1,23 @@
 {
- "fetched_at": "2026-12-10T22:38:32+08:00",
- "generated_at": "2026-12-10T22:38:32+08:00",
+ "fetched_at": "2026-12-11T07:19:42+08:00",
+ "generated_at": "2026-12-11T07:19:41+08:00",
  "window": "7d",
- "event_count": 97,
- "article_count": 149,
+ "event_count": 85,
+ "article_count": 130,
  "items": [
+  {
+   "url": "https://news.tvbs.com.tw/local/4063713",
+   "title": "詐團大姐頭涉「黑吃黑」搶190萬北逃 台北車站商圈遭警圍捕",
+   "source": "TVBS新聞網",
+   "published_at": "2026-12-10T23:00:00+08:00",
+   "event_key": "art:7116e094c5e834d11b23036ead018eaba6b38723eab89656c04685077204dd9b",
+   "primary": true,
+   "summary": "台北車站商圈11月26日晚間驚傳街頭圍捕行動,警方大陣仗攔截一輛白色轎車,逮捕31歲黃姓女子及30歲賴姓男子。據調查,這起案件疑似詐騙集團內部「黑吃黑」,黃姓女子涉嫌擔任詐騙集團收水手的大姐頭,在台中指揮手下埋伏搶走190萬元贓款後北逃,遭車手報警而落網。",
+   "cities": [
+    "台北市"
+   ],
+   "date_only": true
+  },
   {
    "url": "https://www.storm.mg/article/11189808",
    "title": "台中「購物之都」影片邀全民逛街! 購物節加乘百貨週年慶活絡商機、帶動商圈獲業者肯定| 王秀禾 | 地方新聞",
@@ -171,12 +184,20 @@
    "primary": true
   },
   {
+   "url": "https://udn.com/news/amp/story/7270/9930091",
+   "title": "入手張員瑛同款美靴 UGG HOLIDAY薑餅屋南西商圈限時登場",
+   "source": "UDN",
+   "published_at": "2026-12-09T17:11:00+08:00",
+   "event_key": "art:6aa983dbddf17b89845e256b3c30125711631b3847a3e1f0930aead737edf41d",
+   "primary": true
+  },
+  {
    "url": "https://udn.com/news/story/7270/9930091",
    "title": "入手張員瑛同款美靴 UGG HOLIDAY薑餅屋南西商圈限時登場",
    "source": "udn",
    "published_at": "2026-12-09T17:11:00+08:00",
-   "event_key": "art:ce96ad7c25768d0eba158df52ab7cca0100909f965d08e39c1e27a2276a7452b",
-   "primary": true
+   "event_key": "art:6aa983dbddf17b89845e256b3c30125711631b3847a3e1f0930aead737edf41d",
+   "primary": false
   },
   {
    "url": "https://woman.udn.com/woman/story/123162/9921531",
@@ -188,6 +209,16 @@
    "cities": [
     "台中市"
    ]
+  },
+  {
+   "url": "https://www.storm.mg/article/11189312",
+   "title": "小確幸人人有份!「幸福之都」影片上線活絡商圈邀全民感受城市魅力、購物節消費抽大獎| 王秀禾 | 地方新聞",
+   "source": "風傳媒",
+   "published_at": "2026-12-09T15:58:00+08:00",
+   "event_key": "art:9628ca853b81a07a0aa16bee5acaff572befac2285a64cb12537a5662ce35c2d",
+   "primary": false,
+   "summary": "幸福是什麼?中市府經發局推出臺中購物節「幸福之都」主題影片,以「你幸福嗎?」為主軸,邀請在地市民及在台中生活多年的外國朋友入鏡,透過不同年齡、身分與關係的真實故事,描繪城市多元而溫暖的日常,也呈現購物節為日常消費帶來的驚喜,邀請大家一起上網觀看,找到屬於自己的幸福答案。",
+   "date_only": true
   },
   {
    "url": "https://money.udn.com/money/story/5635/9929305",
@@ -277,8 +308,16 @@
    "title": "入手張員瑛同款美靴 UGG HOLIDAY薑餅屋南西商圈限時登場",
    "source": "經濟日報",
    "published_at": "2026-12-09T04:27:00+08:00",
-   "event_key": "art:ce96ad7c25768d0eba158df52ab7cca0100909f965d08e39c1e27a2276a7452b",
+   "event_key": "art:6aa983dbddf17b89845e256b3c30125711631b3847a3e1f0930aead737edf41d",
    "primary": false
+  },
+  {
+   "url": "https://today.line.me/tw/v3/article/oqGozK5",
+   "title": "信義商圈街頭「吐泡沫」!微風信義意外背鍋 | EBC 東森新聞",
+   "source": "LINE TODAY",
+   "published_at": "2026-12-09T00:03:00+08:00",
+   "event_key": "art:e188dd2a234676e43c899e280cf632a6a0450e24f167d51241cf73f3304a8042",
+   "primary": true
   },
   {
    "url": "https://news.st-media.com.tw/news/65002",
@@ -319,15 +358,7 @@
    "title": "沖繩國際通附近商圈空屋起火 周邊道路一度管制",
    "source": "民視新聞網",
    "published_at": "2026-12-08T21:23:00+08:00",
-   "event_key": "art:9328ecf1bad10913863105b14b4609163cc4ce502b4960d427045fb4594dabcf",
-   "primary": true
-  },
-  {
-   "url": "https://today.line.me/tw/v3/article/oqGozK5",
-   "title": "信義商圈街頭「吐泡沫」!微風信義意外背鍋 | EBC 東森新聞",
-   "source": "LINE TODAY",
-   "published_at": "2026-12-08T21:04:00+08:00",
-   "event_key": "art:e188dd2a234676e43c899e280cf632a6a0450e24f167d51241cf73f3304a8042",
+   "event_key": "archive:d53c00726fb2d7fa",
    "primary": true
   },
   {
@@ -335,7 +366,7 @@
    "title": "北市信義商圈下水道湧泡沫環局初判疑高濃度洗劑流入導致|[聯絡資訊已隱去] 公視晚間新聞| 公視新聞PNN",
    "source": "公視新聞",
    "published_at": "2026-12-08T20:52:00+08:00",
-   "event_key": "art:b4a7aac2ea4988e7e3df41180b244d62f3a545434cf6daa822a7ddc186197f26",
+   "event_key": "archive:185ee41841d05dfb",
    "primary": true
   },
   {
@@ -343,7 +374,7 @@
    "title": "北市信義商圈下水道湧泡沫 環局初判疑高濃度洗劑流入導致",
    "source": "Yahoo新聞",
    "published_at": "2026-12-08T20:48:00+08:00",
-   "event_key": "art:b4a7aac2ea4988e7e3df41180b244d62f3a545434cf6daa822a7ddc186197f26",
+   "event_key": "archive:185ee41841d05dfb",
    "primary": false
   },
   {
@@ -351,7 +382,7 @@
    "title": "北市信義商圈下水道湧泡沫 環局初判疑高濃度洗劑流入導致",
    "source": "公視新聞",
    "published_at": "2026-12-08T20:48:00+08:00",
-   "event_key": "art:b4a7aac2ea4988e7e3df41180b244d62f3a545434cf6daa822a7ddc186197f26",
+   "event_key": "archive:185ee41841d05dfb",
    "primary": false
   },
   {
@@ -359,8 +390,10 @@
    "title": "信義商圈街頭「吐泡沫」!微風信義意外背鍋",
    "source": "東森新聞",
    "published_at": "2026-12-08T20:15:00+08:00",
-   "event_key": "art:e188dd2a234676e43c899e280cf632a6a0450e24f167d51241cf73f3304a8042",
-   "primary": false
+   "event_key": "art:8df514ef961e693b28edef599ee7c89ac732c46633edde6aa2ab1501bdc19be6",
+   "primary": true,
+   "summary": "台北市信義商圈昨(7)日晚間9點多,有民眾逛街時發現地面突然冒出大量白色泡沫,一波波向上湧出,甚至像噴泉般不斷增加,厚度幾乎覆蓋整片地磚,讓路過民眾看傻眼。相關單位獲報後,也在一小時內趕抵現場拉起封鎖線,避免民眾靠近。",
+   "date_only": true
   },
   {
    "url": "https://www.knews.com.tw/news/634A6AF7EE4A58CBFE58F67F4FF5B5E9",
@@ -1210,218 +1243,6 @@
    "cities": [
     "台中市"
    ]
-  },
-  {
-   "url": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&sms=9662&s=616034",
-   "title": "街角換上新衣、斗南亮出光芒 斗南商圈攜手斗六高中彩繪變電箱 青年創意為老街注入新活力",
-   "source": "雲林縣政府全球資訊網",
-   "published_at": "2026-12-04T23:32:00+08:00",
-   "event_key": "archive:225dfa30cb40869",
-   "primary": true
-  },
-  {
-   "url": "https://www.ftvnews.com.tw/news/detail/2026C04W0295",
-   "title": "【快訊】仁德鄉親等到了!傑昇通信插旗中正商圈 小米手環1590元、多款神機破盤免萬元",
-   "source": "民視新聞網",
-   "published_at": "2026-12-04T23:00:00+08:00",
-   "event_key": "archive:8e3e7d5076ed6da9",
-   "primary": true
-  },
-  {
-   "url": "https://macrocosm.tw/%E8%A1%97%E8%A7%92%E6%8F%9B%E4%B8%8A%E6%96%B0%E8%A1%A3%E6%96%97%E5%8D%97%E4%BA%AE%E5%87%BA%E5%85%89%E8%8A%92-%E6%96%97%E5%8D%97%E5%95%86%E5%9C%88%E6%94%9C%E6%89%8B%E6%96%97%E5%85%AD%E9%AB%98%E4%B8%AD/",
-   "title": "街角換上新衣斗南亮出光芒 斗南商圈攜手斗六高中彩繪變電箱 青年創意為老街注入新活力",
-   "source": "大宇宙新聞民時新聞|",
-   "published_at": "2026-12-04T21:53:00+08:00",
-   "event_key": "archive:225dfa30cb40869",
-   "primary": false
-  },
-  {
-   "url": "https://www.fountmedia.io/article/451393",
-   "title": "新北三峽長福橋點亮光雕 串聯老街商家帶動夜經濟",
-   "source": "放言Fount Media",
-   "published_at": "2026-12-04T21:18:00+08:00",
-   "event_key": "art:a8844d6b86f131f890be247afb54f6511db72cc618bac02b87066ade102f9510",
-   "primary": false,
-   "summary": "新北市長侯友宜晚間在長福橋光雕活動致詞表示,建設仰賴地方的支持與努力,長福橋改建並拓寬橋面後,通水斷面增加18%,不僅強化三峽河防洪能力,現在也透過夜間動態光雕,吸引民眾到訪老街。",
-   "cities": [
-    "新北市"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://www.cna.com.tw/news/aloc/202612040284.aspx",
-   "title": "新北三峽長福橋點亮光雕 串聯老街商家帶動夜經濟",
-   "source": "中央社",
-   "published_at": "2026-12-04T20:56:00+08:00",
-   "event_key": "art:a8844d6b86f131f890be247afb54f6511db72cc618bac02b87066ade102f9510",
-   "primary": true,
-   "summary": "新北市長侯友宜晚間在長福橋光雕活動致詞表示,建設仰賴地方的支持與努力,長福橋改建並拓寬橋面後,通水斷面增加18%,不僅強化三峽河防洪能力,現在也透過夜間動態光雕,吸引民眾到訪老街。",
-   "cities": [
-    "新北市"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://www.chinatimes.com/realtimenews/20261204003530-260405",
-   "title": "淡水媽祖遶境12/6登場!老街交管14小時 改走淡金路、淡江大橋",
-   "source": "中時新聞網",
-   "published_at": "2026-12-04T16:53:00+08:00",
-   "event_key": "art:0f45a75db0c299f652678a944da341a4ad02702461a1b03139da77c8b6998a39",
-   "primary": false,
-   "summary": "新北市淡水福佑宮6日將舉辦「媽祖會香 賜福淡水 祈安遶境」活動,適逢周日假期,預估市區將湧入大量人車,淡水警分局當天上午8時至晚間10時實施交通管制,中正路老街部分路段禁止車輛進入,呼籲用路人提前改道。",
-   "date_only": true
-  },
-  {
-   "url": "https://www.tynews.com.tw/index/News/Show/id/198828",
-   "title": "斗南商圈攜手斗六高中彩繪變電箱 青年創意為老街注入新活力",
-   "source": "www.tynews.com.tw",
-   "published_at": "2026-12-04T15:23:00+08:00",
-   "event_key": "archive:225dfa30cb40869",
-   "primary": false
-  },
-  {
-   "url": "https://www.fbs168.com/news/11398-uni-president-leases-taichung-store-to-cosmed-for-decade",
-   "title": "藥妝大戰打到勤美商圈 統一超自家店面交給康是美一租10年?",
-   "source": "富比士地產王",
-   "published_at": "2026-12-04T12:05:00+08:00",
-   "event_key": "archive:7f8856628e6f0c34",
-   "primary": true
-  },
-  {
-   "url": "https://house.ettoday.net/news/3283307",
-   "title": "4.47億店面留給自家人 康是美砸4285萬卡位勤美商圈",
-   "source": "ETtoday房產雲",
-   "published_at": "2026-12-04T11:39:00+08:00",
-   "event_key": "art:dd63e7c9630dcd68b928d41ee479ba138f2d9a86389e2dea9dabc88e0dd4f08d",
-   "primary": true,
-   "summary": "統一超於2023年11月以4.47億元買下台中西區明義街口,建物約626.69坪店面,轉租給自家康是美。(圖/記者陳筱惠攝) 記者陳筱惠/台中報導 台中勤美商圈藥妝店換人做做看!原本位於美村 ...",
-   "date_only": true
-  },
-  {
-   "url": "https://house.ettoday.net/amp/3283307",
-   "title": "4.47億店面留給自家人 康是美砸4285萬卡位勤美商圈",
-   "source": "ETtoday房產雲",
-   "published_at": "2026-12-04T11:39:00+08:00",
-   "event_key": "art:dd63e7c9630dcd68b928d41ee479ba138f2d9a86389e2dea9dabc88e0dd4f08d",
-   "primary": false,
-   "summary": "統一超於2023年11月以4.47億元買下台中西區明義街口,建物約626.69坪店面,轉租給自家康是美。(圖/記者陳筱惠攝) 記者陳筱惠/台中報導 台中勤美商圈藥妝店換人做做看!原本位於美村 ...",
-   "date_only": true
-  },
-  {
-   "url": "https://dailyview.tw/popular/detail/34234",
-   "title": "全臺十大熱門商圈排名揭曉!逢甲聲量飆破15萬筆奪冠臺中購物節助攻觀光消費熱潮|熱門話題",
-   "source": "網路溫度計 DailyView",
-   "published_at": "2026-12-04T11:38:00+08:00",
-   "event_key": "archive:37b9bc2e07d10d1e",
-   "primary": true
-  },
-  {
-   "url": "https://www.storm.mg/lifestyle/11187702",
-   "title": "北部老街沒逛九份淡水!內行更推它「美食便宜豐富、環境舒適好逛」:米其林也認證必去",
-   "source": "風傳媒",
-   "published_at": "2026-12-04T10:12:00+08:00",
-   "event_key": "art:80b51fb076f13718f31d3628cd86871ba5283883f947ebdfaf2009e64987739f",
-   "primary": true,
-   "summary": "提到台灣老街,許多人第一時間都會想到北台灣的淡水、九份,或是中部的鹿港老街。不過,有網友就發文分享1個低調老街,美食便宜豐富,和朋友也從早逛到晚,大讚「如果只放一天假,真心推薦大家可以去」,文章曝光後,引發網友熱烈討論,並表示「美食便宜豐富」、「值得再訪」。老街沒逛九份、鹿港!內行更推它「美食便宜豐富、環境舒適好逛」一",
-   "date_only": true
-  },
-  {
-   "url": "https://tyenews.com/2026/12/1436858/",
-   "title": "投書/商圈經營的新戰略:超生態系競爭力",
-   "source": "桃園電子報",
-   "published_at": "2026-12-04T09:00:00+08:00",
-   "event_key": "archive:c53439b53d13081a",
-   "primary": true
-  },
-  {
-   "url": "https://www.msn.com/zh-tw/news/living/%E6%B7%A1%E6%B0%B4%E5%AA%BD%E7%A5%96%E9%81%B6%E5%A2%8312-6%E7%99%BB%E5%A0%B4-%E8%80%81%E8%A1%97%E4%BA%A4%E7%AE%A114%E5%B0%8F%E6%99%82-%E6%94%B9%E8%B5%B0%E6%B7%A1%E9%87%91%E8%B7%AF-%E6%B7%A1%E6%B1%9F%E5%A4%A7%E6%A9%8B/ar-AA2iPWDl",
-   "title": "淡水媽祖遶境12/6登場! 老街交管14小時 改走淡金路、淡江大橋",
-   "source": "中時新聞網",
-   "published_at": "2026-12-04T08:53:55+08:00",
-   "event_key": "art:0f45a75db0c299f652678a944da341a4ad02702461a1b03139da77c8b6998a39",
-   "primary": false,
-   "summary": "新北市淡水福佑宮6日將舉辦「媽祖會香 賜福淡水 祈安遶境」活動,適逢周日假期,預估市區將湧入大量人車,淡水警分局當天上午8時至晚間10時實施交通管制,中正路老街部分路段禁止車輛進入,呼籲用路人提前改道。",
-   "date_only": true
-  },
-  {
-   "url": "https://www.msn.com/zh-tw/news/other/%E6%9C%80%E6%96%B0-%E6%96%B0%E5%9F%94%E6%8D%B7%E9%81%8B%E7%AB%99%E5%95%86%E5%9C%88%E4%BA%BA%E6%BD%AE%E5%A4%9A-%E5%A4%A7%E6%A8%93%E7%A3%81%E7%A3%9A%E5%B4%A9-%E9%9A%AA%E7%A0%B8%E4%BA%BA%E8%BB%8A-newsebc/vi-AA2iQKgW",
-   "title": "最新》新埔捷運站商圈人潮多!大樓磁磚崩 險砸人車@newsebc",
-   "source": "EBC 東森新聞",
-   "published_at": "2026-12-04T06:55:10+08:00",
-   "event_key": "art:5aa45e0de8ab117add5ec1f39de0e9b5eb8b097257c53f8a75a7ad492092ae87",
-   "primary": true,
-   "summary": "新北市板橋新埔捷運旁一棟大樓七樓外牆磁磚突然掉落,差點砸到經過的人車。警方獲報到場,確認沒有人受傷,並通報相關單位。連線給記者顏聖芬#新埔捷運站 #板橋 #大樓 #外牆 ...",
-   "date_only": true
-  },
-  {
-   "url": "https://www.msn.com/zh-tw/money/%E4%B8%80%E8%88%AC/4-47%E5%84%84%E5%BA%97%E9%9D%A2%E7%95%99%E7%B5%A6%E8%87%AA%E5%AE%B6%E4%BA%BA-%E5%BA%B7%E6%98%AF%E7%BE%8E%E7%A0%B84285%E8%90%AC%E5%8D%A1%E4%BD%8D%E5%8B%A4%E7%BE%8E%E5%95%86%E5%9C%88/ar-AA2iPPkm",
-   "title": "4.47億店面留給自家人 康是美砸4285萬卡位勤美商圈",
-   "source": "ETtoday房產雲",
-   "published_at": "2026-12-04T03:39:00+08:00",
-   "event_key": "art:dd63e7c9630dcd68b928d41ee479ba138f2d9a86389e2dea9dabc88e0dd4f08d",
-   "primary": false,
-   "summary": "統一超於2023年11月以4.47億元買下台中西區明義街口,建物約626.69坪店面,轉租給自家康是美。(圖/記者陳筱惠攝) 記者陳筱惠/台中報導 台中勤美商圈藥妝店換人做做看!原本位於美村 ...",
-   "date_only": true
-  },
-  {
-   "url": "https://www.cardu.com.tw/news/detail.php?67018",
-   "title": "菊展賞花逛士林商圈 坪林品茗喝冬冠軍茶",
-   "source": "卡優新聞網",
-   "published_at": "2026-12-04T02:41:00+08:00",
-   "event_key": "art:6f20c503b6b066bf01467114d5608c5e32bff7ac44e3a143e4be7055cbee6fa0",
-   "primary": false
-  },
-  {
-   "url": "https://today.line.me/tw/v3/article/9mwgJje",
-   "title": "拒檳宣導走入廟宇商圈 奪獎 | 中華日報",
-   "source": "LINE TODAY",
-   "published_at": "2026-12-04T02:04:00+08:00",
-   "event_key": "archive:13de99cae97b1540",
-   "primary": true
-  },
-  {
-   "url": "https://www.storm.mg/lifestyle/11186959",
-   "title": "圖解》台北信義區以前竟有大型兵工廠!政府原本打算蓋國宅,為何最後變成百貨商圈?",
-   "source": "風傳媒",
-   "published_at": "2026-12-04T00:00:00+08:00",
-   "event_key": "art:c77abb651c0209c5abed6b17d0b29cef047bddfcc12c44e7a5d5a19c88fdbe5f",
-   "primary": true,
-   "summary": "現在走出台北捷運市政府站,眼前是一棟棟百貨公司、國際飯店與企業辦公大樓,但數十年前,這一帶卻有大片空地、低矮眷村,以及一座負責生產軍械的聯勤四四兵工廠,就連今日君悅酒店一帶,昔日也是兵工廠行政大樓約略所在的位置。有趣的是,現在以台北101跨年煙火聞名的信義區,早在1960年代,設於當地的兵工廠就曾負責國慶、春節等節慶的",
-   "cities": [
-    "台北市"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261204122674",
-   "title": "菊展賞花逛士林商圈 坪林品茗喝冬冠軍茶",
-   "source": "蕃新聞・生活",
-   "published_at": "2026-12-04T00:00:00+08:00",
-   "event_key": "art:6f20c503b6b066bf01467114d5608c5e32bff7ac44e3a143e4be7055cbee6fa0",
-   "primary": true
-  },
-  {
-   "url": "https://www.ctee.com.tw/news/20261204701591-431401",
-   "title": "淡水媽祖遶境12/6登場!老街交管14小時 改走淡金路、淡江大橋",
-   "source": "工商時報",
-   "published_at": "2026-12-04T00:00:00+08:00",
-   "event_key": "art:0f45a75db0c299f652678a944da341a4ad02702461a1b03139da77c8b6998a39",
-   "primary": true,
-   "summary": "新北市淡水福佑宮6日將舉辦「媽祖會香 賜福淡水 祈安遶境」活動,適逢周日假期,預估市區將湧入大量人車,淡水警分局當天上午8時至晚間10時實施交通管制,中正路老街部分路段禁止車輛進入,呼籲用路人提前改道。",
-   "date_only": true
-  },
-  {
-   "url": "https://www.bella.tw/articles/travel&foodies/61462/taitung-new-landmark-affordable-hotel-kindness-day-hotel",
-   "title": "台東新地標!康橋慢旅5亮點:平價商旅、文青建築鄰近鐵花商圈",
-   "source": "Bella.tw儂儂",
-   "published_at": "2026-12-04T00:00:00+08:00",
-   "event_key": "art:63846ad05dcf6f3fbb4b0c2cfde28787119de2419104b4457d76b0bbce1a1f91",
-   "primary": true,
-   "summary": "沒錯, 台東 ...",
-   "cities": [
-    "台東縣"
-   ],
-   "date_only": true
   }
  ]
 }
