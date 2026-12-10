@@ -1,7 +1,51 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T07:18:38+08:00",
+ "generated_at": "2026-12-10T12:18:46+08:00",
  "items": [
+  {
+   "id": "20261210-vieshow-ximending",
+   "title": "威秀受託經營西門町原in89影城原址，並進駐台中水湳",
+   "summary": "西門町電影街in89豪華影城歇業半年後，公平會放行威秀受託經營原址，威秀並確定進駐台中流行影音中心。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-10T08:02:00+08:00",
+   "cities": [
+    "台中市",
+    "台北市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "民報",
+     "url": "https://www.peoplenews.tw/articles/economic-news/72622",
+     "published_at": "2026-12-10T08:02:00+08:00"
+    }
+   ],
+   "image": "https://www.peoplenews.tw/wp-content/uploads/2026/12/T6QNnUZbfl7F.jpeg"
+  },
+  {
+   "id": "20261210-skechers-yongkang",
+   "title": "SKECHERS於永康商圈開設生活休閒概念店",
+   "summary": "運動品牌SKECHERS看準永康商圈年輕族群消費潛力，開出以木質與自然光為設計的全新生活休閒概念店。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-10T04:10:00+08:00",
+   "cities": [],
+   "districts": [
+    {
+     "name": "永康商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/newspapers/20261210000755-260113",
+     "published_at": "2026-12-10T04:10:00+08:00"
+    }
+   ],
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-10/1600/BD0300_P_04_02.jpg"
+  },
   {
    "id": "20261205-bookoff-beimen-open",
    "title": "BOOKOFF動漫店台灣首店12/5於北門商圈開幕",
@@ -61,6 +105,51 @@
     }
    ],
    "image": "https://images.ctee.com.tw/newsphoto/2026-12-10/1024/A18AA16_PictureItem_Clipping_02_3.jpg"
+  },
+  {
+   "id": "20261205-taichung-xmas-food-map",
+   "title": "台中耶誕嘉年華12/14登場，推美食地圖串聯逛商圈賞燈",
+   "summary": "2026台中耶誕嘉年華12月14日至明年1月3日舉行，串聯舊台中火車站、綠川與柳川展區並推出耶誕美食地圖。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-09T21:06:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261209795761",
+     "published_at": "2026-12-09T21:06:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/aloc/202612090261.aspx",
+     "published_at": "2026-12-09T17:52:00+08:00"
+    },
+    {
+     "outlet": "墨新聞",
+     "url": "https://more-news.tw/788832/",
+     "published_at": "2026-12-09T17:15:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261205716062",
+     "published_at": "2026-12-05T15:56:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E8%80%B6%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF%E7%B5%90%E5%90%88%E7%BE%8E%E9%A3%9F%E5%9C%B0%E5%9C%96-%E7%99%BD%E5%A4%A9%E9%80%9B%E5%95%86%E5%9C%88%E5%A4%9C%E6%99%9A%E8%B3%9E%E7%87%88%E8%B6%A3-072546387.html",
+     "published_at": "2026-12-05T15:25:00+08:00"
+    },
+    {
+     "outlet": "互傳媒",
+     "url": "https://hoomedia.com.tw/2026/12/05/185093/",
+     "published_at": "2026-12-05T15:25:00+08:00"
+    }
+   ],
+   "image": "https://ni.yam.com/20261209/taichung-3429244-2-cfc119c77b611bef.webp"
   },
   {
    "id": "20261209-taichung-happiness-video",
@@ -144,6 +233,11 @@
      "outlet": "民視新聞網",
      "url": "https://www.ftvnews.com.tw/shortvideo/detail/1EGHNq4QGA8",
      "published_at": "2026-12-09T12:40:00+08:00"
+    },
+    {
+     "outlet": "民視新聞網",
+     "url": "https://www.msn.com/zh-tw/news/other/%E5%85%AC%E9%A4%A8%E5%95%86%E5%9C%88%E6%B7%B1%E5%A4%9C%E5%B7%A8%E5%A4%A7%E5%99%AA%E9%9F%B3%E5%8C%97%E6%B0%B4%E8%99%95%E6%96%B0%E5%A4%A7%E6%A8%93%E6%B6%88%E9%98%B2%E6%8E%92%E7%85%99%E8%A8%AD%E5%82%99%E7%95%B0%E5%B8%B8/ar-AA2jbWgS",
+     "published_at": "2026-12-09T00:00:00+08:00"
     }
    ]
   },
@@ -229,6 +323,11 @@
      "outlet": "報新聞",
      "url": "https://www.contentplatform.info/articles/610658/%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E6%B1%A1%E6%B0%B4%E4%BA%BA%E5%AD%94%E5%86%92%E6%B3%A1%E3%80%80%E8%A1%9B%E5%B7%A5%E8%99%95%E5%AE%8C%E6%88%90%E6%B8%85%E7%90%86%E3%80%81%E6%9C%83%E5%8B%98%E6%8E%A1/",
      "published_at": "2026-12-09T14:29:00+08:00"
+    },
+    {
+     "outlet": "公視新聞",
+     "url": "https://news.pts.org.tw/video/23822",
+     "published_at": "2026-12-08T20:52:00+08:00"
     },
     {
      "outlet": "公視新聞網",
@@ -335,6 +434,11 @@
      "outlet": "PChome Online新聞",
      "url": "https://news.pchome.com.tw/public/kcg/20261203/index-79628258097072128016.html",
      "published_at": "2026-12-03T00:00:00+08:00"
+    },
+    {
+     "outlet": "飛揚新聞",
+     "url": "https://fion.ikh.tw/?pn=vw&id=4b657yww5p12",
+     "published_at": "2026-12-03T00:00:00+08:00"
     }
    ],
    "image": "https://img3.ikh.tw/fion/t_fion_zvc2xg1mlsth_.jpg"
@@ -357,6 +461,82 @@
      "published_at": "2026-12-09T00:00:00+08:00"
     }
    ]
+  },
+  {
+   "id": "20261209-kaohsiung-xmas-full-lineup",
+   "title": "高雄聖誕生活節公布完整32組演出卡司，黃金週12/19至27日於中央公園登場",
+   "summary": "高雄市經發局9日公布聖誕生活節完整演出卡司共32組，聖誕黃金週將於12月19日至27日在中央公園舉行。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-09T00:00:00+08:00",
+   "cities": [
+    "高雄市"
+   ],
+   "districts": [
+    {
+     "name": "中央公園商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "中央公園商圈為115年補助名單，大型節慶活動可能帶動周邊人潮，可留意商圈參與情形。",
+   "sources": [
+    {
+     "outlet": "品觀點",
+     "url": "https://www.pinview.com.tw/News/65570.html",
+     "published_at": "2026-12-09T00:00:00+08:00"
+    }
+   ],
+   "image": "https://www.pinview.com.tw/Upload/Article/6b19147f2cb7a.jpg"
+  },
+  {
+   "id": "20261207-chiayi-county-shopping-fest",
+   "title": "嘉義縣商圈聯合購物節直播抽獎，140項好禮總值350萬",
+   "summary": "嘉義縣政府為帶動地方商圈消費舉辦商圈聯合購物節，以直播方式抽出140項好禮，總值350萬元。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-08T18:23:00+08:00",
+   "cities": [
+    "嘉義縣"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "台灣華報",
+     "url": "https://www.kingtop.com.tw/detail.php?type=gallery&id=56506",
+     "published_at": "2026-12-08T18:23:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261208342598",
+     "published_at": "2026-12-08T14:21:00+08:00"
+    },
+    {
+     "outlet": "報新聞 Mega News",
+     "url": "https://www.contentplatform.info/articles/609092/%E5%98%89%E7%BE%A9%E7%B8%A3%E5%95%86%E5%9C%88%E8%B3%BC%E7%89%A9%E7%AF%80%E7%9B%B4%E6%92%AD%E6%8A%BD%E7%8D%8E%E3%80%80140%E9%A0%85%E5%A5%BD%E7%A6%AE%E7%B8%BD%E5%80%BC350%E8%90%AC/",
+     "published_at": "2026-12-08T14:21:00+08:00"
+    },
+    {
+     "outlet": "台灣華報",
+     "url": "https://www.kingtop.com.tw/detail.php?type=lastest&id=56506",
+     "published_at": "2026-12-07T23:48:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261207950692",
+     "published_at": "2026-12-07T19:13:00+08:00"
+    },
+    {
+     "outlet": "台灣好報",
+     "url": "https://newstaiwan.net/2026/12/07/509004/",
+     "published_at": "2026-12-07T18:35:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/postwrite/chi/452264",
+     "published_at": "2026-12-07T05:36:00+08:00"
+    }
+   ],
+   "image": "https://www.kingtop.com.tw/uploadfiles/l/20261207234603_47826.jpg"
   },
   {
    "id": "20261208-taichung-shopfest-video",
@@ -487,46 +667,6 @@
     }
    ],
    "image": "https://i.epochtimes.com/assets/uploads/2026/12/id14898873-888350-1200x951.jpg"
-  },
-  {
-   "id": "20261207-chiayi-county-shopping-fest",
-   "title": "嘉義縣商圈聯合購物節直播抽獎，140項好禮總值350萬",
-   "summary": "嘉義縣政府為帶動地方商圈消費舉辦商圈聯合購物節，以直播方式抽出140項好禮，總值350萬元。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-08T14:21:00+08:00",
-   "cities": [
-    "嘉義縣"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261208342598",
-     "published_at": "2026-12-08T14:21:00+08:00"
-    },
-    {
-     "outlet": "台灣華報",
-     "url": "https://www.kingtop.com.tw/detail.php?type=lastest&id=56506",
-     "published_at": "2026-12-07T23:48:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261207950692",
-     "published_at": "2026-12-07T19:13:00+08:00"
-    },
-    {
-     "outlet": "台灣好報",
-     "url": "https://newstaiwan.net/2026/12/07/509004/",
-     "published_at": "2026-12-07T18:35:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/postwrite/chi/452264",
-     "published_at": "2026-12-07T05:36:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261208/chiayi-cover-261208052817586-9663d10ef2794fc4.webp"
   },
   {
    "id": "20261208-baihe-food-truck-fest",
@@ -1027,36 +1167,6 @@
    ],
    "admin_note": "條通商圈為115年補助名單，條通祭舉辦情形可能可作為執行佐證參考。",
    "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/05200032/73334a-20261205142614398-1-1024x683.jpg"
-  },
-  {
-   "id": "20261205-taichung-xmas-food-map",
-   "title": "台中耶誕嘉年華12/14登場，推美食地圖串聯逛商圈賞燈",
-   "summary": "2026台中耶誕嘉年華12月14日至明年1月3日舉行，串聯舊台中火車站、綠川與柳川展區並推出耶誕美食地圖。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-05T15:56:00+08:00",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261205716062",
-     "published_at": "2026-12-05T15:56:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E8%80%B6%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF%E7%B5%90%E5%90%88%E7%BE%8E%E9%A3%9F%E5%9C%B0%E5%9C%96-%E7%99%BD%E5%A4%A9%E9%80%9B%E5%95%86%E5%9C%88%E5%A4%9C%E6%99%9A%E8%B3%9E%E7%87%88%E8%B6%A3-072546387.html",
-     "published_at": "2026-12-05T15:25:00+08:00"
-    },
-    {
-     "outlet": "互傳媒",
-     "url": "https://hoomedia.com.tw/2026/12/05/185093/",
-     "published_at": "2026-12-05T15:25:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261205/2026-1-5a05e5515555c46d.webp"
   },
   {
    "id": "20261205-gimme-xinyi",
@@ -1662,6 +1772,31 @@
    "image": "https://i0.wp.com/tyenews.com/wp-content/uploads/2026/12/ywwr-2.webp"
   },
   {
+   "id": "20261203-tianmu-beitou-sci-park",
+   "title": "北士科人口紅利可期，有望為天母商圈挹注消費動能",
+   "summary": "民視台語新聞報導，北投士林科技園區帶來人口紅利，有望為天母商圈挹注消費動能。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-03T00:00:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "天母商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "天母商圈為115年補助名單，報導指北士科可望帶動消費，可留意商圈人潮與營運變化。",
+   "sources": [
+    {
+     "outlet": "民視新聞",
+     "url": "https://www.msn.com/zh-tw/money/%E4%B8%80%E8%88%AC/%E5%8C%97%E5%A3%AB%E7%A7%91%E4%BA%BA%E5%8F%A3%E7%B4%85%E5%88%A9%E5%8F%AF%E6%9C%9F-%E6%9C%89%E6%9C%9B%E7%82%BA%E5%A4%A9%E6%AF%8D%E5%95%86%E5%9C%88%E6%8C%B9%E6%B3%A8%E6%B6%88%E8%B2%BB%E5%8B%95%E8%83%BD-%E6%B0%91%E8%A6%96%E5%8F%B0%E8%AA%9E%E6%96%B0%E8%81%9E/vi-AA2iKtlB",
+     "published_at": "2026-12-03T00:00:00+08:00"
+    }
+   ]
+  },
+  {
    "id": "20261202-ximen-newworld-bid",
    "title": "H&M退場後，西門町新世界大樓整棟公開標售，1月29日開標",
    "summary": "戴德梁行受業主委託公開標售捷運西門站旁新世界大樓，報導並提到H&M旗艦店已退場，預計1月29日開標。",
@@ -2046,7 +2181,7 @@
      "published_at": "2026-12-01T12:03:00+08:00"
     }
    ],
-   "image": "https://www.kingtop.com.tw/uploadfiles/l/20261201155354_40824.jpg"
+   "image": "https://focus.586.com.tw/wp-content/uploads/2026/12/11%E9%B9%BF%E6%B8%AF%E6%B0%B4%E8%B3%87%E6%BA%90%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%E6%A8%A1%E6%93%AC%E5%9C%96.jpg"
   },
   {
    "id": "20261201-3coins-ximen-zhongshan",
@@ -2080,7 +2215,7 @@
      "published_at": "2026-12-01T17:23:00+08:00"
     }
    ],
-   "image": "https://cdn.ttv.com.tw/manasystem/FileData/News/f9bd0ae4-a732-40c8-8b70-ed05ae959358.jpg"
+   "image": "https://media.zenfs.com/ko/news_ttv_com_tw_433/725db3e4af9716ecc35ca39b6455f081.jpg_up.jpg"
   },
   {
    "id": "20261201-xinzhuang-oldshop-revamp",
@@ -2196,7 +2331,7 @@
      "published_at": "2026-11-30T09:54:00+08:00"
     }
    ],
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/30/35567944.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=800&exp=3600"
+   "image": "https://ytimg.yam.com/img/blob/20261130/1200x630/10341513.jpg"
   },
   {
    "id": "20261130-moea-district-market-budget",
@@ -2938,108 +3073,6 @@
     }
    ],
    "image": "https://images.chinatimes.com/newsphoto/2026-11-26/1600/20261126003429.jpg"
-  },
-  {
-   "id": "20261125-huacheng-dazhi-mall",
-   "title": "華城電機接手原ATT大直商場，打造智慧商場「華城匯」進駐大直商圈",
-   "summary": "報導指華城電機斥資約8億至10億元改造原ATT大直商場，結合購物、餐飲與電動車展示，預計明年10月開幕。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-11-26T11:41:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "大直商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/lifestyle/11185123",
-     "published_at": "2026-11-26T11:41:00+08:00"
-    },
-    {
-     "outlet": "民視新聞（MSN）",
-     "url": "https://www.msn.com/zh-tw/news/other/%E5%85%85%E9%9B%BB%E6%A8%81%E9%9C%B8%E4%B8%BB%E6%8F%92%E6%97%97%E7%99%BE%E8%B2%A8-%E5%A4%A7%E7%9B%B4-%E8%8F%AF%E5%9F%8E%E5%8C%AF-%E6%98%8E%E5%B9%B410%E6%9C%88%E9%96%8B%E5%B9%95-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2ich6I",
-     "published_at": "2026-11-25T00:00:00+08:00"
-    }
-   ],
-   "admin_note": "大直商圈為115年補助名單，大型商場進駐可能影響商圈人潮與店家結構，可留意。",
-   "image": "https://images.storm.mg/cloud/c7d5dbc2e124d58b0a4c606836dfb346a971d549.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2085188%2F88hJ4OtgYgDkOzbKIITWDp9p6IJTs6sbYEBd23ip.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
-  },
-  {
-   "id": "20261118-mrt-rent-dongqu",
-   "title": "北捷店租統計出爐，東區商圈三站店面租賃熱絡，報導指受大巨蛋外溢帶動",
-   "summary": "永慶房屋統計北捷十大店租站點，東門站每坪月租居冠，報導指東區三站店面租賃熱絡，並提到大巨蛋賽事與演唱會帶來商機。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-11-26T10:58:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "東區商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "東區商圈為115年補助名單，報導指店面租賃熱絡，可留意商圈人潮與店家營運變化。",
-   "sources": [
-    {
-     "outlet": "中時新聞網",
-     "url": "https://house.chinatimes.com/20261126002255-264401",
-     "published_at": "2026-11-26T10:58:00+08:00"
-    },
-    {
-     "outlet": "民報",
-     "url": "https://www.peoplenews.tw/articles/investment-financialmgmt/68453",
-     "published_at": "2026-11-22T16:00:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E6%88%BF%E5%B8%82%E7%9E%AD%E6%9C%9B-%E9%81%A0%E6%9D%B1garden-city%E6%89%93%E5%BC%B7%E5%BF%83%E9%87%9D-%E6%9D%B1%E5%8D%80%E8%A1%97%E9%82%8A%E5%BA%97%E6%B4%BB%E9%81%8E%E4%BE%86-080000180.html",
-     "published_at": "2026-11-22T16:00:00+08:00"
-    },
-    {
-     "outlet": "ETtoday房產雲",
-     "url": "https://house.ettoday.net/news/3274937",
-     "published_at": "2026-11-22T11:00:00+08:00"
-    },
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/newspapers/20261121000463-260110",
-     "published_at": "2026-11-21T04:10:00+08:00"
-    },
-    {
-     "outlet": "工商時報",
-     "url": "https://www.ctee.com.tw/news/20261120701232-430503",
-     "published_at": "2026-11-20T14:17:00+08:00"
-    },
-    {
-     "outlet": "經濟日報",
-     "url": "https://money.udn.com/money/story/5621/9886734",
-     "published_at": "2026-11-18T15:17:00+08:00"
-    },
-    {
-     "outlet": "太報",
-     "url": "https://www.taisounds.com/news/content/75/310474",
-     "published_at": "2026-11-18T15:17:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7241/9886557",
-     "published_at": "2026-11-18T14:04:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/business/chinese/450444",
-     "published_at": "2026-11-18T05:32:00+08:00"
-    }
-   ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-11-25/1024/20261125000170.jpg"
   }
  ],
  "discussions": []
