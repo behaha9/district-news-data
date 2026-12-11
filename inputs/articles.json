@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T16:50:23+08:00",
+ "fetched_at": "2026-12-11T18:57:55+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-11T16:50+08:00",
@@ -12989,7 +12989,7 @@
    "date_hint_from": null
   },
   "https://life.tw/article/跨域合作-嘉義在地好油攜手澎湖特產共創商機-3255973": {
-   "checked_at": "2026-12-11T12:17+08:00",
+   "checked_at": "2026-12-11T18:57+08:00",
    "status": "error",
    "error": "'ascii' codec can't encode characters in position 13-16: ordinal not in range(128)"
   },
@@ -13136,7 +13136,7 @@
    "date_hint_from": "原文時間"
   },
   "https://www.bella.tw/articles/aigc/answer/%E5%8F%B0%E8%8C%82%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83-58895305": {
-   "checked_at": "2026-12-11T12:17+08:00",
+   "checked_at": "2026-12-11T18:57+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -13330,7 +13330,7 @@
    "date_hint_from": null
   },
   "https://www.gokinmentour.com/old-street-transforms-into-a-sports-ground/": {
-   "checked_at": "2026-12-11T12:17+08:00",
+   "checked_at": "2026-12-11T18:57+08:00",
    "status": "error",
    "error": "<urlopen error timed out>"
   },
@@ -13776,6 +13776,219 @@
    "image_checked": true,
    "date_hint": null,
    "date_hint_from": null
+  },
+  "https://n.yam.com/Article/20261211323423": {
+   "checked_at": "2026-12-11T18:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-11T17:47+08:00",
+   "site_name": "蕃新聞",
+   "description": "(中央社訊息服務20261211 17:49:04)      2026嘉義市國際管樂節",
+   "cities": {
+    "嘉義市": 27
+   },
+   "districts": [],
+   "body_chars": 1465,
+   "image": "https://ni.yam.com/20261211/00452738.20261211611220397m-3a07526d8d60796f.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
+  },
+  "https://newtalk.tw/news/view/2026-12-11/1076452": {
+   "checked_at": "2026-12-11T18:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-11T11:21+08:00",
+   "site_name": "Newtalk新聞",
+   "description": "「2026台中耶誕嘉年華」活動於12月14日登場。台中市政府表示，在舊台中火車站前廣場，有17公尺高的「童話奇想曲」耶誕樹，展期至明(116)年1月3日。市府指出，3大燈區包含舊台中火車站前廣場、柳川及綠川，燈區串聯著舊城商圈，讓旅客在吃美食的同時，還能欣賞到白天和夜晚，不同的景色。「2026台中耶",
+   "cities": {
+    "台中市": 14
+   },
+   "districts": [
+    "舊城商圈（高雄市）"
+   ],
+   "body_chars": 564,
+   "image": "https://s.newtalk.tw/album/news/1077/6b1b572e04b63.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.pchome.com.tw/travel/morenews/20261209/index-79680775355823350015.html": {
+   "checked_at": "2026-12-11T18:57+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://money.udn.com/money/story/122328/9934507": {
+   "checked_at": "2026-12-11T18:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-11T15:00+08:00",
+   "site_name": "經濟日報",
+   "description": "台北大巨蛋五大園區今正式開園，記者會上揭幕第二屆拾光祭活動搶攻12月的耶誕及跨年檔期。根據統計，截至9月底大巨蛋相關賽事與展演帶動東區商圈消費32.13億元，位在東區的統領商圈分析，賽事活動確實產生外溢效果，店面空租率降到個位數；松菸也推出消費不限金額集點，盼吸引人潮。",
+   "cities": {
+    "台北市": 4
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 1266,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35603493.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=830&sl=W&fw=1050&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/Taichung/breakingnews/5669607": {
+   "checked_at": "2026-12-11T18:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-11T08:28+08:00",
+   "site_name": "自由時報電子報",
+   "description": "2026台中耶誕嘉年華14日登場，在舊台中火車站前廣場打造17公尺高主燈「童話奇想曲」，今晚點燈，配合民眾到場參觀，新聞局另推出「耶誕美食地圖」，將舊城區人氣店家與3大燈區串聯，讓民眾可以一路賞燈，邊探索在地美食，走進舊城商圈，感受在地魅力。新聞局指出，在舊台中火車站前廣場打造17公尺高主燈「童話奇想曲」，將試點燈，以",
+   "cities": {
+    "台中市": 16
+   },
+   "districts": [
+    "自由路商圈（台中市）",
+    "舊城商圈（高雄市）"
+   ],
+   "body_chars": 919,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/11/5669607_1_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ebc.net.tw/news/society/585062": {
+   "checked_at": "2026-12-11T18:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-11T16:59+08:00",
+   "site_name": "東森新聞",
+   "description": "台北大同區及新北新店銀樓遭女子持含金屬「錸」的假金飾詐騙，利用火燒驗金漏洞得手逾百萬元，警方已介入追查。",
+   "cities": {
+    "台北市": 4,
+    "新北市": 2
+   },
+   "districts": [
+    "赤峰街商圈（台北市）"
+   ],
+   "body_chars": 720,
+   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/11/1796998718_65429.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
+  },
+  "https://life.tw/article/%E9%AB%98%E9%9B%84%E8%81%96%E8%AA%95%E7%94%9F%E6%B4%BB%E7%AF%8032%E7%B5%84%E5%8D%A1%E5%8F%B8%E5%85%A8%E6%8F%AD%E6%9B%89-%E6%8B%8D%E8%AC%9D%E5%B0%91%E5%B9%B4-%E5%A4%A7%E8%B1%A1%E9%AB%94%E6%93%8D%E9%A0%98%E8%BB%8D-%E4%B8%AD%E5%A4%AE-3256510": {
+   "checked_at": "2026-12-11T18:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-09T16:44+08:00",
+   "site_name": "LIFE 生活網",
+   "description": "2026高雄聖誕生活節將於12月19日至27日在高雄中央公園舉辦為期9天的「聖誕黃金週」。",
+   "cities": {
+    "高雄市": 18
+   },
+   "districts": [
+    "在地商圈（南投縣）",
+    "新堀江商圈（高雄市）",
+    "中央公園商圈（高雄市）"
+   ],
+   "body_chars": 1523,
+   "image": "https://www.pinview.com.tw/Upload/Article/6b19147f2cb7a.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-09",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.chinatimes.com/realtimenews/20261211003791-260402?ctrack=pc_main_rtime_p03": {
+   "checked_at": "2026-12-11T18:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-11T18:02+08:00",
+   "site_name": "中時新聞網",
+   "description": "澎湖選舉查賄工作告一段落，澎湖地檢署隨即將查緝重心轉向民生犯罪！因應近期國內食用油供貨短缺及價格上漲，檢方啟動「查緝民生犯罪聯繫平台」，今（11）日結合縣府及調查、警察等單位，聯合稽查轄內4家食用油品盤",
+   "cities": {
+    "澎湖縣": 10
+   },
+   "districts": [],
+   "body_chars": 739,
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-11/1600/20261211003792.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.knews.com.tw/news/78ACCA337F4AE4C1EDE41DA6115B336A": {
+   "checked_at": "2026-12-11T18:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-11T13:00+08:00",
+   "site_name": "知新聞",
+   "description": "【記者劉沛妘／台北報導】CITYLINK南港店今(11)日舉行「巨龍崛起 RISE OF THE DRAGON」展品揭幕儀式，於1F中庭打造五頭身超巨型恐龍，配合煙霧與聲效，相當震撼。潤泰創新董事長簡滄圳出席活動，媒體聯訪時表示，CITYLINK今年目標業績56億，現在已12月了，可以達成；針對未來展店計畫，其他縣市都",
+   "cities": {
+    "台北市": 6
+   },
+   "districts": [],
+   "body_chars": 1732,
+   "image": "https://static.kmedia.com.tw/prd/2026/1211/78ACCA337F4AE4C1EDE41DA6115B336A/de6c8419c4da912d0ae78207fc7cb6b6.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261211540975": {
+   "checked_at": "2026-12-11T18:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-11T17:55+08:00",
+   "site_name": "蕃新聞",
+   "description": "【記者 潘靖茹／臺北報導】臺北市陳情系統1999將於115年12月11日（星期五）18時至20時進行",
+   "cities": {
+    "台北市": 9
+   },
+   "districts": [],
+   "body_chars": 444,
+   "image": "https://ni.yam.com/20261211/d0a2bddf2279b102b3888f2b07892dad-eb15095a70664de2.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
+  },
+  "https://sunmedia.tw/news/Industry-information/%E8%90%AC%E8%8A%B3%E5%95%86%E5%9C%88%E7%86%B1%E9%96%80%E5%8D%97%E6%B4%8B%E7%BE%8E%E9%A3%9F%EF%BC%81%E5%A4%9A%E5%9C%8B%E6%96%99%E7%90%86%E9%BD%8A%E8%81%9A-%E6%A8%93%E6%A2%AF%E9%A4%85%E3%80%81%E6%B5%B7%E5%8D%97%E9%9B%9E%E9%A3%AF%E9%83%BD%E4%B8%8A%E6%A1%8C-1796977066593": {
+   "checked_at": "2026-12-11T18:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-11T16:20+08:00",
+   "site_name": "商傳媒",
+   "description": "萬芳商圈熱門南洋美食！多國料理齊聚 樓梯餅、海南雞飯都上桌",
+   "cities": {
+    "台北市": 3
+   },
+   "districts": [
+    "萬芳商圈（台北市）"
+   ],
+   "body_chars": 999,
+   "image": "https://image.sunmedia.tw/banners/4cbf0d44-1d7a-4c17-855c-9d435adc7377.jpeg",
+   "image_checked": true,
+   "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
+  },
+  "https://howlife.cna.com.tw/local/20261211s005.aspx": {
+   "checked_at": "2026-12-11T18:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-11T17:41+08:00",
+   "site_name": "好生活",
+   "description": "台北大巨蛋園區五大主體全數到位，正式邁入全園區整合營運新階段。遠雄巨蛋公司今（11）日上午於松菸大道舉行全園區開幕儀式，同步揭開第二屆「2026拾光祭－聚光」（Taipei Dome EastWave Festival）序幕。隨著體育館、遠東 Garden City、大巨蛋秀泰影城、台北洲際酒店及巨蛋國際中心五大主體陸",
+   "cities": {
+    "台北市": 28
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 1961,
+   "image": "https://imgcdn.cna.com.tw/www/subwebphotos/800/2026/20261211/3131203.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.bastillepost.com/hongkong/article/17371745-%E4%B9%9D%E9%BE%8D%E5%9F%8E%E4%BA%9E%E7%9A%86%E8%80%81%E8%A1%97%E5%A4%A9%E6%A9%8B%E5%A4%9A%E8%BB%8A%E7%9B%B8%E6%92%9E-2%E4%BA%BA%E8%BC%95%E5%82%B7%E4%BA%A4%E9%80%9A%E4%B8%80%E5%BA%A6%E6%93%A0%E5%A1%9E": {
+   "checked_at": "2026-12-11T18:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-11T10:51+08:00",
+   "site_name": "Bastillepost 巴士的報",
+   "description": "九龍城亞皆老街今早發生多車連環相撞意外，的士與私家車首尾相撞，白色私家車車頭嚴重損毀，司機及乘客受輕傷。運輸署宣布往大角咀方向部分行車線封閉，現場交通繁忙，駕駛人士需注意。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1387,
+   "image": "https://image.bastillepost.com/640x/wp-content/uploads/hongkong/2026/12/20261211_CR_source_web_HK.jpg1_-e1796958559327.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
   }
  }
 }
