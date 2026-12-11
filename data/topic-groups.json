@@ -1,10 +1,18 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-11T07:40:00+08:00",
+  "updated_at": "2026-12-11T12:30:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
+        {
+          "id": "20261211-pingtung-prosecutor-oil",
+          "note": "屏東地檢署因桶裝沙拉油供貨吃緊，啟動查緝民生犯罪聯繫平台主動稽查",
+          "representative": "https://0916776467.posu.tw/uninews_view.php?new_sn=152549",
+          "urls": [
+            "https://0916776467.posu.tw/uninews_view.php?new_sn=152549"
+          ]
+        },
         {
           "id": "20261210-yilan-prosecutor-oil",
           "note": "宜蘭地檢署率隊稽查油品供應商，防範桶裝沙拉油囤積漲價",
