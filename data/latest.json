@@ -1,14 +1,105 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T20:50:13+08:00",
+ "generated_at": "2026-12-12T07:19:18+08:00",
  "items": [
+  {
+   "id": "20261211-kaohsiung-yuzhu-bar-noise",
+   "title": "高雄玉竹商圈酒吧深夜噪音擾民，里長向市府陳情",
+   "summary": "高雄新興區玉竹商圈轉型帶動夜間人潮，但部分酒吧深夜音樂與酒客喧嘩影響周邊住戶，玉衡里長表示曾多次陳情仍未改善，盼新市府處理。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-12T04:10:00+08:00",
+   "cities": [
+    "高雄市"
+   ],
+   "districts": [
+    {
+     "name": "玉竹商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/newspapers/20261212000562-260107",
+     "published_at": "2026-12-12T04:10:00+08:00"
+    },
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261211701385-431401",
+     "published_at": "2026-12-11T15:19:00+08:00"
+    },
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20261211003127-260405",
+     "published_at": "2026-12-11T15:19:00+08:00"
+    }
+   ],
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-12/1600/B23A00_P_02_02.jpg"
+  },
+  {
+   "id": "20261212-chikan-night-city",
+   "title": "赤嵌商圈「赤嵌不夜城」串聯15家特色店，找回夜間活力",
+   "summary": "台南赤嵌商圈連辦多年的夜間活動，今年串聯15家特色店參與，期盼重現商圈夜生活熱度。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-12T04:10:00+08:00",
+   "cities": [
+    "台南市"
+   ],
+   "districts": [
+    {
+     "name": "赤嵌商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "赤嵌商圈為115年補助名單，活動串聯店家重振夜間人潮，可作為執行成果佐證參考。",
+   "sources": [
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/newspapers/20261212000552-260107",
+     "published_at": "2026-12-12T04:10:00+08:00"
+    }
+   ],
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-12/1600/B22A00_P_04_02.jpg"
+  },
+  {
+   "id": "20261207-qingguang-chuansheng",
+   "title": "晴光商圈私廚轉型牛肉麵館「川生渝味」開業",
+   "summary": "報導介紹晴光商圈的〈川生渝味經典牛肉麵〉，由私廚轉型為精品牛肉麵館，主打小火慢燉的牛肋條。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-12T03:00:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "晴光商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261212700212-439902",
+     "published_at": "2026-12-12T03:00:00+08:00"
+    },
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261207700337-430901",
+     "published_at": "2026-12-07T07:03:00+08:00"
+    }
+   ],
+   "image": "https://images.ctee.com.tw/newsphoto/2026-12-12/1024/ALFAC6_PictureItem_Clipping_01_2.jpg"
+  },
   {
    "id": "20261211-dome-east-district-vacancy",
    "title": "大巨蛋五大園區全面開園，東區商圈空租率降至個位數",
    "summary": "台北大巨蛋五大園區開園並揭幕第二屆拾光祭搶攻耶誕跨年檔期，統計指大巨蛋賽事展演至9月底帶動東區商圈消費約32億元，商圈空租率降至個位數。",
    "category": "商圈動向",
    "alert": null,
-   "published_at": "2026-12-11T17:41:00+08:00",
+   "published_at": "2026-12-12T00:13:00+08:00",
    "cities": [
     "台北市"
    ],
@@ -20,6 +111,11 @@
    ],
    "admin_note": "東區商圈為115年補助名單，報導指人潮回流、空租率下降，可留意活動成效與KPI參考。",
    "sources": [
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7323/9935218",
+     "published_at": "2026-12-12T00:13:00+08:00"
+    },
     {
      "outlet": "中央社好生活",
      "url": "https://howlife.cna.com.tw/local/20261211s005.aspx",
@@ -34,39 +130,194 @@
      "outlet": "經濟日報",
      "url": "https://money.udn.com/money/story/122328/9934507",
      "published_at": "2026-12-11T15:00:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7241/9934315",
+     "published_at": "2026-12-11T13:44:00+08:00"
     }
    ],
-   "image": "https://imgcdn.cna.com.tw/www/subwebphotos/800/2026/20261211/3131203.jpg"
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35604556.jpg&M=1&s=Y&x=0&y=0&sw=1243&sh=829&exp=3600"
   },
   {
-   "id": "20261211-kaohsiung-yuzhu-bar-noise",
-   "title": "高雄玉竹商圈酒吧深夜噪音擾民，里長向市府陳情",
-   "summary": "高雄新興區玉竹商圈轉型帶動夜間人潮，但部分酒吧深夜音樂與酒客喧嘩影響周邊住戶，玉衡里長表示曾多次陳情仍未改善，盼新市府處理。",
-   "category": "商圈動向",
+   "id": "20261211-citylink-nangang-dome",
+   "title": "大巨蛋開幕後CITYLINK南港店董座受訪，明年拚成長5%",
+   "summary": "CITYLINK南港店舉行展品揭幕，董事長受訪談大巨蛋開幕對南港商圈的影響，並表示明年拚成長5%、展店評估中。",
+   "category": "營運與政策",
    "alert": null,
-   "published_at": "2026-12-11T15:19:00+08:00",
+   "published_at": "2026-12-11T13:00:00+08:00",
    "cities": [
-    "高雄市"
+    "台北市"
    ],
    "districts": [
     {
-     "name": "玉竹商圈",
+     "name": "南港商圈",
      "priority": false
     }
    ],
    "sources": [
     {
-     "outlet": "工商時報",
-     "url": "https://www.ctee.com.tw/news/20261211701385-431401",
-     "published_at": "2026-12-11T15:19:00+08:00"
-    },
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/realtimenews/20261211003127-260405",
-     "published_at": "2026-12-11T15:19:00+08:00"
+     "outlet": "知新聞",
+     "url": "https://www.knews.com.tw/news/78ACCA337F4AE4C1EDE41DA6115B336A",
+     "published_at": "2026-12-11T13:00:00+08:00"
     }
    ],
-   "image": "https://images.ctee.com.tw/newsphoto/2026-12-11/1024/20261211701386.jpg"
+   "image": "https://static.kmedia.com.tw/prd/2026/1211/78ACCA337F4AE4C1EDE41DA6115B336A/de6c8419c4da912d0ae78207fc7cb6b6.jpg"
+  },
+  {
+   "id": "20261205-taichung-xmas-food-map",
+   "title": "台中耶誕嘉年華12/14登場，推美食地圖串聯逛商圈賞燈",
+   "summary": "2026台中耶誕嘉年華12月14日至明年1月3日舉行，串聯舊台中火車站、綠川與柳川展區並推出耶誕美食地圖。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-11T08:28:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/Taichung/breakingnews/5669607",
+     "published_at": "2026-12-11T08:28:00+08:00"
+    },
+    {
+     "outlet": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/life/4063558",
+     "published_at": "2026-12-10T16:53:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261210291374",
+     "published_at": "2026-12-10T14:28:00+08:00"
+    },
+    {
+     "outlet": "全球中央",
+     "url": "https://newsworld.com.tw/article/20261210n007/",
+     "published_at": "2026-12-10T14:01:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261209795761",
+     "published_at": "2026-12-09T21:06:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/aloc/202612090261.aspx",
+     "published_at": "2026-12-09T17:52:00+08:00"
+    },
+    {
+     "outlet": "墨新聞",
+     "url": "https://more-news.tw/788832/",
+     "published_at": "2026-12-09T17:15:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261205716062",
+     "published_at": "2026-12-05T15:56:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E8%80%B6%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF%E7%B5%90%E5%90%88%E7%BE%8E%E9%A3%9F%E5%9C%B0%E5%9C%96-%E7%99%BD%E5%A4%A9%E9%80%9B%E5%95%86%E5%9C%88%E5%A4%9C%E6%99%9A%E8%B3%9E%E7%87%88%E8%B6%A3-072546387.html",
+     "published_at": "2026-12-05T15:25:00+08:00"
+    },
+    {
+     "outlet": "互傳媒",
+     "url": "https://hoomedia.com.tw/2026/12/05/185093/",
+     "published_at": "2026-12-05T15:25:00+08:00"
+    }
+   ],
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/11/5669607_1_1.jpg"
+  },
+  {
+   "id": "20261211-chiayi-wind-festival-district",
+   "title": "嘉義市管樂節街區巡演開跑，串聯店家並於週末巡迴商圈",
+   "summary": "嘉義市國際管樂節將管樂帶進街區，以巡演串聯在地店家，LED廣告車週末巡迴商圈。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-11T07:44:00+08:00",
+   "cities": [
+    "嘉義市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "商傳媒",
+     "url": "https://sunmedia.tw/news/collaborative/1i4pc1MpcXmZHD8KvBPi05uC9hZiCbYotnU4fsG6wR03x47yoHh55aSK",
+     "published_at": "2026-12-11T07:44:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/postwrite/chi/452741",
+     "published_at": "2026-12-11T05:47:00+08:00"
+    }
+   ],
+   "image": "https://17news.net/wp-content/uploads/2026/12/fd2bffed31e5956.webp"
+  },
+  {
+   "id": "20261205-bookoff-beimen-open",
+   "title": "BOOKOFF動漫店台灣首店12/5於北門商圈開幕",
+   "summary": "BOOKOFF台灣首家動漫店12月5日在台北北門商圈開幕，吸引大批玩家到場。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-10T23:00:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "北門商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "記者爆料網",
+     "url": "https://new-reporter.com/news/336159/",
+     "published_at": "2026-12-10T23:00:00+08:00"
+    },
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261210700209-439901",
+     "published_at": "2026-12-10T03:00:00+08:00"
+    },
+    {
+     "outlet": "經濟日報",
+     "url": "https://money.udn.com/money/story/5637/9922474",
+     "published_at": "2026-12-07T17:12:00+08:00"
+    },
+    {
+     "outlet": "壹電視",
+     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-05/2547186.html",
+     "published_at": "2026-12-05T19:59:00+08:00"
+    },
+    {
+     "outlet": "睿傳媒",
+     "url": "https://www.right-media.news/archives/249127",
+     "published_at": "2026-12-05T18:00:00+08:00"
+    },
+    {
+     "outlet": "商傳媒",
+     "url": "https://sunmedia.tw/news/collaborative/66CvdNfgDPQ01qa296sQ65f26c0lcUb5z1OKckTnupdJGyqV8FtLldhp8YmDI",
+     "published_at": "2026-12-05T14:58:00+08:00"
+    },
+    {
+     "outlet": "Yahoo奇摩新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8B%95%E6%BC%AB%E8%BF%B7%E4%BE%86%E5%B0%8B%E5%AF%B6-bookoff%E5%8F%B0%E7%81%A3%E9%A6%96%E5%BA%97%E9%96%8B%E5%B9%95-%E9%80%B2%E9%A7%90%E5%8F%B0%E5%8C%97%E5%8C%97%E9%96%80%E5%95%86%E5%9C%88-065822222.html",
+     "published_at": "2026-12-05T14:58:00+08:00"
+    },
+    {
+     "outlet": "警政時報",
+     "url": "https://www.tcpttw.com/life/2026/12/05/346078/",
+     "published_at": "2026-12-05T14:47:00+08:00"
+    },
+    {
+     "outlet": "台灣民眾電子報",
+     "url": "https://allnews.tw/news/97857",
+     "published_at": "2026-12-05T00:00:00+08:00"
+    }
+   ],
+   "image": "https://d3h0lptj307thd.cloudfront.net/tcpttw/tcpttw//2707f1b6-f78e-4cb0-b217-731badf5c9ae.jpg"
   },
   {
    "id": "20261209-tainan-magic-xmas-crowd",
@@ -198,6 +449,11 @@
      "published_at": "2026-12-10T15:44:00+08:00"
     },
     {
+     "outlet": "華視新聞網",
+     "url": "https://news.cts.com.tw/cna/local/202612/202612103110607.html",
+     "published_at": "2026-12-10T15:40:00+08:00"
+    },
+    {
      "outlet": "自由時報",
      "url": "https://news.ltn.com.tw/news/life/breakingnews/5668968",
      "published_at": "2026-12-10T15:32:00+08:00"
@@ -224,66 +480,6 @@
     }
    ],
    "image": "https://gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp"
-  },
-  {
-   "id": "20261205-taichung-xmas-food-map",
-   "title": "台中耶誕嘉年華12/14登場，推美食地圖串聯逛商圈賞燈",
-   "summary": "2026台中耶誕嘉年華12月14日至明年1月3日舉行，串聯舊台中火車站、綠川與柳川展區並推出耶誕美食地圖。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-10T16:53:00+08:00",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "TVBS新聞網",
-     "url": "https://news.tvbs.com.tw/life/4063558",
-     "published_at": "2026-12-10T16:53:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261210291374",
-     "published_at": "2026-12-10T14:28:00+08:00"
-    },
-    {
-     "outlet": "全球中央",
-     "url": "https://newsworld.com.tw/article/20261210n007/",
-     "published_at": "2026-12-10T14:01:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261209795761",
-     "published_at": "2026-12-09T21:06:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/news/aloc/202612090261.aspx",
-     "published_at": "2026-12-09T17:52:00+08:00"
-    },
-    {
-     "outlet": "墨新聞",
-     "url": "https://more-news.tw/788832/",
-     "published_at": "2026-12-09T17:15:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261205716062",
-     "published_at": "2026-12-05T15:56:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E8%80%B6%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF%E7%B5%90%E5%90%88%E7%BE%8E%E9%A3%9F%E5%9C%B0%E5%9C%96-%E7%99%BD%E5%A4%A9%E9%80%9B%E5%95%86%E5%9C%88%E5%A4%9C%E6%99%9A%E8%B3%9E%E7%87%88%E8%B6%A3-072546387.html",
-     "published_at": "2026-12-05T15:25:00+08:00"
-    },
-    {
-     "outlet": "互傳媒",
-     "url": "https://hoomedia.com.tw/2026/12/05/185093/",
-     "published_at": "2026-12-05T15:25:00+08:00"
-    }
-   ],
-   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a25f23-60fd-71db-920d-13552840251f.jpg?t=16x9&c=0,79,1537,944&w=1200&h=675"
   },
   {
    "id": "20261210-eastdistrict-cafe-close",
@@ -367,6 +563,26 @@
    "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/freecompress-freecompress-1_7894.jpg"
   },
   {
+   "id": "20261210-fenqihu-oldstreet-crowd",
+   "title": "奮起湖老街平日人潮多，網友排隊約100分鐘買檜木甜甜圈",
+   "summary": "報導指嘉義阿里山奮起湖老街平日也有大量遊客，有網友排隊約100分鐘才買到知名檜木甜甜圈。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-10T14:14:00+08:00",
+   "cities": [
+    "嘉義縣"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20261210003079-260405",
+     "published_at": "2026-12-10T14:14:00+08:00"
+    }
+   ],
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-10/1600/20261210003090_20261210140711.jpg"
+  },
+  {
    "id": "20261210-vieshow-ximending",
    "title": "威秀受託經營西門町原in89影城原址，並進駐台中水湳",
    "summary": "西門町電影街in89豪華影城歇業半年後，公平會放行威秀受託經營原址，威秀並確定進駐台中流行影音中心。",
@@ -409,66 +625,6 @@
     }
    ],
    "image": "https://images.chinatimes.com/newsphoto/2026-12-10/1600/BD0300_P_04_02.jpg"
-  },
-  {
-   "id": "20261205-bookoff-beimen-open",
-   "title": "BOOKOFF動漫店台灣首店12/5於北門商圈開幕",
-   "summary": "BOOKOFF台灣首家動漫店12月5日在台北北門商圈開幕，吸引大批玩家到場。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-10T03:00:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "北門商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "工商時報",
-     "url": "https://www.ctee.com.tw/news/20261210700209-439901",
-     "published_at": "2026-12-10T03:00:00+08:00"
-    },
-    {
-     "outlet": "經濟日報",
-     "url": "https://money.udn.com/money/story/5637/9922474",
-     "published_at": "2026-12-07T17:12:00+08:00"
-    },
-    {
-     "outlet": "壹電視",
-     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-05/2547186.html",
-     "published_at": "2026-12-05T19:59:00+08:00"
-    },
-    {
-     "outlet": "睿傳媒",
-     "url": "https://www.right-media.news/archives/249127",
-     "published_at": "2026-12-05T18:00:00+08:00"
-    },
-    {
-     "outlet": "商傳媒",
-     "url": "https://sunmedia.tw/news/collaborative/66CvdNfgDPQ01qa296sQ65f26c0lcUb5z1OKckTnupdJGyqV8FtLldhp8YmDI",
-     "published_at": "2026-12-05T14:58:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8B%95%E6%BC%AB%E8%BF%B7%E4%BE%86%E5%B0%8B%E5%AF%B6-bookoff%E5%8F%B0%E7%81%A3%E9%A6%96%E5%BA%97%E9%96%8B%E5%B9%95-%E9%80%B2%E9%A7%90%E5%8F%B0%E5%8C%97%E5%8C%97%E9%96%80%E5%95%86%E5%9C%88-065822222.html",
-     "published_at": "2026-12-05T14:58:00+08:00"
-    },
-    {
-     "outlet": "警政時報",
-     "url": "https://www.tcpttw.com/life/2026/12/05/346078/",
-     "published_at": "2026-12-05T14:47:00+08:00"
-    },
-    {
-     "outlet": "台灣民眾電子報",
-     "url": "https://allnews.tw/news/97857",
-     "published_at": "2026-12-05T00:00:00+08:00"
-    }
-   ],
-   "image": "https://images.ctee.com.tw/newsphoto/2026-12-10/1024/A18AA16_PictureItem_Clipping_02_3.jpg"
   },
   {
    "id": "20261209-taichung-happiness-video",
@@ -1121,31 +1277,6 @@
    "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/05185012/3974-1024x582.jpg"
   },
   {
-   "id": "20261207-qingguang-chuansheng",
-   "title": "晴光商圈私廚轉型牛肉麵館「川生渝味」開業",
-   "summary": "報導介紹晴光商圈的〈川生渝味經典牛肉麵〉，由私廚轉型為精品牛肉麵館，主打小火慢燉的牛肋條。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-07T07:03:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "晴光商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "工商時報",
-     "url": "https://www.ctee.com.tw/news/20261207700337-430901",
-     "published_at": "2026-12-07T07:03:00+08:00"
-    }
-   ],
-   "image": "https://images.ctee.com.tw/newsphoto/2026-12-07/1024/20261207700338.jpg"
-  },
-  {
    "id": "20261206-kinmen-shigang-cleanup",
    "title": "金門市港商圈辦理淨街活動，改善街道環境",
    "summary": "報導指金門市港商圈辦理淨街活動，改善商圈街道環境。",
@@ -1691,7 +1822,7 @@
     }
    ],
    "published_at": "2026-12-05T06:29:00+08:00",
-   "image": "https://ocacnews.net/storage/articleImages/20261208/M2_AFA1hKFYSjkupkLJsWzqiAC4tO8oc7jgsPai4TRK.jpg"
+   "image": "https://ocacnews.net/storage/articleImages/20261210/M2_nXisXgewqaOn3NAMAJjr1xgkbjB3nJzAstxnCaC8.jpg"
   },
   {
    "id": "20261205-wulai-oldstreet-quiet",
@@ -1741,7 +1872,8 @@
      "published_at": "2026-12-05T00:00:00+08:00"
     }
    ],
-   "admin_note": "深坑老街商圈為115年補助名單，活動公開報名，可作為執行佐證參考。"
+   "admin_note": "深坑老街商圈為115年補助名單，活動公開報名，可作為執行佐證參考。",
+   "image": "https://ocacnews.net/storage/articleImages/20261203/M2_3d4Z0Rdp1fkMTy3qz2REoqKKBYgiVD4qQHhYmQ2y.jpg"
   },
   {
    "id": "20261204-sanxia-changfu-light",
@@ -2138,7 +2270,7 @@
     }
    ],
    "admin_note": "西門町商圈為115年補助名單，地標大樓異動可能影響商圈人潮與店面，可留意後續變化。",
-   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/02/1796245106_94497.jpg"
+   "image": "https://annewsmedia.com/wp-content/uploads/2026/12/20261202-002.jpg"
   },
   {
    "id": "20261202-ximen-in89-vieshow",
@@ -3073,56 +3205,6 @@
     }
    ],
    "image": "https://ww2.money-link.com.tw/images/news/4/2.jpg"
-  },
-  {
-   "id": "20261127-hsinchu-oldcity-market",
-   "title": "新竹市「風漫遊 城有味」舊城成果市集12月6日登場",
-   "summary": "新竹市政府12月6日於新竹大遠百一樓廣場舉辦成果市集，集結20個特色攤位，搭配音樂演出與消費滿額兌換活動。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-11-27T21:11:00+08:00",
-   "cities": [
-    "新竹市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E7%AB%B9%E5%B8%82%E9%A2%A8%E6%BC%AB%E9%81%8A-%E5%9F%8E%E6%9C%89%E5%91%B3%E5%B8%82%E9%9B%86-12-6%E7%99%BB%E5%A0%B4-131138819.html",
-     "published_at": "2026-11-27T21:11:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E7%AB%B9%E5%B8%82-%E9%A2%A8%E6%BC%AB%E9%81%8A-%E5%9F%8E%E6%9C%89%E5%91%B3-%E6%88%90%E6%9E%9C%E5%B8%82%E9%9B%8612-6%E7%99%BB%E5%A0%B4-094234183.html",
-     "published_at": "2026-11-27T17:42:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261127774449",
-     "published_at": "2026-11-27T11:18:00+08:00"
-    },
-    {
-     "outlet": "LIFE 生活網",
-     "url": "https://life.tw/article/%E6%96%B0%E7%AB%B9%E5%B8%82%E8%88%89%E8%BE%A6-%E9%A2%A8%E6%BC%AB%E9%81%8A-%E5%9F%8E%E6%9C%89%E5%91%B3-%E6%88%90%E6%9E%9C%E5%B8%82%E9%9B%86-12%E6%9C%886%E6%97%A5%E7%99%BB%E5%A0%B4-3237541",
-     "published_at": "2026-11-27T10:59:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7324/9905119",
-     "published_at": "2026-11-27T09:59:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/postwrite/chi/451441",
-     "published_at": "2026-11-27T05:46:00+08:00"
-    },
-    {
-     "outlet": "勁報",
-     "url": "https://twpowernews.com/news_pagein.php?iType=1004&n_id=298315",
-     "published_at": "2026-11-27T00:00:00+08:00"
-    }
-   ],
-   "image": "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png"
   }
  ],
  "discussions": []
