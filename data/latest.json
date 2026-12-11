@@ -1,7 +1,58 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T12:18:11+08:00",
+ "generated_at": "2026-12-11T16:51:40+08:00",
  "items": [
+  {
+   "id": "20261211-kaohsiung-yuzhu-bar-noise",
+   "title": "高雄玉竹商圈酒吧深夜噪音擾民，里長向市府陳情",
+   "summary": "高雄新興區玉竹商圈轉型帶動夜間人潮，但部分酒吧深夜音樂與酒客喧嘩影響周邊住戶，玉衡里長表示曾多次陳情仍未改善，盼新市府處理。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-11T15:19:00+08:00",
+   "cities": [
+    "高雄市"
+   ],
+   "districts": [
+    {
+     "name": "玉竹商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261211701385-431401",
+     "published_at": "2026-12-11T15:19:00+08:00"
+    }
+   ],
+   "image": "https://images.ctee.com.tw/newsphoto/2026-12-11/1024/20261211701386.jpg"
+  },
+  {
+   "id": "20261211-dome-east-district-vacancy",
+   "title": "大巨蛋五大園區全面開園，東區商圈空租率降至個位數",
+   "summary": "台北大巨蛋五大園區開園並揭幕第二屆拾光祭搶攻耶誕跨年檔期，統計指大巨蛋賽事展演至9月底帶動東區商圈消費約32億元，商圈空租率降至個位數。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-11T15:00:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "東區商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "東區商圈為115年補助名單，報導指人潮回流、空租率下降，可留意活動成效與KPI參考。",
+   "sources": [
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7241/9934507",
+     "published_at": "2026-12-11T15:00:00+08:00"
+    }
+   ],
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35603493.jpg&M=1&s=Y&x=0&y=0&sw=1245&sh=830&exp=3600"
+  },
   {
    "id": "20261209-tainan-magic-xmas-crowd",
    "title": "臺南魔法聖誕節週末吸引4.5萬人次，大東橋商圈聖誕市集人潮擠爆",
@@ -150,6 +201,11 @@
      "outlet": "中華新聞雲",
      "url": "https://www.cdns.com.tw/articles/1503390",
      "published_at": "2026-12-10T14:03:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.msn.com/zh-tw/news/other/%E5%B1%B1%E9%82%8A%E5%AA%BD%E7%A5%9612%E6%97%A5%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97%E9%81%B6%E5%A2%83-%E4%B8%8B%E5%8D%881%E6%99%82%E8%B5%B7%E5%BD%88%E6%80%A7%E4%BA%A4%E7%AE%A1/ar-AA2jfXVs",
+     "published_at": "2026-12-10T00:00:00+08:00"
     }
    ],
    "image": "https://gcs.hakkanews.tw/2026/12/2026-12-10-file-1796897054.webp"
@@ -3107,26 +3163,6 @@
     }
    ],
    "image": "https://supertaste-images.tvbs.com.tw/api/v1/images/01a21d2fdc6f7090bc2c16ae44a824ba.jpg"
-  },
-  {
-   "id": "20261127-lalaport-kaohsiung",
-   "title": "三井 LaLaport 高雄預定2027年3月開幕，報導指將牽動商圈版圖",
-   "summary": "台灣三井不動產宣布南臺灣首座 LaLaport 預定2027年3月4日開幕，規模約6.2萬坪、263店，報導指將引發商圈洗牌。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-11-27T14:46:00+08:00",
-   "cities": [
-    "高雄市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "鑫台灣財經網",
-     "url": "https://3kingtw.com/5108/",
-     "published_at": "2026-11-27T14:46:00+08:00"
-    }
-   ],
-   "image": "https://3kingtw.com/wp-content/uploads/2026/11/649213c65e9a397.webp"
   }
  ],
  "discussions": []

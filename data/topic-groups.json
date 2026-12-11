@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-11T12:30:00+08:00",
+  "updated_at": "2026-12-11T17:00:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -10,7 +10,8 @@
           "note": "屏東地檢署因桶裝沙拉油供貨吃緊，啟動查緝民生犯罪聯繫平台主動稽查",
           "representative": "https://0916776467.posu.tw/uninews_view.php?new_sn=152549",
           "urls": [
-            "https://0916776467.posu.tw/uninews_view.php?new_sn=152549"
+            "https://0916776467.posu.tw/uninews_view.php?new_sn=152549",
+            "https://tw.news.yahoo.com/%E9%A4%90%E5%BB%B3%E5%96%8A%E8%B2%B7%E4%B8%8D%E5%88%B0%E6%B2%99%E6%8B%89%E6%B2%B9-%E5%B1%8F%E6%AA%A2%E7%8E%87%E9%9A%8A%E7%AA%81%E6%93%8A3%E5%A4%A7%E7%9B%A4%E5%95%86%E6%8A%93%E5%9B%A4%E8%B2%A8-073417883.html"
           ]
         },
         {
@@ -924,6 +925,23 @@
           "urls": [
             "https://news.ltn.com.tw/news/Yilan/paper/1781855"
           ]
+        },
+        {
+          "id": "20261211-hualien-prosecutor-oil",
+          "representative": "https://cnews.com.tw/250261211a04/",
+          "note": "花蓮地檢署聯合縣府稽查賣場，防範食用油囤積哄抬",
+          "urls": [
+            "https://cnews.com.tw/250261211a04/",
+            "https://www.hsnews.com.tw/lifestyle-and-community/hua-jian-shi-de-zou-fang-ge-mai-chang-yan-fang-shi-yong-you-pin-bu-fa-dun-ji-yu-hong-tai-wu-jia.html"
+          ]
+        },
+        {
+          "id": "20261211-taitung-prosecutor-oil",
+          "representative": "https://www.ettoday.net/news/20261211/3287197.htm",
+          "note": "台東地檢署啟動民生犯罪查緝平台，聯合稽查食用油供貨與價格",
+          "urls": [
+            "https://www.ettoday.net/news/20261211/3287197.htm"
+          ]
         }
       ],
       "exclude": [
@@ -1050,6 +1068,10 @@
         {
           "url": "https://news.tvbs.com.tw/health/4059880",
           "reason": "健康資訊（油品飽和脂肪），與油荒供貨議題無關"
+        },
+        {
+          "url": "https://www.travelnews.tw/news/tag/%E9%A3%9F%E7%94%A8%E6%B2%B9%E6%BC%B2%E5%83%B9/",
+          "reason": "標籤頁，非單篇新聞"
         }
       ]
     }
