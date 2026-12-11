@@ -1,17 +1,104 @@
 {
- "fetched_at": "2026-12-11T07:19:47+08:00",
+ "fetched_at": "2026-12-11T12:17:05+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 127,
-  "kept": 42,
-  "resolved": 42,
-  "items": 42,
+  "raw": 135,
+  "kept": 48,
+  "resolved": 47,
+  "items": 47,
   "resolve_this_run": {
-   "online": 4
-  }
+   "online": 9,
+   "error": 1,
+   "examples": [
+    "error:429"
+   ]
+  },
+  "dropped_old": [
+   "台北商圈空置率走低！劉佩真：遠東Garden City將考驗東區消費力（原文日期 2026-10-14）"
+  ]
  },
  "items": [
+  {
+   "title": "老街變身運動場！烈嶼長者玩出健康新活力",
+   "google_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HZVNqR2M2R3RBQ2dFMElZdXFSdlo5SG9XV2dYV0VUSG5RMGxHM3ZqbXhSakctM3RpSEc5eWpKUElpd3piOUxWRHMzdTdjMU9HQ2l1YzUyZnRLSHpjSWs0ZGZEaHM3WWxXbXVsUEI1VGtsRmNWZTVQUDN3OHk?oc=5",
+   "source": "金門GO資訊網",
+   "source_site": "https://www.gokinmentour.com",
+   "published_at": "2026-12-11T11:51+08:00",
+   "query": "老街",
+   "url": "https://www.gokinmentour.com/old-street-transforms-into-a-sports-ground/",
+   "resolved": true
+  },
+  {
+   "title": "鹿港中山路喝手搖也能吃鹹食 嚴選茶葉、手打檸檬搭牛肉捲 逛完老街順道外帶下午茶",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9icGFXUjVoWDhRYWxrSzIzc3hBdmptUGpmNHNxd3phMmZKbkpCSWZqcldpQmQwWGhOcHB3b192QnJTMFJNYWlieS1fOWxkSXFyX3c?oc=5",
+   "source": "蕃新聞",
+   "source_site": "https://n.yam.com",
+   "published_at": "2026-12-11T11:37+08:00",
+   "query": "老街",
+   "url": "https://n.yam.com/Article/20261211729403",
+   "resolved": true
+  },
+  {
+   "title": "台茂購物中心結合飯店，對周邊傳統百貨商圈是競爭還是合作？",
+   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3JfeUlIMjdnYkRMOTF1SHFEOVZpcWV5NHlDNlhfODBRS2tnTTZNUHNXWUIwaHF6TjFvd3FQeFJlcHAtT0dtWEpFM1c4TlhzRDFfUnJKaEVUd1Vtc2RTMDFIS0l4dHcyVFpqVi1wY1RySTZmeFZoU1Q0NXlrOWdTdDA5N3Axc04yY0l1UldpOXprVFE3X1dST0Q4WElZMmVUdU5rUWJWaGk?oc=5",
+   "source": "Bella.tw儂儂",
+   "source_site": "https://www.bella.tw",
+   "published_at": "2026-12-11T11:23+08:00",
+   "query": "商圈",
+   "url": "https://www.bella.tw/articles/aigc/answer/%E5%8F%B0%E8%8C%82%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83-58895305",
+   "resolved": true
+  },
+  {
+   "title": "九龍城亞皆老街天橋多車相撞 2人輕傷交通一度擠塞",
+   "google_url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOX21GVUZCN3pKZzlPVGRxNUpWQ3JIR0cwLW9TQm4yQkc4bUtkc0d4clBDekliVUNFOGppRWFGMG1HNlpnQ3NKUy1XTjY4d0o1Wk5sSll2S2JSSWxHSURINDhHd2tKbXNKcnBHZUdrS3RFSG5HTzdEc2lvTi04Nm51Sm85UFZQWGdkcDRCdnRxSC16eVdJMXYyR3lqa19oSUt2Vld1aHZZUXBOT2YzSi1RaXZJUV9HM0xFVmN4dFpJcV81a0ZQbDlST0lET3p3dUtiMmVDSngtM2k5QnZ5bjV5bE5DbFp3dzJSSzJhN21LSGw5Y3lwTzMxZFZ5OFlhbWxmWjJsU2NlRUM0RDFWZlZTTkkxTkc2V0NWckp6X0drbHJRam5fUnBBRVZNYTN6MjB2c2hlWTI1Q3VZNEh6QmFnTXNvRGlQcGZiXzNKS1JuWjhJaW82cVJiSzJyWGp1Y3Vxcmt5MWVKWlRncVRoZ3N4bQ?oc=5",
+   "source": "巴士的報",
+   "source_site": "https://www.bastillepost.com",
+   "published_at": "2026-12-11T10:51+08:00",
+   "query": "老街",
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOX21GVUZCN3pKZzlPVGRxNUpWQ3JIR0cwLW9TQm4yQkc4bUtkc0d4clBDekliVUNFOGppRWFGMG1HNlpnQ3NKUy1XTjY4d0o1Wk5sSll2S2JSSWxHSURINDhHd2tKbXNKcnBHZUdrS3RFSG5HTzdEc2lvTi04Nm51Sm85UFZQWGdkcDRCdnRxSC16eVdJMXYyR3lqa19oSUt2Vld1aHZZUXBOT2YzSi1RaXZJUV9HM0xFVmN4dFpJcV81a0ZQbDlST0lET3p3dUtiMmVDSngtM2k5QnZ5bjV5bE5DbFp3dzJSSzJhN21LSGw5Y3lwTzMxZFZ5OFlhbWxmWjJsU2NlRUM0RDFWZlZTTkkxTkc2V0NWckp6X0drbHJRam5fUnBBRVZNYTN6MjB2c2hlWTI1Q3VZNEh6QmFnTXNvRGlQcGZiXzNKS1JuWjhJaW82cVJiSzJyWGp1Y3Vxcmt5MWVKWlRncVRoZ3N4bQ?oc=5",
+   "resolved": false
+  },
+  {
+   "title": "九龍城亞皆老街天橋九車相撞　兩人傷",
+   "google_url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOQUo5ckNoWDdPS3d5WnZ6bmxYU2JickVYT3pZd0VyZUZEaWVkVFJfdGx0elljVzFBaU5leFMzTnQtaWpVRmRTdVZnRnRpUjE0VGtVUXdUQWl0X3IzdmtZd3hmYjJQeW9vMkNPdTRJUzdvSWhFbjV6TnYxMXd6REtPcjhUOVIxSlNiN1NRY2VyTWZQQVZwTVdWWTA2ZkxTRE1EREo1cEN2cmxuMUs5Q1NCdjdpemZBNVF4RjloQmdHZjdvTk9QN3V2SlRDQWNuMk9acVJJbkFtRzlSMUFXZDNENndjUTFWODdJUEZuX2hsbVdqSG55Z0VaVTItSUNPV3JrN0RSaHJ6WFBfcVJlWTZQN1plS0szME1hUlhYaHNqeXB0MFFJYzFwYtIBjAFBVV95cUxQc3doQmFCME9JSUlDZndfUDZZZ1VqM0YwYk9JY180NFJ5aTdWTWlOZXdzcTZSdVhQNGxHWU5fVDBRYkdVSDczNzhzUklQeW81SWg3WlZBTWNvQlV4RnJlYlMyRElUbGxQWlZJSktaSFZqSVhFZkpKdzBUSzlxa2hyUHdvZVJIVlQ5enVEMg?oc=5",
+   "source": "singtao.ca",
+   "source_site": "https://www.singtao.ca",
+   "published_at": "2026-12-11T10:25+08:00",
+   "query": "老街",
+   "url": "https://www.singtao.ca/7708995/2026-12-10/news-%E4%B9%9D%E9%BE%8D%E5%9F%8E%E4%BA%9E%E7%9A%86%E8%80%81%E8%A1%97%E5%A4%A9%E6%A9%8B%E4%B9%9D%E8%BB%8A%E7%9B%B8%E6%92%9E%E3%80%80%E5%85%A9%E4%BA%BA%E5%82%B7/",
+   "resolved": true
+  },
+  {
+   "title": "亞皆老街天橋7車相撞 2人受傷肇事原因待查",
+   "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNElYVWl2OUtQQ01oS3JoWUt5dXd0aG56bHNzNDFPMjJUZnBNYmw1YmpEaEhVQzh0eFpRNkNZWFVBTHpRemNvcWFtTDBfVWMxUHViM2VOYnEwM2tCOTcwU1dqNkVIeFNtUVJyTmp5S0xNdE1ldmx3SEhIZjRpMk13dFByVXQ2OUltWVg0?oc=5",
+   "source": "on.cc東網",
+   "source_site": "https://hk.on.cc",
+   "published_at": "2026-12-11T10:10+08:00",
+   "query": "老街",
+   "url": "https://hk.on.cc/hk/bkn/cnt/news/20261211/bkn-20261211091618677-1211_00822_001.html",
+   "resolved": true
+  },
+  {
+   "title": "九龍城亞皆老街多車相撞 據報至少2傷",
+   "google_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoVXNwbnJhUmw2azQ3VkR4WkNZbmUxUk44OXBkS3U3Z0JROTJfM2tYcDRPOVpTSVJNZ0RTVURBbndhTFdESFI1MG9uZVFETF9CQjdvMlphTXRvUDdhYTVhVEFwdTBTdURQOE5ySDh0NHAzSUJOLXlnd19B?oc=5",
+   "source": "dotdotnews",
+   "source_site": "https://www.dotdotnews.com",
+   "published_at": "2026-12-11T09:46+08:00",
+   "query": "老街",
+   "url": "https://www.dotdotnews.com/a/202612/11/AP6b1b5613e4b076e7d5729150.html",
+   "resolved": true
+  },
+  {
+   "title": "九龍城亞皆老街4車連環相撞釀兩傷 往旺角方向行車天橋擠塞",
+   "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52SGFXYkdZZmFRZGdQZjhKS0RudjBMb0p6cWhlc0tEc0otbGhxdUpya1ZhcTVqZm1MTy1RLVZmVTlRN1NQOU9GLWtDRkhCQQ?oc=5",
+   "source": "香港01",
+   "source_site": "https://www.hk01.com",
+   "published_at": "2026-12-11T09:23+08:00",
+   "query": "老街",
+   "url": "https://www.hk01.com/article/60420648",
+   "resolved": true
+  },
   {
    "title": "台南新化街役場古蹟餐坊｜在歷史建築裡享用排餐，順遊新化老街",
    "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YdDczS2t0WVozaEl6eUN6dDZwekR4UkwyTWpPTW9XSVVta0ZlUWpJeHl1cV9sMnNqOVRXTkl1NHoyT3RINTVhZVpxUThOQQ?oc=5",
@@ -90,16 +177,6 @@
    "published_at": "2026-12-10T17:11+08:00",
    "query": "老街",
    "url": "https://www.cna.com.tw/news/aloc/202612100232.aspx",
-   "resolved": true
-  },
-  {
-   "title": "台北站前商圈，臺北市逐小时天气预报",
-   "google_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkJ1YlROM0J5Tko3LS1XOG90MDBQTWpiVnBoNkxOR0h5Yy11cVRxLUI3MVAzWGxSMTUxWDYyZ0pDZVpQQ2dyUU1zTTE0T3hzLVBYMUs2ZWo3aTRWV0IyeU9TNzZGb2FkMnp4cENsc0dFbUdOM0RKSm9Zajdhd2p5SEFvc0Y3T29jWjR2TE1VRDR0WDJFWjZzaGlOU3VKRHZ2Y0VCdEo1aEVxejJtX3pUOWU5WV9CQzdERlE?oc=5",
-   "source": "SpaceRef",
-   "source_site": "https://www.spaceref.com",
-   "published_at": "2026-12-10T16:02+08:00",
-   "query": "商圈",
-   "url": "https://www.spaceref.com/%E5%A4%A9%E6%B0%A3/%E8%87%BA%E7%81%A3/%E5%8F%B0%E5%8C%97%E7%AB%99%E5%89%8D%E5%95%86%E5%9C%88/",
    "resolved": true
   },
   {
@@ -273,16 +350,6 @@
    "resolved": true
   },
   {
-   "title": "台南中西區半日散步：從老街走進南埕衖事的白色垂直巷弄",
-   "google_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43NDNaYnFwSy1Ucm5fSlJHTEtVLTA3bXkydzlGNldPNFdpVnptc0xfNXRvbDEyTkJjUm5nTjFQaS12a01fYWJj?oc=5",
-   "source": "輕旅行",
-   "source_site": "https://travel.yam.com",
-   "published_at": "2026-12-09T21:33+08:00",
-   "query": "老街",
-   "url": "https://travel.yam.com/post/2524",
-   "resolved": true
-  },
-  {
    "title": "臺南魔法聖誕節週末吸引4.5萬人次！超過200攤聖誕市集進駐 親子家庭擠爆大東橋商圈",
    "google_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9HazBsNHpFWlBWZ1ZQZjYxamQ0UGNoV3NFN0hRVGtlMEJBd0VlN3d6cm83aDNXX3M4R0hlVzNIMmluZw?oc=5",
    "source": "墨新聞-MORE News",
@@ -320,6 +387,16 @@
    "published_at": "2026-12-09T17:02+08:00",
    "query": "商圈",
    "url": "https://woman.udn.com/woman/story/123162/9921531?from=udn-listnews_ch4087",
+   "resolved": true
+  },
+  {
+   "title": "台鐵精華物件公開招商！高雄車站旅館大樓營運移轉案實現「住宿一站式服務」重新活絡站前商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMizANBVV95cUxNbHdqd0UzSDIwNkNvazdHdFJiRlRJNEpNRUphSlNEbFlzT1BNSGVnNDZWMGlUcUZTVGd0THZsUUlNQWRabXBfMi1XeS1zRmExTU01Q21FVlhtdHVIZGhOWnd4SUI4ZWZBNkd5UWdvY21FTjAzbUllbllJNVBVc3ZQRkdBOVEweEVQZU1OMzBoZGcybnlZRVhYOHg5U3pvV0RENW1EaUdhQTg1enVPdlU0ekpXM0VYMjZxSDBla1E3bS1JY0JIWXBFOFBSYlJiLVhIVnk5MWtYbWRhNGoxeWljMnR5SkNVU0VncUhBWWdOVmlBVEZvRVlwc3RzVDg1UW56S2RqczYwMFMwMUFmemRjZmFVaWVqWTY2OEJQZXdIaFJiUmhWNlZ0bW02UHpEamlMalEzMm8tTjVyclVPMGs2OFhwM0ltTTE0Vl9DOHh4OWpqbTRoVEdoNUdOSzdKaGhfSnNlWV82b0k2Zm1kd29YcWg0MThYRlMteEFDU2lPc2MxUUFMSzBoSnlrX1RsNWpJZ0FWeXloVE1SOFdhY2xVcC1tV2ZmemxsZmhFLVJqQV8yODg2RGpFQThIUGV6SHdMRmRIc1RCZXAwUWJU?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-09T16:34+08:00",
+   "query": "商圈",
+   "url": "https://tw.news.yahoo.com/%E5%8F%B0%E9%90%B5%E7%B2%BE%E8%8F%AF%E7%89%A9%E4%BB%B6%E5%85%AC%E9%96%8B%E6%8B%9B%E5%95%86-%E9%AB%98%E9%9B%84%E8%BB%8A%E7%AB%99%E6%97%85%E9%A4%A8%E5%A4%A7%E6%A8%93%E7%87%9F%E9%81%8B%E7%A7%BB%E8%BD%89%E6%A1%88-%E5%AF%A6%E7%8F%BE-%E4%BD%8F%E5%AE%BF-%E7%AB%99%E5%BC%8F%E6%9C%8D%E5%8B%99-083400376.html",
    "resolved": true
   },
   {
@@ -393,6 +470,16 @@
    "resolved": true
   },
   {
+   "title": "南台南副都心雙商圈成形 鐵道經濟與賣場帶動房市成長",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNaEtPQU1wdWxzSEpHdWtEaUdaZzBJV3pMOXBMRXFTSS1qcGphZXF2cHM2Y1RBNXZBbkpBemJHbl9PNU1yd0Q3Z254LWF4RlhQcnc?oc=5",
+   "source": "中華新聞雲／中華日報",
+   "source_site": "https://www.cdns.com.tw",
+   "published_at": "2026-12-09T12:21+08:00",
+   "query": "商圈",
+   "url": "https://www.cdns.com.tw/articles/1502838",
+   "resolved": true
+  },
+  {
    "title": "影/日本排華升溫？陸婦橫濱商店街遭暴打 陸使館要求嚴懲",
    "google_url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxORFprSzRWZGtqZHcxOUpUaVRQT3RtYUlESDdtcF9QTzRDX2RuczNaMVQxbVdtTkZtcjBfQlFVb2FzS2kyMWpEc0RUWmhlZGdqN0xGbGRQRnotNXRTQm5PUi1YSmdha3U0WHZwOVAyWTdrR3lDVFo0TnA4NUx4YnF6N2dFT084N2ZYV3FydUp4cE9qQ3d6MXBxS0ZJOUpFUkdxMTQtOWtTVzVaOTZHNWlPc3lsQ3JSNXlUcjZjcnpLbHFGSXdkTU9YekwzN01sZVl4N0pmRW5FcXFjVmd2bk12TkdNbWZFUmZHbDVYQk4xQ1NqbWNOQUtpREJpeThqbHdDbndZT1lVNlowb0o2MW0xU0pJWXJoV3FDekkxVVdGM2NMRGtMUGV5dkVoSTZJdUV2VXl2dFVITEZrM0dTc1JNQlpld1p0WHlxclRXcTZoWktmVE9FZ2tfMDNCbDlHaUVfRnJpV1JjcDExNldGSlZMZVJKTGVqdEk?oc=5",
    "source": "Yahoo新聞",
@@ -400,36 +487,6 @@
    "published_at": "2026-12-09T12:20+08:00",
    "query": "商店街",
    "url": "https://tw.news.yahoo.com/%E5%BD%B1-%E6%97%A5%E6%9C%AC%E6%8E%92%E8%8F%AF%E5%8D%87%E6%BA%AB-%E9%99%B8%E5%A9%A6%E6%A9%AB%E6%BF%B1%E5%95%86%E5%BA%97%E8%A1%97%E9%81%AD%E6%9A%B4%E6%89%93-%E9%99%B8%E4%BD%BF%E9%A4%A8%E8%A6%81%E6%B1%82%E5%9A%B4%E6%87%B2-041508503.html",
-   "resolved": true
-  },
-  {
-   "title": "南台南副都心雙商圈成形 鐵道經濟與賣場帶動房市成長",
-   "google_url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPS3RLVFpVSnNVcGpmRXp3elZqSnBkSlh3TGJBeXNKdmJjU2JvWnkxRmVXNXhJVXpBcXJlXzJpbmk5dEE3cGsyckFFeGkzcE1tSXloRGNUYmZrWk0zbXVwOElJRGs1X3lTRWdSYnF0RkF6bHhLMmVyeDE4S0JTSlpyNDVkX0FXT25zYWNjUmlfa1ZRbklmWmlLTXpUWV80aFd2aUw2SF93SmZ3S01GVUFfdFpSZEIxa3VlQTZLd2hKOHpqcld3QkFGaVBYbWx6aXhfNm95Qy1OLW1rRl9KdEV2MnpwWnF2Qzg4TDZVVlVSNkNtaGdvRlc3NXBBZHYtWmkzRzNCLURPVDRoTVBQRi02U2Z0Y2d4ZDMwNTBjTi1Qbk9ZcXNYcU9NcExIeTVXVkl0Y183TWt6YnlGek9rUTR2b0ZTejNOWWt1Vl92eF8zaWV1endHWW9pWjZraFhpT193bEYza000UlBKdVdsMVFsVFkwczM?oc=5",
-   "source": "Yahoo新聞",
-   "source_site": "https://tw.news.yahoo.com",
-   "published_at": "2026-12-09T12:00+08:00",
-   "query": "商圈",
-   "url": "https://tw.news.yahoo.com/%E5%8D%97%E5%8F%B0%E5%8D%97%E5%89%AF%E9%83%BD%E5%BF%83%E9%9B%99%E5%95%86%E5%9C%88%E6%88%90%E5%BD%A2-%E9%90%B5%E9%81%93%E7%B6%93%E6%BF%9F%E8%88%87%E8%B3%A3%E5%A0%B4%E5%B8%B6%E5%8B%95%E6%88%BF%E5%B8%82%E6%88%90%E9%95%B7-035112626.html",
-   "resolved": true
-  },
-  {
-   "title": "東京女大生落軌後又傳暴力！61歲陸婦橫濱商店街遭陌生男追打",
-   "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82bjZKS1hNM1NoTGdaX3I5UjdqN3A0aDJCUWZpb3g3bWxNd29OalE5RG13MUZ2cEx4dm1ub3RLdU1oWWlKWTdQZ19YUm5YZjg?oc=5",
-   "source": "TVBS新聞",
-   "source_site": "https://news.tvbs.com.tw",
-   "published_at": "2026-12-09T10:19+08:00",
-   "query": "商店街",
-   "url": "https://news.tvbs.com.tw/world/4062738",
-   "resolved": true
-  },
-  {
-   "title": "沖繩那霸國際通附近失火 商店街煙霧瀰漫 遊客撤離",
-   "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tMkZ3U3BZSnVicGhucF9JUTJ0T3k0eFlaelRWM0hlZllZMllLcUdCVUIwOFc5MEtUUGtyRmJqQ1d5NXZyUTltN2dlNkkzaThNYi01U3I4ZE1TQWJycGk5UNIBZkFVX3lxTE0yZGRQQW96bkxYaFV0eVV0SHZuU3RCMUdlSm9KZmN1UHBsaTJIRU1ZS1JucFVOZ2ZYQnlIZXJQY2lsdXRjaGJuRUtTNXlJQnlxWDB4SGNzRE5va0Jfc0xkdDFYMXI3dw?oc=5",
-   "source": "新唐人電視台",
-   "source_site": "https://www.ntdtv.com",
-   "published_at": "2026-12-09T07:29+08:00",
-   "query": "商店街",
-   "url": "https://www.ntdtv.com/b5/2026/12/08/a104157278.html",
    "resolved": true
   }
  ]
