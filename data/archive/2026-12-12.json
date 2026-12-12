@@ -743,6 +743,167 @@
    ],
    "discussions_added": 0,
    "discussions_updated": 0
+  },
+  {
+   "at": "2026-12-12T20:50:35+08:00",
+   "added": 2,
+   "merged": 2,
+   "items": [
+    {
+     "id": "20261212-bus968-969-xinyi",
+     "title": "快速公車968、969啟用，串聯台北信義商圈與新北坪林、宜蘭礁溪",
+     "summary": "新北市交通局表示，12日起新增968「松德─坪林」與969「坪林─礁溪」快速公車，串聯信義商圈、坪林與礁溪。",
+     "category": "營運與政策",
+     "alert": null,
+     "published_at": "2026-12-12T13:09:00+08:00",
+     "cities": [
+      "台北市",
+      "新北市"
+     ],
+     "districts": [
+      {
+       "name": "信義商圈",
+       "priority": false
+      }
+     ],
+     "sources": [
+      {
+       "outlet": "CMoney",
+       "url": "https://www.cmoney.tw/forum/article/191279720",
+       "published_at": "2026-12-12T13:09:00+08:00"
+      },
+      {
+       "outlet": "自由時報",
+       "url": "https://news.ltn.com.tw/news/life/breakingnews/5670767",
+       "published_at": "2026-12-12T13:07:00+08:00"
+      }
+     ],
+     "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/5670767_1_1.jpg"
+    },
+    {
+     "id": "20261211-dome-east-district-vacancy",
+     "title": "大巨蛋五大園區全面開園，東區商圈空租率降至個位數",
+     "summary": "台北大巨蛋五大園區開園並揭幕第二屆拾光祭搶攻耶誕跨年檔期，統計指大巨蛋賽事展演至9月底帶動東區商圈消費約32億元，商圈空租率降至個位數。",
+     "category": "商圈動向",
+     "alert": null,
+     "published_at": "2026-12-12T01:34:00+08:00",
+     "cities": [
+      "台北市"
+     ],
+     "districts": [
+      {
+       "name": "東區商圈",
+       "priority": true
+      }
+     ],
+     "admin_note": "東區商圈為115年補助名單，報導指人潮回流、空租率下降，可留意活動成效與KPI參考。",
+     "sources": [
+      {
+       "outlet": "CMoney",
+       "url": "https://www.cmoney.tw/forum/article/191274926",
+       "published_at": "2026-12-12T01:34:00+08:00"
+      },
+      {
+       "outlet": "聯合新聞網",
+       "url": "https://udn.com/news/story/7241/9935341",
+       "published_at": "2026-12-12T00:32:00+08:00"
+      },
+      {
+       "outlet": "經濟日報",
+       "url": "https://money.udn.com/money/story/10871/9935341",
+       "published_at": "2026-12-12T00:32:00+08:00"
+      },
+      {
+       "outlet": "聯合新聞網",
+       "url": "https://udn.com/news/story/7323/9935218",
+       "published_at": "2026-12-12T00:13:00+08:00"
+      },
+      {
+       "outlet": "中央社好生活",
+       "url": "https://howlife.cna.com.tw/local/20261211s005.aspx",
+       "published_at": "2026-12-11T17:41:00+08:00"
+      },
+      {
+       "outlet": "聯合新聞網",
+       "url": "https://udn.com/news/story/7241/9934507",
+       "published_at": "2026-12-11T15:00:00+08:00"
+      },
+      {
+       "outlet": "經濟日報",
+       "url": "https://money.udn.com/money/story/122328/9934507",
+       "published_at": "2026-12-11T15:00:00+08:00"
+      },
+      {
+       "outlet": "聯合新聞網",
+       "url": "https://udn.com/news/story/7241/9934315",
+       "published_at": "2026-12-11T13:44:00+08:00"
+      },
+      {
+       "outlet": "經濟日報",
+       "url": "https://money.udn.com/money/story/5612/9934315",
+       "published_at": "2026-12-11T13:44:00+08:00"
+      },
+      {
+       "outlet": "人間福報",
+       "url": "https://www.merit-times.com.tw/NewsPage.aspx?unid=948304",
+       "published_at": "2026-12-11T00:00:00+08:00"
+      }
+     ],
+     "image": "https://image.cmoney.tw/attachment/blog/1797004800/810e1059-544f-4e18-bdc3-b8439bf9f241.jpg"
+    },
+    {
+     "id": "20261212-sanyi-shengxing-facade",
+     "title": "苗栗三義勝興老街景觀立面再造工程啟動，重塑客庄風貌",
+     "summary": "自由時報報導，三義勝興老街景觀立面再造工程啟動，目標重塑客庄風采。",
+     "category": "活動與街區",
+     "alert": null,
+     "published_at": "2026-12-12T18:38:00+08:00",
+     "cities": [
+      "苗栗縣"
+     ],
+     "districts": [],
+     "sources": [
+      {
+       "outlet": "自由時報",
+       "url": "https://news.ltn.com.tw/news/life/breakingnews/5671049",
+       "published_at": "2026-12-12T18:38:00+08:00"
+      }
+     ],
+     "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/5671049_1_1.jpg"
+    },
+    {
+     "id": "20261210-taichung-shopfest-daya",
+     "title": "臺中購物節12日前進大雅，現場抽出第4台百萬純電車",
+     "summary": "2026臺中購物節開跑以來大雅已陸續開出百萬現金與機票大獎，12日活動移師大雅，將現場抽出第4台百萬純電車。",
+     "category": "活動與街區",
+     "alert": null,
+     "published_at": "2026-12-12T17:52:00+08:00",
+     "cities": [
+      "台中市"
+     ],
+     "districts": [],
+     "sources": [
+      {
+       "outlet": "臺中市政府",
+       "url": "https://www.taichung.gov.tw/3430749/post",
+       "published_at": "2026-12-12T17:52:00+08:00"
+      },
+      {
+       "outlet": "墨新聞",
+       "url": "https://more-news.tw/789802/",
+       "published_at": "2026-12-10T15:05:00+08:00"
+      },
+      {
+       "outlet": "蕃新聞",
+       "url": "https://n.yam.com/Article/20261210639419",
+       "published_at": "2026-12-10T14:32:00+08:00"
+      }
+     ],
+     "image": "https://more-news.tw/more-news-media/2026/12/1-134.jpg"
+    }
+   ],
+   "discussions_added": 0,
+   "discussions_updated": 0
   }
  ]
 }

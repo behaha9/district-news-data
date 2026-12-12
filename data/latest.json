@@ -1,7 +1,88 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T16:52:08+08:00",
+ "generated_at": "2026-12-12T20:50:35+08:00",
  "items": [
+  {
+   "id": "20261212-sanyi-shengxing-facade",
+   "title": "苗栗三義勝興老街景觀立面再造工程啟動，重塑客庄風貌",
+   "summary": "自由時報報導，三義勝興老街景觀立面再造工程啟動，目標重塑客庄風采。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-12T18:38:00+08:00",
+   "cities": [
+    "苗栗縣"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5671049",
+     "published_at": "2026-12-12T18:38:00+08:00"
+    }
+   ],
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/5671049_1_1.jpg"
+  },
+  {
+   "id": "20261210-taichung-shopfest-daya",
+   "title": "臺中購物節12日前進大雅，現場抽出第4台百萬純電車",
+   "summary": "2026臺中購物節開跑以來大雅已陸續開出百萬現金與機票大獎，12日活動移師大雅，將現場抽出第4台百萬純電車。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-12T17:52:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "臺中市政府",
+     "url": "https://www.taichung.gov.tw/3430749/post",
+     "published_at": "2026-12-12T17:52:00+08:00"
+    },
+    {
+     "outlet": "墨新聞",
+     "url": "https://more-news.tw/789802/",
+     "published_at": "2026-12-10T15:05:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261210639419",
+     "published_at": "2026-12-10T14:32:00+08:00"
+    }
+   ],
+   "image": "https://more-news.tw/more-news-media/2026/12/1-134.jpg"
+  },
+  {
+   "id": "20261212-bus968-969-xinyi",
+   "title": "快速公車968、969啟用，串聯台北信義商圈與新北坪林、宜蘭礁溪",
+   "summary": "新北市交通局表示，12日起新增968「松德─坪林」與969「坪林─礁溪」快速公車，串聯信義商圈、坪林與礁溪。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-12T13:09:00+08:00",
+   "cities": [
+    "台北市",
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "信義商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "CMoney",
+     "url": "https://www.cmoney.tw/forum/article/191279720",
+     "published_at": "2026-12-12T13:09:00+08:00"
+    },
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5670767",
+     "published_at": "2026-12-12T13:07:00+08:00"
+    }
+   ],
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/5670767_1_1.jpg"
+  },
   {
    "id": "20261210-tamsui-shanbian-mazu",
    "title": "山邊媽祖12日遶境淡水老街，中正路老街等路段下午彈性交管",
@@ -611,31 +692,6 @@
     }
    ],
    "image": "https://images.storm.mg/cloud/14acc124d23fd352096390947b4b6cd46293aa4e.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F247480%2F20170404-031147_U6571_M264942_a5f0.JPG&g=sm&h=900&resize=fill&w=1600&format=jpg"
-  },
-  {
-   "id": "20261210-taichung-shopfest-daya",
-   "title": "臺中購物節12日前進大雅，現場抽出第4台百萬純電車",
-   "summary": "2026臺中購物節開跑以來大雅已陸續開出百萬現金與機票大獎，12日活動移師大雅，將現場抽出第4台百萬純電車。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-10T15:05:00+08:00",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "墨新聞",
-     "url": "https://more-news.tw/789802/",
-     "published_at": "2026-12-10T15:05:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261210639419",
-     "published_at": "2026-12-10T14:32:00+08:00"
-    }
-   ],
-   "image": "https://more-news.tw/more-news-media/2026/12/1-134.jpg"
   },
   {
    "id": "20261210-fenqihu-oldstreet-crowd",
@@ -3177,56 +3233,6 @@
     }
    ],
    "image": "https://today-obs.line-scdn.net/0hhGBmmHQ9N2h_FCoEy8pIP0dCOxlMci1hXXp6XFpEbllaOCM3RyZkC1MdbERbIXhqX3QoDA0QPV8FJXVqRQ/w1200"
-  },
-  {
-   "id": "20261127-ipassmoney-kaohsiung-voucher",
-   "title": "一卡通協助高雄發放數位券，5天發出4萬張引導人潮至商圈",
-   "summary": "報導指一卡通 iPASS MONEY 配合大型演唱會協助高市府發放數位券，引導人流至周邊商圈消費，5天發出4萬張。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-11-28T19:40:00+08:00",
-   "cities": [
-    "高雄市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "今傳媒",
-     "url": "https://focusnews.com.tw/2026/11/736606/?amp=1",
-     "published_at": "2026-11-28T19:40:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261128202532",
-     "published_at": "2026-11-28T19:40:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261128199565",
-     "published_at": "2026-11-28T15:50:00+08:00"
-    },
-    {
-     "outlet": "今傳媒 JNEWS",
-     "url": "https://focusnews.com.tw/2026/11/736606/",
-     "published_at": "2026-11-28T00:00:00+08:00"
-    },
-    {
-     "outlet": "天天上新聞",
-     "url": "https://mknews.com.tw/2026/11/1025638/",
-     "published_at": "2026-11-28T00:00:00+08:00"
-    },
-    {
-     "outlet": "自由時報",
-     "url": "https://ec.ltn.com.tw/article/breakingnews/5655443",
-     "published_at": "2026-11-27T16:19:00+08:00"
-    },
-    {
-     "outlet": "自由時報",
-     "url": "https://stock.ltn.com.tw/article/1l7860txncze",
-     "published_at": "2026-11-27T16:19:00+08:00"
-    }
-   ],
-   "image": "https://focusnews.com.tw/wp-content/uploads/2026/11/1457853.jpg"
   }
  ],
  "discussions": []

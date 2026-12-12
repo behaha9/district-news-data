@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-12T17:05:00+08:00",
+  "updated_at": "2026-12-12T21:30:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -12,7 +12,8 @@
           "urls": [
             "https://www.chinatimes.com/realtimenews/20261211003791-260402?ctrack=pc_main_rtime_p03",
             "https://tw.news.yahoo.com/%E8%BF%BD%E6%9F%A5%E9%A3%9F%E7%94%A8%E6%B2%B9%E6%BC%B2%E5%83%B9%E7%9C%9F%E7%9B%B8-%E6%BE%8E%E6%B9%96%E6%AA%A2%E8%AD%A6%E6%B6%88%E7%AA%81%E8%A5%B2%E7%9B%A4%E5%95%86%E6%B8%85%E5%80%89%E5%BA%AB-124435045.html",
-            "https://news.ltn.com.tw/news/society/breakingnews/5670270"
+            "https://news.ltn.com.tw/news/society/breakingnews/5670270",
+            "https://today.line.me/tw/v3/posts/list/article/BE5M95W"
           ]
         },
         {
