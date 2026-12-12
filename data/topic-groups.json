@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-12T07:40:00+08:00",
+  "updated_at": "2026-12-12T12:45:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -791,7 +791,8 @@
             "https://news.ebc.net.tw/news/business/584385",
             "https://tw.news.yahoo.com/%E5%A4%A7%E6%A1%B6%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B41300%E5%85%83%E5%8D%93%E6%8F%86%E5%96%8A%E6%9F%A5-%E7%B6%93%E6%BF%9F%E9%83%A8-%E5%B7%B2%E6%8E%8C%E6%8F%A1%E5%83%B9%E6%A0%BC%E7%95%B0%E5%B8%B8%E5%BB%A0%E5%95%86-102426684.html",
             "https://today.line.me/tw/v3/posts/list/article/PGYroy7",
-            "https://today.line.me/tw/v3/article/Yark2vQ"
+            "https://today.line.me/tw/v3/article/Yark2vQ",
+            "https://news.pchome.com.tw/living/taiwanhot/20261207/index-79664660096278221009.html"
           ]
         },
         {
@@ -817,7 +818,8 @@
             "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B41400%E5%85%83-%E9%A4%90%E9%A3%B2%E5%87%8D%E6%9C%AA%E6%A2%9D-%E5%85%AC%E5%B9%B3%E6%9C%83-%E6%B3%95%E5%8B%99%E9%83%A8%E8%BF%BD%E6%9F%A5-103104541.html",
             "https://www.nownews.com/news/6899227",
             "https://today.line.me/tw/v3/posts/list/article/kE199Jw",
-            "https://today.line.me/tw/v3/article/peMGLe6"
+            "https://today.line.me/tw/v3/article/peMGLe6",
+            "https://today.line.me/tw/v3/article/kE199Jw"
           ],
           "note": "桶裝沙拉油傳漲至1400～1450元，經長稱與掌握價格有落差，公平會與法務部追查"
         },
@@ -974,6 +976,14 @@
           "representative": "https://tw.news.yahoo.com/%E7%A9%A9%E4%BD%8F%E9%A3%9F%E7%94%A8%E6%B2%B9%E5%83%B9%E6%A0%BC-%E6%8A%95%E6%AA%A2%E5%B8%B6%E9%9A%8A%E7%AA%81%E6%93%8A%E8%B3%A3%E5%A0%B4%E9%98%B2%E4%B8%8D%E6%B3%95%E6%A5%AD%E8%80%85%E7%99%BC%E7%81%BD%E9%9B%A3%E8%B2%A1-074631215.html",
           "urls": [
             "https://tw.news.yahoo.com/%E7%A9%A9%E4%BD%8F%E9%A3%9F%E7%94%A8%E6%B2%B9%E5%83%B9%E6%A0%BC-%E6%8A%95%E6%AA%A2%E5%B8%B6%E9%9A%8A%E7%AA%81%E6%93%8A%E8%B3%A3%E5%A0%B4%E9%98%B2%E4%B8%8D%E6%B3%95%E6%A5%AD%E8%80%85%E7%99%BC%E7%81%BD%E9%9B%A3%E8%B2%A1-074631215.html"
+          ]
+        },
+        {
+          "id": "20261211-kinmen-inspect-oil",
+          "representative": "https://today.line.me/tw/v3/article/PGYkWX5",
+          "note": "金門檢警調突擊賣場，緊盯食用油庫存、嚴防囤積",
+          "urls": [
+            "https://today.line.me/tw/v3/article/PGYkWX5"
           ]
         }
       ],
