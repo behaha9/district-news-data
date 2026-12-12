@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T20:50:35+08:00",
+ "generated_at": "2026-12-13T07:18:47+08:00",
  "items": [
   {
    "id": "20261212-sanyi-shengxing-facade",
@@ -8,7 +8,7 @@
    "summary": "自由時報報導，三義勝興老街景觀立面再造工程啟動，目標重塑客庄風采。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-12T18:38:00+08:00",
+   "published_at": "2026-12-13T05:30:00+08:00",
    "cities": [
     "苗栗縣"
    ],
@@ -16,11 +16,52 @@
    "sources": [
     {
      "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/amp/news/life/paper/1782051",
+     "published_at": "2026-12-13T05:30:00+08:00"
+    },
+    {
+     "outlet": "自由時報",
      "url": "https://news.ltn.com.tw/news/life/breakingnews/5671049",
      "published_at": "2026-12-12T18:38:00+08:00"
     }
    ],
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/5671049_1_1.jpg"
+   "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png"
+  },
+  {
+   "id": "20261212-bus968-969-xinyi",
+   "title": "快速公車968、969啟用，串聯台北信義商圈與新北坪林、宜蘭礁溪",
+   "summary": "新北市交通局表示，12日起新增968「松德─坪林」與969「坪林─礁溪」快速公車，串聯信義商圈、坪林與礁溪。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-13T05:30:00+08:00",
+   "cities": [
+    "台北市",
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "信義商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/life/paper/1782031",
+     "published_at": "2026-12-13T05:30:00+08:00"
+    },
+    {
+     "outlet": "CMoney",
+     "url": "https://www.cmoney.tw/forum/article/191279720",
+     "published_at": "2026-12-12T13:09:00+08:00"
+    },
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5670767",
+     "published_at": "2026-12-12T13:07:00+08:00"
+    }
+   ],
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/13/63.jpg"
   },
   {
    "id": "20261210-taichung-shopfest-daya",
@@ -28,12 +69,17 @@
    "summary": "2026臺中購物節開跑以來大雅已陸續開出百萬現金與機票大獎，12日活動移師大雅，將現場抽出第4台百萬純電車。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-12T17:52:00+08:00",
+   "published_at": "2026-12-12T21:01:00+08:00",
    "cities": [
     "台中市"
    ],
    "districts": [],
    "sources": [
+    {
+     "outlet": "墨新聞",
+     "url": "https://more-news.tw/791753/",
+     "published_at": "2026-12-12T21:01:00+08:00"
+    },
     {
      "outlet": "臺中市政府",
      "url": "https://www.taichung.gov.tw/3430749/post",
@@ -50,38 +96,7 @@
      "published_at": "2026-12-10T14:32:00+08:00"
     }
    ],
-   "image": "https://more-news.tw/more-news-media/2026/12/1-134.jpg"
-  },
-  {
-   "id": "20261212-bus968-969-xinyi",
-   "title": "快速公車968、969啟用，串聯台北信義商圈與新北坪林、宜蘭礁溪",
-   "summary": "新北市交通局表示，12日起新增968「松德─坪林」與969「坪林─礁溪」快速公車，串聯信義商圈、坪林與礁溪。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-12-12T13:09:00+08:00",
-   "cities": [
-    "台北市",
-    "新北市"
-   ],
-   "districts": [
-    {
-     "name": "信義商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "CMoney",
-     "url": "https://www.cmoney.tw/forum/article/191279720",
-     "published_at": "2026-12-12T13:09:00+08:00"
-    },
-    {
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5670767",
-     "published_at": "2026-12-12T13:07:00+08:00"
-    }
-   ],
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/5670767_1_1.jpg"
+   "image": "https://more-news.tw/more-news-media/2026/12/1-172.jpg"
   },
   {
    "id": "20261210-tamsui-shanbian-mazu",
@@ -89,7 +104,7 @@
    "summary": "苗栗山邊媽祖宮12日步行遶境淡水老街周邊約2.1公里，警方下午1時至晚間7時於老街周邊路段實施彈性交管。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-12T08:00:00+08:00",
+   "published_at": "2026-12-12T19:59:00+08:00",
    "cities": [
     "新北市"
    ],
@@ -101,6 +116,11 @@
    ],
    "admin_note": "淡水老街商圈為115年補助名單，遶境交管期間人車湧入，可能影響通行與店家營業，可留意。",
    "sources": [
+    {
+     "outlet": "壹電視",
+     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-12/2553775.html",
+     "published_at": "2026-12-12T19:59:00+08:00"
+    },
     {
      "outlet": "知新聞",
      "url": "https://www.knews.com.tw/news/02618B6AB37EAEF9D729D57E58C96F7D",
@@ -147,7 +167,7 @@
      "published_at": "2026-12-10T00:00:00+08:00"
     }
    ],
-   "image": "https://static.kmedia.com.tw/prd/2026/1210/FCCA4A6A6FBCA294B383AE3B11261EBF/c4af748884d6e82e1a78e427e52c897d.jpg"
+   "image": "https://image.nexttv.com.tw/material/news/img/2026/12/f1faeaa3cf033fbdd6c9de7ecd108056.jpg"
   },
   {
    "id": "20261211-kaohsiung-yuzhu-bar-noise",
@@ -2232,7 +2252,7 @@
     }
    ],
    "published_at": "2026-12-03T22:31:00+08:00",
-   "image": "https://images.storm.mg/cloud/7370c2a3446e3ec0a37650f67371edcecc5afac8.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2266494%2FaHd9CUrYZ6eia9XpkfcjyMhnPpPPUQg2Wyr5OZwH.jpg&g=fp&h=900&resize=fill&w=1600&x=0.5&y=0.5781&zoom=1&format=jpg"
+   "image": "https://static-cdn.nextapple.tw/prod/2026-12/AFB80825994DEF6AC7C73BDC6753FB8E/f49acdfd3e7e085eda54df52b08f2f49_1280.jpeg"
   },
   {
    "id": "20261202-fengjia-roroduo",
@@ -2287,7 +2307,7 @@
      "published_at": "2026-12-02T08:08:00+08:00"
     }
    ],
-   "image": "https://images.ctee.com.tw/newsphoto/2026-12-03/1024/20261203702256.jpg"
+   "image": "https://cdn2.ettoday.net/images/9038/e9038148.jpg"
   },
   {
    "id": "20261203-district-boundary-oped",
