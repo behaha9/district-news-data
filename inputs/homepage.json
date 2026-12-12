@@ -1,18 +1,30 @@
 {
- "fetched_at": "2026-12-12T16:50:19+08:00",
- "generated_at": "2026-12-12T16:50:19+08:00",
+ "fetched_at": "2026-12-12T19:16:07+08:00",
+ "generated_at": "2026-12-12T19:16:07+08:00",
  "window": "7d",
  "event_count": 90,
- "article_count": 140,
+ "article_count": 141,
  "items": [
+  {
+   "url": "https://www.cmoney.tw/forum/article/191279720",
+   "title": "快速公車968、969啟用台北信義商圈一車到新北坪林、宜蘭礁溪- 股市爆料同學會",
+   "source": "CMoney",
+   "published_at": "2026-12-12T13:09:00+08:00",
+   "event_key": "art:4070c6c26f3cc16ae32ec2dc134489c340a78baa5f3d30f8576bd8aead526fb3",
+   "primary": true,
+   "cities": [
+    "台北市",
+    "新北市",
+    "宜蘭縣"
+   ]
+  },
   {
    "url": "https://news.ltn.com.tw/news/life/breakingnews/5670767",
    "title": "快速公車968、969啟用 台北信義商圈一車到新北坪林、宜蘭礁溪",
-   "source": "自由時報・生活",
-   "published_at": "2026-12-12T13:07:04+08:00",
-   "event_key": "art:7e7bc3827d815f8a9623b8949fffba4bf67fdb3ea8ed257b8f9a9b0aad94aeeb",
-   "primary": true,
-   "summary": "從新北坪林到台北101,或到宜蘭礁溪泡湯,即日起有新的大眾運輸選擇。新北市交通局長鍾鳴時表示,自今午起新增968「松德─坪林」及969「坪林─礁溪」兩條快速公車路線,串聯台北信......",
+   "source": "自由時報",
+   "published_at": "2026-12-12T13:07:00+08:00",
+   "event_key": "art:4070c6c26f3cc16ae32ec2dc134489c340a78baa5f3d30f8576bd8aead526fb3",
+   "primary": false,
    "cities": [
     "台北市",
     "新北市",
@@ -34,6 +46,17 @@
    "published_at": "2026-12-12T08:00:00+08:00",
    "event_key": "art:1f8d356d84ac90e6ed20c368f5fb7aa4e30dc4407ff43b86af31daf1e304aab3",
    "primary": true
+  },
+  {
+   "url": "https://www.spaceref.com/%E5%A4%A9%E6%B0%A3/%E8%87%BA%E7%81%A3/%E5%8F%B0%E5%8C%97%E7%AB%99%E5%89%8D%E5%95%86%E5%9C%88/",
+   "title": "台北站前商圈,臺北市逐小时天气预报",
+   "source": "SpaceRef",
+   "published_at": "2026-12-12T06:24:00+08:00",
+   "event_key": "art:b6bb025e89741241e95fd5c1ded9a41bdf5fa30d950c5b126dc074704a652f8d",
+   "primary": true,
+   "cities": [
+    "台北市"
+   ]
   },
   {
    "url": "https://www.chinatimes.com/newspapers/20261212000562-260107",
@@ -75,19 +98,19 @@
    ]
   },
   {
-   "url": "https://house.udn.com/house/story/123590/9935266",
-   "title": "汐止社后商圈價格親民| 區域觀測站",
-   "source": "udn房地產",
-   "published_at": "2026-12-12T02:56:00+08:00",
-   "event_key": "art:4840da2e838ef88793c9b9d4e521dd4be1fbe26273fa9da2f7980de3e72ed939",
-   "primary": true
-  },
-  {
    "url": "https://www.cmoney.tw/forum/article/191274926",
    "title": "TWA00 加權指數- 大巨蛋創445億效益!101助攻商圈買氣- 股市爆料同學會",
    "source": "CMoney",
    "published_at": "2026-12-12T01:34:00+08:00",
    "event_key": "art:c19145211d4f47ce9527057cab99304bb773864eb571b592d7820f4f29af76f4",
+   "primary": true
+  },
+  {
+   "url": "https://house.udn.com/house/story/123590/9935266",
+   "title": "汐止社后商圈價格親民| 區域觀測站",
+   "source": "udn房地產",
+   "published_at": "2026-12-12T01:00:00+08:00",
+   "event_key": "art:4840da2e838ef88793c9b9d4e521dd4be1fbe26273fa9da2f7980de3e72ed939",
    "primary": true
   },
   {
@@ -106,7 +129,7 @@
    "title": "汐止社后商圈 價格親民",
    "source": "經濟日報",
    "published_at": "2026-12-11T23:59:00+08:00",
-   "event_key": "art:09d00f71d04c1c38fea388fed780d458a2db14c395a147a39d7ed26145bf2342",
+   "event_key": "archive:cb6de77125e0d51a",
    "primary": true,
    "summary": "汐止社后商圈由樟樹、福德、中興路等生活圈組成,區域內傳統市場、餐飲店家及日常生活機能成熟,兼具住宅生活便利性與鄰近南港、內湖的通勤優勢。隨著汐東捷運線建設持續推進,未來交通發展也成為區域房市關注焦點。 信義房屋(9940)汐止福德店專案經理簡晧崴表示,社后商圈主要購屋客群包括南港、內湖外溢的通勤族,以及汐止在地有換屋需",
    "date_only": true
@@ -205,7 +228,7 @@
    "title": "金美附幼走讀金山老街 探究學習認識家鄉文化",
    "source": "放言Fount Media",
    "published_at": "2026-12-11T10:37:00+08:00",
-   "event_key": "art:c29d949b75f62a93fc653be21432edb1180ec93f80c97fee1beaebae75acca5a",
+   "event_key": "archive:659e4b1d8384b22f",
    "primary": true
   },
   {
@@ -236,26 +259,20 @@
    ]
   },
   {
-   "url": "https://n.yam.com/Article/20261211323423",
-   "title": "管樂走入城市 嘉義市國際管樂節街區巡演熱鬧開跑 LED廣告車週末巡迴商圈",
-   "source": "蕃新聞・地方",
-   "published_at": "2026-12-11T00:00:00+08:00",
-   "event_key": "art:78b1454ea27053ba9759255dba7b9a8b13dbaee819f965a09ee81a8fa40abc6d",
-   "primary": true,
-   "cities": [
-    "嘉義市"
-   ]
-  },
-  {
    "url": "https://www.cna.com.tw/postwrite/chi/452741",
    "title": "管樂走入城市 嘉義市國際管樂節街區巡演熱鬧開跑 LED廣告車週末巡迴商圈",
    "source": "中央社",
    "published_at": "2026-12-11T00:00:00+08:00",
-   "event_key": "art:78b1454ea27053ba9759255dba7b9a8b13dbaee819f965a09ee81a8fa40abc6d",
-   "primary": false,
-   "cities": [
-    "嘉義市"
-   ]
+   "event_key": "archive:1b7c6d59eec19742",
+   "primary": true
+  },
+  {
+   "url": "https://n.yam.com/Article/20261211323423",
+   "title": "管樂走入城市 嘉義市國際管樂節街區巡演熱鬧開跑 LED廣告車週末巡迴商圈",
+   "source": "蕃新聞・地方",
+   "published_at": "2026-12-11T00:00:00+08:00",
+   "event_key": "archive:1b7c6d59eec19742",
+   "primary": false
   },
   {
    "url": "https://news.tvbs.com.tw/local/4063713",
@@ -320,38 +337,25 @@
    "title": "金美附幼走讀金山老街探究學習認識家鄉文化| 地方",
    "source": "中央社 CNA",
    "published_at": "2026-12-10T17:11:00+08:00",
-   "event_key": "archive:e2337144c90b8a47",
+   "event_key": "art:78a3915a5264ce95957777c22266f6235a11004b174fdc32ebc74ca5e8ad9d83",
    "primary": true
-  },
-  {
-   "url": "https://www.spaceref.com/%E5%A4%A9%E6%B0%A3/%E8%87%BA%E7%81%A3/%E5%8F%B0%E5%8C%97%E7%AB%99%E5%89%8D%E5%95%86%E5%9C%88/",
-   "title": "台北站前商圈,臺北市逐小时天气预报",
-   "source": "SpaceRef",
-   "published_at": "2026-12-10T16:02:00+08:00",
-   "event_key": "art:b6bb025e89741241e95fd5c1ded9a41bdf5fa30d950c5b126dc074704a652f8d",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ]
   },
   {
    "url": "https://www.cna.com.tw/news/acul/202612100192.aspx",
-   "title": "山邊媽祖12日淡水老街遶境下午1時起彈性交管| 文化",
-   "source": "中央社 CNA",
-   "published_at": "2026-12-10T15:44:00+08:00",
+   "title": "山邊媽祖12日淡水老街遶境 下午1時起彈性交管",
+   "source": "中央通訊社・地方",
+   "published_at": "2026-12-10T15:44:21+08:00",
    "event_key": "art:2cda7881352c03cc305d980ab61d0c583897164f39df40537bf0be157f49893c",
-   "primary": true
+   "primary": true,
+   "summary": "(中央社記者曹亞沿新北10日電)苗栗山邊媽祖12日將到新北淡水徒步遶境,沿途將參拜3間宮廟,清水街與中正路老街部分路段開放信眾鑽轎腳。警方將從下午1時起部分路段實施彈性交管,呼籲汽機車避開管制路段。"
   },
   {
    "url": "https://www.cmoney.tw/forum/article/191073738",
    "title": "苗栗山邊媽祖12/12遶境淡水老街9路口機動交管、開放鑽轎腳- 股市爆料同學會",
    "source": "CMoney",
    "published_at": "2026-12-10T15:41:00+08:00",
-   "event_key": "art:7d1ec4ff4c6ba2a2d92973c697a074ed9ad0e1d5eb394df75223bebc5ab71f9b",
-   "primary": true,
-   "cities": [
-    "苗栗縣"
-   ]
+   "event_key": "archive:8485cf0e0237081c",
+   "primary": true
   },
   {
    "url": "https://news.cts.com.tw/cna/local/202612/202612103110607.html",
@@ -359,25 +363,23 @@
    "source": "華視新聞網",
    "published_at": "2026-12-10T15:40:00+08:00",
    "event_key": "art:2cda7881352c03cc305d980ab61d0c583897164f39df40537bf0be157f49893c",
-   "primary": false
+   "primary": false,
+   "summary": "(中央社記者曹亞沿新北10日電)苗栗山邊媽祖12日將到新北淡水徒步遶境,沿途將參拜3間宮廟,清水街與中正路老街部分路段開放信眾鑽轎腳。警方將從下午1時起部分路段實施彈性交管,呼籲汽機車避開管制路段。"
   },
   {
    "url": "https://news.ltn.com.tw/news/life/breakingnews/5668968",
    "title": "苗栗山邊媽祖12/12遶境淡水老街 9路口機動交管、開放鑽轎腳",
    "source": "自由時報",
    "published_at": "2026-12-10T15:32:00+08:00",
-   "event_key": "art:7d1ec4ff4c6ba2a2d92973c697a074ed9ad0e1d5eb394df75223bebc5ab71f9b",
-   "primary": false,
-   "cities": [
-    "苗栗縣"
-   ]
+   "event_key": "archive:8485cf0e0237081c",
+   "primary": false
   },
   {
    "url": "https://www.storm.mg/lifestyle/11187791",
    "title": "北部知名商圈沒落了?「昔日排隊名店撤出、空置店面增加」,遊客嘆: 快變廢區",
    "source": "風傳媒",
    "published_at": "2026-12-10T15:30:00+08:00",
-   "event_key": "art:a5cb8aa6cc683934122d7b1d7137097dfd5b2845a0d95f106aa8d62dccc1114f",
+   "event_key": "archive:db82fc2ddb1a813a",
    "primary": true
   },
   {
@@ -385,7 +387,7 @@
    "title": "中和環球商圈坐擁3站生活圈 老公寓還有4字頭",
    "source": "ETtoday房產雲",
    "published_at": "2026-12-10T14:40:00+08:00",
-   "event_key": "art:8b729e25a77e41ca2e3bd37faa3a06dd764755ce9906cc37e3d0d7f78dcdb219",
+   "event_key": "archive:e691d08404a464df",
    "primary": true
   },
   {
@@ -393,7 +395,7 @@
    "title": "山邊媽祖12日遶境淡水老街 13至19時實施彈性交管",
    "source": "中華新聞雲/中華日報",
    "published_at": "2026-12-10T14:38:00+08:00",
-   "event_key": "art:69dc91442e069f4d0f19ae8183fd7704a7b8cf1564e1117dddc438358ea08003",
+   "event_key": "archive:78864c4979173f27",
    "primary": true
   },
   {
@@ -401,7 +403,7 @@
    "title": "「百年老街」平日也爆人潮!吃美食要排100分鐘假日3小時還買不到- 生活",
    "source": "中時新聞網",
    "published_at": "2026-12-10T14:14:00+08:00",
-   "event_key": "art:d82e18abd92e95267900a02e78d1141fff6b6a3f6b92ffcdce0733d1cb44901e",
+   "event_key": "archive:ddb8a3ae4199a18e",
    "primary": true
   },
   {
@@ -410,7 +412,8 @@
    "source": "中央社",
    "published_at": "2026-12-10T07:44:21+08:00",
    "event_key": "art:2cda7881352c03cc305d980ab61d0c583897164f39df40537bf0be157f49893c",
-   "primary": false
+   "primary": false,
+   "summary": "(中央社記者曹亞沿新北10日電)苗栗山邊媽祖12日將到新北淡水徒步遶境,沿途將參拜3間宮廟,清水街與中正路老街部分路段開放信眾鑽轎腳。警方將從下午1時起部分路段實施彈性交管,呼籲汽機車避開管制路段。"
   },
   {
    "url": "https://www.rti.org.tw/news?uid=3&pid=1056251",
@@ -425,7 +428,7 @@
    "title": "「百年老街」平日也爆人潮! 吃美食要排100分鐘 假日3小時還買不到",
    "source": "中時新聞網",
    "published_at": "2026-12-10T06:14:09+08:00",
-   "event_key": "art:d82e18abd92e95267900a02e78d1141fff6b6a3f6b92ffcdce0733d1cb44901e",
+   "event_key": "archive:ddb8a3ae4199a18e",
    "primary": false
   },
   {
@@ -459,7 +462,7 @@
    "title": "入手張員瑛同款美靴 UGG HOLIDAY薑餅屋南西商圈限時登場",
    "source": "經濟日報",
    "published_at": "2026-12-09T18:27:00+08:00",
-   "event_key": "art:6adf2b578ca3cf5d57ebc139c3dd8f5fc1d5f76602d7fb2154b4936a4428a087",
+   "event_key": "archive:45b5a17233531858",
    "primary": true,
    "summary": "說到冬日氛圍感鞋履,UGG肯定是榜上有名。UGG HOLIDAY POP-UP限定快閃店,即日起至12月20日在新光三越台北南西店三館1F登場,聚焦韓國品牌大使張員瑛演繹的本季焦點鞋款,並將快閃店打造成冬日薑餅屋,傳遞耶誕溫暖歡愉氣息。",
    "date_only": true
@@ -477,7 +480,7 @@
    "title": "入手張員瑛同款美靴 UGG HOLIDAY薑餅屋南西商圈限時登場",
    "source": "udn",
    "published_at": "2026-12-09T17:11:00+08:00",
-   "event_key": "art:6adf2b578ca3cf5d57ebc139c3dd8f5fc1d5f76602d7fb2154b4936a4428a087",
+   "event_key": "archive:45b5a17233531858",
    "primary": false,
    "summary": "說到冬日氛圍感鞋履,UGG肯定是榜上有名。UGG HOLIDAY POP-UP限定快閃店,即日起至12月20日在新光三越台北南西店三館1F登場,聚焦韓國品牌大使張員瑛演繹的本季焦點鞋款,並將快閃店打造成冬日薑餅屋,傳遞耶誕溫暖歡愉氣息。",
    "date_only": true
@@ -487,7 +490,7 @@
    "title": "入手張員瑛同款美靴 UGG HOLIDAY薑餅屋南西商圈限時登場",
    "source": "UDN",
    "published_at": "2026-12-09T17:11:00+08:00",
-   "event_key": "art:6adf2b578ca3cf5d57ebc139c3dd8f5fc1d5f76602d7fb2154b4936a4428a087",
+   "event_key": "archive:45b5a17233531858",
    "primary": false,
    "summary": "說到冬日氛圍感鞋履,UGG肯定是榜上有名。UGG HOLIDAY POP-UP限定快閃店,即日起至12月20日在新光三越台北南西店三館1F登場,聚焦韓國品牌大使張員瑛演繹的本季焦點鞋款,並將快閃店打造成冬日薑餅屋,傳遞耶誕溫暖歡愉氣息。",
    "date_only": true
@@ -545,18 +548,6 @@
    "primary": false
   },
   {
-   "url": "https://www.cdns.com.tw/articles/1502838",
-   "title": "南台南副都心雙商圈成形 鐵道經濟與賣場帶動房市成長",
-   "source": "中華新聞雲",
-   "published_at": "2026-12-09T11:51:12+08:00",
-   "event_key": "art:ee2076b2210c4f519c90afc8ca87c8f43644dec91b1fcd986d3a21d770886746",
-   "primary": true,
-   "summary": "記者林雪娟/台南報導 南台南副都心在在鐵道經濟、大型賣場入駐帶動下,各項開發利多帶動...",
-   "cities": [
-    "台南市"
-   ]
-  },
-  {
    "url": "https://www.msn.com/zh-tw/news/other/%E5%BA%9C%E4%B8%AD%E5%95%86%E5%9C%88%E6%97%81-%E9%AB%98%E4%B8%AD%E7%94%9F%E4%B8%8A%E5%AD%B8%E9%80%94%E4%B8%AD-%E9%81%AD%E9%99%8C%E7%94%9F%E7%94%B7%E8%BF%BD%E9%80%90%E6%8B%89%E6%89%AF-newsebc-shorts/vi-AA2jbnSu",
    "title": "府中商圈旁!高中生上學途中 遭陌生男追逐拉扯 @newsebc #shorts",
    "source": "EBC 東森新聞",
@@ -587,16 +578,14 @@
    "title": "臺南魔法聖誕節週末吸引4.5萬人次!超過200攤聖誕市集進駐 親子家庭擠爆大東橋商圈",
    "source": "more-news",
    "published_at": "2026-12-09T10:20:00+08:00",
-   "event_key": "art:70baaaef13f914b8e7f980ceb0f6a2e597c9fb74890d7d435199197e5485bd5e",
-   "primary": true,
-   "summary": "「2026臺南魔法聖誕節 Magic and Love’s Promise」於12/5-12/6在臺南市立圖書館新總館、大東橋商圈熱鬧登場,活動兩天吸引4.5萬人次到訪,集結超過200家美食、文創等特色品牌進駐,搭配14公尺奇幻聖誕樹、5公尺聖誕老公公花燈裝置,並結合音樂演出、街頭表演與手作體驗,透過充滿節慶氛圍的週末",
+   "event_key": "art:bf8d65a49887e2745a55e5079ce1ec24b01859d4a825e179d95c74d8cc745ca2",
+   "primary": false,
    "cities": [
     "台南市"
    ],
    "districts": [
     "大東橋商圈"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://today.line.me/tw/v3/article/oqGozK5",
@@ -617,20 +606,31 @@
    "date_only": true
   },
   {
+   "url": "https://www.cdns.com.tw/articles/1502838",
+   "title": "南台南副都心雙商圈成形 鐵道經濟與賣場帶動房市成長",
+   "source": "中華新聞雲",
+   "published_at": "2026-12-09T00:01:00+08:00",
+   "event_key": "art:ee2076b2210c4f519c90afc8ca87c8f43644dec91b1fcd986d3a21d770886746",
+   "primary": true,
+   "summary": "記者林雪娟/台南報導 南台南副都心在在鐵道經濟、大型賣場入駐帶動下,各項開發利多帶動下,有機會成為未來10年大台南兼具中產聚落、休閒地標與高流動性車流的核心樞紐。房仲業者分析,未來台南車站啟用後,除與既有文化、教育、藝術及商業資源相互串聯,形成新的生活圈,更成為東區發展新門戶,而市府也透過公共建設及土地開發,提升居住環",
+   "cities": [
+    "台南市"
+   ],
+   "date_only": true
+  },
+  {
    "url": "https://n.yam.com/Article/20261209442598",
    "title": "臺南魔法聖誕節週末吸引4.5萬人次!超過200攤聖誕市集進駐 親子家庭擠爆大東橋商圈",
    "source": "蕃新聞・生活",
    "published_at": "2026-12-09T00:00:00+08:00",
-   "event_key": "art:70baaaef13f914b8e7f980ceb0f6a2e597c9fb74890d7d435199197e5485bd5e",
-   "primary": false,
-   "summary": "「2026臺南魔法聖誕節 Magic and Love’s Promise」於12/5-12/6在臺南市立圖書館新總館、大東橋商圈熱鬧登場,活動兩天吸引4.5萬人次到訪,集結超過200家美食、文創等特色品牌進駐,搭配14公尺奇幻聖誕樹、5公尺聖誕老公公花燈裝置,並結合音樂演出、街頭表演與手作體驗,透過充滿節慶氛圍的週末",
+   "event_key": "art:bf8d65a49887e2745a55e5079ce1ec24b01859d4a825e179d95c74d8cc745ca2",
+   "primary": true,
    "cities": [
     "台南市"
    ],
    "districts": [
     "大東橋商圈"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://www.sohu.com/a/1112080739_122066679",
@@ -679,7 +679,7 @@
    "title": "信義商圈街頭「吐泡沫」!微風信義意外背鍋",
    "source": "東森新聞",
    "published_at": "2026-12-08T20:15:00+08:00",
-   "event_key": "art:8df514ef961e693b28edef599ee7c89ac732c46633edde6aa2ab1501bdc19be6",
+   "event_key": "archive:dc27c0c962d524fe",
    "primary": true,
    "summary": "台北市信義商圈昨(7)日晚間9點多,有民眾逛街時發現地面突然冒出大量白色泡沫,一波波向上湧出,甚至像噴泉般不斷增加,厚度幾乎覆蓋整片地磚,讓路過民眾看傻眼。相關單位獲報後,也在一小時內趕抵現場拉起封鎖線,避免民眾靠近。",
    "date_only": true
@@ -805,12 +805,9 @@
    "title": "嘉義縣商圈購物節直播抽獎 140項好禮總值350萬",
    "source": "報新聞 Mega News",
    "published_at": "2026-12-08T14:21:00+08:00",
-   "event_key": "art:1ed670a0e9e47911fd70afbc129660c80e8f9eedc6b69497f12b4eba9fe71833",
-   "primary": false,
+   "event_key": "archive:b8c1b89f18eca6b1",
+   "primary": true,
    "summary": "為帶動地方商圈消費、活絡在地經濟,嘉義縣政府舉辦「2026嘉義縣商圈聯合購物節-嘉尚好禮」,12月7日下午舉行直播抽獎記者會,抽出總價值高達350萬元、超過140項豐富好禮,包括iPhone、Gogoro電動機車、MacBook Air、iPad ...",
-   "cities": [
-    "嘉義縣"
-   ],
    "date_only": true
   },
   {
@@ -868,8 +865,8 @@
    "title": "信義商圈徒步區「泡沫噴泉」! 大片白沫鋪滿地飄異味- 綜合",
    "source": "華視新聞網",
    "published_at": "2026-12-08T12:40:00+08:00",
-   "event_key": "art:c4063f5343a634ba448da23a2758f744bd9c42d66e67ff6d90c2b5b216461db9",
-   "primary": false,
+   "event_key": "archive:7fd86a73488331c",
+   "primary": true,
    "summary": "台北信義區昨(7)日晚出現奇特景象,徒步區旁的污水孔冒出大量白色泡沫,還不斷往上湧,驚動警消到場。北市府衛工處研判,可能與耶誕活動剩餘泡泡藥劑被倒入下水道有關,現場沒有測出瓦斯等氣體,短時間內狀況排除 ...",
    "date_only": true
   },
@@ -910,8 +907,8 @@
    "title": "信義商圈徒步區「泡沫噴泉」! 大片白沫鋪滿地飄異味",
    "source": "華視新聞網",
    "published_at": "2026-12-08T04:40:00+08:00",
-   "event_key": "art:c4063f5343a634ba448da23a2758f744bd9c42d66e67ff6d90c2b5b216461db9",
-   "primary": true,
+   "event_key": "archive:7fd86a73488331c",
+   "primary": false,
    "summary": "台北信義區昨(7)日晚出現奇特景象,徒步區旁的污水孔冒出大量白色泡沫,還不斷往上湧,驚動警消到場。北市府衛工處研判,可能與耶誕活動剩餘泡泡藥劑被倒入下水道有關,現場沒有測出瓦斯等氣體,短時間內狀況排除 ...",
    "date_only": true
   },
@@ -933,7 +930,7 @@
    "title": "超多泡泡! 信義商圈水溝蓋冒泡 民眾傻眼圍觀@newsebc",
    "source": "EBC 東森新聞",
    "published_at": "2026-12-08T01:00:20+08:00",
-   "event_key": "art:22b778379203c5c2fd7a4e3e36fa7f8fb7b0e5a848d6b5fb55ed75f2a4f2329e",
+   "event_key": "archive:702d016c18b97d77",
    "primary": true,
    "summary": "昨天晚上九點多,台北信義商圈,排水溝突然冒出大量白色泡沫,讓路過民眾都錯愕,警消人員、工務局,也陸續到場調查。 #信義商圈 #台北 #警消人員 #工務局 訂閱【東森新聞】現在就加入》https://pse.is/396256 加入【東森新聞】會員,獨家影片搶先看》https://pse.is/39m9l8 ...",
    "date_only": true
@@ -943,12 +940,9 @@
    "title": "嘉義縣商圈購物節直播抽獎 140項好禮總值350萬",
    "source": "蕃新聞",
    "published_at": "2026-12-08T00:00:00+08:00",
-   "event_key": "art:1ed670a0e9e47911fd70afbc129660c80e8f9eedc6b69497f12b4eba9fe71833",
-   "primary": true,
+   "event_key": "archive:b8c1b89f18eca6b1",
+   "primary": false,
    "summary": "為帶動地方商圈消費、活絡在地經濟,嘉義縣政府舉辦「2026嘉義縣商圈聯合購物節-嘉尚好禮」,12月7日下午舉行直播抽獎記者會,抽出總價值高達350萬元、超過140項豐富好禮,包括iPhone、Gogoro電動機車、MacBook Air、iPad ...",
-   "cities": [
-    "嘉義縣"
-   ],
    "date_only": true
   },
   {
@@ -965,19 +959,6 @@
    "date_only": true
   },
   {
-   "url": "https://house.chinatimes.com/20261208001934-264401",
-   "title": "台北人曝1商圈不輸信義區「連菸味都聞不到」 大票讚這幾年變化大",
-   "source": "中時新聞網",
-   "published_at": "2026-12-08T00:00:00+08:00",
-   "event_key": "art:5e0581842d3f9d31c46eed93909e757e6f1db16ca0d6bb4ca13633c981b5e89d",
-   "primary": true,
-   "summary": "近年來由於房租高漲,許多商圈都出現人潮變少的情況,像是板橋的府中商圈,又或是台北的東區商圈。不過近日有民眾分享,一個位在台北市中央偏北的商圈近年來大翻身,不但氣氛相當好,且連菸味都鮮少聞到,完全不輸信義區商圈。文章曝光後,吸引不少台北人留言分享。",
-   "cities": [
-    "台北市"
-   ],
-   "date_only": true
-  },
-  {
    "url": "https://www.ctee.com.tw/news/20261208701435-431401",
    "title": "信義商圈狂冒白泡!疑倒活動廢液 衛工處:查有違規最高罰1萬元",
    "source": "工商時報",
@@ -985,6 +966,16 @@
    "event_key": "art:b2f9e65fed60ceb73d6208086e8f2e398c0e860cd86307efbfbb4674bf5435f0",
    "primary": true,
    "summary": "民進黨台北市議員許淑華8日發文指出,7日晚間9時許,微風信義旁的人行道突然從污水孔冒出大量白色泡沫,初步了解疑似是微風信義舉辦聖誕藝術裝置活動後,將剩餘廢液倒入下水道所致;北市衛工處表示,後續如查明排放行為人及確認違規事實,將依《台北市下水道管理自治條例》裁處,處3000元以上1萬元以下罰鍰,並要求 ...",
+   "date_only": true
+  },
+  {
+   "url": "https://house.chinatimes.com/20261208001934-264401",
+   "title": "台北人曝1商圈不輸信義區「連菸味都聞不到」 大票讚這幾年變化大",
+   "source": "中時新聞網",
+   "published_at": "2026-12-08T00:00:00+08:00",
+   "event_key": "archive:c8110c5952147597",
+   "primary": true,
+   "summary": "近年來由於房租高漲,許多商圈都出現人潮變少的情況,像是板橋的府中商圈,又或是台北的東區商圈。不過近日有民眾分享,一個位在台北市中央偏北的商圈近年來大翻身,不但氣氛相當好,且連菸味都鮮少聞到,完全不輸信義區商圈。文章曝光後,吸引不少台北人留言分享。",
    "date_only": true
   },
   {
@@ -1069,7 +1060,7 @@
    "title": "66萬票是地板還是天花板?苗博雅告訴周玉蔻:沈伯洋要再往上走,得讓宮廟、商圈、里鄰的人一再看見他",
    "source": "放言Fount Media",
    "published_at": "2026-12-07T11:58:00+08:00",
-   "event_key": "art:1d2bda4e4a22ebfd9c2015983491a19a5c7a22847f94c4a986a20bb12ce86acb",
+   "event_key": "archive:3f24a22cd414a795",
    "primary": true,
    "summary": "苗博雅認為,沈伯洋這次參選,一個關鍵限制就是時間。六個月可以在空中打出聲勢,到了選戰最後階段,藍營多年經營、盤根錯節的地方組織浮上檯面,短時間累積的支持很難完全抵銷這項優勢。",
    "date_only": true
@@ -1155,32 +1146,6 @@
    "date_only": true
   },
   {
-   "url": "https://www.ettoday.net/news/20261207/3284578.htm",
-   "title": "不輸信義區!台北「1商圈」變好逛了 網讚:年輕人約會首選",
-   "source": "ETtoday新聞雲",
-   "published_at": "2026-12-07T00:00:00+08:00",
-   "event_key": "art:ad967e85a9d123a4d449bc914304f10de09fe75b948720e252b2619b3d825a57",
-   "primary": true,
-   "summary": "如果要逛台北的商圈,最先想到哪裡?近日有網友發文表示,中山真的完全不輸信義區!貼文曝光後,立刻引起共鳴,不少網友都直呼「身為信義人也很喜歡中山」、「中山真的不錯,我有時下班後會去那邊走走」。 中山一帶很好逛 [廣告]請繼續往下閱讀... 有網友在Threads上發文表示,中山站、心中山線形公園一帶的商圈規劃得很好,現在",
-   "cities": [
-    "台北市"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://www.chinatimes.com/realtimenews/20261207000038-260405",
-   "title": "台北人曝1商圈不輸信義區「連菸味都聞不到」 大票讚這幾年變化大",
-   "source": "中時新聞網",
-   "published_at": "2026-12-07T00:00:00+08:00",
-   "event_key": "art:41160a205354ae054f52139642c8400e1ff9ad7086a69c218d55205eda4082e2",
-   "primary": true,
-   "summary": "近年來由於房租高漲,許多商圈都出現人潮變少的情況,像是板橋的府中商圈,又或是台北的東區商圈。不過近日有民眾分享,一個位在台北市中央偏北的商圈近年來大翻身,不但氣氛相當好,且連菸味都鮮少聞到,完全不輸信義區商圈。文章曝光後,吸引不少台北人留言分享。",
-   "cities": [
-    "台北市"
-   ],
-   "date_only": true
-  },
-  {
    "url": "https://life.tw/article/%E6%98%AF%E8%AA%B0%E8%B6%95%E8%B5%B0%E4%BA%86%E5%95%86%E5%9C%88%E7%9A%84%E5%85%89%E5%BD%A9-3252203",
    "title": "是誰趕走了商圈的光彩?",
    "source": "LIFE 生活網",
@@ -1188,6 +1153,26 @@
    "event_key": "art:632a99a0bee34bca8be288217f6e56f9937c073cedaecb05fdd52cc0e23cc01f",
    "primary": true,
    "summary": "人們從歷史上學的的教訓,就是「人們學不到教訓」,且往往重蹈覆轍。城市東區的繁華,因房價租金昂貴,逼走店家,而致沒落。同樣戲碼,在西區接著演出,於是西區也沒落。台島各都區段明暗,存在起伏輪動。也許和店面房東族群的意志力,有極大關連。",
+   "date_only": true
+  },
+  {
+   "url": "https://www.ettoday.net/news/20261207/3284578.htm",
+   "title": "不輸信義區!台北「1商圈」變好逛了 網讚:年輕人約會首選",
+   "source": "ETtoday新聞雲",
+   "published_at": "2026-12-07T00:00:00+08:00",
+   "event_key": "archive:d6b1a38762abbc16",
+   "primary": true,
+   "summary": "如果要逛台北的商圈,最先想到哪裡?近日有網友發文表示,中山真的完全不輸信義區!貼文曝光後,立刻引起共鳴,不少網友都直呼「身為信義人也很喜歡中山」、「中山真的不錯,我有時下班後會去那邊走走」。 中山一帶很好逛 [廣告]請繼續往下閱讀... 有網友在Threads上發文表示,中山站、心中山線形公園一帶的商圈規劃得很好,現在",
+   "date_only": true
+  },
+  {
+   "url": "https://www.chinatimes.com/realtimenews/20261207000038-260405",
+   "title": "台北人曝1商圈不輸信義區「連菸味都聞不到」 大票讚這幾年變化大",
+   "source": "中時新聞網",
+   "published_at": "2026-12-07T00:00:00+08:00",
+   "event_key": "archive:f722635b2cf7f1f2",
+   "primary": true,
+   "summary": "近年來由於房租高漲,許多商圈都出現人潮變少的情況,像是板橋的府中商圈,又或是台北的東區商圈。不過近日有民眾分享,一個位在台北市中央偏北的商圈近年來大翻身,不但氣氛相當好,且連菸味都鮮少聞到,完全不輸信義區商圈。文章曝光後,吸引不少台北人留言分享。",
    "date_only": true
   },
   {
@@ -1353,12 +1338,9 @@
    "title": "台北信義商圈115年補植132株行道樹 串聯城市綠色廊道",
    "source": "LIFE 生活網",
    "published_at": "2026-12-06T00:01:00+08:00",
-   "event_key": "art:1546aae8dfbf2f46efede20ba4331069a6252d94adfc34930e47e0205f8622fc",
+   "event_key": "archive:7812a5cde32e2076",
    "primary": true,
    "summary": "公園處園藝工程隊楊國瑜隊長表示,落羽松原產於北美,又稱落羽杉,是臺灣少數會在秋冬季節轉色、落葉的柏科落羽杉屬。香堤大道廣場的櫸木則是臺灣原生喬木,樹冠寬廣、枝葉繁密,能提供良好的遮蔭效果。",
-   "cities": [
-    "台北市"
-   ],
    "date_only": true
   },
   {
@@ -1366,7 +1348,7 @@
    "title": "信義商圈迎冬日美景 落羽松與櫸木交織浪漫氛圍",
    "source": "蕃新聞",
    "published_at": "2026-12-06T00:00:00+08:00",
-   "event_key": "art:970e534793d5339e83a04b1128f81669d38218e80ebf3493997756a49bf0ea2f",
+   "event_key": "archive:fca29e1b2bfbc816",
    "primary": true,
    "summary": "總的來說,信義商圈在冬季不僅是散步與休閒的好去處,更是欣賞自然之美與人文活動的融合體。隨著聖誕季的來臨,整個商圈也被裝點得如夢似幻,吸引了無數遊客和當地居民前來觀賞與拍照。這樣的景觀與活動,無疑為信義商圈增添了冬季的魅力,也讓它成為了臺北市民與遊客心目中的最佳冬季旅遊景點。",
    "date_only": true

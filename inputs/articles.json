@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T16:50:33+08:00",
+ "fetched_at": "2026-12-12T19:16:23+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-12T16:50+08:00",
@@ -12464,7 +12464,7 @@
    "date_hint_from": null
   },
   "https://news.pchome.com.tw/living/newstaiwandigi/20261209/index-79681671393259279009.html": {
-   "checked_at": "2026-12-12T12:17+08:00",
+   "checked_at": "2026-12-12T19:16+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -12593,7 +12593,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/living/taiwanhot/20261207/index-79664660096278221009.html": {
-   "checked_at": "2026-12-12T12:17+08:00",
+   "checked_at": "2026-12-12T19:16+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -13909,6 +13909,135 @@
    "image_checked": true,
    "date_hint": "2026-12-12",
    "date_hint_from": "原文時間"
+  },
+  "https://life.tw/article/臺中購物節大雅活動-消費567元抽百萬電車-3261793": {
+   "checked_at": "2026-12-12T19:16+08:00",
+   "status": "error",
+   "error": "'ascii' codec can't encode characters in position 13-21: ordinal not in range(128)"
+  },
+  "https://udn.com/news/story/7328/9936282?from=udn-ch1_breaknews-1-cate3-news": {
+   "checked_at": "2026-12-12T19:16+08:00",
+   "status": 200,
+   "published_at": "2026-12-12T14:47+08:00",
+   "site_name": "聯合新聞網",
+   "description": "基隆港於今天迎來國際郵輪今年第100萬名旅客，除刷新整體旅客人次歷史紀錄外，更是基隆港首次年度突破百萬人次大關，她是搭乘地中海郵輪到基隆港的日本女旅客鈴木姬凜，她說，是第二次到台灣，因為愛上九份老街的浪漫和朋友再度來台，港務公司送上多項好禮。",
+   "cities": {
+    "基隆市": 31,
+    "台北市": 3,
+    "台中市": 1,
+    "台東縣": 1
+   },
+   "districts": [
+    "九份老街商圈（新北市）",
+    "太麻里商圈（台東縣）"
+   ],
+   "body_chars": 1899,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/12/35606019.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-12",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/BE5M95W": {
+   "checked_at": "2026-12-12T19:16+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 追查食用油漲價真相　澎湖檢警消突襲盤商清倉庫",
+   "cities": {
+    "澎湖縣": 3
+   },
+   "districts": [],
+   "body_chars": 116,
+   "image": "https://today-obs.line-scdn.net/0hXDoGHF1DB2tSPhoXpsd4PGpoCxphWB1icA0cCSQ3Xlh7EkA7PAtUCCc_WkcvDUE5cg8bCCVuUVh2DkhuPQ/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://ccss3172.blogspot.com/2026/12/blog-post_939.html": {
+   "checked_at": "2026-12-12T19:16+08:00",
+   "status": 200,
+   "published_at": "2026-12-12T16:49+08:00",
+   "site_name": "Blogger",
+   "description": null,
+   "cities": {
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 1302,
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgU31AepI4oAYdJI_-FCb8_IWu_LKCY6Vjgon0sv3kx4f9mAkSs30nMt39E2BOZhotqCymolKmmMY3w4E77-5fo7lLNWL_cCtSSfMHkR4eyS4xAiZP085YnoU_LRw36rbqbxl_2QxXiwbOn4rHYYzmc3LeeDjiUEgStY8d0x24e7afec-M5AWqHkjHlrO4c/w1200-h630-p-k-no-nu/2026121216202475765.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-12",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/life/breakingnews/5671049": {
+   "checked_at": "2026-12-12T19:16+08:00",
+   "status": 200,
+   "published_at": "2026-12-12T18:38+08:00",
+   "site_name": "自由時報電子報",
+   "description": "苗栗縣三義鄉勝興老街將迎來全新風貌，為修復老街歷史景觀、提升旅遊安全與品質，文化觀光局爭取客家委員會補助，推動「三義鄉勝興老街景觀立面再造及周邊環境改善工程」，總預算1800萬元，將針對老街商家立面與周邊空間進行整體營造，已進場施工，預計明年7月完工。苗栗縣政府文觀局指出，此案基地座落於勝興老街四大工區，包含老街商家立",
+   "cities": {
+    "苗栗縣": 7
+   },
+   "districts": [],
+   "body_chars": 713,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/5671049_1_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-12",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ettoday.net/news/20261212/3287660.htm": {
+   "checked_at": "2026-12-12T19:16+08:00",
+   "status": 200,
+   "published_at": "2026-12-12T16:03+08:00",
+   "site_name": "ETtoday新聞雲",
+   "description": "高雄一名汪姓女子透過日本服飾代購網站下單，因部分商品缺貨，於是要求取消整筆訂單，但賴姓賣家卻堅稱網站早已註明「訂購後不得取消」，仍執意出貨，汪女3度未到超商取貨，賴女竟提告要求支付商品價金、運費及行政成本共6306元。高雄地院審理後認定，這類代購並非客製化商品，消費者依法享有7天解除權，判賣家敗訴，買家免賠。",
+   "cities": {
+    "高雄市": 5,
+    "台北市": 1,
+    "新北市": 1
+   },
+   "districts": [],
+   "body_chars": 1260,
+   "image": "https://cdn2.ettoday.net/images/3158/e3158951.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-12",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.bin-music.com.tw/news/2590": {
+   "checked_at": "2026-12-12T19:16+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "Bin Music",
+   "description": "白安《路邊野餐》巡迴演唱會自去年冬天起跑，一路走過台北、台中、高雄、北京、深圳等10座城市，並於上週在杭州迎來最終場。原訂於8月底舉行的杭州場，因颱風影響而延期至12月，讓這趟巡演從冬天唱到夏天，再從夏天唱回冬天。當初公布延期消息時，白安曾寫下「我們把夏日留到12月」，沒想到上週杭州天氣暖和如夏日一",
+   "cities": {
+    "台北市": 2,
+    "台中市": 2,
+    "高雄市": 2
+   },
+   "districts": [],
+   "body_chars": 824,
+   "image": "https://www.bin-music.com.tw/album/news/6b1d0b672d476+tcw1200h675.jpeg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.taichung.gov.tw/3430749/post": {
+   "checked_at": "2026-12-12T19:16+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "臺中市政府全球資訊網",
+   "description": "消費567元就抽中百萬電車！ 臺中購物節前進大雅　結合原民文化活絡商圈",
+   "cities": {
+    "台中市": 14
+   },
+   "districts": [
+    "在地商圈（南投縣）"
+   ],
+   "body_chars": 1188,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
   }
  }
 }
