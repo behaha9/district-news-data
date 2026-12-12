@@ -1,17 +1,50 @@
 {
- "fetched_at": "2026-12-12T07:17:11+08:00",
+ "fetched_at": "2026-12-12T12:17:10+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 121,
-  "kept": 47,
-  "resolved": 47,
-  "items": 47,
+  "raw": 113,
+  "kept": 51,
+  "resolved": 51,
+  "items": 50,
   "resolve_this_run": {
-   "online": 7
-  }
+   "online": 6
+  },
+  "dropped_old": [
+   "台北商圈空置率走低！劉佩真：遠東Garden City將考驗東區消費力（原文日期 2026-10-14）"
+  ]
  },
  "items": [
+  {
+   "title": "金山、關埔商圈機能到位 寶山生活機能逐漸成熟",
+   "google_url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOeHJ3aWpPVFI5MFhIeXBsWDYxMXJES0pHRWFQWi0yY0lpNFBlbUgzY2lyb0lDSHhDOG1rUi1HMEdWQThISExpcUg1OFlnN0JNdjJjMWdkNUl4UUVtb0hhOGc2SW5kTEItcWJsSkN0MnliS01vajZiNUlHZERrTk1GQjZmMEFEZm1sMXVwWi1pcWJTNU9ac0FiNG5UM1lsM2ExQnpmcFE1cVBCTG1BWGZVZU5GQnAwRlNQZl9fcS02WEhBWEFCY1ZZUnN1MTdELVlYRGVlVGxvQ254OW5ScjEwZFpLRG5xRkNNSDhlMlAtLXdVTVhzR0ZPVXA1bTI1SEV3YVBSLU1EUHJBVUNaWmdsWTQtVWxUVXRxeE0zODZOb05NNDEzZXpvRktEUy0xVVBRWnFka3dzZ1VELXJVX01lT0wyOEVfZmt0ZTBoR1l0dEx6anB2bmNEMw?oc=5",
+   "source": "Yahoo股市",
+   "source_site": "https://tw.stock.yahoo.com",
+   "published_at": "2026-12-12T09:03+08:00",
+   "query": "商圈",
+   "url": "https://tw.stock.yahoo.com/news/%E9%87%91%E5%B1%B1%E3%80%81%E9%97%9C%E5%9F%94%E5%95%86%E5%9C%88%E6%A9%9F%E8%83%BD%E5%88%B0%E4%BD%8D-%E5%AF%B6%E5%B1%B1%E7%94%9F%E6%B4%BB%E6%A9%9F%E8%83%BD%E9%80%90%E6%BC%B8%E6%88%90%E7%86%9F-010000547.html",
+   "resolved": true
+  },
+  {
+   "title": "緊鄰成熟商圈兼具新街廓 信義房屋剖析大灣購屋客群",
+   "google_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUYURDZzFtT0lVR0x1X2d0U0o3UFBtQ2ZEYTVYcXVCU3FpdGl6OTZwN2pNRTN0MFpMbFFlanhIb21oMDNCQ0VJZjJJX2NVVHFLNzJWUUN2b21GZm_SAWBBVV95cUxOdXVyVTJyZ1I0ellSTG0yR1dScW4yUXZRVXo0bnk1U0lhWWFOaXltMzZoMXNFVng4bGw1dXFKSnBCRWQtRU95bzVCUmlYS1BRT1hMaXd3cjduOHhTbHdWTmk?oc=5",
+   "source": "經濟日報",
+   "source_site": "https://money.udn.com",
+   "published_at": "2026-12-12T08:00+08:00",
+   "query": "商圈",
+   "url": "https://money.udn.com/money/story/12276/9933911",
+   "resolved": true
+  },
+  {
+   "title": "遊淡水老街注意！山邊媽祖今遶境路線曝 午後交管地點一次看",
+   "google_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0QkJqc0g0VlBDZDg1cWUxLVlNR01pU2ZxVnJXUm10MnNDdW91LUk2c2dGQmdYckZkd2c3ckZucFBVcUNKbVBWZEw4OUFzbHp2Y1pGMWgxM1FqS1FVZWVoTWk5WmhqcVdTbTBlTFZnWQ?oc=5",
+   "source": "知新聞",
+   "source_site": "https://www.knews.com.tw",
+   "published_at": "2026-12-12T08:00+08:00",
+   "query": "老街",
+   "url": "https://www.knews.com.tw/news/02618B6AB37EAEF9D729D57E58C96F7D",
+   "resolved": true
+  },
   {
    "title": "高雄 玉竹商圈酒吧進駐 深夜噪音擾鄰",
    "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JTVNiR05nTVRsNkNJcTJCRjlLeGxpajFfWkxIS3RZa2JXMEFpb2dwQ1lMdXFQcXN0Z0VHNTZjZVQ4UFVHZjdDQTdQLXdYODhuMkN5b29BLVhQdDFLUF9OSFhibmJZM3dHTTZV?oc=5",
@@ -20,6 +53,26 @@
    "published_at": "2026-12-12T04:10+08:00",
    "query": "商圈",
    "url": "https://www.chinatimes.com/newspapers/20261212000562-260107",
+   "resolved": true
+  },
+  {
+   "title": "台．北．新．餐．廳－私廚轉攻精品牛肉麵館晴光商圈川生渝味好吃不只牛肉麵- 專題周報- 工商時報",
+   "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YSXd2dE83QkpTTmpCQko1VHRDblppdGpTQnJrby1iVzVQWF90V3cyUGdrWUw3blFQN3duZzM3WVUyYVNGUVg5Y25MVEtpd0xFUjIxNjQxbzdrbTV6Zll2NW5iT2EtQ0Z4WjA4?oc=5",
+   "source": "中時新聞網",
+   "source_site": "https://www.chinatimes.com",
+   "published_at": "2026-12-12T04:10+08:00",
+   "query": "商圈",
+   "url": "https://www.chinatimes.com/newspapers/20261212000357-260209",
+   "resolved": true
+  },
+  {
+   "title": "討論牆 | 詐南西商圈銀樓！短裙女賣「含錸」假金騙33萬",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EWDFMRnRtLWhSa3NqRU1xZW1EQnM4X1RwdkljdDdJdkxiekZkR3ZUaW9rNThHWlRFOG1qTjBycjlEUjIzMTQ1VDlMUTNqQWFPbkZaVndKWlNudUktYzREczdqVVQ?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-12T03:32+08:00",
+   "query": "商圈",
+   "url": "https://today.line.me/tw/v3/posts/list/article/BE5My1Q",
    "resolved": true
   },
   {
@@ -154,12 +207,12 @@
   },
   {
    "title": "大巨蛋五大園區今全開 人潮外溢...東區商圈空租率降至個位數",
-   "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNekd2U3lLdUdHLWt0Z1lDdlFLeGNKOGZPMHg5eXVzMjctTmRTRGVTanp3YmJiNS1FbmhfdEdxNGRqYWszUGlJc05ybTB4N2kxakowbXpyMTEtSDgzRDNaVzdVeG1OQzNTZEcycmRScU90c2JlTGxVNDNCUzFUejkxb3lQNFBfUkxGY2FEUHNGa2VXZHPSAWJBVV95cUxNeWY0Sno2bFJyTmRxQlZ1cGlLVWNZREc0djVqdmQzT1pHMXFtZWNERThpYkRJM3J6RkdBMG9OZllwNVZXb2VhRVJ1UzlsWV9RZnRSb2lzUXNKU2lHYk9TM1dSZw?oc=5",
-   "source": "經濟日報",
-   "source_site": "https://money.udn.com",
+   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DY19IVktET1JhRVBCVEdoMzNkSkdld1g0V0t4Y2l0N0s3VWN4N05fbGQ3R1NSZnRjMTd1ejVLY0wwVlNLX01jWTJKdWVxTTBScG1LX0N30gFWQVVfeXFMTkNjX0hWS0RPUmFFUEJUR2gzM2RKR2V3WDRXS3hjaXQ3SzdVY3g3Tl9sZDdHU1JmdGMxN3V6NUtjTDBWU0tfTWNZMkp1ZXFNMFJwbUtfQ3c?oc=5",
+   "source": "UDN",
+   "source_site": "https://udn.com",
    "published_at": "2026-12-11T15:00+08:00",
    "query": "商圈",
-   "url": "https://money.udn.com/money/story/122328/9934507?from=udnamp-referralnews_ch1001artbottom",
+   "url": "https://udn.com/news/amp/story/7241/9934507",
    "resolved": true
   },
   {
@@ -460,26 +513,6 @@
    "published_at": "2026-12-10T14:05+08:00",
    "query": "老街",
    "url": "https://tw.news.yahoo.com/%E5%B1%B1%E9%82%8A%E5%AA%BD%E7%A5%96%E5%A4%A7%E8%87%BA%E5%8C%97%E6%87%B7%E5%8F%A4%E8%B4%8A%E5%A2%83%E4%B9%8B%E6%97%85%E9%81%B6%E5%A2%83-%E6%B1%BD%E6%A9%9F%E8%BB%8A%E5%85%88%E5%88%A5%E9%80%B2%E8%80%81%E8%A1%97-%E6%B9%8A%E7%86%B1%E9%AC%A7-%E6%B7%A1%E6%B0%B4%E5%88%86%E5%B1%80%E5%AF%A6%E6%96%BD%E5%BD%88%E6%80%A7%E4%BA%A4%E7%AE%A1-060539842.html",
-   "resolved": true
-  },
-  {
-   "title": "三峽新地標美如明信片！長福橋行書題字融入百年老街文化",
-   "google_url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPWWJhalVpT3YyVkxHczBENkVtN2hRc09CMTZNWlctcUxmZkUydUJMbnhscmtEZ1RWMlNmWVRycXoxVTV1TzVXazNSSk1SQTl3VDhQRTZtQUNrQmVHalNhLUFtdGtBNFBYUEExZ1RKbS1vRUdmRE4wQWNUYkh4c3F5NmM1eHRodHZuQmU2SkU3MERISHlWbVZmZmVTM1g2aW5TTktJMUYwd3dnZk42ekxrRnlNUmVKQU56cjRZMWQ2bGY0dy0xVG5NWE02bWpJYmtPTUJXd1J6bkJTeS0tblRyRTRkUHBxMUUxYjVaWWxLYnNrN24xT0NTVGhVSDhRRm9reGEteG11YXd1MFJLM1lQbHIwOXRPM1RIM3pFT1lla0xlXzNMZ05EbUtmTDZyS0dna2NWRWZFRy0yU3EzWFZjMnBqM2RGNlNkSG44?oc=5",
-   "source": "https://www.yesmedia.com.tw/",
-   "source_site": "https://www.yesmedia.com.tw",
-   "published_at": "2026-12-10T09:07+08:00",
-   "query": "老街",
-   "url": "https://www.yesmedia.com.tw/%E4%B8%89%E5%B3%BD%E6%96%B0%E5%9C%B0%E6%A8%99%E7%BE%8E%E5%A6%82%E6%98%8E%E4%BF%A1%E7%89%87%EF%BC%81%E9%95%B7%E7%A6%8F%E6%A9%8B%E8%A1%8C%E6%9B%B8%E9%A1%8C%E5%AD%97%E8%9E%8D%E5%85%A5%E7%99%BE%E5%B9%B4/",
-   "resolved": true
-  },
-  {
-   "title": "三峽老街交通",
-   "google_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd1VvMklENkVCa0pVOWYzWmdMelUyNGFIblVGektMMHdHVTd1TTg5UFgxODBaYVpILS1neEZORWZIU3pkWVFrYnFDSnZ6NnA5VXRJbW5xUDVYTFZ4QjhIVXJuMDFWSzFmOWFFY2E2VS1rWFBPUVcyanYwbVdfZnlVdjJBLW95Q1JJV2liT0dNTQ?oc=5",
-   "source": "maygoddejia.com.tw",
-   "source_site": "https://maygoddejia.com.tw",
-   "published_at": "2026-12-10T09:00+08:00",
-   "query": "老街",
-   "url": "https://maygoddejia.com.tw/tag/%E4%B8%89%E5%B3%BD%E8%80%81%E8%A1%97%E4%BA%A4%E9%80%9A/",
    "resolved": true
   }
  ]
