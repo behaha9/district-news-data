@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T12:18:36+08:00",
+ "generated_at": "2026-12-13T16:51:33+08:00",
  "items": [
   {
    "id": "20261212-sanyi-shengxing-facade",
@@ -67,6 +67,41 @@
     }
    ],
    "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/13/63.jpg"
+  },
+  {
+   "id": "20261211-kamakura-zhongshan",
+   "title": "鎌倉襯衫台北專門店於中山商圈開幕，推限定款與訂製活動",
+   "summary": "日本襯衫品牌Maker's Shirt Kamakura在台北中山商圈開設台北專門店，開幕期間推出台北限定襯衫與襯衫、西服訂製活動。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-13T00:00:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "中山商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "商業新聞",
+     "url": "https://www.businessnews.com.tw/43500",
+     "published_at": "2026-12-13T00:00:00+08:00"
+    },
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/newspapers/20261212000631-260113",
+     "published_at": "2026-12-12T04:10:00+08:00"
+    },
+    {
+     "outlet": "信傳媒",
+     "url": "https://www.cmmedia.com.tw/home/articles/64402",
+     "published_at": "2026-12-11T17:14:00+08:00"
+    }
+   ],
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-12/1600/BD0200_P_05_02.jpg"
   },
   {
    "id": "20261210-taichung-shopfest-daya",
@@ -180,6 +215,41 @@
    "image": "https://image.nexttv.com.tw/material/news/img/2026/12/f1faeaa3cf033fbdd6c9de7ecd108056.jpg"
   },
   {
+   "id": "20261211-chiayi-wind-festival-district",
+   "title": "嘉義市管樂節街區巡演開跑，串聯店家並於週末巡迴商圈",
+   "summary": "嘉義市國際管樂節將管樂帶進街區，以巡演串聯在地店家，LED廣告車週末巡迴商圈。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-12T04:18:00+08:00",
+   "cities": [
+    "嘉義市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "大紀元",
+     "url": "https://www.epochtimes.com/b5/26/12/11/n14905199.htm",
+     "published_at": "2026-12-12T04:18:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261211323423",
+     "published_at": "2026-12-11T17:47:00+08:00"
+    },
+    {
+     "outlet": "商傳媒",
+     "url": "https://sunmedia.tw/news/collaborative/1i4pc1MpcXmZHD8KvBPi05uC9hZiCbYotnU4fsG6wR03x47yoHh55aSK",
+     "published_at": "2026-12-11T07:44:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/postwrite/chi/452741",
+     "published_at": "2026-12-11T05:47:00+08:00"
+    }
+   ],
+   "image": "https://i.epochtimes.com/assets/uploads/2026/12/id14905200-890377-1200x675.jpg"
+  },
+  {
    "id": "20261211-kaohsiung-yuzhu-bar-noise",
    "title": "高雄玉竹商圈酒吧深夜噪音擾民，里長向市府陳情",
    "summary": "高雄新興區玉竹商圈轉型帶動夜間人潮，但部分酒吧深夜音樂與酒客喧嘩影響周邊住戶，玉衡里長表示曾多次陳情仍未改善，盼新市府處理。",
@@ -276,36 +346,6 @@
    "image": "https://images.chinatimes.com/newsphoto/2026-12-12/1600/ALFA00_P_01_01.jpg"
   },
   {
-   "id": "20261211-kamakura-zhongshan",
-   "title": "鎌倉襯衫台北專門店於中山商圈開幕，推限定款與訂製活動",
-   "summary": "日本襯衫品牌Maker's Shirt Kamakura在台北中山商圈開設台北專門店，開幕期間推出台北限定襯衫與襯衫、西服訂製活動。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-12T04:10:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "中山商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/newspapers/20261212000631-260113",
-     "published_at": "2026-12-12T04:10:00+08:00"
-    },
-    {
-     "outlet": "信傳媒",
-     "url": "https://www.cmmedia.com.tw/home/articles/64402",
-     "published_at": "2026-12-11T17:14:00+08:00"
-    }
-   ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-12/1600/BD0200_P_05_02.jpg"
-  },
-  {
    "id": "20261211-dome-east-district-vacancy",
    "title": "大巨蛋五大園區全面開園，東區商圈空租率降至個位數",
    "summary": "台北大巨蛋五大園區開園並揭幕第二屆拾光祭搶攻耶誕跨年檔期，統計指大巨蛋賽事展演至9月底帶動東區商圈消費約32億元，商圈空租率降至個位數。",
@@ -375,36 +415,6 @@
     }
    ],
    "image": "https://image.cmoney.tw/attachment/blog/1797004800/810e1059-544f-4e18-bdc3-b8439bf9f241.jpg"
-  },
-  {
-   "id": "20261211-chiayi-wind-festival-district",
-   "title": "嘉義市管樂節街區巡演開跑，串聯店家並於週末巡迴商圈",
-   "summary": "嘉義市國際管樂節將管樂帶進街區，以巡演串聯在地店家，LED廣告車週末巡迴商圈。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-11T17:47:00+08:00",
-   "cities": [
-    "嘉義市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261211323423",
-     "published_at": "2026-12-11T17:47:00+08:00"
-    },
-    {
-     "outlet": "商傳媒",
-     "url": "https://sunmedia.tw/news/collaborative/1i4pc1MpcXmZHD8KvBPi05uC9hZiCbYotnU4fsG6wR03x47yoHh55aSK",
-     "published_at": "2026-12-11T07:44:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/postwrite/chi/452741",
-     "published_at": "2026-12-11T05:47:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261211/00452738.20261211611220397m-3a07526d8d60796f.webp"
   },
   {
    "id": "20261211-citylink-nangang-dome",
@@ -1256,7 +1266,8 @@
      "published_at": "2026-12-07T08:00:00+08:00"
     }
    ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-06/1024/20261206003063.jpg"
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-06/1024/20261206003063.jpg",
+   "admin_note": "中山商圈為115年補助名單，報導為網友觀感，可留意商圈人潮與環境改善成效。"
   },
   {
    "id": "20261208-baihe-food-truck-fest",
