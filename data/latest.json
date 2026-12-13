@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T07:18:47+08:00",
+ "generated_at": "2026-12-13T12:18:36+08:00",
  "items": [
   {
    "id": "20261212-sanyi-shengxing-facade",
@@ -12,7 +12,12 @@
    "cities": [
     "苗栗縣"
    ],
-   "districts": [],
+   "districts": [
+    {
+     "name": "勝興老街",
+     "priority": false
+    }
+   ],
    "sources": [
     {
      "outlet": "自由時報",
@@ -82,6 +87,11 @@
     },
     {
      "outlet": "臺中市政府",
+     "url": "https://www.taichung.gov.tw/8868/8872/9962/3430749",
+     "published_at": "2026-12-12T18:00:00+08:00"
+    },
+    {
+     "outlet": "臺中市政府",
      "url": "https://www.taichung.gov.tw/3430749/post",
      "published_at": "2026-12-12T17:52:00+08:00"
     },
@@ -119,6 +129,11 @@
     {
      "outlet": "壹電視",
      "url": "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-12/2553775.html",
+     "published_at": "2026-12-12T19:59:00+08:00"
+    },
+    {
+     "outlet": "壹電視",
+     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Life/m/2026-12-12/2553775.html",
      "published_at": "2026-12-12T19:59:00+08:00"
     },
     {
@@ -160,11 +175,6 @@
      "outlet": "中華新聞雲",
      "url": "https://www.cdns.com.tw/articles/1503390",
      "published_at": "2026-12-10T14:03:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.msn.com/zh-tw/news/other/%E5%B1%B1%E9%82%8A%E5%AA%BD%E7%A5%9612%E6%97%A5%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97%E9%81%B6%E5%A2%83-%E4%B8%8B%E5%8D%881%E6%99%82%E8%B5%B7%E5%BD%88%E6%80%A7%E4%BA%A4%E7%AE%A1/ar-AA2jfXVs",
-     "published_at": "2026-12-10T00:00:00+08:00"
     }
    ],
    "image": "https://image.nexttv.com.tw/material/news/img/2026/12/f1faeaa3cf033fbdd6c9de7ecd108056.jpg"
@@ -2252,7 +2262,7 @@
     }
    ],
    "published_at": "2026-12-03T22:31:00+08:00",
-   "image": "https://static-cdn.nextapple.tw/prod/2026-12/AFB80825994DEF6AC7C73BDC6753FB8E/f49acdfd3e7e085eda54df52b08f2f49_1280.jpeg"
+   "image": "https://images.storm.mg/cloud/7370c2a3446e3ec0a37650f67371edcecc5afac8.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2266494%2FaHd9CUrYZ6eia9XpkfcjyMhnPpPPUQg2Wyr5OZwH.jpg&g=fp&h=900&resize=fill&w=1600&x=0.5&y=0.5781&zoom=1&format=jpg"
   },
   {
    "id": "20261202-fengjia-roroduo",
@@ -2307,7 +2317,7 @@
      "published_at": "2026-12-02T08:08:00+08:00"
     }
    ],
-   "image": "https://cdn2.ettoday.net/images/9038/e9038148.jpg"
+   "image": "https://images.ctee.com.tw/newsphoto/2026-12-03/1024/20261203702256.jpg"
   },
   {
    "id": "20261203-district-boundary-oped",
