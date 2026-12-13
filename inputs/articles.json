@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T20:50:35+08:00",
+ "fetched_at": "2026-12-13T21:39:16+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-13T16:50+08:00",
@@ -13797,6 +13797,24 @@
    "image": "https://statics-prod.mirrordaily.news/images/820afae0-9be2-48d3-a6ed-ebda42da5175-w1600.webp",
    "image_checked": true,
    "date_hint": "2026-12-07",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.chinatimes.com/realtimenews/20261212000631-263302": {
+   "checked_at": "2026-12-13T21:39+08:00",
+   "status": 200,
+   "published_at": "2026-12-12T04:10+08:00",
+   "site_name": "中時新聞網",
+   "description": "日本襯衫品牌鎌倉襯衫Maker's Shirt Kamakura在台北中山商圈打造台北專門店，即起正式開幕，特別推出台北專門店限定襯衫，並於開幕期間舉辦襯衫與西服MTO／MTM訂製活動，12月19日攜手日本時計品牌SEIKO舉辦「看見細",
+   "cities": {
+    "台北市": 9
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 343,
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-12/1600/BD0200_P_05_02.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-12",
    "date_hint_from": "原文時間"
   }
  }
