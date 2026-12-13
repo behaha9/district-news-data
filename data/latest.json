@@ -1,7 +1,28 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T20:51:28+08:00",
+ "generated_at": "2026-12-14T07:18:32+08:00",
  "items": [
+  {
+   "id": "20261214-circle-line-districts",
+   "title": "捷運環狀線帶動人潮，雙北商圈版圖出現消長",
+   "summary": "報導引用統計，今年前十月北捷整體進站人次年增約1.2%，環狀線11個站點年增逾14.2%，雙北商圈版圖隨人流改變。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-14T03:00:00+08:00",
+   "cities": [
+    "台北市",
+    "新北市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261214700143-439901",
+     "published_at": "2026-12-14T03:00:00+08:00"
+    }
+   ],
+   "image": "https://images.ctee.com.tw/newsphoto/2026-12-14/1024/A10AA10_Table_Clipping_03_4.jpg"
+  },
   {
    "id": "20261213-yancheng-carton-street",
    "title": "中山大學與在地國小打造紙箱商店街，活化高雄鹽埕",
@@ -342,6 +363,11 @@
      "outlet": "大紀元",
      "url": "https://www.epochtimes.com/b5/26/12/11/n14905199.htm",
      "published_at": "2026-12-12T04:18:00+08:00"
+    },
+    {
+     "outlet": "三星傳媒",
+     "url": "https://www.tristarnews.com.tw/news_ii.html?ID=39540",
+     "published_at": "2026-12-11T22:49:00+08:00"
     },
     {
      "outlet": "蕃新聞",
@@ -2155,7 +2181,7 @@
      "published_at": "2026-12-04T19:55:00+08:00"
     }
    ],
-   "image": "https://ni.yam.com/20261204/1730-78773e12c6d48635.webp"
+   "image": "https://fountmedia.s3.ap-northeast-1.amazonaws.com/article/03/93/451393_1234.webp?v=1796388425"
   },
   {
    "id": "20261204-tamsui-mazu-traffic",
@@ -3136,108 +3162,6 @@
     }
    ],
    "image": "https://images.storm.mg/cloud/09e22e70abb1fcdb87955cb5fffe5163d85dbc4d.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2158708%2F8loGCdRW9Ow3ugF67LfzV9520Sv5yfj498xjv82n.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
-  },
-  {
-   "id": "20261127-jins-tianmu-sogo",
-   "title": "日本眼鏡品牌JINS進駐遠東SOGO天母店，看準北士科人口紅利",
-   "summary": "中華日報報導，JINS於26日宣布進駐遠東SOGO百貨天母店，看準北士科人口紅利與天母捷運路網規劃利多。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-11-30T00:00:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "天母商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "天母商圈為115年補助名單，品牌進駐可能反映商圈消費動能，可留意後續人潮與店家效益。",
-   "sources": [
-    {
-     "outlet": "ZEEK玩家誌",
-     "url": "https://zeekmagazine.com/archives/268066",
-     "published_at": "2026-11-30T00:00:00+08:00"
-    },
-    {
-     "outlet": "中華日報",
-     "url": "https://www.cdns.com.tw/articles/1497270",
-     "published_at": "2026-11-27T16:42:00+08:00"
-    }
-   ],
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/11/27164129/3-15-1024x599.jpg"
-  },
-  {
-   "id": "20261129-nantou-district-showcase",
-   "title": "南投115年度商圈聯合成果展於車埕舉行，11個商圈獲表揚",
-   "summary": "南投縣政府建設處29日在水里車埕舉辦商圈聯合成果展，全縣19個商圈齊聚，副縣長為11個獲補助商圈頒獎。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-11-29T21:44:00+08:00",
-   "cities": [
-    "南投縣"
-   ],
-   "districts": [
-    {
-     "name": "水里坑商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "水里坑商圈為115年補助名單，縣級成果展資訊可留意作為執行成效佐證參考。",
-   "sources": [
-    {
-     "outlet": "天晴報媒體",
-     "url": "https://news.fclnews.com/61508",
-     "published_at": "2026-11-29T21:44:00+08:00"
-    },
-    {
-     "outlet": "LINE TODAY",
-     "url": "https://today.line.me/tw/v3/posts/list/article/2DJNgQX",
-     "published_at": "2026-11-29T19:00:00+08:00"
-    },
-    {
-     "outlet": "台灣好新聞",
-     "url": "https://www.taiwanhot.net/news/focus/1155648/%E5%8D%97%E6%8A%95%E5%95%86%E5%9C%88%E8%81%AF%E5%90%88%E6%88%90%E6%9E%9C%E5%B1%95%E8%BB%8A%E5%9F%95%E7%99%BB%E5%A0%B4+11%E5%80%8B%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E8%A1%A8%E6%8F%9A/94/%E5%8D%97%E6%8A%95",
-     "published_at": "2026-11-29T18:32:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261129836007",
-     "published_at": "2026-11-29T18:31:00+08:00"
-    },
-    {
-     "outlet": "警政時報",
-     "url": "https://www.tcpttw.com/other/2026/11/29/339274/",
-     "published_at": "2026-11-29T18:30:00+08:00"
-    },
-    {
-     "outlet": "獨家報導",
-     "url": "https://www.scooptw.com/local_news/561337/%e5%8d%97%e6%8a%95%e5%95%86%e5%9c%88%e8%81%af%e5%90%88%e6%88%90%e6%9e%9c%e5%b1%95%e8%bb%8a%e5%9f%95%e7%99%bb%e5%a0%b4%e3%80%8011%e5%95%86%e5%9c%88%e6%a6%ae%e7%8d%b2%e8%a1%a8%e6%8f%9a/",
-     "published_at": "2026-11-29T17:42:00+08:00"
-    },
-    {
-     "outlet": "觀傳媒",
-     "url": "https://www.watchmedia01.com/archives/575049",
-     "published_at": "2026-11-29T17:42:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8D%97%E6%8A%95%E5%95%86%E5%9C%88%E8%81%AF%E5%90%88%E6%88%90%E6%9E%9C%E5%B1%95%E8%BB%8A%E5%9F%95%E7%99%BB%E5%A0%B4-11%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E8%A1%A8%E6%8F%9A-094253272.html",
-     "published_at": "2026-11-29T17:42:00+08:00"
-    },
-    {
-     "outlet": "墨新聞",
-     "url": "https://more-news.tw/780916/",
-     "published_at": "2026-11-29T17:02:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261129308233",
-     "published_at": "2026-11-29T00:00:00+08:00"
-    }
-   ],
-   "image": "https://today-obs.line-scdn.net/0hBzj1SFBdHVVXSAA5oXdiAm8eESRkLgdcdS0GY3AcSmR8ZAgCaXtONnscSnkqLFMHdydWMHpMQ2cqf1kFbQ/w1200"
   }
  ],
  "discussions": []

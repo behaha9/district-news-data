@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-13T12:40:00+08:00",
+  "updated_at": "2026-12-14T07:40:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -1010,6 +1010,14 @@
           "representative": "https://today.line.me/tw/v3/article/gzWGM62",
           "urls": [
             "https://today.line.me/tw/v3/article/gzWGM62"
+          ]
+        },
+        {
+          "id": "20261210-oil-price-1500",
+          "note": "桶裝18公升沙拉油價近1500元，業者叫苦",
+          "representative": "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-10/2551252.html",
+          "urls": [
+            "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-10/2551252.html"
           ]
         }
       ],
