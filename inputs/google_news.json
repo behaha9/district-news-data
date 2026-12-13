@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-13T16:50:20+08:00",
+ "fetched_at": "2026-12-13T17:10:55+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
   "raw": 85,
-  "kept": 30,
-  "resolved": 30,
-  "items": 30,
+  "kept": 29,
+  "resolved": 29,
+  "items": 29,
   "resolve_this_run": {
-   "online": 3
+   "online": 1
   }
  },
  "items": [
@@ -100,16 +100,6 @@
    "published_at": "2026-12-12T14:47+08:00",
    "query": "老街",
    "url": "https://udn.com/news/story/7328/9936282?from=udn-ch1_breaknews-1-cate3-news",
-   "resolved": true
-  },
-  {
-   "title": "影／基隆港第100萬人次郵輪客是她 愛上九份老街浪漫這第二次來台",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yVTRvSXlkdUZnam16dmlGZWtHczNpTmtxeVFPS016cHVFRkRZM09CNmVxd1dEejB6dkxwdXY1VmdTeXpqd0ktYmMzT0dnZXJnOHc?oc=5",
-   "source": "聯合影音",
-   "source_site": "https://video.udn.com",
-   "published_at": "2026-12-12T14:47+08:00",
-   "query": "老街",
-   "url": "https://video.udn.com/embed/news/1334104",
    "resolved": true
   },
   {
@@ -293,6 +283,16 @@
    "resolved": true
   },
   {
+   "title": "詐南西商圈銀樓！短裙女賣「含錸」假金騙33萬 | EBC 東森新聞",
+   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zX0UyZ1hIR0xqQXRmazVQSzBQazVaLWlzQ1ltZzlTZ2I0M2N2aWFQLXZnWWx5aHBJbFlyUzdhZXc0ZlJvMEwweDJ3eWNkREVzZ1dnNkR3?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-11T17:51+08:00",
+   "query": "商圈",
+   "url": "https://today.line.me/tw/v3/article/BE5My1Q",
+   "resolved": true
+  },
+  {
    "title": "台北大巨蛋全園區開幕串聯周邊商圈累積445億效益| 地方亮點",
    "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5N2NZQVFTTHlBLTJSZ3JBVy0xLVdCdG10LVRyT0JWZS1lWjlpRVhfMXdSWlRZYldMOUxxR1JJX09pVlBxVGQzSXNROUFfQ05HSUQxR3FIbWFiSFpBb1ZF?oc=5",
    "source": "中央社好生活",
@@ -300,16 +300,6 @@
    "published_at": "2026-12-11T17:41+08:00",
    "query": "商圈",
    "url": "https://howlife.cna.com.tw/local/20261211s005.aspx",
-   "resolved": true
-  },
-  {
-   "title": "詐南西商圈銀樓！短裙女賣「含錸」假金騙33萬",
-   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yVUFoR1lHZHNCaHBkV1lMT19vVGFmOFFGU2ZsYWY0YmFCclg1TTVSVGJHTjNsZjRFNlVjRVVfX2I0cTdpY3RRYjlqQkEzVVlNSlc5cHp3?oc=5",
-   "source": "東森新聞",
-   "source_site": "https://news.ebc.net.tw",
-   "published_at": "2026-12-11T16:59+08:00",
-   "query": "商圈",
-   "url": "https://news.ebc.net.tw/news/society/585062",
    "resolved": true
   }
  ]

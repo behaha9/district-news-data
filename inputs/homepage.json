@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-13T16:50:15+08:00",
- "generated_at": "2026-12-13T16:50:15+08:00",
+ "fetched_at": "2026-12-13T17:10:49+08:00",
+ "generated_at": "2026-12-13T17:10:49+08:00",
  "window": "7d",
- "event_count": 82,
- "article_count": 127,
+ "event_count": 84,
+ "article_count": 130,
  "items": [
   {
    "url": "https://news.ltn.com.tw/amp/news/life/paper/1782031",
@@ -106,10 +106,21 @@
    "title": "台北站前商圈,臺北市逐小时天气预报",
    "source": "SpaceRef",
    "published_at": "2026-12-12T06:24:00+08:00",
-   "event_key": "art:b6bb025e89741241e95fd5c1ded9a41bdf5fa30d950c5b126dc074704a652f8d",
+   "event_key": "archive:cfc8732eece93a58",
+   "primary": true
+  },
+  {
+   "url": "https://enn.tw/821991/",
+   "title": "萬芳商圈熱門南洋美食!多國料理齊聚 樓梯餅、海南雞飯都上桌",
+   "source": "ENN台灣電報",
+   "published_at": "2026-12-12T04:16:00+08:00",
+   "event_key": "art:d3ce3c74b8346d75e646d982636b1f041232232298b87c09af966fd3002205e6",
    "primary": true,
    "cities": [
     "台北市"
+   ],
+   "districts": [
+    "萬芳商圈"
    ]
   },
   {
@@ -199,6 +210,14 @@
    "date_only": true
   },
   {
+   "url": "https://www.epochtimes.com/b5/26/12/11/n14905199.htm",
+   "title": "嘉市國際管樂節街區巡演 LED廣告車週末巡商圈",
+   "source": "大紀元",
+   "published_at": "2026-12-11T20:18:00+08:00",
+   "event_key": "art:5a3e987cacbedf3290345ddfe12157467d90e74e1ea30f0372e6a641ce7e8efc",
+   "primary": true
+  },
+  {
    "url": "https://news.ebc.net.tw/news/society/585062",
    "title": "詐南西商圈銀樓!短裙女賣「含錸」假金騙33萬",
    "source": "東森新聞",
@@ -211,70 +230,76 @@
    "title": "萬芳商圈熱門南洋美食!多國料理齊聚 樓梯餅、海南雞飯都上桌",
    "source": "商傳媒",
    "published_at": "2026-12-11T16:20:00+08:00",
-   "event_key": "art:9dfcf5e342ac28ba31c42af61bdd7e38bcb7c44a4f94c0882f7abf526955296e",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "萬芳商圈"
-   ]
+   "event_key": "archive:c9a3f34645bd82f4",
+   "primary": true
   },
   {
    "url": "https://n.yam.com/Article/20261211412520",
    "title": "萬芳商圈熱門南洋美食!多國料理齊聚 樓梯餅、海南雞飯都上桌",
    "source": "蕃新聞",
    "published_at": "2026-12-11T16:20:00+08:00",
-   "event_key": "art:9dfcf5e342ac28ba31c42af61bdd7e38bcb7c44a4f94c0882f7abf526955296e",
-   "primary": false,
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "萬芳商圈"
-   ]
+   "event_key": "archive:c9a3f34645bd82f4",
+   "primary": false
   },
   {
    "url": "https://www.chinatimes.com/realtimenews/20261211003127-260405",
    "title": "高雄玉竹商圈轉型變調?酒吧深夜噪音擾民 里長陳情求助新市府",
    "source": "中時新聞網",
    "published_at": "2026-12-11T15:19:00+08:00",
-   "event_key": "art:e2952483c59d27fea2fb8174943c29e6fb4eea236f54483790e4ee417b014a75",
-   "primary": true,
+   "event_key": "art:f7d6fe03ef34a9837544c2fa7ab8b938074f26dc1b9cbc52572a897406af7ab7",
+   "primary": false,
+   "summary": "高雄市新興區玉竹商圈近年轉型帶動夜間人潮,卻因部分酒吧深夜播放音樂及酒客喧嘩,影響周邊住戶安寧。當地玉衡里長蔡瑞彬說,噪音影響睡眠,居民身心受到影響,過去他曾赴市府陳情、抗議仍未改善,隨著新任市長賴瑞隆即將上任,期盼新市府團隊能重視基層聲音,否則不排除採取更強烈的抗議手段。",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
-   "url": "https://udn.com/news/amp/story/7241/9934507",
+   "url": "https://udn.com/news/story/7241/9934507",
    "title": "大巨蛋五大園區今全開 人潮外溢...東區商圈空租率降至個位數",
-   "source": "UDN",
+   "source": "聯合新聞網",
    "published_at": "2026-12-11T15:00:00+08:00",
-   "event_key": "art:1a2be6c8cc8a1fefa4d0d4dcb07d94a1c401a470e11abbc516b9d1fee9a79cd0",
-   "primary": true
+   "event_key": "art:fae9b0dda070bbff5e3a3f8efbae6141ab9e6cfef054c9a8d2b32470da988c54",
+   "primary": true,
+   "summary": "台北大巨蛋五大園區今正式開園,記者會上揭幕第二屆拾光祭活動搶攻12月的耶誕及跨年檔期。根據統計,截至9月底大巨蛋相關賽事與展演帶動東區商圈消費32.13億元,位在東區的統領商圈分析,賽事活動確實產生外溢效果,店面空租率降到個位數;松菸也推出消費不限金額集點,盼吸引人潮。",
+   "date_only": true
   },
   {
    "url": "https://udn.com/vote2026/story/7241/9934507",
    "title": "大巨蛋五大園區今全開人潮外溢...東區商圈空租率降至個位數| 產業綜合| 產經",
    "source": "UDN",
    "published_at": "2026-12-11T15:00:00+08:00",
-   "event_key": "art:1a2be6c8cc8a1fefa4d0d4dcb07d94a1c401a470e11abbc516b9d1fee9a79cd0",
-   "primary": false
+   "event_key": "art:fae9b0dda070bbff5e3a3f8efbae6141ab9e6cfef054c9a8d2b32470da988c54",
+   "primary": false,
+   "summary": "台北大巨蛋五大園區今正式開園,記者會上揭幕第二屆拾光祭活動搶攻12月的耶誕及跨年檔期。根據統計,截至9月底大巨蛋相關賽事與展演帶動東區商圈消費32.13億元,位在東區的統領商圈分析,賽事活動確實產生外溢效果,店面空租率降到個位數;松菸也推出消費不限金額集點,盼吸引人潮。",
+   "date_only": true
+  },
+  {
+   "url": "https://udn.com/news/amp/story/7241/9934507",
+   "title": "大巨蛋五大園區今全開 人潮外溢...東區商圈空租率降至個位數",
+   "source": "UDN",
+   "published_at": "2026-12-11T15:00:00+08:00",
+   "event_key": "art:fae9b0dda070bbff5e3a3f8efbae6141ab9e6cfef054c9a8d2b32470da988c54",
+   "primary": false,
+   "summary": "台北大巨蛋五大園區今正式開園,記者會上揭幕第二屆拾光祭活動搶攻12月的耶誕及跨年檔期。根據統計,截至9月底大巨蛋相關賽事與展演帶動東區商圈消費32.13億元,位在東區的統領商圈分析,賽事活動確實產生外溢效果,店面空租率降到個位數;松菸也推出消費不限金額集點,盼吸引人潮。",
+   "date_only": true
   },
   {
    "url": "https://money.udn.com/money/story/122328/9934507",
    "title": "大巨蛋五大園區今全開 人潮外溢...東區商圈空租率降至個位數",
    "source": "經濟日報",
    "published_at": "2026-12-11T15:00:00+08:00",
-   "event_key": "art:1a2be6c8cc8a1fefa4d0d4dcb07d94a1c401a470e11abbc516b9d1fee9a79cd0",
-   "primary": false
+   "event_key": "art:fae9b0dda070bbff5e3a3f8efbae6141ab9e6cfef054c9a8d2b32470da988c54",
+   "primary": false,
+   "summary": "台北大巨蛋五大園區今正式開園,記者會上揭幕第二屆拾光祭活動搶攻12月的耶誕及跨年檔期。根據統計,截至9月底大巨蛋相關賽事與展演帶動東區商圈消費32.13億元,位在東區的統領商圈分析,賽事活動確實產生外溢效果,店面空租率降到個位數;松菸也推出消費不限金額集點,盼吸引人潮。",
+   "date_only": true
   },
   {
    "url": "https://www.knews.com.tw/news/78ACCA337F4AE4C1EDE41DA6115B336A",
    "title": "大巨蛋開幕衝擊南港商圈?董座簡滄圳:CITYLINK明年拚成長5%、展店評估中",
    "source": "知新聞",
    "published_at": "2026-12-11T13:00:00+08:00",
-   "event_key": "art:8388cff38730afbd759961d5eff0014bf35a4dd3f20b231c8231596b3a160f58",
+   "event_key": "archive:71a90892b05f63a4",
    "primary": true
   },
   {
@@ -286,6 +311,19 @@
    "primary": true
   },
   {
+   "url": "https://www.msn.com/zh-tw/news/living/%E9%AB%98%E9%9B%84%E7%8E%89%E7%AB%B9%E5%95%86%E5%9C%88%E8%BD%89%E5%9E%8B%E8%AE%8A%E8%AA%BF-%E9%85%92%E5%90%A7%E6%B7%B1%E5%A4%9C%E5%99%AA%E9%9F%B3%E6%93%BE%E6%B0%91-%E9%87%8C%E9%95%B7%E9%99%B3%E6%83%85%E6%B1%82%E5%8A%A9%E6%96%B0%E5%B8%82%E5%BA%9C/ar-AA2jkbR1",
+   "title": "高雄玉竹商圈轉型變調? 酒吧深夜噪音擾民 里長陳情求助新市府",
+   "source": "中時新聞網",
+   "published_at": "2026-12-11T07:19:39+08:00",
+   "event_key": "art:f7d6fe03ef34a9837544c2fa7ab8b938074f26dc1b9cbc52572a897406af7ab7",
+   "primary": true,
+   "summary": "高雄市新興區玉竹商圈近年轉型帶動夜間人潮,卻因部分酒吧深夜播放音樂及酒客喧嘩,影響周邊住戶安寧。當地玉衡里長蔡瑞彬說,噪音影響睡眠,居民身心受到影響,過去他曾赴市府陳情、抗議仍未改善,隨著新任市長賴瑞隆即將上任,期盼新市府團隊能重視基層聲音,否則不排除採取更強烈的抗議手段。",
+   "cities": [
+    "高雄市"
+   ],
+   "date_only": true
+  },
+  {
    "url": "https://www.msn.com/zh-tw/news/other/%E8%A9%90%E5%8D%97%E8%A5%BF%E5%95%86%E5%9C%88%E9%8A%80%E6%A8%93-%E7%9F%AD%E8%A3%99%E5%A5%B3%E8%B3%A3-%E5%90%AB%E9%8C%B8-%E5%81%87%E9%87%91%E9%A8%9933%E8%90%AC-newsebc/vi-AA2jkiFa",
    "title": "詐南西商圈銀樓! 短裙女賣「含錸」假金騙33萬@newsebc",
    "source": "EBC 東森新聞",
@@ -294,23 +332,17 @@
    "primary": false
   },
   {
-   "url": "https://udn.com/news/story/7241/9934507",
-   "title": "大巨蛋五大園區今全開 人潮外溢...東區商圈空租率降至個位數",
-   "source": "聯合新聞網",
-   "published_at": "2026-12-11T01:00:00+08:00",
-   "event_key": "art:1a2be6c8cc8a1fefa4d0d4dcb07d94a1c401a470e11abbc516b9d1fee9a79cd0",
-   "primary": false
-  },
-  {
    "url": "https://www.ctee.com.tw/news/20261211701385-431401",
    "title": "高雄玉竹商圈轉型變調?酒吧深夜噪音擾民 里長陳情求助新市府",
    "source": "工商時報",
    "published_at": "2026-12-11T00:00:00+08:00",
-   "event_key": "art:e2952483c59d27fea2fb8174943c29e6fb4eea236f54483790e4ee417b014a75",
+   "event_key": "art:f7d6fe03ef34a9837544c2fa7ab8b938074f26dc1b9cbc52572a897406af7ab7",
    "primary": false,
+   "summary": "高雄市新興區玉竹商圈近年轉型帶動夜間人潮,卻因部分酒吧深夜播放音樂及酒客喧嘩,影響周邊住戶安寧。當地玉衡里長蔡瑞彬說,噪音影響睡眠,居民身心受到影響,過去他曾赴市府陳情、抗議仍未改善,隨著新任市長賴瑞隆即將上任,期盼新市府團隊能重視基層聲音,否則不排除採取更強烈的抗議手段。",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://n.yam.com/Article/20261211323423",

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T16:50:30+08:00",
+ "fetched_at": "2026-12-13T17:11:04+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-13T16:50+08:00",
@@ -13626,6 +13626,39 @@
    "checked_at": "2026-12-13T16:50+08:00",
    "status": "error",
    "error": "<urlopen error timed out>"
+  },
+  "https://www.msn.com/zh-tw/news/living/%E9%AB%98%E9%9B%84%E7%8E%89%E7%AB%B9%E5%95%86%E5%9C%88%E8%BD%89%E5%9E%8B%E8%AE%8A%E8%AA%BF-%E9%85%92%E5%90%A7%E6%B7%B1%E5%A4%9C%E5%99%AA%E9%9F%B3%E6%93%BE%E6%B0%91-%E9%87%8C%E9%95%B7%E9%99%B3%E6%83%85%E6%B1%82%E5%8A%A9%E6%96%B0%E5%B8%82%E5%BA%9C/ar-AA2jkbR1": {
+   "checked_at": "2026-12-13T17:11+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://today.line.me/tw/v3/article/BE5My1Q": {
+   "checked_at": "2026-12-13T17:11+08:00",
+   "status": 200,
+   "published_at": "2026-12-11T16:59+08:00",
+   "site_name": "LINE TODAY",
+   "description": "台北市中山、南西商圈一帶傳出假金詐騙！一名穿著短裙的女子拿著金飾到銀樓變賣，業者以傳統火燒方式檢測，初步判定是純金，當場以33萬4千多元收購...",
+   "cities": {
+    "台北市": 3,
+    "新北市": 1
+   },
+   "districts": [
+    "赤峰街商圈（台北市）"
+   ],
+   "body_chars": 726,
+   "image": "https://today-obs.line-scdn.net/0h6mFSdWiIaUJ7KnQ-t9AWFUN8ZTNITHNLWRkmIwt6MHpVBigSRU06IQl4Pm4FEy9BW0UhI1wpNnoGE3lDFA/w1200",
+   "image_checked": true,
+   "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
   }
  }
 }
