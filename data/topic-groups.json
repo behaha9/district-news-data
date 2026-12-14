@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-14T07:40:00+08:00",
+  "updated_at": "2026-12-14T16:55:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -882,7 +882,8 @@
             "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B4%E5%8D%83%E5%85%83%E9%82%84%E7%BC%BA%E8%B2%A8-%E6%A1%83%E6%AA%A2%E8%B5%B4%E6%96%B0%E5%B1%8B%E5%B8%82%E5%A0%B4%E7%A8%BD%E6%9F%A5%E5%9B%A4%E8%B2%A8%E5%93%84%E6%8A%AC-061137331.html",
             "https://udn.com/news/story/7321/9930218",
             "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E5%83%B9%E5%BC%95%E9%97%9C%E6%B3%A8-%E6%A1%83%E6%AA%A2%E8%B7%A8%E9%83%A8%E6%9C%83%E5%95%9F%E5%8B%95%E7%A8%BD%E6%9F%A5-%E5%9C%96-085126659.html",
-            "https://newtalk.tw/news/view/2026-12-10/1076214"
+            "https://newtalk.tw/news/view/2026-12-10/1076214",
+            "https://today.line.me/tw/v3/article/7NrE31n"
           ]
         },
         {
@@ -1018,6 +1019,25 @@
           "representative": "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-10/2551252.html",
           "urls": [
             "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-10/2551252.html"
+          ]
+        },
+        {
+          "id": "20261214-miaoli-prosecutor-oil",
+          "note": "苗栗地檢署召開查緝民生犯罪聯繫平台會議，會同縣府查訪沙拉油供應商",
+          "representative": "https://n.yam.com/Article/20261214477742",
+          "urls": [
+            "https://n.yam.com/Article/20261214477742"
+          ]
+        },
+        {
+          "id": "20261214-chiayi-prosecutor-oil",
+          "note": "嘉義地檢署會同調查站與市府稽查沙拉油盤商倉庫，防囤積哄抬",
+          "representative": "https://udn.com/news/story/7266/9938933?from=udn-ch1_breaknews-1-0-news",
+          "urls": [
+            "https://udn.com/news/story/7266/9938933?from=udn-ch1_breaknews-1-0-news",
+            "https://n.yam.com/Article/20261214444884",
+            "https://news.ltn.com.tw/news/ChiayiCity/breakingnews/5672269",
+            "https://more-news.tw/792578/"
           ]
         }
       ],
