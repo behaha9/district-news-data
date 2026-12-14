@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T20:51:42+08:00",
+ "generated_at": "2026-12-15T07:19:01+08:00",
  "items": [
   {
    "id": "20261214-pingtung-sandi-mall",
@@ -58,6 +58,37 @@
    "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/14/1797272383_19705.jpg"
   },
   {
+   "id": "20261214-huayin-xmas",
+   "title": "台北華陰街北車商圈店家耶誕商品上架，街頭擺出應景充氣裝置",
+   "summary": "耶誕節將至，台北市華陰街北車商圈店家開始販售應景商品，並以耶誕老公公造型充氣裝置布置街頭，民眾到店選購。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-14T17:14:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "華陰街商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "華陰街商圈為115年補助名單，節慶氛圍報導可作為商圈營運與活動成效的參考。",
+   "sources": [
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%8F%AF%E9%99%B0%E5%95%86%E5%9C%88%E5%85%85%E6%BB%BF%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-2-%E5%9C%96-091401510.html",
+     "published_at": "2026-12-14T17:14:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%8F%AF%E9%99%B0%E5%95%86%E5%9C%88%E5%85%85%E6%BB%BF%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-1-%E5%9C%96-091359011.html",
+     "published_at": "2026-12-14T17:13:00+08:00"
+    }
+   ],
+   "image": "https://media.zenfs.com/zh-tw/cna.com.tw/b2787fcde0d472e1e1a034dd53fa83a0.jpg_up.jpg"
+  },
+  {
    "id": "20261214-yanshui-moon-museum",
    "title": "鹽水老街「月之美術館」12/18登場，6件新作與13件常設作品於巷弄展出",
    "summary": "報導指台南鹽水老街年度藝術活動「月之美術館」12月18日起展出，今年有6件新作品與13件常設作品。",
@@ -99,7 +130,8 @@
     }
    ],
    "alert": null,
-   "districts": []
+   "districts": [],
+   "image": "https://edb.tycg.gov.tw/images/egov.png"
   },
   {
    "id": "20261214-xinyi-sunflower",
@@ -587,6 +619,11 @@
      "outlet": "蕃新聞",
      "url": "https://n.yam.com/Article/20261211323423",
      "published_at": "2026-12-11T17:47:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.msn.com/zh-tw/news/other/%E7%AE%A1%E6%A8%82%E8%B5%B0%E5%85%A5%E5%9F%8E%E5%B8%82-%E5%98%89%E7%BE%A9%E5%B8%82%E5%9C%8B%E9%9A%9B%E7%AE%A1%E6%A8%82%E7%AF%80%E8%A1%97%E5%8D%80%E5%B7%A1%E6%BC%94%E7%86%B1%E9%AC%A7%E9%96%8B%E8%B7%91-led%E5%BB%A3%E5%91%8A%E8%BB%8A%E9%80%B1%E6%9C%AB%E5%B7%A1%E8%BF%B4%E5%95%86%E5%9C%88/ar-AA2jldpn",
+     "published_at": "2026-12-11T09:47:00+08:00"
     },
     {
      "outlet": "商傳媒",
@@ -1716,7 +1753,7 @@
     }
    ],
    "admin_note": "淡水老街商圈為115年補助名單，失智友善活動可能與街區營運相關，可留意。",
-   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/05185012/3974-1024x582.jpg"
+   "image": "https://img.pressunion.net/wp-content/uploads/2026/12/3975-4.jpg"
   },
   {
    "id": "20261206-kinmen-shigang-cleanup",
@@ -2264,7 +2301,7 @@
     }
    ],
    "published_at": "2026-12-05T06:29:00+08:00",
-   "image": "https://ocacnews.net/storage/articleImages/20261210/M2_nXisXgewqaOn3NAMAJjr1xgkbjB3nJzAstxnCaC8.jpg"
+   "image": "https://ocacnews.net/storage/thumbnail/2A585115-FCFB-FE18-0BAA-6157F7A6E146.png"
   },
   {
    "id": "20261205-wulai-oldstreet-quiet",
@@ -3222,82 +3259,6 @@
     }
    ],
    "image": "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png"
-  },
-  {
-   "id": "20261201-tianmu-shinkong-lease",
-   "title": "傳天母新光三越店約到期不續，業者回應",
-   "summary": "討論牆轉載報導，傳天母新光三越店約到期不續租，業者已出面回應。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-01T03:32:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "天母商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "LINE TODAY",
-     "url": "https://today.line.me/tw/v3/posts/list/article/oqKQLX6",
-     "published_at": "2026-12-01T03:32:00+08:00"
-    }
-   ],
-   "admin_note": "天母商圈為115年補助名單，大型百貨去留可能影響商圈人潮，可留意後續說明。",
-   "image": "https://today-obs.line-scdn.net/0hCI3QaoeKHGYOKAAy_LBjMTZ-EBc9TgZvLEgECHl9Sl50BFw0MEtPBS8tREoqG11lLkdXUCkhFwMjTVo5Ow/w1200"
-  },
-  {
-   "id": "20261130-caotun-xmas-lottery",
-   "title": "草屯耶誕煙火嘉年華推出商圈消費抽大獎",
-   "summary": "南投縣草屯鎮公所結合在地店家推出商圈消費抽大獎活動，滿200元可領摸彩券，盼吸引遊客帶動地方經濟。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-11-30T22:13:00+08:00",
-   "cities": [
-    "南投縣"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "大宇宙新聞",
-     "url": "https://macrocosm.tw/%E8%8D%89%E5%B1%AF%E8%81%96%E8%AA%95%E3%80%8C%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E%E3%80%8D12%E6%9C%881-%E5%9B%9B%E9%96%8B%E8%B7%91-%E9%A0%90%E8%A8%88-70-%E5%AE%B6%E5%90%88/",
-     "published_at": "2026-11-30T22:13:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E8%8D%89%E5%B1%AF%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E-12-26%E6%99%9A%E6%9C%83%E6%8A%BD%E6%A9%9F%E8%BB%8A-iphone-131641915.html",
-     "published_at": "2026-11-30T21:16:00+08:00"
-    },
-    {
-     "outlet": "中華新聞雲",
-     "url": "https://www.cdns.com.tw/articles/1498471",
-     "published_at": "2026-11-30T17:59:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E8%8D%89%E5%B1%AF%E8%80%B6%E8%AA%95%E7%85%99%E7%81%AB%E5%98%89%E5%B9%B4%E8%8F%AF-%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E-%E6%BB%BF200%E5%85%83%E9%A0%98%E6%91%B8%E5%BD%A9%E5%88%B8-075050125.html",
-     "published_at": "2026-11-30T15:50:00+08:00"
-    },
-    {
-     "outlet": "台灣好新聞",
-     "url": "https://www.taiwanhot.net/news/1155695/%E8%8D%89%E5%B1%AF%E8%81%96%E8%AA%95%E7%85%99%E7%81%AB%E5%98%89%E5%B9%B4%E8%8F%AF+%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E%E6%BC%94%E5%94%B1%E6%9C%83%E5%97%A8%E7%BF%BB%E8%8D%89%E5%B1%AF%E5%A4%9C%E7%A9%BA",
-     "published_at": "2026-11-30T15:17:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261130635483",
-     "published_at": "2026-11-30T15:14:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E8%8D%89%E5%B1%AF%E8%81%96%E8%AA%95-%E5%95%86%E5%9C%88%E6%B6%88%E8%B2%BB%E6%8A%BD%E5%A4%A7%E7%8D%8E-12-1-%E9%96%8B%E8%B7%9170-064221486.html",
-     "published_at": "2026-11-30T14:42:00+08:00"
-    }
-   ],
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/11/30175846/83002a-20261130143652078-0-1024x768.jpg"
   }
  ],
  "discussions": []
