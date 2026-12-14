@@ -1,55 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T07:18:32+08:00",
+ "generated_at": "2026-12-14T12:18:14+08:00",
  "items": [
-  {
-   "id": "20261214-circle-line-districts",
-   "title": "捷運環狀線帶動人潮，雙北商圈版圖出現消長",
-   "summary": "報導引用統計，今年前十月北捷整體進站人次年增約1.2%，環狀線11個站點年增逾14.2%，雙北商圈版圖隨人流改變。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-14T03:00:00+08:00",
-   "cities": [
-    "台北市",
-    "新北市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "工商時報",
-     "url": "https://www.ctee.com.tw/news/20261214700143-439901",
-     "published_at": "2026-12-14T03:00:00+08:00"
-    }
-   ],
-   "image": "https://images.ctee.com.tw/newsphoto/2026-12-14/1024/A10AA10_Table_Clipping_03_4.jpg"
-  },
-  {
-   "id": "20261213-yancheng-carton-street",
-   "title": "中山大學與在地國小打造紙箱商店街，活化高雄鹽埕",
-   "summary": "中山大學推動大學社會責任，與在地國小、11個家庭合作，以紙箱打造商店街，嘗試為鹽埕區的社區與商業活化注入新動能。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-13T19:10:00+08:00",
-   "cities": [
-    "高雄市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "公視新聞網",
-     "url": "https://news.pts.org.tw/article/839834",
-     "published_at": "2026-12-13T19:10:00+08:00"
-    }
-   ],
-   "image": "https://news-data.pts.org.tw/media/304776/conversions/ZeRW2mwXfIhD2TSL1AnjCISUs0klYPWaJIW3sMxL-og_jpg.jpg"
-  },
   {
    "id": "20261213-xiluo-art-fair-opened",
    "title": "西螺老街首屆當代藝術博覽會登場，16家藝廊進駐老街",
    "summary": "首屆「阿嬤的家」當代藝術博覽會12月11日在西螺老街登場，報導指16家國際藝廊進駐，帶動老街人潮。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-13T18:46:00+08:00",
+   "published_at": "2026-12-14T11:32:00+08:00",
    "cities": [
     "雲林縣"
    ],
@@ -61,6 +20,11 @@
    ],
    "sources": [
     {
+     "outlet": "財訊",
+     "url": "https://www.wealth.com.tw/articles/7b5e9919-8ba3-45a5-b0ff-eabf349d8447",
+     "published_at": "2026-12-14T11:32:00+08:00"
+    },
+    {
      "outlet": "今周刊",
      "url": "https://www.businesstoday.com.tw/article/category/183031/post/202612130011/",
      "published_at": "2026-12-13T18:46:00+08:00"
@@ -69,43 +33,12 @@
    "image": "https://doqvf81n9htmm.cloudfront.net/data/annekuo_282/202612/938123684_29427666920226729_772292400100283358_n.jpg"
   },
   {
-   "id": "20261208-baihe-food-truck-fest",
-   "title": "白河商圈餐車購物節暨歲末感恩晚會12/12登場",
-   "summary": "第三屆白河商圈餐車購物節暨歲末感恩晚會，12月12日下午4時起在白河運動公園舉行，集結餐車與在地廠商共20攤。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-13T18:28:00+08:00",
-   "cities": [
-    "台南市"
-   ],
-   "districts": [
-    {
-     "name": "白河商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E7%99%BD%E6%B2%B3%E5%95%86%E5%9C%88%E9%A4%90%E8%BB%8A%E8%B3%BC%E7%89%A9%E7%AF%80%E5%87%9D%E8%81%9A%E7%A4%BE%E5%8D%80%E6%96%87%E5%8C%96%E8%83%BD%E9%87%8F-%E5%BC%95%E9%80%B2%E4%BA%BA%E6%BD%AE%E5%B8%B6%E5%8B%95%E5%9C%B0%E6%96%B9%E5%95%86%E6%A5%AD%E6%B4%BB%E7%B5%A1-102831282.html",
-     "published_at": "2026-12-13T18:28:00+08:00"
-    },
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/realtimenews/20261208002578-260421",
-     "published_at": "2026-12-08T13:14:00+08:00"
-    }
-   ],
-   "admin_note": "白河商圈為115年補助名單，活動已公開場次，可留意是否為補助工作項目並作為執行佐證參考。",
-   "image": "https://media.zenfs.com/ko/tssdnews.com.tw/8245202cb785447d3451fe287233d337.jpg"
-  },
-  {
    "id": "20261211-kamakura-zhongshan",
    "title": "鎌倉襯衫台北專門店於中山商圈開幕，推限定款與訂製活動",
    "summary": "日本襯衫品牌Maker's Shirt Kamakura在台北中山商圈開設台北專門店，開幕期間推出台北限定襯衫與襯衫、西服訂製活動。",
    "category": "開店與消費",
    "alert": null,
-   "published_at": "2026-12-13T16:05:00+08:00",
+   "published_at": "2026-12-14T09:47:00+08:00",
    "cities": [
     "台北市"
    ],
@@ -116,6 +49,11 @@
     }
    ],
    "sources": [
+    {
+     "outlet": "風傳媒",
+     "url": "https://www.storm.mg/article/11190547",
+     "published_at": "2026-12-14T09:47:00+08:00"
+    },
     {
      "outlet": "壹蘋新聞網",
      "url": "https://news.nextapple.com/entertainment/20261213/23A116643CC173C00EA2873F2D76BDEE",
@@ -137,7 +75,89 @@
      "published_at": "2026-12-11T17:14:00+08:00"
     }
    ],
-   "image": "https://static-cdn.nextapple.tw/prod/2026-12/23A116643CC173C00EA2873F2D76BDEE/778d99663f77cd49becea24437b047fb_1280.jpeg"
+   "image": "https://images.storm.mg/cloud/3ee8592b3a9e60ee251e1af5d34b2b05365bed7e.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2272242%2FiYKs0i13imZcWOEBjYiRfxwV1sUSKr4kDZ2dAqJB.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+  },
+  {
+   "id": "20261214-circle-line-districts",
+   "title": "捷運環狀線帶動人潮，雙北商圈版圖出現消長",
+   "summary": "報導引用統計，今年前十月北捷整體進站人次年增約1.2%，環狀線11個站點年增逾14.2%，雙北商圈版圖隨人流改變。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-14T04:10:00+08:00",
+   "cities": [
+    "台北市",
+    "新北市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/newspapers/20261214000276-260202",
+     "published_at": "2026-12-14T04:10:00+08:00"
+    },
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261214700143-439901",
+     "published_at": "2026-12-14T03:00:00+08:00"
+    }
+   ],
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-14/CLIPPING/656/A10A00_T_03_02.jpg"
+  },
+  {
+   "id": "20261208-baihe-food-truck-fest",
+   "title": "白河商圈餐車購物節暨歲末感恩晚會12/12登場",
+   "summary": "第三屆白河商圈餐車購物節暨歲末感恩晚會，12月12日下午4時起在白河運動公園舉行，集結餐車與在地廠商共20攤。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-13T22:18:00+08:00",
+   "cities": [
+    "台南市"
+   ],
+   "districts": [
+    {
+     "name": "白河商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "台灣民眾電子報",
+     "url": "https://www.allnews.tw/news/98152",
+     "published_at": "2026-12-13T22:18:00+08:00"
+    },
+    {
+     "outlet": "Yahoo奇摩新聞",
+     "url": "https://tw.news.yahoo.com/%E7%99%BD%E6%B2%B3%E5%95%86%E5%9C%88%E9%A4%90%E8%BB%8A%E8%B3%BC%E7%89%A9%E7%AF%80%E5%87%9D%E8%81%9A%E7%A4%BE%E5%8D%80%E6%96%87%E5%8C%96%E8%83%BD%E9%87%8F-%E5%BC%95%E9%80%B2%E4%BA%BA%E6%BD%AE%E5%B8%B6%E5%8B%95%E5%9C%B0%E6%96%B9%E5%95%86%E6%A5%AD%E6%B4%BB%E7%B5%A1-102831282.html",
+     "published_at": "2026-12-13T18:28:00+08:00"
+    },
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20261208002578-260421",
+     "published_at": "2026-12-08T13:14:00+08:00"
+    }
+   ],
+   "admin_note": "白河商圈為115年補助名單，活動已公開場次，可留意是否為補助工作項目並作為執行佐證參考。",
+   "image": "https://allnewstp.s3.ap-east-2.amazonaws.com/img/news/5QSmabsoQYAGkbIvdQqzTMXqJDokQIhZCWUnEWzH.jpg"
+  },
+  {
+   "id": "20261213-yancheng-carton-street",
+   "title": "中山大學與在地國小打造紙箱商店街，活化高雄鹽埕",
+   "summary": "中山大學推動大學社會責任，與在地國小、11個家庭合作，以紙箱打造商店街，嘗試為鹽埕區的社區與商業活化注入新動能。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-13T19:10:00+08:00",
+   "cities": [
+    "高雄市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "公視新聞網",
+     "url": "https://news.pts.org.tw/article/839834",
+     "published_at": "2026-12-13T19:10:00+08:00"
+    }
+   ],
+   "image": "https://news-data.pts.org.tw/media/304776/conversions/ZeRW2mwXfIhD2TSL1AnjCISUs0klYPWaJIW3sMxL-og_jpg.jpg"
   },
   {
    "id": "20261209-kaohsiung-xmas-full-lineup",
@@ -169,6 +189,46 @@
     }
    ],
    "image": "https://news-images.tvbs.com.tw/api/v1/image/01a26a71-3217-74d9-83f5-b54ca0e4bdf9.png?t=16x9&wp=r,t&c=0,3,1841,1039&w=1200&h=675"
+  },
+  {
+   "id": "20261211-kaohsiung-yuzhu-bar-noise",
+   "title": "高雄玉竹商圈酒吧深夜噪音擾民，里長向市府陳情",
+   "summary": "高雄新興區玉竹商圈轉型帶動夜間人潮，但部分酒吧深夜音樂與酒客喧嘩影響周邊住戶，玉衡里長表示曾多次陳情仍未改善，盼新市府處理。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-13T06:08:00+08:00",
+   "cities": [
+    "高雄市"
+   ],
+   "districts": [
+    {
+     "name": "玉竹商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "中國時報",
+     "url": "https://reader.turnnewsapp.com/ctl/20261212/b23aa9/q1rmxziwmjyxmjeyx0e5xzi1/share",
+     "published_at": "2026-12-13T06:08:00+08:00"
+    },
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/newspapers/20261212000562-260107",
+     "published_at": "2026-12-12T04:10:00+08:00"
+    },
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261211701385-431401",
+     "published_at": "2026-12-11T15:19:00+08:00"
+    },
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20261211003127-260405",
+     "published_at": "2026-12-11T15:19:00+08:00"
+    }
+   ],
+   "image": "https://pad.chinatimes.com/action/l/20261212/b23aa9/img/01915_100141004.C11.T26C11100141H.jpg"
   },
   {
    "id": "20261212-sanyi-shengxing-facade",
@@ -221,6 +281,11 @@
     {
      "outlet": "自由時報",
      "url": "https://news.ltn.com.tw/news/life/paper/1782031",
+     "published_at": "2026-12-13T05:30:00+08:00"
+    },
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/amp/news/life/paper/1782031",
      "published_at": "2026-12-13T05:30:00+08:00"
     },
     {
@@ -386,41 +451,6 @@
     }
    ],
    "image": "https://i.epochtimes.com/assets/uploads/2026/12/id14905200-890377-1200x675.jpg"
-  },
-  {
-   "id": "20261211-kaohsiung-yuzhu-bar-noise",
-   "title": "高雄玉竹商圈酒吧深夜噪音擾民，里長向市府陳情",
-   "summary": "高雄新興區玉竹商圈轉型帶動夜間人潮，但部分酒吧深夜音樂與酒客喧嘩影響周邊住戶，玉衡里長表示曾多次陳情仍未改善，盼新市府處理。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-12T04:10:00+08:00",
-   "cities": [
-    "高雄市"
-   ],
-   "districts": [
-    {
-     "name": "玉竹商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/newspapers/20261212000562-260107",
-     "published_at": "2026-12-12T04:10:00+08:00"
-    },
-    {
-     "outlet": "工商時報",
-     "url": "https://www.ctee.com.tw/news/20261211701385-431401",
-     "published_at": "2026-12-11T15:19:00+08:00"
-    },
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/realtimenews/20261211003127-260405",
-     "published_at": "2026-12-11T15:19:00+08:00"
-    }
-   ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-12/1600/B23A00_P_02_02.jpg"
   },
   {
    "id": "20261212-chikan-night-city",
@@ -2181,7 +2211,7 @@
      "published_at": "2026-12-04T19:55:00+08:00"
     }
    ],
-   "image": "https://fountmedia.s3.ap-northeast-1.amazonaws.com/article/03/93/451393_1234.webp?v=1796388425"
+   "image": "https://ni.yam.com/20261204/1730-78773e12c6d48635.webp"
   },
   {
    "id": "20261204-tamsui-mazu-traffic",
@@ -3139,29 +3169,6 @@
     }
    ],
    "image": "https://i0.wp.com/tyenews.com/wp-content/uploads/2026/11/907688312_2320375331858715_3429457470043619409_n_result.webp"
-  },
-  {
-   "id": "20261125-oldstreet-visitor-rank",
-   "title": "觀光署今年1至9月統計：熱門老街人次排名出爐，榜首吸引1995萬人次",
-   "summary": "風傳媒引述交通部觀光署2026年1至9月統計報導台灣老街人氣排名，指第一名老街吸引1995萬人次。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-11-30T09:20:00+08:00",
-   "cities": [],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/lifestyle/11183784",
-     "published_at": "2026-11-30T09:20:00+08:00"
-    },
-    {
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/lifestyle/11184317",
-     "published_at": "2026-11-25T15:00:00+08:00"
-    }
-   ],
-   "image": "https://images.storm.mg/cloud/09e22e70abb1fcdb87955cb5fffe5163d85dbc4d.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2158708%2F8loGCdRW9Ow3ugF67LfzV9520Sv5yfj498xjv82n.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg"
   }
  ],
  "discussions": []
