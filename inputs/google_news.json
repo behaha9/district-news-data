@@ -1,25 +1,48 @@
 {
- "fetched_at": "2026-12-14T22:35:28+08:00",
+ "fetched_at": "2026-12-15T07:17:19+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 111,
-  "kept": 33,
-  "resolved": 33,
-  "items": 33,
+  "raw": 120,
+  "kept": 31,
+  "resolved": 31,
+  "items": 30,
   "resolve_this_run": {
-   "online": 2
-  }
+   "online": 4
+  },
+  "dropped_old": [
+   "台北商圈空置率走低！劉佩真：遠東Garden City將考驗東區消費力（原文日期 2026-10-14）"
+  ]
  },
  "items": [
   {
-   "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
-   "google_url": "https://news.google.com/rss/articles/CBMioANBVV95cUxOUEFHX0gyOXdYY0lsR1NMSTVxSEgzMFdTUzdlWXZrQ1FzWlp1NDkzaGo0TFhDSU03UFY0X1hVZ1RMY2ExdmJjWTUxc0pQR2JyUE1wUkVOUGNCNV9tQWxUQ0dUZ1NDN3VQOU1wZVJaNFUyRjNTUC14SWgwNFZlRWJtbTRHb1JYVGRkdzE3TV91dmtxaHNXVmtEdjFpT3RDUVl1SThQVHh1QWFOR1I2OFNWeWdGY2xrTUg3SzBNMWl3WjNJbFQzRjJaSzFBRUhWRXh1eDVvYWptaGtXRms1SS14ZXMwcXQ0djNCUWx1X2JVdk43Z25qaVhLMnpyN21qaF8zQTZBUjlpcU5nUHNfdnJ0LXZhVGtqS0RkbzdVa1cyY01tdXFTMkt1VTREeTVHQnRIcVdoYWFCUjkwTmxwZElMZWhWVFA0eW05ZzByb0RzYWpNLXdMdkw5Y21ObmlKbzBIX1ZzckRfQjl3Qy05TUpJdEVJTEJkaXN5OFNDVEkyaTBLcFNiVUxjMmI1X2phTEVlclp5OENlUW8xN05ManlWNw?oc=5",
-   "source": "Yahoo新聞",
-   "source_site": "https://tw.news.yahoo.com",
+   "title": "信義商圈金黃花海祕境現身 400盆多花性向日葵與黃金蒲桃同框台北101",
+   "google_url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxORFBGckg5X0hDbGFObk82TUNTN1p1RHR5Z015dmVybVVyVnhjdTVkTWxHMjg0YmF4aENTaWdxQlFBMlQ1SFVzOU9ZOFJ0X1hQbGJZa1pudmVfSXhzWERFVUJPX1N1WWlsUmNYN2tWRXFvcFlzZXR3ZUprOGNXWU1ZRlNXQjJFZzVIek55aGRrdy1VOXBTMWZQbWJaSk5MeGxqUFpmdVFZQmxPX29ZbHpQeVphMjliQkNyeUs2OTRJamxXeUN4c3RieEdmVWlKTWZXX2ZjeUlKU2lOTlpLZjF2UHVNRTNxdEhScnlPSjhyVnR1Y3AwN2VUeS15WnJfMnBCLUVHUk1xdmhONnFRN0dVWllzVUxEQkhWa25pWE1uajdZZUF4VWdtUkRiRUdTVlBKZmE5ZnpvVWQxZWN4b29IRmZ5VzJRWXNsNXh5aTFoZGljUTF6SHMyMUVJQjJZdV9ISDNvUm11eF9CZ0VhbjRpQ0hPYk5VQU13c0NaZzRNN2lfaTdpc3V3MGc4TjN3S3ZoS3Q2X21UcUNuYlZNUko0cHJtSXpjYXVJQ2c?oc=5",
+   "source": "台灣好新聞",
+   "source_site": "https://www.taiwanhot.net",
+   "published_at": "2026-12-15T00:08+08:00",
+   "query": "商圈",
+   "url": "https://www.taiwanhot.net/news/1156997/%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E9%87%91%E9%BB%83%E8%8A%B1%E6%B5%B7%E7%A5%95%E5%A2%83%E7%8F%BE%E8%BA%AB+400%E7%9B%86%E5%A4%9A%E8%8A%B1%E6%80%A7%E5%90%91%E6%97%A5%E8%91%B5%E8%88%87%E9%BB%83%E9%87%91%E8%92%B2%E6%A1%83%E5%90%8C%E6%A1%86%E5%8F%B0%E5%8C%97101",
+   "resolved": true
+  },
+  {
+   "title": "【坪林茶溪SPA】茶山、老街與一席包種茶　臺北文創記憶中心帶路走讀茶鄉",
+   "google_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uNmFMOTF2Z2tiMXN6ZU90SGhSb2dTazFQWS1lN1RxcHJxN1BGeWg5bVFoOGI3b0Y4MDg3Y3NQY3BiM0dNdnVDUEp30gFKQVVfeXFMTW42YUw5MXZna2Ixc3plT3RIaFJvZ1NrMVBZLWU3VHFwcnE3UEZ5aDltUWg4YjdvRjgwODdjc1BjcGIzR012dUNQSnc?oc=5",
+   "source": "立報傳媒",
+   "source_site": "https://www.limedia.tw",
    "published_at": "2026-12-14T21:11+08:00",
    "query": "老街",
-   "url": "https://tw.news.yahoo.com/%E5%9D%AA%E6%9E%97%E8%8C%B6%E6%BA%AAspa-%E8%8C%B6%E5%B1%B1-%E8%80%81%E8%A1%97%E8%88%87-%E5%B8%AD%E5%8C%85%E7%A8%AE%E8%8C%B6-%E8%87%BA%E5%8C%97%E6%96%87%E5%89%B5%E8%A8%98%E6%86%B6%E4%B8%AD%E5%BF%83%E5%B8%B6%E8%B7%AF%E8%B5%B0%E8%AE%80%E8%8C%B6%E9%84%89-131150760.html",
+   "url": "https://www.limedia.tw/comm/76473/",
+   "resolved": true
+  },
+  {
+   "title": "屏東萬巒豬腳飄香80年！海鴻飯店從市場麵攤起家16種中藥滷製成地方招牌- 生活新聞",
+   "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakNZcnBZek9COWRMMmg5M2haY1lVZDhCWDliTTVaVlVNcU9mbFpzSmZJWkNRaThlcXRRWjYyeEJDNUoyRGdjcEJhQVUza0dVaWtMUGZ5d0RPUDhWTWJfNGJ3QVA2aHJkaW9ySGV6X1oxeUo1ZmRBNXJzSnZmckVwejcyWnBLbV9w?oc=5",
+   "source": "PChome Online 新聞",
+   "source_site": "https://news.pchome.com.tw",
+   "published_at": "2026-12-14T19:01+08:00",
+   "query": "商圈",
+   "url": "https://news.pchome.com.tw/living/m00363/20261214/index-79724582098774363009.html",
    "resolved": true
   },
   {
@@ -30,26 +53,6 @@
    "published_at": "2026-12-14T19:00+08:00",
    "query": "商圈",
    "url": "https://estate.ltn.com.tw/article/29657",
-   "resolved": true
-  },
-  {
-   "title": "屏東萬巒豬腳飄香80年！海鴻飯店從市場麵攤起家16種中藥滷製成地方招牌- 生活新聞",
-   "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakNZcnBZek9COWRMMmg5M2haY1lVZDhCWDliTTVaVlVNcU9mbFpzSmZJWkNRaThlcXRRWjYyeEJDNUoyRGdjcEJhQVUza0dVaWtMUGZ5d0RPUDhWTWJfNGJ3QVA2aHJkaW9ySGV6X1oxeUo1ZmRBNXJzSnZmckVwejcyWnBLbV9w?oc=5",
-   "source": "PChome Online 新聞",
-   "source_site": "https://news.pchome.com.tw",
-   "published_at": "2026-12-14T18:52+08:00",
-   "query": "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業",
-   "url": "https://news.pchome.com.tw/living/m00363/20261214/index-79724582098774363009.html",
-   "resolved": true
-  },
-  {
-   "title": "獨家／台中崇德商圈9店遭祝融317天！鐵皮仍未拆除 | EBC 東森新聞",
-   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLQ1VHNzBUTmxJRTlDOE1kdzlJM25SdmdYRUphc0d5Q0JqTlBUN0h6N0FvaHVjXzdhUDNyNXhFbll5ZkpRak9nbVR0TG5JdFRSMVhUXzFB?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-14T18:42+08:00",
-   "query": "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業",
-   "url": "https://today.line.me/tw/v3/article/DRqvJOo",
    "resolved": true
   },
   {
@@ -73,6 +76,26 @@
    "resolved": true
   },
   {
+   "title": "北市華陰商圈充滿耶誕氛圍（2） (圖)",
+   "google_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNa0JkWjR6ZVJOU2JmakMzcEtuaHF4RFAxWmhIakg1QjBfeUppZkN4d2FYR2Y5WHFaSEktckhjV0oxaHVsbXE4a1AwM2lXa1dHUWM1bEZ1dzFxd1ZrUWFVTmV4NFhkZWNkU1pfdklSMEJySE9wMlFQdWhncGR1Smt4bHpuYmM5RmlCQmFLcWZtQ1RobmJwMVVWRmMwS0ItMDY5bjRaUEFFMnpmcWFXcUV2U3VZLUZoeGV5eFdwbWduUFlSWHJ6V3FTWDlMZ3lucHMzbW5EX2hhQVhfVDNRVEhfMWdrdzdob2hKcFZQS3dITjlZX2M?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-14T17:14+08:00",
+   "query": "商圈",
+   "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%8F%AF%E9%99%B0%E5%95%86%E5%9C%88%E5%85%85%E6%BB%BF%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-2-%E5%9C%96-091401510.html",
+   "resolved": true
+  },
+  {
+   "title": "北市華陰商圈充滿耶誕氛圍（1） (圖)",
+   "google_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPU2tfMGtlZHNFUmJ2MWZxRTFJZHdhemVYdG9ZaFhOZ2lYeGlDTlZtbE5UdWd4VS1rSkU4QVRyaWVJallUbU00OUdNOGwxUzlHeWo4SEZwRGZSMzNJZE81dm9DeUNLR3hudTBDYlVGQ2szM3NyM0FNYWpVY3ZvSnZ6WnJBMXVVUGlOMjF5MnpEdlJuZmUzXzJubGw5QTR6amlGSFlacDQ4TjFHdUZTRjFDTDdTd1VCQlJVdm9HSWJUNGJSb0I4TWpvT2Q5ZnppbnVFckU4RlRONFhWQTRJMTJmSjd3dmlENGFWd2FGXzJOdEJjM0E?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-14T17:13+08:00",
+   "query": "商圈",
+   "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%8F%AF%E9%99%B0%E5%95%86%E5%9C%88%E5%85%85%E6%BB%BF%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-1-%E5%9C%96-091359011.html",
+   "resolved": true
+  },
+  {
    "title": "台南「月之美術館」搶先看！老街出現會發光的鹿　12/18登場",
    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16MTZNVDYwMThDbWEzT3VPZTJxN3g5VTd6MHpYM21DZGFXNlBMdFpfaFVQOWFDR1VNaW1WRjVuVmNnVDdmUlhVWC1RdGc1NVI5bnduamUwUlg2UdIBT0FVX3lxTE5lUktGRU5ZZ2x5QnN1blctQTNzeWFhNUVvX3BKRlpGeTloX1ZJeFpJakgyUkVrRFhsYzRYMFQ3dWI3b24tSjVHNHVGOTZSckE?oc=5",
    "source": "ETtoday旅遊雲",
@@ -83,13 +106,13 @@
    "resolved": true
   },
   {
-   "title": "12月飛日本賞雪！他赴銀山溫泉「竟出大太陽」崩潰　網笑：跟烏來老街一樣 | 生活 | CTWANT",
-   "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yR3lhclYxNUpMeUZMNzZwTndxSVgycHZIVXMwTlJ3b3F1aXZFUi1xM05zUDI4ZDU2X05sMnBHOWxEMHp5NGNBN1F6T0dMM29TWEU1bdIBVEFVX3lxTE4yR3lhclYxNUpMeUZMNzZwTndxSVgycHZIVXMwTlJ3b3F1aXZFUi1xM05zUDI4ZDU2X05sMnBHOWxEMHp5NGNBN1F6T0dMM29TWEU1bQ?oc=5",
-   "source": "CTWANT",
-   "source_site": "https://www.ctwant.com",
+   "title": "12月飛日本賞雪！他赴銀山溫泉「竟出大太陽」崩潰 網笑：跟烏來老街一樣",
+   "google_url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQdkdKVlZ6aVRzQzB1S1NDVlNHMFJNRXcxUkpTNWZ4S0plQ0tVdV83VVZ3S1V3Q0tuWV9XOHQ2NjZzXzN5OUF1eDdxQzhubFlTamFEV0pQdzVTRHpRWldIbllVLU9GU0VFRGpnaE5STEtGRmxLZEFlSTIzTkFaVXZ3MldBcmwwVnFldjY5SUREQ3FQSWZ1bXF1TUs1UmRyUnZyaUczT0tvSVFBU01yLXFCbDM1NFdlZzBScVVsTVJmR3FGRHREdjlSUHdYcV9IaTFBaWRkZFhEVi1tRGgtalAwZ3dKaGlPVURKckRTMGNrM3NMYkFiUWw5Y0ZNMmZMOHl3b2xWSWEzU0luNUVITHdDeDZsdVpyUTR0NXJicl9nWURpU0REX1RMdmwtYkFOaDJRRW9ydzltLV94eHpmcVZlaXdtdFJvV01tNnlYUVU0emY2ODdhRXZF?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
    "published_at": "2026-12-14T16:26+08:00",
    "query": "老街",
-   "url": "https://www.ctwant.com/amp/article/511337/",
+   "url": "https://tw.news.yahoo.com/12%E6%9C%88%E9%A3%9B%E6%97%A5%E6%9C%AC%E8%B3%9E%E9%9B%AA-%E4%BB%96%E8%B5%B4%E9%8A%80%E5%B1%B1%E6%BA%AB%E6%B3%89-%E7%AB%9F%E5%87%BA%E5%A4%A7%E5%A4%AA%E9%99%BD-%E5%B4%A9%E6%BD%B0-%E7%B6%B2%E7%AC%91-082610464.html",
    "resolved": true
   },
   {
@@ -153,16 +176,6 @@
    "resolved": true
   },
   {
-   "title": "信義商圈金黃花海祕境現身 400盆多花性向日葵與黃金蒲桃同框台北101",
-   "google_url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxORFBGckg5X0hDbGFObk82TUNTN1p1RHR5Z015dmVybVVyVnhjdTVkTWxHMjg0YmF4aENTaWdxQlFBMlQ1SFVzOU9ZOFJ0X1hQbGJZa1pudmVfSXhzWERFVUJPX1N1WWlsUmNYN2tWRXFvcFlzZXR3ZUprOGNXWU1ZRlNXQjJFZzVIek55aGRrdy1VOXBTMWZQbWJaSk5MeGxqUFpmdVFZQmxPX29ZbHpQeVphMjliQkNyeUs2OTRJamxXeUN4c3RieEdmVWlKTWZXX2ZjeUlKU2lOTlpLZjF2UHVNRTNxdEhScnlPSjhyVnR1Y3AwN2VUeS15WnJfMnBCLUVHUk1xdmhONnFRN0dVWllzVUxEQkhWa25pWE1uajdZZUF4VWdtUkRiRUdTVlBKZmE5ZnpvVWQxZWN4b29IRmZ5VzJRWXNsNXh5aTFoZGljUTF6SHMyMUVJQjJZdV9ISDNvUm11eF9CZ0VhbjRpQ0hPYk5VQU13c0NaZzRNN2lfaTdpc3V3MGc4TjN3S3ZoS3Q2X21UcUNuYlZNUko0cHJtSXpjYXVJQ2c?oc=5",
-   "source": "台灣好新聞",
-   "source_site": "https://www.taiwanhot.net",
-   "published_at": "2026-12-14T12:30+08:00",
-   "query": "商圈",
-   "url": "https://www.taiwanhot.net/news/1156997/%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E9%87%91%E9%BB%83%E8%8A%B1%E6%B5%B7%E7%A5%95%E5%A2%83%E7%8F%BE%E8%BA%AB+400%E7%9B%86%E5%A4%9A%E8%8A%B1%E6%80%A7%E5%90%91%E6%97%A5%E8%91%B5%E8%88%87%E9%BB%83%E9%87%91%E8%92%B2%E6%A1%83%E5%90%8C%E6%A1%86%E5%8F%B0%E5%8C%97101",
-   "resolved": true
-  },
-  {
    "title": "謝金河：唱一段西螺老街思想起！女兒邀集16家國際藝廊，讓故鄉老街重現生命力",
    "google_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xZ3ZqSnl2Y0ZCcGpYSUR4czhNV3VoOVdsVE13X0VrbWZVaGh2TVZrS1pvOW1tcGxTVUltNjRlcE1Mc0J3Nkd6aTlaVld3RWJMS0pjWkFWRUdneXRuc1VxZXNjT0VxbFY5Y3VWMlhFVWp1d053eTBlTUNBNA?oc=5",
    "source": "財訊",
@@ -223,13 +236,13 @@
    "resolved": true
   },
   {
-   "title": "捷運環狀線促雙北商圈版圖洗牌- 財經要聞- 工商時報",
-   "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZR2FIZ3dGNmZka2o1RTNseDg5R3RBcWVhSHV5dUp6dXhjY19SYWxyR2VqanI5MmxYVTdISjRtdVY3amluRkY2eUI3YjZDTlFWZ1dqZFRWdlRwdWFJVGVaRGY3ZFJPM1JENzZV?oc=5",
-   "source": "中時新聞網",
-   "source_site": "https://www.chinatimes.com",
-   "published_at": "2026-12-14T04:10+08:00",
+   "title": "雙北商圈版圖大洗牌！忠孝敦化、士林人潮退燒 捷運「這站」年增31％奪冠",
+   "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFYmt4eVNoNUlYQU1pMFpSbmUtRzNMeDI1T041ZUFRZlowakhoc1BDVnVVdUpiMldkaU9KVU5JZ3FTSklBR0g4RVlvbXZEN2FTOTZTRTBVRGtXSVRhZ204?oc=5",
+   "source": "工商時報",
+   "source_site": "https://www.ctee.com.tw",
+   "published_at": "2026-12-14T03:00+08:00",
    "query": "商圈",
-   "url": "https://www.chinatimes.com/newspapers/20261214000276-260202",
+   "url": "https://www.ctee.com.tw/news/20261214700143-439901",
    "resolved": true
   },
   {
@@ -283,16 +296,6 @@
    "resolved": true
   },
   {
-   "title": "横滨商店街袭击案日媒集体沉默",
-   "google_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1EcnZXOElEaHQ4T0ZGV0NjdkxScjNTbkttYk9VZUxQZmZfUm5KNjlzYXlpSk9mcXZFNzBV?oc=5",
-   "source": "Howl.Link",
-   "source_site": "https://t.co",
-   "published_at": "2026-12-13T14:38+08:00",
-   "query": "商店街",
-   "url": "https://t.co/1S8iX1yipy",
-   "resolved": true
-  },
-  {
    "title": "從糯米橋跑到老街！國姓鹿跑42公里山城路線吸引全台跑者",
    "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QcS1ZRVBVSE5rM19jWEpPLW16aDI5UGRKNU85ZTB5SUF5SEVmREs1UFQyRzVKTGI3VjdMVks2aGtaRjFoZjZKVFhKbS04a2xv0gFWQVVfeXFMUHI4ZDg3NXlYYVQ2VXV1NW94MlBxU0wtaENlNkY3X3hpVkI2Z3pjVkhsZUd2dWVibzFFZzNRcWV4QXo4eG9WMUp4UW9Md3hrSkxnVW40Nmc?oc=5",
    "source": "UDN",
@@ -310,36 +313,6 @@
    "published_at": "2026-12-13T11:17+08:00",
    "query": "老街",
    "url": "https://new-reporter.com/news/336367/",
-   "resolved": true
-  },
-  {
-   "title": "高雄 玉竹商圈酒吧進駐 深夜噪音擾鄰",
-   "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdDZtaFlZUV83Y3VSM3hManVHOEd4RmRDbThvVGp4LTNScFMwVk1IYXczeGhEV3VaOGs0bWhqR1JmWU1PYUIzaXFjQTNPd1QzczRsejVpSFhGZ2VmdTBBMTgwYXkwMmN3TjkxVm45S0FsWU9rMDhYYUdhdl8wTjQyaUVKVm5iSDU3?oc=5",
-   "source": "中國時報- 翻爆",
-   "source_site": "https://reader.turnnewsapp.com",
-   "published_at": "2026-12-13T06:08+08:00",
-   "query": "商圈",
-   "url": "https://reader.turnnewsapp.com/ctl/20261212/b23aa9/q1rmxziwmjyxmjeyx0e5xzi1/share",
-   "resolved": true
-  },
-  {
-   "title": "快速公車968、969上路 台北信義商圈 一車到坪林、礁溪",
-   "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54RHZDOWRhdm5NVkw3WnJ0OG9MSG5yMTdUeDVrWG4zaGdiX1ExU0I2OTVJNzNlajBid2JnSXExNGw0NHlQVThIOWlESjVOa19ra0E0cXVCTXktdnAyeEl4NtIBYEFVX3lxTE54RHZDOWRhdm5NVkw3WnJ0OG9MSG5yMTdUeDVrWG4zaGdiX1ExU0I2OTVJNzNlajBid2JnSXExNGw0NHlQVThIOWlESjVOa19ra0E0cXVCTXktdnAyeEl4Ng?oc=5",
-   "source": "自由時報",
-   "source_site": "https://news.ltn.com.tw",
-   "published_at": "2026-12-13T05:30+08:00",
-   "query": "商圈",
-   "url": "https://news.ltn.com.tw/amp/news/life/paper/1782031",
-   "resolved": true
-  },
-  {
-   "title": "三義勝興老街新風貌 明年7月完工",
-   "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Lb1c5M2ZpT19yYjJwazY2RUhHdHNTaERrT2h6eG9SU3QwalNsYVhkVTJjQ1d2ekVNQXJzVFVKYTdvSktSejVyUHl3aXpqX09KZDJvYU5HM3JhWDJxWXJDb9IBYEFVX3lxTE9Lb1c5M2ZpT19yYjJwazY2RUhHdHNTaERrT2h6eG9SU3QwalNsYVhkVTJjQ1d2ekVNQXJzVFVKYTdvSktSejVyUHl3aXpqX09KZDJvYU5HM3JhWDJxWXJDbw?oc=5",
-   "source": "自由時報",
-   "source_site": "https://news.ltn.com.tw",
-   "published_at": "2026-12-13T05:30+08:00",
-   "query": "老街",
-   "url": "https://news.ltn.com.tw/amp/news/life/paper/1782051",
    "resolved": true
   }
  ]
