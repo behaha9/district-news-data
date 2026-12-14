@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T16:50:18+08:00",
+ "fetched_at": "2026-12-14T17:34:31+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-14T16:50+08:00",
@@ -13772,6 +13772,61 @@
    "image": "https://x0.ifengimg.com/res/2026/9487A322437A3E9BA59D72C5CB7716B459ECB888_size33_w720_h380.webp",
    "image_checked": true,
    "date_hint": "2026-12-13",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.gvm.com.tw/article/135340": {
+   "checked_at": "2026-12-14T17:34+08:00",
+   "status": 202,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.cts.com.tw/cts/life/202612/202612143111832.html": {
+   "checked_at": "2026-12-14T17:34+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://news.ltn.com.tw/news/life/breakingnews/5672525": {
+   "checked_at": "2026-12-14T17:34+08:00",
+   "status": 200,
+   "published_at": "2026-12-14T17:12+08:00",
+   "site_name": "自由時報電子報",
+   "description": "上個月才剛啟用的屏東火車站公共鋼琴，近日被發現琴鍵下方的烤漆飾板脫膠，疑似被人為勾壞，屏東火車站緊急封閉暫停使用，台灣扶輪公益網3510地區已約定鋼琴師傅前往檢修，將盡快修復，等測試完整後再重新開放。今年11月11日才啟用的屏東火車站公共鋼琴，提供旅人及民眾演奏表演，沒想到才短短一個月就出現琴鍵下方的烤漆飾板脫膠分開的",
+   "cities": {
+    "屏東縣": 14,
+    "彰化縣": 1
+   },
+   "districts": [],
+   "body_chars": 847,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/14/5672525_2_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-14",
+   "date_hint_from": "原文時間"
+  },
+  "https://travel.ettoday.net/article/3288616.htm": {
+   "checked_at": "2026-12-14T17:34+08:00",
+   "status": 200,
+   "published_at": "2026-12-14T17:11+08:00",
+   "site_name": "ETtoday旅遊雲",
+   "description": "台南一年一度的「月之美術館－漫月美行動」將從12月18日起登場，今年有6件全新作品及13件常設作品於鹽水老街巷弄展出，每年懸掛於王爺廟巷的彩繪題字燈籠，今年以「祝福」為題，由策展單位攜手學校與地方社團..",
+   "cities": {
+    "台南市": 8,
+    "台中市": 2,
+    "桃園市": 1,
+    "苗栗縣": 1
+   },
+   "districts": [],
+   "body_chars": 1417,
+   "image": "https://cdn2.ettoday.net/images/9058/e9058460.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-14",
    "date_hint_from": "原文時間"
   }
  }
