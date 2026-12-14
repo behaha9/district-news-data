@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T12:17:17+08:00",
+ "updated_at": "2026-12-14T16:50:15+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,51 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "沙拉油短缺漲價 苗栗地檢署開查緝民生犯罪聯繫平臺會議、會同縣府調查站查訪供應商",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5OG9KRTVReVlFTG9hNzkxLXpOcEk0SDdodDlfT2kydzJFMW1iUXBmRVZrdXlPQ3ZnNmk0VFVtak1Vd2E3dHJ4VlpZQUdfdERGYmc?oc=5",
+     "source": "蕃新聞",
+     "published_at": "2026-12-14T15:21+08:00",
+     "url": "https://n.yam.com/Article/20261214477742",
+     "resolved": true
+    },
+    {
+     "title": "嚴防囤積哄抬沙拉油 嘉檢會同調查站、市府稽查油品中盤商",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yVTRweE5USjlhazNSeUNXeko4UnYwbUF0clRQdWw5aFZEN09lUkFhR2NsY1BSVlRsV2xFdjdZY0JFdFJjNXpDMDFLMTBUMlFDSVE?oc=5",
+     "source": "蕃新聞",
+     "published_at": "2026-12-14T15:16+08:00",
+     "url": "https://n.yam.com/Article/20261214444884",
+     "resolved": true
+    },
+    {
+     "title": "嘉義查核沙拉油供貨 業者稱價格已逐步回穩",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xdDZXeEVNS2hBX2w0UXZNMDBIZUtUZmpKWS1kYjd4U2Q0bnpQRi1xbmZBNzRDcjJvcmI4Y1k2ZzU3NWNBWkZFOGlEejN4WFVYYXBVTGxFS0ptN1FQS3Y2ZjFuLTRHZjFRbFFzQ9IBckFVX3lxTFBWSXNfUVpLWDdMc2hKeWJyQ2pMaXR5X3h2QmhmSENqZlE1azdPb01PdVRPSk5HRjNGZkkwcmdKSHREbjY0ajdYVElzU25RWC1nNUNiMG9sc3dBMGEzbUZDX04wS09FdnlOamZYM3VoenJ2dw?oc=5",
+     "source": "自由時報",
+     "published_at": "2026-12-14T14:02+08:00",
+     "url": "https://news.ltn.com.tw/news/ChiayiCity/breakingnews/5672269",
+     "resolved": true
+    },
+    {
+     "title": "食用油價格波動引關注 嘉檢啟動民生犯罪平台稽查中盤商",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBtRlEtZjZjNGhpVUNEV2xlclA3b254WU51OVhXend5STRUVU5ITEhjRmlteldMb2VkRWlqcTRjUHZKQQ?oc=5",
+     "source": "墨新聞-MORE News",
+     "published_at": "2026-12-14T13:12+08:00",
+     "url": "https://more-news.tw/792578/",
+     "resolved": true
+    },
+    {
+     "title": "沙拉油一度供不應求價格上揚 嘉檢深入盤商倉庫查囤積哄抬",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jUHR2NVhVU0loNHlyUDhsRmhNXzJsT1lVaElUS2RCRDI5TkhjVE5KanVPZ3RIUEFMQmJPRmJ6S3RHT2g4eXBwYkV4ekVLcll3M1JVbXM0SGpvb1U5bXZ6ZkZQbjdDYnVseDRveUpKOTNtZEVnQ3pBRG5MUdIBVkFVX3lxTFBNaURGSUxvelpGN3RsSV9jczJDajBYQnFqNGIxS0tuTWFBZ3REYjlFdFBtUVNXdGlZeGx1eWh3Rkk4cmpWWHN2eDlVVmJVU3F6R1pDS3F3?oc=5",
+     "source": "UDN",
+     "published_at": "2026-12-14T12:57+08:00",
+     "url": "https://udn.com/news/story/7266/9938933?from=udn-ch1_breaknews-1-0-news",
+     "resolved": true
+    },
     {
      "title": "防杜囤積食用油操縱價格！花檢啟動「查緝聯繫平台」查訪賣場",
      "kind": "價格動態",
@@ -537,6 +582,15 @@
      "source": "自由時報",
      "published_at": "2026-12-09T17:49+08:00",
      "url": "https://news.ltn.com.tw/news/life/breakingnews/5668024",
+     "resolved": true
+    },
+    {
+     "title": "防範不肖業者囤積沙拉油哄抬物價 桃檢赴新屋第一公有市場稽查 | 桃園電子報",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WUVYtQzBRYnBFNDFJM2FWTUF6b19KX3VWWm4wX21tUlNUamF2X3ZkRndiZGlZTDlWV0tBOWtHRTFidlNUQnBHNFVUd2FKMFpDRDdQV3VR?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-09T17:38+08:00",
+     "url": "https://today.line.me/tw/v3/article/7NrE31n",
      "resolved": true
     },
     {
