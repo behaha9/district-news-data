@@ -1,10 +1,19 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-15T16:55:00+08:00",
+  "updated_at": "2026-12-15T21:10:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
+        {
+          "id": "20261215-taichung-oil-check",
+          "note": "臺中市經發局稽查沙拉油價格並擴及大雅、神岡，防囤貨哄抬",
+          "representative": "https://n.yam.com/Article/20261215811888",
+          "urls": [
+            "https://n.yam.com/Article/20261215811888",
+            "https://more-news.tw/793974/"
+          ]
+        },
         {
           "id": "20261212-oil-eatout-price",
           "note": "沙拉油荒買不到、價格翻倍，帶動全台外食漲價（LINE TODAY 討論牆）",
@@ -891,7 +900,8 @@
             "https://udn.com/news/story/7321/9930218",
             "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E5%83%B9%E5%BC%95%E9%97%9C%E6%B3%A8-%E6%A1%83%E6%AA%A2%E8%B7%A8%E9%83%A8%E6%9C%83%E5%95%9F%E5%8B%95%E7%A8%BD%E6%9F%A5-%E5%9C%96-085126659.html",
             "https://newtalk.tw/news/view/2026-12-10/1076214",
-            "https://today.line.me/tw/v3/article/7NrE31n"
+            "https://today.line.me/tw/v3/article/7NrE31n",
+            "https://n.yam.com/Article/20261209845353"
           ]
         },
         {

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T16:51:39+08:00",
+ "generated_at": "2026-12-15T20:51:13+08:00",
  "items": [
   {
    "id": "20261215-dihua-newyear-street-pay",
@@ -24,9 +24,79 @@
      "outlet": "三立新聞網",
      "url": "https://www.setn.com/news/1956111",
      "published_at": "2026-12-15T23:59:00+08:00"
+    },
+    {
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/setn_1956111",
+     "published_at": "2026-12-15T15:59:00+08:00"
     }
    ],
    "image": "https://attach.setn.com/newsimages/2026/01/31/5438947-PH.jpg"
+  },
+  {
+   "id": "20261215-renlai-taipei-station",
+   "title": "「人來食茶」首店進駐台北車站商圈，內用免收服務費",
+   "summary": "米餐飲集團新式人文茶館品牌首店設在台北車站商圈，內用免收服務費。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-15T17:52:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261215301987",
+     "published_at": "2026-12-15T17:52:00+08:00"
+    }
+   ],
+   "image": "https://ni.yam.com/20261215/mail-9ef64aa385-39d7b6f4d179324e.webp"
+  },
+  {
+   "id": "20261215-ligang-oldstreet-quiet",
+   "title": "屏東里港老街遊客多吃完即走，地方盼活化並串聯單車道",
+   "summary": "報導指里港老街昔日因水運繁華，如今人潮有限，縣府修復郵便局後帶動效果仍小，地方爭取串聯單車道活化。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-15T17:20:00+08:00",
+   "cities": [
+    "屏東縣"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20261215003838-260421",
+     "published_at": "2026-12-15T17:20:00+08:00"
+    }
+   ],
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-15/1600/20261215003839.jpg"
+  },
+  {
+   "id": "20261215-xinyi-xmas-decor",
+   "title": "台北信義商圈妝點耶誕氛圍",
+   "summary": "信義商圈佈置耶誕裝飾，營造節慶氣氛。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-15T16:31:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "信義商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E5%A6%9D%E9%BB%9E%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-%E5%9C%96-083110400.html",
+     "published_at": "2026-12-15T16:31:00+08:00"
+    }
+   ],
+   "image": "https://media.zenfs.com/zh-tw/cna.com.tw/29f6015e124a52865a2dc17e8bcd92d9.jpg_up.jpg"
   },
   {
    "id": "20261215-taipei-smoke-free-districts",
@@ -3021,156 +3091,6 @@
     }
    ],
    "image": "https://doqvf81n9htmm.cloudfront.net/data/crop_article/195614/1200900_20261124163240.jpg_600x450.jpg"
-  },
-  {
-   "id": "20261124-tainan-magic-xmas",
-   "title": "臺南魔法聖誕節12/5至12/6登場，大東橋商圈與市立圖書館新總館共辦市集",
-   "summary": "活動於大東橋商圈與臺南市立圖書館新總館舉行，報導提到逾200家品牌市集、14公尺聖誕樹與親子DIY。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-01T20:16:00+08:00",
-   "cities": [
-    "台南市"
-   ],
-   "districts": [
-    {
-     "name": "大東橋商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "大東橋商圈為115年補助名單，活動已公開辦理資訊，可作為執行佐證參考。",
-   "sources": [
-    {
-     "outlet": "中華新聞雲",
-     "url": "https://www.cdns.com.tw/articles/1499168",
-     "published_at": "2026-12-01T20:16:00+08:00"
-    },
-    {
-     "outlet": "新頭條",
-     "url": "https://www.thehubnews.net/archives/690406",
-     "published_at": "2026-11-30T21:07:00+08:00"
-    },
-    {
-     "outlet": "喚月部落格",
-     "url": "https://moonvoke.com/posts/tainan-magic-christmas-festival-2026/",
-     "published_at": "2026-11-24T10:32:00+08:00"
-    },
-    {
-     "outlet": "天天上新聞",
-     "url": "https://mknews.com.tw/2026/11/1023015/",
-     "published_at": "2026-11-24T09:49:00+08:00"
-    },
-    {
-     "outlet": "墨新聞",
-     "url": "https://more-news.tw/776404/",
-     "published_at": "2026-11-24T09:26:00+08:00"
-    }
-   ],
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/01201541/U91017a-20261201155952317-0-1024x576.jpg"
-  },
-  {
-   "id": "20261201-lukang-mazu-parking",
-   "title": "鹿港媽祖商圈新設兩處平面停車場動土，投入6546萬元",
-   "summary": "彰化縣政府1日舉行鹿港媽祖商圈兩座平面停車場聯合動土典禮，投入6546萬元，盼解決停車與塞車問題。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-12-01T18:58:00+08:00",
-   "cities": [
-    "彰化縣"
-   ],
-   "districts": [
-    {
-     "name": "鹿港媽祖商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "墨新聞",
-     "url": "https://more-news.tw/782520/",
-     "published_at": "2026-12-01T18:58:00+08:00"
-    },
-    {
-     "outlet": "中華新聞雲",
-     "url": "https://www.cdns.com.tw/articles/1499058",
-     "published_at": "2026-12-01T18:01:00+08:00"
-    },
-    {
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/article/11186799",
-     "published_at": "2026-12-01T17:39:00+08:00"
-    },
-    {
-     "outlet": "台灣好新聞",
-     "url": "https://www.taiwanhot.net/news/1155815/%E9%B9%BF%E6%B8%AF%E5%AA%BD%E7%A5%96%E5%95%86%E5%9C%88%E5%A2%9E348%E5%B8%AD%E5%81%9C%E8%BB%8A%E4%BD%8D+%E5%85%A9%E5%BA%A7%E5%81%9C%E8%BB%8A%E5%A0%B4%E5%90%8C%E6%AD%A5%E5%8B%95%E5%9C%9F",
-     "published_at": "2026-12-01T17:13:00+08:00"
-    },
-    {
-     "outlet": "三星傳媒",
-     "url": "https://www.tristarnews.com.tw/news_ii.html?ID=39389",
-     "published_at": "2026-12-01T16:48:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261201297628",
-     "published_at": "2026-12-01T16:47:00+08:00"
-    },
-    {
-     "outlet": "台灣華報",
-     "url": "https://www.kingtop.com.tw/detail.php?type=lastest&id=56307",
-     "published_at": "2026-12-01T16:28:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E7%B4%93%E8%A7%A3%E9%B9%BF%E6%B8%AF%E5%95%86%E5%9C%88%E5%81%9C%E8%BB%8A%E9%9B%A3%E9%A1%8C-%E5%85%A9%E5%BA%A7%E5%B9%B3%E9%9D%A2%E5%81%9C%E8%BB%8A%E5%A0%B4%E6%96%A5%E8%B3%876546%E8%90%AC%E5%8B%95%E5%9C%9F-072023417.html",
-     "published_at": "2026-12-01T15:20:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7325/9912974",
-     "published_at": "2026-12-01T13:28:00+08:00"
-    },
-    {
-     "outlet": "互傳媒",
-     "url": "https://hoomedia.com.tw/2026/12/01/184308/",
-     "published_at": "2026-12-01T12:03:00+08:00"
-    }
-   ],
-   "image": "https://focus.586.com.tw/wp-content/uploads/2026/12/11%E9%B9%BF%E6%B8%AF%E6%B0%B4%E8%B3%87%E6%BA%90%E4%B8%AD%E5%BF%83%E5%81%9C%E8%BB%8A%E5%A0%B4%E6%A8%A1%E6%93%AC%E5%9C%96.jpg"
-  },
-  {
-   "id": "20261201-3coins-ximen-zhongshan",
-   "title": "日系雜貨3COINS進駐西門與中山商圈，台灣第2間門市落腳誠品生活南西",
-   "summary": "報導指3COINS台灣首間門市在西門誠品武昌，第2間進駐中山商圈的誠品生活南西。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-01T17:44:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "中山商圈",
-     "priority": true
-    },
-    {
-     "name": "西門町商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E6%97%A5%E8%B6%85%E4%BA%BA%E6%B0%A3%E9%9B%9C%E8%B2%A83coins%E9%80%B2%E9%A7%90%E8%A5%BF%E9%96%80-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88-%E7%B6%B2%E6%9C%80%E6%8E%A8%E5%BF%85%E8%B2%B7%E5%95%86%E5%93%81top-10-094424182.html",
-     "published_at": "2026-12-01T17:44:00+08:00"
-    },
-    {
-     "outlet": "台視新聞網",
-     "url": "https://news.ttv.com.tw/news/11512010003400W",
-     "published_at": "2026-12-01T17:23:00+08:00"
-    }
-   ],
-   "image": "https://media.zenfs.com/ko/news_ttv_com_tw_433/725db3e4af9716ecc35ca39b6455f081.jpg_up.jpg"
   }
  ],
  "discussions": []
