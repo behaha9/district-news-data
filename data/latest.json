@@ -1,7 +1,43 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T07:19:01+08:00",
+ "generated_at": "2026-12-15T12:18:05+08:00",
  "items": [
+  {
+   "id": "20261214-circle-line-districts",
+   "title": "捷運環狀線帶動人潮，雙北商圈版圖出現消長",
+   "summary": "報導引用統計，今年前十月北捷整體進站人次年增約1.2%，環狀線11個站點年增逾14.2%，雙北商圈版圖隨人流改變。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-15T11:31:00+08:00",
+   "cities": [
+    "台北市",
+    "新北市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "數位時代",
+     "url": "https://www.bnext.com.tw/article/93501/taipei-mrt-circular-line-station-ridership-growth",
+     "published_at": "2026-12-15T11:31:00+08:00"
+    },
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/newspapers/20261214000276-260202",
+     "published_at": "2026-12-14T04:10:00+08:00"
+    },
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261214700143-439901",
+     "published_at": "2026-12-14T03:00:00+08:00"
+    },
+    {
+     "outlet": "遠見雜誌",
+     "url": "https://www.gvm.com.tw/article/135340",
+     "published_at": "2026-12-14T00:00:00+08:00"
+    }
+   ],
+   "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-5986c1f22ac1c16d.jpg"
+  },
   {
    "id": "20261214-pingtung-sandi-mall",
    "title": "屏東三地新天地百貨尚未開幕招牌先拆，站前商圈復甦報導指仍需等待",
@@ -52,6 +88,11 @@
      "outlet": "LINE TODAY",
      "url": "https://today.line.me/tw/v3/article/DRqvJOo",
      "published_at": "2026-12-14T18:36:00+08:00"
+    },
+    {
+     "outlet": "東森新聞（MSN）",
+     "url": "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E5%8F%B0%E4%B8%AD%E5%B4%87%E5%BE%B7%E5%95%86%E5%9C%889%E5%BA%97%E9%81%AD%E7%A5%9D%E8%9E%8D317%E5%A4%A9-%E9%90%B5%E7%9A%AE%E4%BB%8D%E6%9C%AA%E6%8B%86%E9%99%A4-newsebc/vi-AA2jwSuP",
+     "published_at": "2026-12-14T00:00:00+08:00"
     }
    ],
    "alert": null,
@@ -242,37 +283,6 @@
     }
    ],
    "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35604254.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=1707&sl=W&fw=1050&exp=3600"
-  },
-  {
-   "id": "20261214-circle-line-districts",
-   "title": "捷運環狀線帶動人潮，雙北商圈版圖出現消長",
-   "summary": "報導引用統計，今年前十月北捷整體進站人次年增約1.2%，環狀線11個站點年增逾14.2%，雙北商圈版圖隨人流改變。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-14T04:10:00+08:00",
-   "cities": [
-    "台北市",
-    "新北市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/newspapers/20261214000276-260202",
-     "published_at": "2026-12-14T04:10:00+08:00"
-    },
-    {
-     "outlet": "工商時報",
-     "url": "https://www.ctee.com.tw/news/20261214700143-439901",
-     "published_at": "2026-12-14T03:00:00+08:00"
-    },
-    {
-     "outlet": "遠見雜誌",
-     "url": "https://www.gvm.com.tw/article/135340",
-     "published_at": "2026-12-14T00:00:00+08:00"
-    }
-   ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-14/CLIPPING/656/A10A00_T_03_02.jpg"
   },
   {
    "id": "20261208-baihe-food-truck-fest",
@@ -1753,7 +1763,7 @@
     }
    ],
    "admin_note": "淡水老街商圈為115年補助名單，失智友善活動可能與街區營運相關，可留意。",
-   "image": "https://img.pressunion.net/wp-content/uploads/2026/12/3975-4.jpg"
+   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/05185012/3974-1024x582.jpg"
   },
   {
    "id": "20261206-kinmen-shigang-cleanup",
@@ -3181,84 +3191,6 @@
     }
    ],
    "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/2000x1500_wmkn_54361772800184_0.jpg"
-  },
-  {
-   "id": "20261130-fenqihu-art-space",
-   "title": "奮起湖老街全新藝文空間試營運開幕",
-   "summary": "報導指奮起湖老街新藝文空間試營運開幕，成為山城文化據點。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-01T10:34:00+08:00",
-   "cities": [
-    "嘉義縣"
-   ],
-   "districts": [
-    {
-     "name": "奮起湖老街",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "輕旅行",
-     "url": "https://travel.yam.com/article/141772",
-     "published_at": "2026-12-01T10:34:00+08:00"
-    },
-    {
-     "outlet": "500輯",
-     "url": "https://500times.udn.com/wtimes/story/12672/9910848",
-     "published_at": "2026-11-30T15:03:00+08:00"
-    },
-    {
-     "outlet": "Taiwan News",
-     "url": "https://www.taiwannews.com.tw/zh/news/6482464",
-     "published_at": "2026-11-30T09:54:00+08:00"
-    }
-   ],
-   "image": "https://ytimg.yam.com/img/blob/20261130/1200x630/10341513.jpg"
-  },
-  {
-   "id": "20261130-moea-district-market-budget",
-   "title": "經濟部明年加編25.5億元，協助商圈與市場升級轉型",
-   "summary": "經濟部長龔明鑫30日表示，明年商業發展署增編25.5億元，用於改善商圈、市場及夜市硬體等升級轉型工作。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-12-01T10:21:00+08:00",
-   "cities": [],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "經濟日報",
-     "url": "https://money.udn.com/money/story/7307/9912373",
-     "published_at": "2026-12-01T10:21:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7238/9912373",
-     "published_at": "2026-12-01T10:21:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E9%BE%94%E6%98%8E%E9%91%AB-%E6%98%8E%E5%B9%B4%E6%8A%95%E5%85%A525-5%E5%84%84-%E5%8A%A9%E5%B8%82%E5%A0%B4%E5%95%86%E5%9C%88%E5%8D%87%E7%B4%9A%E8%BD%89%E5%9E%8B-094901124.html",
-     "published_at": "2026-11-30T17:49:00+08:00"
-    },
-    {
-     "outlet": "中央廣播電臺",
-     "url": "https://www.rti.org.tw/news?uid=3&pid=1054703",
-     "published_at": "2026-11-30T17:49:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E7%B6%93%E6%BF%9F%E9%83%A8%E5%95%86%E5%9C%88%E5%B8%82%E5%A0%B4%E9%A0%90%E7%AE%97%E5%8A%A0%E7%A2%BC25-5%E5%84%84-%E9%BE%94%E6%98%8E%E9%91%AB%E5%85%81%E6%98%8E%E5%B9%B4%E5%BE%97%E7%8D%8E%E6%94%A4%E5%95%86%E9%A0%98%E7%8D%8E%E9%87%91-091018307.html",
-     "published_at": "2026-11-30T17:10:00+08:00"
-    },
-    {
-     "outlet": "太報",
-     "url": "https://www.taisounds.com/news/content/76/312742",
-     "published_at": "2026-11-30T17:10:00+08:00"
-    }
-   ],
-   "image": "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png"
   }
  ],
  "discussions": []

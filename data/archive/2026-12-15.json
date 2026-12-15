@@ -85,6 +85,86 @@
    ],
    "discussions_added": 0,
    "discussions_updated": 0
+  },
+  {
+   "at": "2026-12-15T12:18:05+08:00",
+   "added": 0,
+   "merged": 2,
+   "items": [
+    {
+     "id": "20261214-circle-line-districts",
+     "title": "捷運環狀線帶動人潮，雙北商圈版圖出現消長",
+     "summary": "報導引用統計，今年前十月北捷整體進站人次年增約1.2%，環狀線11個站點年增逾14.2%，雙北商圈版圖隨人流改變。",
+     "category": "商圈動向",
+     "alert": null,
+     "published_at": "2026-12-15T11:31:00+08:00",
+     "cities": [
+      "台北市",
+      "新北市"
+     ],
+     "districts": [],
+     "sources": [
+      {
+       "outlet": "數位時代",
+       "url": "https://www.bnext.com.tw/article/93501/taipei-mrt-circular-line-station-ridership-growth",
+       "published_at": "2026-12-15T11:31:00+08:00"
+      },
+      {
+       "outlet": "中時新聞網",
+       "url": "https://www.chinatimes.com/newspapers/20261214000276-260202",
+       "published_at": "2026-12-14T04:10:00+08:00"
+      },
+      {
+       "outlet": "工商時報",
+       "url": "https://www.ctee.com.tw/news/20261214700143-439901",
+       "published_at": "2026-12-14T03:00:00+08:00"
+      },
+      {
+       "outlet": "遠見雜誌",
+       "url": "https://www.gvm.com.tw/article/135340",
+       "published_at": "2026-12-14T00:00:00+08:00"
+      }
+     ],
+     "image": "https://image-cdn.learnin.tw/bnextmedia/image/album/2026-12/img-mcp-5986c1f22ac1c16d.jpg"
+    },
+    {
+     "id": "20261214-chongde-fire-remains",
+     "title": "台中崇德商圈9店遭火燒317天，殘破鐵皮仍未拆除",
+     "summary": "報導指台中北屯崇德商圈年初大火燒毀9間店面，現場鐵皮仍未拆除、清運期限10月已到，市府將持續追蹤清理進度。",
+     "category": "商圈動向",
+     "published_at": "2026-12-14T18:36:00+08:00",
+     "cities": [
+      "台中市"
+     ],
+     "districts": [
+      {
+       "name": "崇德商圈",
+       "priority": false
+      }
+     ],
+     "sources": [
+      {
+       "outlet": "東森新聞",
+       "url": "https://news.ebc.net.tw/news/living/585549",
+       "published_at": "2026-12-14T18:36:00+08:00"
+      },
+      {
+       "outlet": "LINE TODAY",
+       "url": "https://today.line.me/tw/v3/article/DRqvJOo",
+       "published_at": "2026-12-14T18:36:00+08:00"
+      },
+      {
+       "outlet": "東森新聞（MSN）",
+       "url": "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E5%8F%B0%E4%B8%AD%E5%B4%87%E5%BE%B7%E5%95%86%E5%9C%889%E5%BA%97%E9%81%AD%E7%A5%9D%E8%9E%8D317%E5%A4%A9-%E9%90%B5%E7%9A%AE%E4%BB%8D%E6%9C%AA%E6%8B%86%E9%99%A4-newsebc/vi-AA2jwSuP",
+       "published_at": "2026-12-14T00:00:00+08:00"
+      }
+     ],
+     "alert": null,
+     "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/14/1797272383_19705.jpg"
+    }
+   ],
+   "discussions_added": 0,
+   "discussions_updated": 0
   }
  ]
 }
