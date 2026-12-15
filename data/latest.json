@@ -1,7 +1,63 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T12:18:05+08:00",
+ "generated_at": "2026-12-15T16:51:39+08:00",
  "items": [
+  {
+   "id": "20261215-dihua-newyear-street-pay",
+   "title": "迪化街年貨大街臨時工日薪廣告引議，商圈促進會說明實際行情",
+   "summary": "網路出現迪化街年貨大街日薪5000元的徵才廣告，迪化街商圈發展促進會總幹事說明目前臨時工時薪的實際行情。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-15T23:59:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "迪化街商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "迪化街商圈為115年補助名單，年貨大街人力需求可作為活動籌備的參考。",
+   "sources": [
+    {
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1956111",
+     "published_at": "2026-12-15T23:59:00+08:00"
+    }
+   ],
+   "image": "https://attach.setn.com/newsimages/2026/01/31/5438947-PH.jpg"
+  },
+  {
+   "id": "20261215-taipei-smoke-free-districts",
+   "title": "臺北四大商圈禁菸範圍整理，指定吸菸區可線上查詢",
+   "summary": "ETtoday報導臺北市推動無菸城市，整理西門町、迪化街等四大商圈的禁菸範圍，並提醒指定吸菸區可用手機查詢。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-15T15:53:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "迪化街商圈",
+     "priority": true
+    },
+    {
+     "name": "西門町商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "迪化街、西門町商圈為115年補助名單，禁菸規範可能影響商圈活動規劃，可留意。",
+   "sources": [
+    {
+     "outlet": "ETtoday新聞雲",
+     "url": "https://www.ettoday.net/news/20261215/3284797.htm",
+     "published_at": "2026-12-15T15:53:00+08:00"
+    }
+   ],
+   "image": "https://cdn2.ettoday.net/images/9049/e9049451.jpg"
+  },
   {
    "id": "20261214-circle-line-districts",
    "title": "捷運環狀線帶動人潮，雙北商圈版圖出現消長",
@@ -123,6 +179,11 @@
     },
     {
      "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%8F%AF%E9%99%B0%E5%95%86%E5%9C%88%E5%85%85%E6%BB%BF%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-3-%E5%9C%96-091403797.html",
+     "published_at": "2026-12-14T17:14:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
      "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%8F%AF%E9%99%B0%E5%95%86%E5%9C%88%E5%85%85%E6%BB%BF%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-1-%E5%9C%96-091359011.html",
      "published_at": "2026-12-14T17:13:00+08:00"
     }
@@ -173,6 +234,77 @@
    "alert": null,
    "districts": [],
    "image": "https://edb.tycg.gov.tw/images/egov.png"
+  },
+  {
+   "id": "20261207-taipei-district-praise",
+   "title": "網友分享台北一商圈近年翻身，氣氛佳且不輸信義區",
+   "summary": "中時報導網友分享台北市一處商圈近年人潮與氣氛改善，比較板橋府中、東區商圈人潮減少的情形。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-14T15:00:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "中山商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "風傳媒",
+     "url": "https://www.storm.mg/lifestyle/11188352",
+     "published_at": "2026-12-14T15:00:00+08:00"
+    },
+    {
+     "outlet": "中時新聞網",
+     "url": "https://house.chinatimes.com/20261208001934-264401",
+     "published_at": "2026-12-08T15:45:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/120912/9926928",
+     "published_at": "2026-12-08T13:50:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網旅遊",
+     "url": "https://travel.udn.com/travel/story/7205/9926928",
+     "published_at": "2026-12-08T13:50:00+08:00"
+    },
+    {
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1951062",
+     "published_at": "2026-12-08T02:44:00+08:00"
+    },
+    {
+     "outlet": "FTNN 新聞網",
+     "url": "https://www.ftnn.com.tw/news/603102",
+     "published_at": "2026-12-07T13:53:00+08:00"
+    },
+    {
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20261207edi037",
+     "published_at": "2026-12-07T13:53:00+08:00"
+    },
+    {
+     "outlet": "Yahoo奇摩新聞",
+     "url": "https://tw.news.yahoo.com/%E4%BB%96%E8%AE%9A%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88-%E5%A4%A7%E7%BF%BB%E8%BA%AB-%E4%B8%8D%E8%BC%B8%E4%BF%A1%E7%BE%A9%E5%8D%80-%E7%B6%B2%E6%8F%90%E8%B2%AA%E5%A9%AA%E9%9A%B1%E6%86%82-%E4%B8%8D%E7%9F%A5%E9%81%93%E8%83%BD%E6%92%90%E5%A4%9A%E4%B9%85-055300596.html",
+     "published_at": "2026-12-07T13:53:00+08:00"
+    },
+    {
+     "outlet": "ETtoday新聞雲臉書",
+     "url": "https://www.facebook.com/ETtoday/posts/%E4%B8%8D%E8%BC%B8%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%8F%B0%E5%8C%971%E5%95%86%E5%9C%88%E8%AE%8A%E5%A5%BD%E9%80%9B%E4%BA%86-%E7%B6%B2%E8%AE%9A%E5%B9%B4%E8%BC%95%E4%BA%BA%E7%B4%84%E6%9C%83%E9%A6%96%E9%81%B8-%E9%80%99%E4%B8%80%E5%8D%80%E5%A5%BD%E5%90%83%E4%B9%9F%E5%A5%BD%E9%80%9B-01j/1661266882699057/",
+     "published_at": "2026-12-07T12:36:00+08:00"
+    },
+    {
+     "outlet": "ETtoday新聞雲",
+     "url": "https://www.ettoday.net/news/20261207/3284578.htm",
+     "published_at": "2026-12-07T10:58:00+08:00"
+    }
+   ],
+   "image": "https://images.storm.mg/cloud/4a25117b0251c49e04768d1145e41ca591cce862.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2228365%2FdFjbA4dbI16Vxg43ievRFLH0avrEFTsaLm111902.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+   "admin_note": "中山商圈為115年補助名單，報導為網友觀感，可留意商圈人潮與環境改善成效。"
   },
   {
    "id": "20261214-xinyi-sunflower",
@@ -1540,77 +1672,6 @@
     }
    ],
    "image": "https://news-images.tvbs.com.tw/api/v1/image/01a2551e-62ba-7f81-b5c6-72080c37b349.jpg?t=16x9&c=0,128,1567,1009&w=1200&h=675"
-  },
-  {
-   "id": "20261207-taipei-district-praise",
-   "title": "網友分享台北一商圈近年翻身，氣氛佳且不輸信義區",
-   "summary": "中時報導網友分享台北市一處商圈近年人潮與氣氛改善，比較板橋府中、東區商圈人潮減少的情形。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-08T15:45:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "中山商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "中時新聞網",
-     "url": "https://house.chinatimes.com/20261208001934-264401",
-     "published_at": "2026-12-08T15:45:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/120912/9926928",
-     "published_at": "2026-12-08T13:50:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網旅遊",
-     "url": "https://travel.udn.com/travel/story/7205/9926928",
-     "published_at": "2026-12-08T13:50:00+08:00"
-    },
-    {
-     "outlet": "三立新聞網",
-     "url": "https://www.setn.com/news/1951062",
-     "published_at": "2026-12-08T02:44:00+08:00"
-    },
-    {
-     "outlet": "FTNN 新聞網",
-     "url": "https://www.ftnn.com.tw/news/603102",
-     "published_at": "2026-12-07T13:53:00+08:00"
-    },
-    {
-     "outlet": "鏡週刊",
-     "url": "https://www.mirrormedia.mg/story/20261207edi037",
-     "published_at": "2026-12-07T13:53:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E4%BB%96%E8%AE%9A%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88-%E5%A4%A7%E7%BF%BB%E8%BA%AB-%E4%B8%8D%E8%BC%B8%E4%BF%A1%E7%BE%A9%E5%8D%80-%E7%B6%B2%E6%8F%90%E8%B2%AA%E5%A9%AA%E9%9A%B1%E6%86%82-%E4%B8%8D%E7%9F%A5%E9%81%93%E8%83%BD%E6%92%90%E5%A4%9A%E4%B9%85-055300596.html",
-     "published_at": "2026-12-07T13:53:00+08:00"
-    },
-    {
-     "outlet": "ETtoday新聞雲臉書",
-     "url": "https://www.facebook.com/ETtoday/posts/%E4%B8%8D%E8%BC%B8%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%8F%B0%E5%8C%971%E5%95%86%E5%9C%88%E8%AE%8A%E5%A5%BD%E9%80%9B%E4%BA%86-%E7%B6%B2%E8%AE%9A%E5%B9%B4%E8%BC%95%E4%BA%BA%E7%B4%84%E6%9C%83%E9%A6%96%E9%81%B8-%E9%80%99%E4%B8%80%E5%8D%80%E5%A5%BD%E5%90%83%E4%B9%9F%E5%A5%BD%E9%80%9B-01j/1661266882699057/",
-     "published_at": "2026-12-07T12:36:00+08:00"
-    },
-    {
-     "outlet": "ETtoday新聞雲",
-     "url": "https://www.ettoday.net/news/20261207/3284578.htm",
-     "published_at": "2026-12-07T10:58:00+08:00"
-    },
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/realtimenews/20261207000038-260405",
-     "published_at": "2026-12-07T08:00:00+08:00"
-    }
-   ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-06/1024/20261206003063.jpg",
-   "admin_note": "中山商圈為115年補助名單，報導為網友觀感，可留意商圈人潮與環境改善成效。"
   },
   {
    "id": "20261208-eslite-gongguan",
@@ -3110,87 +3171,6 @@
     }
    ],
    "image": "https://media.zenfs.com/ko/news_ttv_com_tw_433/725db3e4af9716ecc35ca39b6455f081.jpg_up.jpg"
-  },
-  {
-   "id": "20261201-xinzhuang-oldshop-revamp",
-   "title": "新北青年局招募老店改造，新莊廟街入選可獲最高10萬元",
-   "summary": "新北市青年局新一期「青年再創．老店新妝」招募改造店家，報導提到新莊廟街店家，入選最高可獲10萬元。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-12-01T16:51:00+08:00",
-   "cities": [
-    "新北市"
-   ],
-   "districts": [
-    {
-     "name": "新莊廟街商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "新莊廟街商圈為115年補助名單，老店改造計畫可作為商圈店家輔導資源參考。",
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261201594482",
-     "published_at": "2026-12-01T16:51:00+08:00"
-    },
-    {
-     "outlet": "中華新聞雲",
-     "url": "https://www.cdns.com.tw/articles/1498829",
-     "published_at": "2026-12-01T15:25:00+08:00"
-    },
-    {
-     "outlet": "LIFE生活網",
-     "url": "https://life.tw/article/%E9%9D%92%E5%B9%B4%E5%89%B5%E6%84%8F%E5%8A%A9%E8%80%81%E5%BA%97%E8%BD%89%E5%9E%8B-%E6%96%B0%E8%8E%8A%E5%BB%9F%E8%A1%97%E6%8B%9B%E5%8B%9F%E5%85%A5%E9%81%B8%E6%9C%80%E9%AB%98%E7%8D%B210%E8%90%AC%E5%85%83-3242825",
-     "published_at": "2026-12-01T15:12:00+08:00"
-    },
-    {
-     "outlet": "hoomedia",
-     "url": "https://hoomedia.com.tw/2026/12/01/184350/",
-     "published_at": "2026-12-01T14:09:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261201/1024x768-b8372528c3a6c63e.webp"
-  },
-  {
-   "id": "20261201-bookoff-beimen",
-   "title": "BOOKOFF動漫店於北門商圈試營運，先開放動漫模型玩具收購",
-   "summary": "台灣好報報導，BOOKOFF動漫店在北門商圈試營運，搶先開放動漫模型與玩具收購。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-01T13:11:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "北門商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/news/newsworld/20261201n005.aspx",
-     "published_at": "2026-12-01T13:11:00+08:00"
-    },
-    {
-     "outlet": "商傳媒",
-     "url": "https://sunmedia.tw/news/collaborative/61y1WYZxLcfCO86A8I5yFRvK6wLSxYeB7Wykku3cbs4WnM3clZOcPqfAyrkKY",
-     "published_at": "2026-12-01T11:41:00+08:00"
-    },
-    {
-     "outlet": "台灣好報",
-     "url": "https://newstaiwan.net/2026/12/01/506978/",
-     "published_at": "2026-12-01T00:00:00+08:00"
-    },
-    {
-     "outlet": "台灣民眾電子報",
-     "url": "https://allnews.tw/news/97692",
-     "published_at": "2026-12-01T00:00:00+08:00"
-    }
-   ],
-   "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261201/2000x1500_wmkn_54361772800184_0.jpg"
   }
  ],
  "discussions": []
