@@ -1,10 +1,18 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-15T21:10:00+08:00",
+  "updated_at": "2026-12-16T07:30:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
+        {
+          "id": "20261215-matsu-prosecutor-oil",
+          "note": "馬祖調查站聯合縣府訪查食用油供應，供貨尚足但價格明顯上漲",
+          "representative": "https://www.matsu-news.gov.tw/news/article/246909",
+          "urls": [
+            "https://www.matsu-news.gov.tw/news/article/246909"
+          ]
+        },
         {
           "id": "20261215-taichung-oil-check",
           "note": "臺中市經發局稽查沙拉油價格並擴及大雅、神岡，防囤貨哄抬",
@@ -914,7 +922,8 @@
             "https://today.line.me/tw/v3/posts/list/article/1DzGv28",
             "https://tw.news.yahoo.com/%E6%8E%8C%E6%8F%A1%E6%B2%99%E6%8B%89%E6%B2%B9%E5%87%BA%E8%B2%A8%E8%88%87%E5%83%B9%E6%A0%BC%E6%B5%81%E5%90%91-%E9%9B%84%E6%AA%A2%E5%AF%A6%E5%9C%B0%E8%A8%AA%E6%9F%A5%E5%8F%B0%E7%B3%96%E5%B0%8F%E6%B8%AF%E5%BB%A0-122401478.html",
             "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E5%83%B9%E6%BC%B2-%E9%9B%84%E6%AA%A2%E5%95%9F%E5%8B%95%E9%98%B2%E5%88%B6%E5%9B%A4%E7%A9%8D%E5%93%84%E6%8A%AC%E8%81%AF%E7%B9%AB%E5%B9%B3%E5%8F%B0-045731392.html",
-            "https://today.line.me/tw/v3/posts/list/article/RB2QO1W"
+            "https://today.line.me/tw/v3/posts/list/article/RB2QO1W",
+            "https://enn.tw/820615/"
           ]
         },
         {
