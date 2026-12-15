@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T16:50:16+08:00",
+ "updated_at": "2026-12-15T20:50:25+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,24 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "山線稽查網再織密！ 中市稽查沙拉油擴及大雅、神岡 嚴防囤貨哄抬",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ic1ViM2YtNmYxWXFJb240akFSa2tlRG5SUk9GQjlQekNfS05za2ZWYUlLcXprZlgtSXg5ekRZTnM4dw?oc=5",
+     "source": "墨新聞-MORE News",
+     "published_at": "2026-12-15T18:44+08:00",
+     "url": "https://more-news.tw/793974/",
+     "resolved": true
+    },
+    {
+     "title": "臺中市經發局查核沙拉油價格 18公升桶裝油未達1,300元",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2U1hUUHQxS1Bnc24zUUhyZ0o4QmYzX09uWU8xSGhsdVJ4bDVlQ2ZyRTVndlJ1RzFVeGc2NUZXZGtraUR3VXBkSGNlYksxOTFQYVE?oc=5",
+     "source": "蕃新聞",
+     "published_at": "2026-12-15T17:41+08:00",
+     "url": "https://n.yam.com/Article/20261215811888",
+     "resolved": true
+    },
     {
      "title": "蛋價逼近55元、沙拉油喊缺！吳宗憲質疑過年當藉口 卓榮泰：已請檢調訪查、下月趨穩",
      "kind": "價格動態",
@@ -771,6 +789,15 @@
      "source": "自由時報",
      "published_at": "2026-12-09T15:29+08:00",
      "url": "https://news.ltn.com.tw/news/life/breakingnews/5667796",
+     "resolved": true
+    },
+    {
+     "title": "防範不肖業者囤積沙拉油哄抬物價 桃檢赴新屋第一公有市場稽查",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzT01SeDZuRFJDc3FmN0VpbVNQUjZmalFLNlhLTmhHMHp1am1hLVhxalVBemJrbWZDVFRWREt0U2tLdUQ4U256bVRySVFqR0tYTVE?oc=5",
+     "source": "蕃新聞",
+     "published_at": "2026-12-09T14:56+08:00",
+     "url": "https://n.yam.com/Article/20261209845353",
      "resolved": true
     },
     {
