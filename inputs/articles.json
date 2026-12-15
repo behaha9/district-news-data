@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T23:30:16+08:00",
+ "fetched_at": "2026-12-16T03:41:41+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-15T23:30+08:00",
@@ -13174,7 +13174,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/living/imedia/20261214/index-79723340091115287009.html": {
-   "checked_at": "2026-12-15T20:50+08:00",
+   "checked_at": "2026-12-16T03:41+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -13870,6 +13870,71 @@
    "checked_at": "2026-12-15T23:30+08:00",
    "status": "error",
    "error": "<urlopen error timed out>"
+  },
+  "https://www.epochtimes.com.tw/n518161/%EF%BD%9C%E7%BE%8E%E9%A3%9F%EF%BC%8E%E6%97%85%E9%81%8A%EF%BC%8E%E8%97%9D%E6%96%87%E8%B3%9E%EF%BD%9C%E9%AB%98%E9%9B%84%E6%97%97%E5%B1%B1%E8%80%81%E8%A1%97-%E7%B4%85%E7%A3%9A%E8%A1%97%E5%B1%8B%E8%A6%8B%E8%AD%89%E9%A6%99%E8%95%89%E5%9F%8E%E6%AD%B2%E6%9C%88.html": {
+   "checked_at": "2026-12-16T03:41+08:00",
+   "status": 200,
+   "published_at": "2026-12-15T19:00+08:00",
+   "site_name": "台灣大紀元",
+   "description": "走進高雄旗山老街，街道兩旁一整排巴洛克風格的老建築，格外引人注目。紅磚牆、洗石子立面、雕花山牆，以及二樓整齊排列的長窗，處處可見早年建築工藝的特色。",
+   "cities": {
+    "高雄市": 4
+   },
+   "districts": [],
+   "body_chars": 1980,
+   "image": "https://img.epochtimes.com.tw/upload/images/2026/11/12/885234_medium.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-15",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E5%BA%9C%E5%9C%B0%E4%B8%8B%E5%AE%A4%E5%A4%A7%E6%B7%B9%E6%B0%B4-%E6%A8%93%E6%A2%AF%E5%83%8F%E7%80%91%E5%B8%83-%E5%98%A9%E5%95%A6%E5%98%A9%E5%95%A6-122500996.html": {
+   "checked_at": "2026-12-16T03:41+08:00",
+   "status": 200,
+   "published_at": "2026-12-15T20:25+08:00",
+   "site_name": "Yahoo News",
+   "description": "台北市今天（15日）只有下起小雨，沒想到台北市政府大樓地下室卻驚傳淹水！大量積水從地下1樓沿著樓梯往下流，甚至一路淹到地下2樓，樓梯間瞬間變成瀑布，地面幾乎全面積水。經查，原來是施工廠商作業時，不慎誤觸消防管線，才造成這起漏水意外。",
+   "cities": {
+    "台北市": 10,
+    "台南市": 7,
+    "基隆市": 2,
+    "新竹": 1
+   },
+   "districts": [],
+   "body_chars": 3516,
+   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/jit/6415665815001/1e20326d-fabd-41d4-8532-e7f4f51955a0/main/1280x720/32s740ms/match/image.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-15",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/YarQVjW": {
+   "checked_at": "2026-12-16T03:41+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 北市華陰商圈充滿耶誕氛圍（3）(圖)",
+   "cities": {},
+   "districts": [],
+   "body_chars": 112,
+   "image": "https://today-obs.line-scdn.net/0hn2M9KW7rMR1wQCxlxOxOSkgWPWxDJisUUiYse1BHPHpVbCYeSidifldHbjEOIiZLUHUqfQcSZ34IdiYeRQ/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.matsu-news.gov.tw/news/article/246909": {
+   "checked_at": "2026-12-16T03:41+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "近期營業用桶裝食用油傳出供應吃緊、價格波動，引發餐飲業者及民眾關注。馬祖調查站15日邀集縣府消保官洪獻章及產業發展處組成聯合稽查小組，前往商家及公有市場訪查，了解食用油供應與價格變化。經查，目前一般零售通路各類食用油供貨尚稱充足，雖價格已有明顯上漲，但尚未發現普遍缺貨情形。",
+   "cities": {
+    "連江縣": 5
+   },
+   "districts": [],
+   "body_chars": 494,
+   "image": "https://www.matsu-news.gov.tw/uploads/news/thumb/20261215233711_92.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
   }
  }
 }
