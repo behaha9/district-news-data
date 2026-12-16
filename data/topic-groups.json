@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-16T20:50:14+08:00",
+  "updated_at": "2026-12-17T07:25:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -910,7 +910,8 @@
             "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E5%83%B9%E5%BC%95%E9%97%9C%E6%B3%A8-%E6%A1%83%E6%AA%A2%E8%B7%A8%E9%83%A8%E6%9C%83%E5%95%9F%E5%8B%95%E7%A8%BD%E6%9F%A5-%E5%9C%96-085126659.html",
             "https://newtalk.tw/news/view/2026-12-10/1076214",
             "https://today.line.me/tw/v3/article/7NrE31n",
-            "https://n.yam.com/Article/20261209845353"
+            "https://n.yam.com/Article/20261209845353",
+            "https://today.line.me/tw/v3/posts/list/article/8nj9G8q"
           ]
         },
         {
@@ -948,7 +949,8 @@
             "https://www.cna.com.tw/news/aloc/202612100313.aspx",
             "https://www.chinatimes.com/realtimenews/20261210004450-260402",
             "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E8%BF%912%E6%9C%88%E9%80%B2%E5%83%B9%E6%BC%B21%E6%88%90-%E6%96%B0%E5%8C%97%E6%AA%A2%E7%A8%BD%E6%9F%A5-%E4%BE%9B%E6%87%89%E6%BC%B8%E7%A9%A9-%E6%9C%AA%E8%A6%8B%E5%9B%A4%E7%A9%8D%E5%93%84%E6%8A%AC-155500425.html",
-            "https://www.sjtv.com.tw/articles/131329"
+            "https://www.sjtv.com.tw/articles/131329",
+            "https://today.line.me/tw/v3/posts/list/article/BE5ykp2"
           ]
         },
         {
@@ -1032,7 +1034,8 @@
           "note": "花蓮地檢署啟動查緝聯繫平台，查訪賣場防杜囤積食用油操縱價格",
           "representative": "https://www.ettoday.net/news/20261213/3287839.htm",
           "urls": [
-            "https://www.ettoday.net/news/20261213/3287839.htm"
+            "https://www.ettoday.net/news/20261213/3287839.htm",
+            "https://today.line.me/tw/v3/posts/list/article/BE5zyWw"
           ]
         },
         {
@@ -1116,7 +1119,8 @@
           "urls": [
             "https://www.cna.com.tw/news/asoc/202612160154.aspx",
             "https://www.ettoday.net/news/20261216/3289783.htm",
-            "https://www.knews.com.tw/news/6B3C5E0AB17438F50F48A1577C986D6B"
+            "https://www.knews.com.tw/news/6B3C5E0AB17438F50F48A1577C986D6B",
+            "https://www.sjtv.com.tw/articles/132665"
           ],
           "note": "橋頭地檢署稽查高雄2家食用油盤商，防囤貨哄抬"
         },
