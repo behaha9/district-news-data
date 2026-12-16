@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-16T07:30:00+08:00",
+  "updated_at": "2026-12-16T12:30:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -1106,6 +1106,31 @@
           "urls": [
             "https://www.ettoday.net/news/20261215/3289096.htm"
           ]
+        },
+        {
+          "id": "20261216-consumer-foundation-oil",
+          "representative": "https://udn.com/news/story/7266/9943274",
+          "urls": [
+            "https://udn.com/news/story/7266/9943274",
+            "https://www.chinatimes.com/realtimenews/20261216001553-260405"
+          ],
+          "note": "消基會呼籲政府啟動跨部會專案調查沙拉油缺貨漲價"
+        },
+        {
+          "id": "20261215-yunlin-prosecutor-oil",
+          "representative": "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E4%BE%9B%E8%B2%A8%E5%90%83%E7%B7%8A%E5%BC%95%E9%97%9C%E6%B3%A8-%E9%9B%B2%E6%9E%97%E5%9C%B0%E6%AA%A2%E8%99%8E%E5%B0%BE%E7%A8%BD%E6%9F%A5%E6%89%B9%E7%99%BC%E9%9B%B6%E5%94%AE%E6%A5%AD%E8%80%85-154622851.html",
+          "urls": [
+            "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E4%BE%9B%E8%B2%A8%E5%90%83%E7%B7%8A%E5%BC%95%E9%97%9C%E6%B3%A8-%E9%9B%B2%E6%9E%97%E5%9C%B0%E6%AA%A2%E8%99%8E%E5%B0%BE%E7%A8%BD%E6%9F%A5%E6%89%B9%E7%99%BC%E9%9B%B6%E5%94%AE%E6%A5%AD%E8%80%85-154622851.html"
+          ],
+          "note": "雲林地檢署於虎尾稽查桶裝沙拉油批發零售業者"
+        },
+        {
+          "id": "20261214-egg-oil-price",
+          "representative": "https://songnews.com.tw/211231/",
+          "urls": [
+            "https://songnews.com.tw/211231/"
+          ],
+          "note": "蛋價逼近蛋荒高點、食用油價格未降的物價報導"
         }
       ],
       "exclude": [
