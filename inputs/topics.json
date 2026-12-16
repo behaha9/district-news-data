@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T12:17:17+08:00",
+ "updated_at": "2026-12-16T16:50:09+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -9,12 +9,66 @@
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
     {
+     "title": "桶裝沙拉油傳飆漲 中市府擴編山線稽查「未見囤貨哄抬」",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPSEl1cmQ2YXYtRkl0UHRZWlY4TFV4OFhTRy1zelFLVzdkS0h3ejRZSnBPT0E2dnZ4NlRJdVdKajFUbzM4VUNFeW1kamMzZ1BxX2puUVZwMTFnZWV5d3lGU1JIcHd5RkFVNGpoeDFGUlRuUEZrdnE4VU12bGtnbEpzNHE5X3BDUUxrQWV3TTRnekZzMEFnQ0pWT201MmZEbkFVZndJR1hHaVRWdGc1TUx0eFJHMHU3V29NUFM5cHZIOG5mS1V5SXB4dWZjRnlramU0dFVKMTZIQVRkN2pfYTF3Yk5QWWI0ZllIeWNJRE9YMjVQbU5Kblc5dklGR2FSbTFidFpjZHZTSXZzWTRPcktjeVpETEZaWGhzejQ0eEhZOUZLaHNYMk91NWx5cUtEY2hxYVR2clhrMUdQZ0paSlpGZkdRRzN4WFY2UWxfcW50VnE5bVdNNWdrVkxiMXU4S3h1X1FfMU1yS3FPdw?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-16T15:41+08:00",
+     "url": "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E5%82%B3%E9%A3%86%E6%BC%B2-%E4%B8%AD%E5%B8%82%E5%BA%9C%E6%93%B4%E7%B7%A8%E5%B1%B1%E7%B7%9A%E7%A8%BD%E6%9F%A5-%E6%9C%AA%E8%A6%8B%E5%9B%A4%E8%B2%A8%E5%93%84%E6%8A%AC-073756313.html",
+     "resolved": true
+    },
+    {
+     "title": "橋檢突襲2家食用油盤商　嚴防業者年前囤貨、哄抬價格牟利",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05bXRUb09JQzlsaVNVZUo2MGd3VjlKRGxMTUU3djRPU3ItN0hKSXVhTGlLVUNRTFRzTzVjRWxRMnFqRjh1Wk85aTFVenplYS1yZ2xIWkJ4WlAyY2dHWlHSAUtBVV95cUxPblFVRTcxd0llNXRwc1p6ZVF5Y3dqV2luLWxscVlWNm5YVmxtUEJNbE5mSXVuSkhXc2dRbThnaFZCYWpDVm9PQ1pMYWc?oc=5",
+     "source": "ETtoday新聞雲",
+     "published_at": "2026-12-16T15:10+08:00",
+     "url": "https://www.ettoday.net/news/20261216/3289783.htm",
+     "resolved": true
+    },
+    {
+     "title": "掌握食用油供應及價格橋檢再赴高雄2盤商稽查| 社會",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43cUZQaEpJRXl2N2xTbThsZzdHYk5XeUJhTDR0U19hV3NvTGJMM1R2Y2xhU0lvSEFQSVUxaHZibDByUjc1MFV2T2RIdmoxclBydUlTWmhYSTFmb3V3UDFZ?oc=5",
+     "source": "中央社 CNA",
+     "published_at": "2026-12-16T14:01+08:00",
+     "url": "https://www.cna.com.tw/news/asoc/202612160154.aspx",
+     "resolved": true
+    },
+    {
+     "title": "防食用油趁機漲價！橋檢稽查高雄2盤商 結果出爐",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnSnQzSnpPTTNtTElEbUp5WDdudHltS2VCVzRERTdGbV92YTF3UE9maEpxM1hmYWZSVjliU3ZGWk1lNV9FaTF2NzlRYWxfWkxjRzRoa1M5T2F4dE84WEVHLTZYU3p0YkxlNTBRdzd2cw?oc=5",
+     "source": "知新聞",
+     "published_at": "2026-12-16T13:55+08:00",
+     "url": "https://www.knews.com.tw/news/6B3C5E0AB17438F50F48A1577C986D6B",
+     "resolved": true
+    },
+    {
+     "title": "沙拉油供應持續吃緊消基會籲政府啟動跨部會專案調查- 生活",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIRmRENS1mWnp3RXVoUXpNSXpURTlxSjVyQ1FyNURybm5WbUpXVENiMDJudC1hR29GV05TTmJvRXVmdHJtOVMzWDVEZ2xuRmY3SmFVb2ZMUTYxanF6czdDWTJ5UjZwdG1wOWxGUQ?oc=5",
+     "source": "華視新聞網",
+     "published_at": "2026-12-16T11:53+08:00",
+     "url": "https://news.cts.com.tw/cts/life/202612/202612163112429.html",
+     "resolved": true
+    },
+    {
      "title": "沙拉油缺貨漲價恐重演蛋荒？消基會提4點呼籲政府啟動跨部會專案調查",
      "kind": "價格動態",
      "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxUGtvaWF0OF85MjNWNm94cVBpVnFVSVJ1TU5FVURHS0VBY0pGd2dEdzY5ajQ3MGRKdGpadS1fWktCamszYmtpbUxQdUhJeEp20gFWQVVfeXFMUFVuRndwa0U5blpTdUZCWUJzQmNiWnE1MThkZm4xcUM0cWIwS25MenhhSlBKNEc0UFZwN3hlbWRwRVRyeHpuOWZHYlN1QVdEWnhVV1VvMXc?oc=5",
      "source": "udn",
      "published_at": "2026-12-16T11:50+08:00",
      "url": "https://udn.com/news/story/7266/9943274",
+     "resolved": true
+    },
+    {
+     "title": "食用油品價格波動 消基會籲春節前備援供應",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GNVZtVG8wMkNJYk5XaVVWWkZFSUtRV0FuWFVFTU9XSldmZEdoT3dhRTVDRHQ1UVpaak1MektLcHNuRzVsdE9Jbw?oc=5",
+     "source": "5168實價登錄比價王",
+     "published_at": "2026-12-16T10:25+08:00",
+     "url": "https://news.houseprice.tw/13226/",
      "resolved": true
     },
     {
