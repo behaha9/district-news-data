@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T17:32:29+08:00",
+ "fetched_at": "2026-12-16T19:49:47+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-16T16:50+08:00",
@@ -14147,6 +14147,239 @@
    "image": "https://today-obs.line-scdn.net/0h6mFSdWiIaUJ7KnQ-t9AWFUN8ZTNITHNLWRkmIwt6MHpVBigSRU06IQl4Pm4FEy9BW0UhI1wpNnoGE3lDFA/w1200",
    "image_checked": true,
    "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261216479216": {
+   "checked_at": "2026-12-16T19:49+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T19:47+08:00",
+   "site_name": "蕃新聞",
+   "description": "【台灣電報記者廖宥婷/台中報導】假日逛街人潮多，一句溫柔承諾，讓迷途孩子重新找回安全感！台中市逢甲商",
+   "cities": {
+    "台中市": 5
+   },
+   "districts": [
+    "逢甲商圈（台中市）"
+   ],
+   "body_chars": 692,
+   "image": "https://ni.yam.com/20261216/0470b4904b29fdc-b1b9b6c9bd780b32.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.mirrormedia.mg/external/setn_1956690": {
+   "checked_at": "2026-12-16T19:49+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T16:38+08:00",
+   "site_name": "鏡週刊 Mirror Media",
+   "description": "台北中山商圈全新開幕主題式港式茶樓「五連莊」，結合1950年代老香港風情與牌桌文化，由米其林入選餐廳主廚監製，推出以麻將為靈感的創意港點與經典粵菜。開幕首三日祭出摸牌享整桌免單優惠。同檔期還有日本東京平價鰻魚飯名店台灣首店插旗東區，提供99元鰻魚丼限量優惠，吸引美食老饕嘗鮮。",
+   "cities": {
+    "台北市": 8
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 1880,
+   "image": "https://attach.setn.com/newsimages/2026/12/16/5828220-PH.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/ai%E7%A7%91%E6%8A%80%E7%8E%A9%E8%BD%89%E5%9C%9F%E5%BA%AB%E8%80%81%E8%A1%97-%E5%9C%9F%E5%BA%AB%E8%90%AC%E4%BA%8B%E5%B1%8B-%E5%AF%A6%E5%A2%83%E8%A7%A3%E8%AC%8E%E5%8C%85%E4%BA%AE%E7%9B%B8-095609344.html": {
+   "checked_at": "2026-12-16T19:49+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T17:56+08:00",
+   "site_name": "Yahoo News",
+   "description": "為推動地方觀光數位轉型，土庫鎮公所於十六日舉辦「土庫萬事屋」實境解謎包體驗發佈會，正式推出雲林縣首套實境解謎遊戲，結合AI科技、數位互動與在地文化，串聯土庫老街特色景點及創生店家，透過遊戲化體驗引領民眾探索地方故事，為傳統老街注入觀光新活力。土庫鎮擁有豐富的歷史文化與產業底蘊，此次推出的「土庫萬事屋」實境解謎包，將順天",
+   "cities": {
+    "雲林縣": 6,
+    "台北市": 5,
+    "台南市": 3,
+    "新北市": 2,
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/ko/tssdnews.com.tw/70f20f683509df0cd2ddd3af215ef591.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E5%B1%8F%E6%9D%B1-%E9%87%8C%E6%B8%AF%E8%80%81%E8%A1%97-%E6%8B%9A%E4%B8%B2%E8%81%AF%E5%96%AE%E8%BB%8A%E9%81%93%E6%95%91%E8%A7%80%E5%85%89-201000545.html": {
+   "checked_at": "2026-12-16T19:49+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T04:10+08:00",
+   "site_name": "Yahoo News",
+   "description": "屏東縣「里港老街」昔日因水運商貿繁華一時，後來隨商圈外移而沒落，如今遊客多半吃完扁食就離去，即便屏東縣政府修復日據時期「里港郵便局」，不過帶動人潮仍有限。立委鍾佳濱日前邀集文化部與運動部考察，並與由議員轉戰里港鄉長成功的陳明達研商，盼能結合老街文化與自行車路線，為地方注入觀光活水。",
+   "cities": {
+    "台北市": 7,
+    "屏東縣": 7,
+    "台南市": 3,
+    "雲林縣": 2,
+    "新北市": 1
+   },
+   "districts": [],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/zh-tw/chinatimes.com.tw/d964e199f5b51e91c166c0abbfb6b91e.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E7%8E%89%E6%BE%A4%E6%BC%94%E4%B9%9F%E4%BE%86%E5%90%83-%E9%BA%BB%E5%B0%87%E8%8C%B6%E6%A8%93-%E4%BA%94%E9%80%A3%E8%8E%8A-%E6%8F%92%E6%97%97%E5%8F%B0%E5%8C%97%E4%B8%AD%E5%B1%B1-%E6%91%B8%E4%B8%AD%E7%B4%85%E4%B8%AD-084300581.html": {
+   "checked_at": "2026-12-16T19:49+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T16:43+08:00",
+   "site_name": "Yahoo News",
+   "description": "台北中山商圈全新開幕主題式港式茶樓「五連莊」，結合1950年代老香港風情與牌桌文化，由米其林入選餐廳主廚監製，推出以麻將為靈感的創意港點與經典粵菜。開幕首三日祭出摸牌享整桌免單優惠。同檔期還有日本東京平價鰻魚飯名店台灣首店插旗東區，提供99元鰻魚丼限量優惠，吸引美食老饕嘗鮮。",
+   "cities": {
+    "台北市": 14,
+    "台南市": 3,
+    "雲林縣": 2,
+    "新北市": 1,
+    "台中市": 1
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/zh-tw/setn.com.tw/c7a49a4f027db442041fbe3ee670705a.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E5%A5%B3%E5%A4%A7%E7%94%9F%E4%B8%AD%E5%8E%9F%E5%95%86%E5%9C%88%E9%A4%90%E5%BB%B3%E6%89%93%E5%B7%A5-%E6%B6%89%E5%81%B7%E9%8C%A2-%E8%82%89%E7%89%87%E8%A2%AB%E6%8A%93%E5%8C%85-081800873.html": {
+   "checked_at": "2026-12-16T19:49+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T16:18+08:00",
+   "site_name": "Yahoo News",
+   "description": "女大生中原商圈餐廳打工 涉偷錢、肉片被抓包",
+   "cities": {
+    "台北市": 5,
+    "新北市": 2,
+    "桃園市": 2,
+    "台中市": 2,
+    "基隆市": 2
+   },
+   "districts": [
+    "華陰街商圈（台北市）",
+    "中原商圈（桃園市）"
+   ],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/ko/ebc.net.tw/9cc254e615ccd0edcce749ec1bfca1a6.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://life.tw/article/%E9%A3%9F%E7%94%A8%E6%B2%B9%E4%BE%9B%E6%87%89%E5%90%83%E7%B7%8A%E5%83%B9%E6%A0%BC%E6%B3%A2%E5%8B%95-%E6%B6%88%E5%9F%BA%E6%9C%83%E7%B1%B2%E6%98%A5%E7%AF%80%E5%89%8D%E5%BB%BA%E7%AB%8B%E5%82%99%E6%8F%B4%E6%A9%9F%E5%88%B6-3268012": {
+   "checked_at": "2026-12-16T19:49+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T17:26+08:00",
+   "site_name": "LIFE 生活網",
+   "description": "消費者文教基金會呼籲政府在春節前建立食用油供應備援機制，以應對市場吃緊與價格波動。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1254,
+   "image": "https://www.twcn.com.tw/uploads/2026/12/f5cf6d4e9dcca6705ea7db059565288f.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261216619310": {
+   "checked_at": "2026-12-16T19:49+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T17:05+08:00",
+   "site_name": "蕃新聞",
+   "description": "【記者 潘逸雲／苗栗報導】苗栗縣政府環保局宣布，為了推動智慧治理及淨零碳排，營建工程空氣污染防制費將",
+   "cities": {
+    "苗栗縣": 7,
+    "台北市": 2
+   },
+   "districts": [],
+   "body_chars": 708,
+   "image": "https://ni.yam.com/20261216/miaoli-1029782-1-628ec904fa943970.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/life/breakingnews/5674892": {
+   "checked_at": "2026-12-16T19:49+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T19:40+08:00",
+   "site_name": "自由時報電子報",
+   "description": "桃園市今年積淹水通報點位共187處，較去年212處減少25處，其中中壢區34處最多，其次桃園區31處、平鎮區23處。市府水務局、養護工程處、環境管理處今（16）日在市政會議專題報告年度防汛整備成果，市府將持續加強側溝巡檢清淤，並導入物聯網及AI監測設備，針對排水瓶頸推動改善工程。水務局總工程司邱鵬豪指出，今年應變開設雨",
+   "cities": {
+    "桃園市": 14
+   },
+   "districts": [],
+   "body_chars": 1340,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/5674892_1_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/ZajZxQr": {
+   "checked_at": "2026-12-16T19:49+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 北市信義商圈妝點耶誕氛圍(圖)",
+   "cities": {},
+   "districts": [],
+   "body_chars": 109,
+   "image": "https://today-obs.line-scdn.net/0htrg2UXzhK11aSzYaqXxUCmIdJyxpLTFUeCxiaXdCfW90Z2Veb3p4Pn0ZfHF_cmsNenpjbn8fIW0nLmReMQ/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://today.line.me/tw/v3/article/1DzGv28": {
+   "checked_at": "2026-12-16T19:49+08:00",
+   "status": 200,
+   "published_at": "2026-12-09T20:24+08:00",
+   "site_name": "LINE TODAY",
+   "description": "為釐清國內桶裝沙拉油供貨短缺與價格上漲情形，高雄地檢署襄閱主任檢察官魏豪勇、主任檢察官任亭及檢察官陳志銘，今(12/9)日共同前往國營台灣糖...",
+   "cities": {
+    "高雄市": 5
+   },
+   "districts": [],
+   "body_chars": 707,
+   "image": "https://today-obs.line-scdn.net/0h0WJro0Xdb3h3C3IGKF8QL09dYwlEbXVxVWQpGwdbOExYJ38mGGk8GwBbOFQKPnwvVz4jFlUKOUEJOC8nHw/w1200",
+   "image_checked": true,
+   "date_hint": "2026-12-09",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.xinmedia.com/article/306998": {
+   "checked_at": "2026-12-16T19:49+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T16:59+08:00",
+   "site_name": "XINMEDIA欣傳媒",
+   "description": "台北中山商圈巷弄中有一座高 5 層樓的港式飲茶「五連莊」，由香港團隊加上香港出身、擁有多年中菜資歷的米其林入選餐廳主廚「雷啟裕」參與監製，帶來親民價格的飯店級手工港點；同時，下飯的熱炒料理也相當美味。",
+   "cities": {
+    "台北市": 9
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 2618,
+   "image": "https://icrvb3jy2.xinmedia.com/solomo/article/306998/3662ef86-935b-4679-a54e-c5a812d0ee04.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ettoday.net/news/20261216/3289897.htm": {
+   "checked_at": "2026-12-16T19:49+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T17:05+08:00",
+   "site_name": "ETtoday新聞雲",
+   "description": "新北市新莊區建中街一處公寓，今（16日）下午2時許發生墜樓案，51歲邱姓婦人不明原因從高處墜落，倒臥1樓地面，警消獲報趕抵後，緊急將人送往部立台北醫院搶救，但仍因傷重宣告不治。",
+   "cities": {
+    "新北市": 4,
+    "台北市": 3
+   },
+   "districts": [],
+   "body_chars": 718,
+   "image": "https://cdn2.ettoday.net/images/8482/e8482747.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
    "date_hint_from": "原文時間"
   }
  }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T17:32:26+08:00",
+ "updated_at": "2026-12-16T19:49:43+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,15 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "食用油供應吃緊價格波動 消基會籲春節前建立備援機制",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNZUpmR1J6dTN2YlV0Mm15dDk3VU1MLWIxeGROcHdBTENSbHg5WWhlQWJtX1AtRUNmU0ZyZlYxZ0pGUUxLeERNcGw2U2YtMVdUY084M1RsQlZ5bU9QRWdoeVJlUlpPS2VfSGE5NVBOeXFGdGJvV2piOFUzZHFmbU95S1U1TGxkREF0SDlVSWZ4cUFhLVBHcEhhN1c2VDR4cWt6ZGNyeWtMZ0tUcUlDVkdwajNSQjF1dlVPczJGbmdJVlpuNDdyX1F4aDV0UW13akhwQ2RZSC02RGVDVm9wc253QWU3QVNBdEM3NFd5cDlzZW1HMjVNWk85OTlPb3lmd29ucEEyTS1ZdDkwZjBOWUFSaTVsSDVHc1FPVzJ2OG5sSFhadk95ZVI4RzNYbmpRZU8yc29wM1o1Q0RyY2pQaU9oTE5PTVVOdjhKZ0huWlJ6Y1lPLTBFTWRWdjBjVDdRWDBMYUNQOGlxal8?oc=5",
+     "source": "LIFE 生活網",
+     "published_at": "2026-12-16T17:26+08:00",
+     "url": "https://life.tw/article/%E9%A3%9F%E7%94%A8%E6%B2%B9%E4%BE%9B%E6%87%89%E5%90%83%E7%B7%8A%E5%83%B9%E6%A0%BC%E6%B3%A2%E5%8B%95-%E6%B6%88%E5%9F%BA%E6%9C%83%E7%B1%B2%E6%98%A5%E7%AF%80%E5%89%8D%E5%BB%BA%E7%AB%8B%E5%82%99%E6%8F%B4%E6%A9%9F%E5%88%B6-3268012",
+     "resolved": true
+    },
     {
      "title": "桶裝沙拉油傳飆漲 中市府擴編山線稽查「未見囤貨哄抬」",
      "kind": "價格動態",
@@ -663,6 +672,15 @@
      "source": "ENN台灣電報",
      "published_at": "2026-12-09T21:43+08:00",
      "url": "https://enn.tw/820615/",
+     "resolved": true
+    },
+    {
+     "title": "掌握沙拉油出貨與價格流向 雄檢實地訪查台糖小港廠 | 太報",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90WWhWaVQzcmdpc2RvSG01RUxjc0x1dEdiQVJwT2lZbE9Kek5qeGtNNkRSVm9nd1NPYVJmbEJUczYydWw1NE9KbUh6VDNNMERqa2R2Qnpn?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-09T21:18+08:00",
+     "url": "https://today.line.me/tw/v3/article/1DzGv28",
      "resolved": true
     },
     {
