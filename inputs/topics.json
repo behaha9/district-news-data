@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T07:18:08+08:00",
+ "updated_at": "2026-12-16T12:17:17+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -9,12 +9,39 @@
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
     {
+     "title": "沙拉油缺貨漲價恐重演蛋荒？消基會提4點呼籲政府啟動跨部會專案調查",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxUGtvaWF0OF85MjNWNm94cVBpVnFVSVJ1TU5FVURHS0VBY0pGd2dEdzY5ajQ3MGRKdGpadS1fWktCamszYmtpbUxQdUhJeEp20gFWQVVfeXFMUFVuRndwa0U5blpTdUZCWUJzQmNiWnE1MThkZm4xcUM0cWIwS25MenhhSlBKNEc0UFZwN3hlbWRwRVRyeHpuOWZHYlN1QVdEWnhVV1VvMXc?oc=5",
+     "source": "udn",
+     "published_at": "2026-12-16T11:50+08:00",
+     "url": "https://udn.com/news/story/7266/9943274",
+     "resolved": true
+    },
+    {
+     "title": "沙拉油一桶1300！油荒恐釀餐飲業漲價 消基會喊話了",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XWXFiZC1tSEN1eGd4YzcwV283NGZ0cnZxNFJ1Um5vLXo1Q3l3R2dIcjAzcURDME5lUDF6UHF0T19VTGxyLW8wdjJKUmJOV3F3NnRyU0p5SmVmZGhBLTBRZl9jaFg3NndVVk9lSmN3?oc=5",
+     "source": "中時新聞網",
+     "published_at": "2026-12-16T10:02+08:00",
+     "url": "https://www.chinatimes.com/realtimenews/20261216001553-260405",
+     "resolved": true
+    },
+    {
      "title": "馬祖桶裝食用油價格上漲 調查站聯合稽查掌握供貨情形",
      "kind": "價格動態",
      "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94ek0tbmR5SVZOV1lLbms5aUtreU9zRHRrY09qdHRBdzgzRGNFNHA1RDFRN0Z2RWlqdU9IUzcwSzAtdGx3RWt2MVZlU2hBVXJhUF9EcTUxN21QSTFBc3c?oc=5",
      "source": "馬祖日報",
      "published_at": "2026-12-16T00:02+08:00",
      "url": "https://www.matsu-news.gov.tw/news/article/246909",
+     "resolved": true
+    },
+    {
+     "title": "桶裝沙拉油供貨吃緊引關注 雲林地檢虎尾稽查批發零售業者",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMijANBVV95cUxQU0lnQkpTT21YMXNqT1ZSbXRDQm5DWDU0U3l4eHhlMXd6N1o4RmVpdmVFcmdRa2dRbFR0VF9kVkRNMFRWU0pBb1p2cDkxclQ2RXhwdVA1VTBwQW40S1BEVjUzRGtzMzVoV0J3VHNRQ0w2QkMtcnl2NU9aU0tKOXZUdG5qZjVUT1ZEZDF5TDVaeXhEVjJLNWJHVkMxTW1la1pSMXhIYkFIWjQxQ0xPbjh5VnR6RTA3ZmNaUWszcS02N2ppQ0xqRUhKMk11N0lHa0QxcjFnQjBNMDJYR051a1RBRktubEVJVkFiNzhGc3JGdE0wTnR4NWFpOGtuRGNEbWtmam9YN0lRMElKVGwtbWwzMjhRaVRxMjd5NWpsRFlaSGJvai1jMmYzU0g4c3B2LTZNN3hSTVFKTnVsYkgxRExOVThEaXdnblRLNGN2R1FWelR2eElEbmI5VlVxVnB4ZXl3YmVmazlMZG52UERLMG90ckgtbHM5aFVPU3d6Y0FIUFltd25TRlh6VXRkUk8?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-15T23:46+08:00",
+     "url": "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E4%BE%9B%E8%B2%A8%E5%90%83%E7%B7%8A%E5%BC%95%E9%97%9C%E6%B3%A8-%E9%9B%B2%E6%9E%97%E5%9C%B0%E6%AA%A2%E8%99%8E%E5%B0%BE%E7%A8%BD%E6%9F%A5%E6%89%B9%E7%99%BC%E9%9B%B6%E5%94%AE%E6%A5%AD%E8%80%85-154622851.html",
      "resolved": true
     },
     {
@@ -105,6 +132,15 @@
      "source": "UDN",
      "published_at": "2026-12-14T12:57+08:00",
      "url": "https://udn.com/news/story/7266/9938933?from=udn-ch1_breaknews-1-0-news",
+     "resolved": true
+    },
+    {
+     "title": "雞蛋批發價52元逼近蛋荒高點！傳統市場又貴4至5元 食用油也沒降",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9JOEo1ZmxUQnc3eWl1ODhXdlNCQ1gwWkpsTGZMdlFBOHBKbHJ2MUMyTVcyTTZfR3pyMktVRU1YdEJtQUc2S1E?oc=5",
+     "source": "暢NEWS",
+     "published_at": "2026-12-14T12:01+08:00",
+     "url": "https://songnews.com.tw/211231/",
      "resolved": true
     },
     {

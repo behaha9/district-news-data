@@ -1,38 +1,37 @@
 {
- "fetched_at": "2026-12-16T07:17:19+08:00",
- "generated_at": "2026-12-16T07:17:18+08:00",
+ "fetched_at": "2026-12-16T12:17:05+08:00",
+ "generated_at": "2026-12-16T12:17:04+08:00",
  "window": "7d",
  "event_count": 61,
- "article_count": 89,
+ "article_count": 90,
  "items": [
+  {
+   "url": "https://www.chinatimes.com/newspapers/20261216000628-260107",
+   "title": "屏東 里港老街 拚串聯單車道救觀光",
+   "source": "中時新聞網",
+   "published_at": "2026-12-16T04:10:00+08:00",
+   "event_key": "art:eefec432c34dd3ee320ccd6a73df33190909cfd6f4a76cb18e03b777d4614f1e",
+   "primary": true,
+   "summary": "屏東縣「里港老街」昔日因水運商貿繁華一時,後來隨商圈外移而沒落,如今遊客多半吃完扁食就離去,即便屏東縣政府修復日據時期「里港郵便局」,不過帶動人潮仍有限。立委鍾佳濱日前邀集文化部與運動部考察,並與由議員轉戰里港鄉長成功的陳明達研商,盼能結合老街文化與自行車路線,為地方注入觀光活水。 里港舊稱「阿里港」,清代位居下淡水溪",
+   "cities": [
+    "屏東縣"
+   ],
+   "date_only": true
+  },
   {
    "url": "https://n.yam.com/Article/20261215301987",
    "title": "人來食茶首店進駐台北車站商圈 內用免服務費、可坐150分鐘",
    "source": "蕃新聞",
    "published_at": "2026-12-15T17:52:00+08:00",
-   "event_key": "art:94889fe595e4072b16144faedec0a32dfceb67c59614ce2bd2781517a97311a8",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ]
+   "event_key": "archive:417099d7048797dd",
+   "primary": true
   },
   {
    "url": "https://www.chinatimes.com/realtimenews/20261215003838-260421",
    "title": "屏東百年里港老街好冷清!地方拚活化 爭取串聯單車道",
    "source": "中時新聞網",
    "published_at": "2026-12-15T17:20:00+08:00",
-   "event_key": "art:ca1c29dc1bb1b91c4f4e44cb0353b54a644024913de9d0cbf64cdd40208a5350",
-   "primary": true,
-   "cities": [
-    "屏東縣"
-   ]
-  },
-  {
-   "url": "https://www.setn.com/news/1956111",
-   "title": "年貨大街打工竟開出「日薪5000元」?商圈總幹事揭真實行情",
-   "source": "三立新聞",
-   "published_at": "2026-12-15T15:59:00+08:00",
-   "event_key": "art:8ae9dc975536651b670e63505215b080b2994338a33dfbfdff4ba06b7d23479d",
+   "event_key": "archive:9da2d2cc9f4ac504",
    "primary": true
   },
   {
@@ -40,8 +39,18 @@
    "title": "年貨大街「日薪5千」?商圈總幹事解答了",
    "source": "鏡週刊Mirror Media",
    "published_at": "2026-12-15T15:59:00+08:00",
-   "event_key": "art:4801c99eb55b6a3dd71d2ff51d1ca3164a07b0c1c1e0a28d9a0e950a30181c93",
+   "event_key": "archive:78f216207e305830",
    "primary": true
+  },
+  {
+   "url": "https://www.setn.com/news/1956111",
+   "title": "年貨大街打工竟開出「日薪5000元」?商圈總幹事揭真實行情",
+   "source": "三立新聞",
+   "published_at": "2026-12-15T15:59:00+08:00",
+   "event_key": "art:8186e36855a306ddd1b6680a8bb0ca4fc9038b07be07e27703fdd8c557c267cc",
+   "primary": false,
+   "summary": "農曆春節與寒假將至,網路出現標榜台北迪化街年貨大街日薪高達五千元的徵才廣告,換算時薪約五百元,引發網友熱議。對此,迪化街商圈發展促進會總幹事陳仕哲表示,目前年貨大街臨時工時薪行情約落在二百零五至二百五十元之間,該廣告薪資異常偏高且未標明招募單位,提醒求職學生與民眾提高警覺,應徵前務必確認相關資訊,以免受騙上當。",
+   "date_only": true
   },
   {
    "url": "https://www.ettoday.net/news/20261215/3284797.htm",
@@ -56,24 +65,11 @@
    ]
   },
   {
-   "url": "https://www.chinatimes.com/newspapers/20261216000628-260107",
-   "title": "屏東 里港老街 拚串聯單車道救觀光",
-   "source": "中時新聞網",
-   "published_at": "2026-12-15T14:10:00+08:00",
-   "event_key": "art:eefec432c34dd3ee320ccd6a73df33190909cfd6f4a76cb18e03b777d4614f1e",
-   "primary": true,
-   "summary": "屏東縣「里港老街」昔日因水運商貿繁華一時,後來隨商圈外移而沒落,如今遊客多半吃完扁食就離去,即便屏東縣政府修復日據時期「里港郵便局」,不過帶動人潮仍有限。立委鍾佳濱日前邀集文化部與運動部考察,並與由議員轉戰里港鄉長成功的陳明達研商,盼能結合老街文化與自行車路線,為地方注入觀光活水。 里港舊稱「阿里港」,清代位居下淡水溪",
-   "cities": [
-    "屏東縣"
-   ],
-   "date_only": true
-  },
-  {
    "url": "https://n.yam.com/Article/20261215568921",
    "title": "熱海銀座商店街旁小籠包店延長到晚上10點 12月15日起增30多道晚餐菜單",
    "source": "蕃新聞",
    "published_at": "2026-12-15T11:20:00+08:00",
-   "event_key": "art:74755966b775f2048e2dc47bed6277945faaf5e01c1f2a56f117f67e84917f4c",
+   "event_key": "archive:b34edce8553a1468",
    "primary": true
   },
   {
@@ -81,33 +77,31 @@
    "title": "飯店刀工走入巷弄日常 台中精誠商圈十年日料以產地漁獲與多元餐型穩固客群",
    "source": "蕃新聞",
    "published_at": "2026-12-15T08:00:00+08:00",
-   "event_key": "art:0647c789f05227fb84a55f3f0e9f02d8ac1252ad98eb892fc8ed0c496b00d9cf",
-   "primary": true,
+   "event_key": "art:17a45bc3f37cf679ae9843d2acca83f035affdc2bf33e44d08ecc694b26c30a5",
+   "primary": false,
+   "summary": "在競爭激烈的都會餐飲市場中,隱身靜巷的社區型日式料理如何在連鎖品牌與高價無菜單名店之間站穩腳步,已成為不少獨立餐飲業者的經營課題。近年市場觀察顯示,結合飯店級處理工法、產地直送鮮魚,並同步規劃平日定食與高階聚餐選項的複合定價策略,正逐漸成為區域型日料深化熟客黏著度的關鍵。深耕台中西區精誠商圈十年的「倚樂屋手作り壽司」,",
    "cities": [
     "台中市"
-   ]
+   ],
+   "date_only": true
+  },
+  {
+   "url": "https://www.msn.com/zh-tw/news/other/%E5%B9%B4%E8%B2%A8%E5%A4%A7%E8%A1%97%E6%89%93%E5%B7%A5%E7%AB%9F%E9%96%8B%E5%87%BA-%E6%97%A5%E8%96%AA5000%E5%85%83-%E5%95%86%E5%9C%88%E7%B8%BD%E5%B9%B9%E4%BA%8B%E6%8F%AD%E7%9C%9F%E5%AF%A6%E8%A1%8C%E6%83%85/ar-AA2jzSw7",
+   "title": "年貨大街打工竟開出「日薪5000元」? 商圈總幹事揭真實行情",
+   "source": "三立新聞網",
+   "published_at": "2026-12-15T07:59:00+08:00",
+   "event_key": "art:8186e36855a306ddd1b6680a8bb0ca4fc9038b07be07e27703fdd8c557c267cc",
+   "primary": true,
+   "summary": "農曆春節與寒假將至,網路出現標榜台北迪化街年貨大街日薪高達五千元的徵才廣告,換算時薪約五百元,引發網友熱議。對此,迪化街商圈發展促進會總幹事陳仕哲表示,目前年貨大街臨時工時薪行情約落在二百零五至二百五十元之間,該廣告薪資異常偏高且未標明招募單位,提醒求職學生與民眾提高警覺,應徵前務必確認相關資訊,以免受騙上當。",
+   "date_only": true
   },
   {
    "url": "https://www.taiwanhot.net/news/1156997/%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E9%87%91%E9%BB%83%E8%8A%B1%E6%B5%B7%E7%A5%95%E5%A2%83%E7%8F%BE%E8%BA%AB+400%E7%9B%86%E5%A4%9A%E8%8A%B1%E6%80%A7%E5%90%91%E6%97%A5%E8%91%B5%E8%88%87%E9%BB%83%E9%87%91%E8%92%B2%E6%A1%83%E5%90%8C%E6%A1%86%E5%8F%B0%E5%8C%97101",
    "title": "信義商圈金黃花海祕境現身 400盆多花性向日葵與黃金蒲桃同框台北101",
    "source": "台灣好新聞",
    "published_at": "2026-12-15T00:08:00+08:00",
-   "event_key": "art:7a998d5254b5dad431bc34af774a22fbd6aa4aadc55077ddccba7bc60e617fac",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ]
-  },
-  {
-   "url": "https://sunmedia.tw/news/collaborative/1rlSHClQMXYp0qIzJFhwOKTutueKxLXmMiTDcwAhgfpE0qS04UnJ7VZWMva3SJTbMDGctvGHCdLakT9sC26lpKwIt56hGRjF7Qr7oQ9",
-   "title": "飯店刀工走入巷弄日常 台中精誠商圈十年日料以產地漁獲與多元餐型穩固客群",
-   "source": "商傳媒",
-   "published_at": "2026-12-15T00:00:00+08:00",
-   "event_key": "art:0647c789f05227fb84a55f3f0e9f02d8ac1252ad98eb892fc8ed0c496b00d9cf",
-   "primary": false,
-   "cities": [
-    "台中市"
-   ]
+   "event_key": "archive:306c90439c7ce522",
+   "primary": true
   },
   {
    "url": "https://www.bnext.com.tw/article/93501/taipei-mrt-circular-line-station-ridership-growth",
@@ -117,6 +111,19 @@
    "event_key": "art:ddac20d0936033f87604aecea1ca3710392b80a6adfe58c371bc344d4210d7ae",
    "primary": true,
    "summary": "捷運環狀線正改變雙北商圈版圖。據統計,今年前十月台北捷運各站進站人次整體年增約1.2%,不過各站人潮消長差異顯著,環狀線為最大亮點,11個站點進站人次年增逾14.2%,躋身北捷年增率前14名;國父紀念館受惠大巨蛋商機,三重、海山、紅樹林等站則有新興住宅聚落支撐,忠孝敦化、士林等傳統商圈人潮下滑,雙北消費及生活圈逐漸朝多",
+   "date_only": true
+  },
+  {
+   "url": "https://sunmedia.tw/news/collaborative/1rlSHClQMXYp0qIzJFhwOKTutueKxLXmMiTDcwAhgfpE0qS04UnJ7VZWMva3SJTbMDGctvGHCdLakT9sC26lpKwIt56hGRjF7Qr7oQ9",
+   "title": "飯店刀工走入巷弄日常 台中精誠商圈十年日料以產地漁獲與多元餐型穩固客群",
+   "source": "商傳媒",
+   "published_at": "2026-12-15T00:00:00+08:00",
+   "event_key": "art:17a45bc3f37cf679ae9843d2acca83f035affdc2bf33e44d08ecc694b26c30a5",
+   "primary": true,
+   "summary": "在競爭激烈的都會餐飲市場中,隱身靜巷的社區型日式料理如何在連鎖品牌與高價無菜單名店之間站穩腳步,已成為不少獨立餐飲業者的經營課題。近年市場觀察顯示,結合飯店級處理工法、產地直送鮮魚,並同步規劃平日定食與高階聚餐選項的複合定價策略,正逐漸成為區域型日料深化熟客黏著度的關鍵。深耕台中西區精誠商圈十年的「倚樂屋手作り壽司」,",
+   "cities": [
+    "台中市"
+   ],
    "date_only": true
   },
   {
@@ -132,8 +139,8 @@
    "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
    "source": "立報傳媒",
    "published_at": "2026-12-14T21:11:00+08:00",
-   "event_key": "art:65beb447b219bbf17325fdae8f3bc4839aec914d07ad6b04e87ff3b4c2ca49da",
-   "primary": true,
+   "event_key": "art:3c40723ad24fcbf1b82ae2b0b74212ff1f257ab5214d68d7f3f4607c6540659d",
+   "primary": false,
    "cities": [
     "台北市"
    ]
@@ -143,7 +150,7 @@
    "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
    "source": "Yahoo新聞",
    "published_at": "2026-12-14T21:11:00+08:00",
-   "event_key": "art:65beb447b219bbf17325fdae8f3bc4839aec914d07ad6b04e87ff3b4c2ca49da",
+   "event_key": "art:3c40723ad24fcbf1b82ae2b0b74212ff1f257ab5214d68d7f3f4607c6540659d",
    "primary": false,
    "cities": [
     "台北市"
@@ -154,48 +161,39 @@
    "title": "砸14億蓋屏東第3家百貨!還沒開幕先拆招 站前商圈復甦再等等",
    "source": "自由時報",
    "published_at": "2026-12-14T19:00:00+08:00",
-   "event_key": "art:5a1c465c7670b02de7103197ab50de78cfc930c8f733d66e18fdbbfe8f742ce3",
-   "primary": true,
-   "cities": [
-    "屏東縣"
-   ]
+   "event_key": "archive:d56d9000fdf0378b",
+   "primary": true
   },
   {
    "url": "https://today.line.me/tw/v3/article/DRqvJOo",
    "title": "獨家/台中崇德商圈9店遭祝融317天!鐵皮仍未拆除 | EBC 東森新聞",
    "source": "LINE TODAY",
    "published_at": "2026-12-14T18:42:00+08:00",
-   "event_key": "art:a491f254b9cab0b505f93e7a276b93c0451c650348caed0b510b65902535f7fe",
-   "primary": false,
-   "cities": [
-    "台中市"
-   ]
+   "event_key": "archive:7016426c12d3de40",
+   "primary": true
   },
   {
    "url": "https://news.ebc.net.tw/news/living/585549",
    "title": "獨家/台中崇德商圈9店遭祝融317天!鐵皮仍未拆除",
    "source": "東森新聞",
    "published_at": "2026-12-14T18:36:00+08:00",
-   "event_key": "art:a491f254b9cab0b505f93e7a276b93c0451c650348caed0b510b65902535f7fe",
-   "primary": true,
-   "cities": [
-    "台中市"
-   ]
-  },
-  {
-   "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%8F%AF%E9%99%B0%E5%95%86%E5%9C%88%E5%85%85%E6%BB%BF%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-2-%E5%9C%96-091401510.html",
-   "title": "北市華陰商圈充滿耶誕氛圍(2) (圖)",
-   "source": "Yahoo新聞",
-   "published_at": "2026-12-14T17:14:00+08:00",
-   "event_key": "art:65d642446052ed20e465c4913faeb7e421320eee8eafc568ac73a3a097089f47",
-   "primary": true
+   "event_key": "archive:7016426c12d3de40",
+   "primary": false
   },
   {
    "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%8F%AF%E9%99%B0%E5%95%86%E5%9C%88%E5%85%85%E6%BB%BF%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-3-%E5%9C%96-091403797.html",
    "title": "北市華陰商圈充滿耶誕氛圍(3) (圖)",
    "source": "Yahoo新聞",
    "published_at": "2026-12-14T17:14:00+08:00",
-   "event_key": "art:65d642446052ed20e465c4913faeb7e421320eee8eafc568ac73a3a097089f47",
+   "event_key": "archive:e0c4900cce403c07",
+   "primary": true
+  },
+  {
+   "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%8F%AF%E9%99%B0%E5%95%86%E5%9C%88%E5%85%85%E6%BB%BF%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-2-%E5%9C%96-091401510.html",
+   "title": "北市華陰商圈充滿耶誕氛圍(2) (圖)",
+   "source": "Yahoo新聞",
+   "published_at": "2026-12-14T17:14:00+08:00",
+   "event_key": "archive:e0c4900cce403c07",
    "primary": false
   },
   {
@@ -203,7 +201,7 @@
    "title": "北市華陰商圈充滿耶誕氛圍(1) (圖)",
    "source": "Yahoo新聞",
    "published_at": "2026-12-14T17:13:00+08:00",
-   "event_key": "art:65d642446052ed20e465c4913faeb7e421320eee8eafc568ac73a3a097089f47",
+   "event_key": "archive:e0c4900cce403c07",
    "primary": false
   },
   {
@@ -211,7 +209,7 @@
    "title": "不是信義區、西門町!年輕人逛街都去1商圈「街道乾淨衛生、小店美食多」: 約會聚餐首選",
    "source": "風傳媒",
    "published_at": "2026-12-14T15:00:00+08:00",
-   "event_key": "art:5a3e34b2854803b1e7b6cc7edf5aa6c09555332c2cf341db4ecd8b6026e66aff",
+   "event_key": "archive:d470dd9994c62768",
    "primary": true
   },
   {
@@ -227,14 +225,8 @@
    "title": "日本製造工藝進駐中山商圈!鎌倉襯衫台北專門店迎開幕推限定襯衫與訂製體驗| 唐可欣 | 品味生活",
    "source": "風傳媒",
    "published_at": "2026-12-14T09:47:00+08:00",
-   "event_key": "art:fb81683d23d0e7cd54e98a05a44e213b782d42d217fbc7667db42de2ee26accf",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "中山商圈"
-   ]
+   "event_key": "archive:d18f4fed3b39dc3c",
+   "primary": true
   },
   {
    "url": "https://www.gvm.com.tw/article/135340",
@@ -251,16 +243,18 @@
    "title": "捷運環狀線促雙北商圈版圖洗牌- 財經要聞- 工商時報",
    "source": "中時新聞網",
    "published_at": "2026-12-14T04:10:00+08:00",
-   "event_key": "art:88579c97f5dc0f031c61d18249dabc4901fd8c34344841f2b8f632f54042d176",
-   "primary": true
+   "event_key": "art:71b7c032f176b6e4064267b747572fa596166a954e66f266a8a8ac40d6045146",
+   "primary": false,
+   "summary": "捷運環狀線正改變雙北商圈版圖。據統計,今年前十月台北捷運各站進站人次整體年增約1.2%,不過各站人潮消長差異顯著,環狀線為最大亮點,11個站點進站人次年增逾14.2%,躋身北捷年增率前14名;國父紀念館受惠大巨蛋商機,三重、海山、紅樹林等站則有新興住宅聚落支撐,忠孝敦化、士林等傳統商圈人潮下滑,雙北 ...",
+   "date_only": true
   },
   {
    "url": "https://n.yam.com/Article/20261214287240",
    "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
    "source": "蕃新聞・生活",
    "published_at": "2026-12-14T00:00:00+08:00",
-   "event_key": "art:65beb447b219bbf17325fdae8f3bc4839aec914d07ad6b04e87ff3b4c2ca49da",
-   "primary": false,
+   "event_key": "art:3c40723ad24fcbf1b82ae2b0b74212ff1f257ab5214d68d7f3f4607c6540659d",
+   "primary": true,
    "cities": [
     "台北市"
    ]
@@ -270,8 +264,10 @@
    "title": "捷運環狀線 促雙北商圈版圖洗牌",
    "source": "工商時報",
    "published_at": "2026-12-14T00:00:00+08:00",
-   "event_key": "art:88579c97f5dc0f031c61d18249dabc4901fd8c34344841f2b8f632f54042d176",
-   "primary": false
+   "event_key": "art:71b7c032f176b6e4064267b747572fa596166a954e66f266a8a8ac40d6045146",
+   "primary": true,
+   "summary": "捷運環狀線正改變雙北商圈版圖。據統計,今年前十月台北捷運各站進站人次整體年增約1.2%,不過各站人潮消長差異顯著,環狀線為最大亮點,11個站點進站人次年增逾14.2%,躋身北捷年增率前14名;國父紀念館受惠大巨蛋商機,三重、海山、紅樹林等站則有新興住宅聚落支撐,忠孝敦化、士林等傳統商圈人潮下滑,雙北 ...",
+   "date_only": true
   },
   {
    "url": "https://www.allnews.tw/news/98152",
@@ -284,14 +280,15 @@
   {
    "url": "https://news.pts.org.tw/article/839834",
    "title": "聯手11個家庭打造紙箱商店街 中山大與當地國小活化高雄鹽埕",
-   "source": "公視新聞網",
-   "published_at": "2026-12-13T19:51:09+08:00",
+   "source": "公視新聞網 PNN",
+   "published_at": "2026-12-13T19:31:00+08:00",
    "event_key": "art:365dd8889ae713eb14392e1c1fbbe6eceb87a098c81e2defbcb0da1e51fdefd9",
    "primary": true,
-   "summary": "高雄市鹽埕區曾是南台灣重要的商業重鎮,但由於產業轉型、人口老化與商圈外移,地方發展多年遲緩。國立中山大學連續8年,推動大學社會責任,攜手在地國小把課堂搬進社區,透過跨域設計與實作,為「老鹽埕」注入新的創意與活力。",
+   "summary": "將廢棄木棧板改造成大小朋友都喜愛的遊具,為了持續活化高雄市鹽埕區,中山大學連續8年,結合忠孝國小和鹽埕國小跨域共創,藉由實做帶動地方。今(2026)年最大亮點是由11個家庭共同打造的紙箱商店街。",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://tw.news.yahoo.com/%E7%99%BD%E6%B2%B3%E5%95%86%E5%9C%88%E9%A4%90%E8%BB%8A%E8%B3%BC%E7%89%A9%E7%AF%80%E5%87%9D%E8%81%9A%E7%A4%BE%E5%8D%80%E6%96%87%E5%8C%96%E8%83%BD%E9%87%8F-%E5%BC%95%E9%80%B2%E4%BA%BA%E6%BD%AE%E5%B8%B6%E5%8B%95%E5%9C%B0%E6%96%B9%E5%95%86%E6%A5%AD%E6%B4%BB%E7%B5%A1-102831282.html",
@@ -310,28 +307,30 @@
    "primary": true
   },
   {
-   "url": "https://news.ltn.com.tw/news/life/paper/1782031",
-   "title": "快速公車968、969上路 台北信義商圈 一車到坪林、礁溪",
-   "source": "自由時報・生活",
-   "published_at": "2026-12-13T05:30:00+08:00",
-   "event_key": "art:8074014b1203978832d0b3df85775e5299f66b7bd17bd9d2a763a410df353048",
-   "primary": true,
-   "summary": "〔記者黃子暘/新北報導〕為服務民眾通勤、旅遊需求,新北市交通局即日起推出兩條快速公車九六八「松德─坪林」及九六九「坪林─礁溪」,串聯台北信義商圈、新北坪林茶鄉及宜蘭礁溪溫泉區,讓坪林居民通勤更加便利,也為跨縣市觀光旅遊提供公共運輸新選擇。 交通局運輸管理科長許芫綺指出,九六八快速公車從台北市松德站...",
-   "cities": [
-    "台北市"
-   ]
-  },
-  {
    "url": "https://news.ltn.com.tw/amp/news/life/paper/1782031",
    "title": "快速公車968、969上路 台北信義商圈 一車到坪林、礁溪",
    "source": "自由時報",
    "published_at": "2026-12-13T05:30:00+08:00",
    "event_key": "art:8074014b1203978832d0b3df85775e5299f66b7bd17bd9d2a763a410df353048",
    "primary": false,
-   "summary": "〔記者黃子暘/新北報導〕為服務民眾通勤、旅遊需求,新北市交通局即日起推出兩條快速公車九六八「松德─坪林」及九六九「坪林─礁溪」,串聯台北信義商圈、新北坪林茶鄉及宜蘭礁溪溫泉區,讓坪林居民通勤更加便利,也為跨縣市觀光旅遊提供公共運輸新選擇。 交通局運輸管理科長許芫綺指出,九六八快速公車從台北市松德站...",
+   "summary": "為服務民眾通勤、旅遊需求,新北市交通局即日起推出兩條快速公車九六八「松德─坪林」及九六九「坪林─礁溪」,串聯台北信義商圈、新北坪林茶鄉及宜蘭礁溪溫泉區,讓坪林居民通勤更加便利,也為跨縣市觀光旅遊提供公共運輸新選擇。交通局運輸管理科長許芫綺指出,九六八快速公車從台北市松德站發車,行經捷運象山站、捷運台北一〇一(世貿)站、",
    "cities": [
     "台北市"
-   ]
+   ],
+   "date_only": true
+  },
+  {
+   "url": "https://news.ltn.com.tw/news/life/paper/1782031",
+   "title": "快速公車968、969上路 台北信義商圈 一車到坪林、礁溪",
+   "source": "自由時報電子報",
+   "published_at": "2026-12-13T05:29:00+08:00",
+   "event_key": "art:8074014b1203978832d0b3df85775e5299f66b7bd17bd9d2a763a410df353048",
+   "primary": true,
+   "summary": "為服務民眾通勤、旅遊需求,新北市交通局即日起推出兩條快速公車九六八「松德─坪林」及九六九「坪林─礁溪」,串聯台北信義商圈、新北坪林茶鄉及宜蘭礁溪溫泉區,讓坪林居民通勤更加便利,也為跨縣市觀光旅遊提供公共運輸新選擇。交通局運輸管理科長許芫綺指出,九六八快速公車從台北市松德站發車,行經捷運象山站、捷運台北一〇一(世貿)站、",
+   "cities": [
+    "台北市"
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.taichung.gov.tw/8868/8872/9962/3430749",
@@ -427,9 +426,15 @@
    "title": "台.北.新.餐.廳-私廚轉攻精品牛肉麵館晴光商圈川生渝味好吃不只牛肉麵- 專題周報- 工商時報",
    "source": "中時新聞網",
    "published_at": "2026-12-12T04:10:00+08:00",
-   "event_key": "archive:25549e808546410a",
-   "primary": true,
+   "event_key": "art:282f19b082c2082932d95285942a50b25092c50b7b9425416bd9a16162baa907",
+   "primary": false,
    "summary": "「川生渝味」的店裝簡約雅致,且不像一般小吃店吵雜。圖/姚舜「蟲草鮮雞湯」用老母雞熬出鮮醇湯底,再加入蟲草、花枝、干貝與白菇,有時還會加入銀杏,湯清味鮮、甘潤順口。圖/姚舜「川生渝味經典牛肉麵」內的牛肋條,筋膜與油脂較多,小火慢燉後油脂融化、筋膜轉為軟嫩膠質,湯汁也會更濃郁。圖/姚舜「川生渝味經典牛肉 ...",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    "晴光商圈"
+   ],
    "date_only": true
   },
   {
@@ -453,9 +458,12 @@
    "title": "台北大巨蛋新里程碑 迎來全區營運 商圈效應外溢",
    "source": "聯合新聞網",
    "published_at": "2026-12-12T00:13:00+08:00",
-   "event_key": "archive:d8d0e237556df6ea",
+   "event_key": "art:1c746f0116958b99c0f0accca37ec4f442d3350fca1559d605184b0d6a496e6b",
    "primary": true,
    "summary": "台北大巨蛋園區昨迎來全園區營運重要里程碑,市長蔣萬安指出,大巨蛋已創造四百四十五億經濟效益,甚至東區商圈也帶來卅二億的消費商機;後年洛杉磯奧運棒球最終資格賽,也將在台北大巨蛋舉行,這已不只是台北的大巨蛋,更是世界的大巨蛋。遠雄巨蛋公司表示,將與市府共同打造台灣的棒球與音樂勝地。",
+   "cities": [
+    "台北市"
+   ],
    "date_only": true
   },
   {
@@ -463,9 +471,15 @@
    "title": "私廚轉攻精品牛肉麵館 晴光商圈川生渝味好吃不只牛肉麵",
    "source": "工商時報",
    "published_at": "2026-12-12T00:00:00+08:00",
-   "event_key": "archive:25549e808546410a",
-   "primary": false,
+   "event_key": "art:282f19b082c2082932d95285942a50b25092c50b7b9425416bd9a16162baa907",
+   "primary": true,
    "summary": "「川生渝味」的店裝簡約雅致,且不像一般小吃店吵雜。圖/姚舜「蟲草鮮雞湯」用老母雞熬出鮮醇湯底,再加入蟲草、花枝、干貝與白菇,有時還會加入銀杏,湯清味鮮、甘潤順口。圖/姚舜「川生渝味經典牛肉麵」內的牛肋條,筋膜與油脂較多,小火慢燉後油脂融化、筋膜轉為軟嫩膠質,湯汁也會更濃郁。圖/姚舜「川生渝味經典牛肉 ...",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    "晴光商圈"
+   ],
    "date_only": true
   },
   {
@@ -483,9 +497,12 @@
    "title": "高雄 玉竹商圈酒吧進駐 深夜噪音擾鄰",
    "source": "中時新聞網",
    "published_at": "2026-12-11T23:59:00+08:00",
-   "event_key": "archive:cafde68f70d9bf2b",
+   "event_key": "art:8537db2fd9eb27e1650f58b223d1912d11e29e6b5d84016303003d615e5a56ef",
    "primary": true,
    "summary": "高雄市新興區玉竹商圈近年轉型,吸引多家特色酒吧進駐、帶動夜間人潮,然而部分店家深夜營業時,音樂加上酒客喧譁聲,已經影響周邊住戶安寧。當地玉衡里長蔡瑞彬說,居民身心皆受到干擾,他曾親自前往市政府陳情抗議,至今遲遲無法解決,如今隨著新任市長賴瑞隆即將上任,居民期盼能聽到地方聲音,否則不排除採取強烈方式抗議。環保局說,有關酒",
+   "cities": [
+    "高雄市"
+   ],
    "date_only": true
   },
   {
@@ -493,20 +510,18 @@
    "title": "管樂走入城市!嘉義市國際管樂節街區巡演熱鬧開跑 LED廣告車週末巡迴商圈",
    "source": "三星傳媒",
    "published_at": "2026-12-11T22:49:00+08:00",
-   "event_key": "art:13bdbe76e86ca9c7a93f558c2a1cc5de8a9bf43f262a04d1f647c9fe72176a9c",
+   "event_key": "art:78b1454ea27053ba9759255dba7b9a8b13dbaee819f965a09ee81a8fa40abc6d",
    "primary": false,
-   "summary": "(中央社訊息服務[聯絡資訊已隱去] 17:49:04) 2026嘉義市國際管樂節以「全嘉一起飛 Let's Play in Chiayi」為主題,除規劃國際團隊、室內外音樂會及踩街嘉年華,更將管樂帶進城市日常,透過街區巡演串聯在地店家與外縣市優秀表演團隊,讓音樂走入商圈、街道與生活場域。首波街區巡演已於12月7日登場,",
    "cities": [
     "嘉義市"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://sunmedia.tw/news/collaborative/1i4pc1MpcXmZHD8KvBPi05uC9hZiCbYotnU4fsG6wR03x47yoHh55aSK",
    "title": "城市處處有管樂 嘉義街區巡演串聯商圈邀全民同樂",
    "source": "商傳媒",
    "published_at": "2026-12-11T21:44:00+08:00",
-   "event_key": "art:8ae5a400b9c660df816f6940d623a85d563315e2d4d4e97e8a51a4dfcb5d0fd1",
+   "event_key": "archive:60a1abb0aa0f8654",
    "primary": true,
    "summary": "(記者 邱嘉琪 嘉義報導)2026嘉義市國際管樂節以「全嘉一起飛 Let’s Play in Chiayi」為主題,除規劃國際團隊、室內外音樂會及踩街嘉年華,更將管樂帶進城市日常,透過街區巡演串聯在地店家與外縣市優秀表演團隊,讓音樂走入商圈、街道與生活場域。 ▲嘉義市國際管樂節走入城市街區,街頭巡演接力登場。(圖/嘉市",
    "date_only": true
@@ -524,8 +539,8 @@
    "title": "詐南西商圈銀樓!短裙女賣「含錸」假金騙33萬 | EBC 東森新聞",
    "source": "LINE TODAY",
    "published_at": "2026-12-11T17:51:00+08:00",
-   "event_key": "archive:b4c9c9a6da168c83",
-   "primary": true,
+   "event_key": "art:61c4aacfbb4149aa5990feb5411c6e6ee6443435ceeabf52e9f370729118adbe",
+   "primary": false,
    "summary": "台北市中山、南西商圈一帶傳出假金詐騙!一名穿著短裙的女子拿著金飾到銀樓變賣,業者以傳統火燒方式檢測,初步判定是純金,當場以33萬4千多元收購。沒想到事後看到公會發布的黑名單提醒,才發現女子拿來的竟是含有金屬「錸」的假金飾,趕緊改用其他儀器檢測並報警。目前雙北已有2間銀樓受害,損失金額超過百萬元。 火燒驗金 被騙走33萬",
    "date_only": true
   },
@@ -534,8 +549,8 @@
    "title": "詐南西商圈銀樓!短裙女賣「含錸」假金騙33萬",
    "source": "東森新聞",
    "published_at": "2026-12-11T17:00:00+08:00",
-   "event_key": "archive:b4c9c9a6da168c83",
-   "primary": false,
+   "event_key": "art:61c4aacfbb4149aa5990feb5411c6e6ee6443435ceeabf52e9f370729118adbe",
+   "primary": true,
    "summary": "台北市中山、南西商圈一帶傳出假金詐騙!一名穿著短裙的女子拿著金飾到銀樓變賣,業者以傳統火燒方式檢測,初步判定是純金,當場以33萬4千多元收購。沒想到事後看到公會發布的黑名單提醒,才發現女子拿來的竟是含有金屬「錸」的假金飾,趕緊改用其他儀器檢測並報警。目前雙北已有2間銀樓受害,損失金額超過百萬元。 火燒驗金 被騙走33萬",
    "date_only": true
   },
@@ -566,6 +581,16 @@
    "date_only": true
   },
   {
+   "url": "https://money.udn.com/money/story/122328/9934507",
+   "title": "大巨蛋五大園區今全開 人潮外溢...東區商圈空租率降至個位數",
+   "source": "經濟日報",
+   "published_at": "2026-12-11T15:00:00+08:00",
+   "event_key": "art:fae9b0dda070bbff5e3a3f8efbae6141ab9e6cfef054c9a8d2b32470da988c54",
+   "primary": false,
+   "summary": "台北大巨蛋五大園區今正式開園,記者會上揭幕第二屆拾光祭活動搶攻12月的耶誕及跨年檔期。根據統計,截至9月底大巨蛋相關賽事與展演帶動東區商圈消費32.13億元,位在東區的統領商圈分析,賽事活動確實產生外溢效果,店面空租率降到個位數;松菸也推出消費不限金額集點,盼吸引人潮。",
+   "date_only": true
+  },
+  {
    "url": "https://udn.com/vote2026/story/7241/9934507",
    "title": "大巨蛋五大園區今全開人潮外溢...東區商圈空租率降至個位數| 產業綜合| 產經",
    "source": "UDN",
@@ -579,16 +604,6 @@
    "url": "https://udn.com/news/amp/story/7241/9934507",
    "title": "大巨蛋五大園區今全開 人潮外溢...東區商圈空租率降至個位數",
    "source": "UDN",
-   "published_at": "2026-12-11T15:00:00+08:00",
-   "event_key": "art:fae9b0dda070bbff5e3a3f8efbae6141ab9e6cfef054c9a8d2b32470da988c54",
-   "primary": false,
-   "summary": "台北大巨蛋五大園區今正式開園,記者會上揭幕第二屆拾光祭活動搶攻12月的耶誕及跨年檔期。根據統計,截至9月底大巨蛋相關賽事與展演帶動東區商圈消費32.13億元,位在東區的統領商圈分析,賽事活動確實產生外溢效果,店面空租率降到個位數;松菸也推出消費不限金額集點,盼吸引人潮。",
-   "date_only": true
-  },
-  {
-   "url": "https://money.udn.com/money/story/122328/9934507",
-   "title": "大巨蛋五大園區今全開 人潮外溢...東區商圈空租率降至個位數",
-   "source": "經濟日報",
    "published_at": "2026-12-11T15:00:00+08:00",
    "event_key": "art:fae9b0dda070bbff5e3a3f8efbae6141ab9e6cfef054c9a8d2b32470da988c54",
    "primary": false,
@@ -616,21 +631,19 @@
    "title": "管樂走入城市 嘉義市國際管樂節街區巡演熱鬧開跑 LED廣告車週末巡迴商圈",
    "source": "中央社",
    "published_at": "2026-12-11T09:47:34+08:00",
-   "event_key": "art:13bdbe76e86ca9c7a93f558c2a1cc5de8a9bf43f262a04d1f647c9fe72176a9c",
-   "primary": true,
-   "summary": "(中央社訊息服務[聯絡資訊已隱去] 17:49:04) 2026嘉義市國際管樂節以「全嘉一起飛 Let's Play in Chiayi」為主題,除規劃國際團隊、室內外音樂會及踩街嘉年華,更將管樂帶進城市日常,透過街區巡演串聯在地店家與外縣市優秀表演團隊,讓音樂走入商圈、街道與生活場域。首波街區巡演已於12月7日登場,",
+   "event_key": "art:78b1454ea27053ba9759255dba7b9a8b13dbaee819f965a09ee81a8fa40abc6d",
+   "primary": false,
    "cities": [
     "嘉義市"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://www.msn.com/zh-tw/news/living/%E9%AB%98%E9%9B%84%E7%8E%89%E7%AB%B9%E5%95%86%E5%9C%88%E8%BD%89%E5%9E%8B%E8%AE%8A%E8%AA%BF-%E9%85%92%E5%90%A7%E6%B7%B1%E5%A4%9C%E5%99%AA%E9%9F%B3%E6%93%BE%E6%B0%91-%E9%87%8C%E9%95%B7%E9%99%B3%E6%83%85%E6%B1%82%E5%8A%A9%E6%96%B0%E5%B8%82%E5%BA%9C/ar-AA2jkbR1",
    "title": "高雄玉竹商圈轉型變調? 酒吧深夜噪音擾民 里長陳情求助新市府",
    "source": "中時新聞網",
    "published_at": "2026-12-11T07:19:39+08:00",
-   "event_key": "art:387d2b9a29a57125abf664881f3de0dba8f1dc5c630467c8e52cd36a0a5e5608",
-   "primary": false,
+   "event_key": "art:f7d6fe03ef34a9837544c2fa7ab8b938074f26dc1b9cbc52572a897406af7ab7",
+   "primary": true,
    "summary": "高雄市新興區玉竹商圈近年轉型帶動夜間人潮,卻因部分酒吧深夜播放音樂及酒客喧嘩,影響周邊住戶安寧。當地玉衡里長蔡瑞彬說,噪音影響睡眠,居民身心受到影響,過去他曾赴市府陳情、抗議仍未改善,隨著新任市長賴瑞隆即將上任,期盼新市府團隊能重視基層聲音,否則不排除採取更強烈的抗議手段。",
    "cities": [
     "高雄市"
@@ -642,35 +655,9 @@
    "title": "詐南西商圈銀樓! 短裙女賣「含錸」假金騙33萬@newsebc",
    "source": "EBC 東森新聞",
    "published_at": "2026-12-11T05:02:05+08:00",
-   "event_key": "archive:b4c9c9a6da168c83",
+   "event_key": "art:61c4aacfbb4149aa5990feb5411c6e6ee6443435ceeabf52e9f370729118adbe",
    "primary": false,
    "summary": "台北市中山、南西商圈一帶傳出假金詐騙!一名穿著短裙的女子拿著金飾到銀樓變賣,業者以傳統火燒方式檢測,初步判定是純金,當場以33萬4千多元收購。沒想到事後看到公會發布的黑名單提醒,才發現女子拿來的竟是含有金屬「錸」的假金飾,趕緊改用其他儀器檢測並報警。目前雙北已有2間銀樓受害,損失金額超過百萬元。 火燒驗金 被騙走33萬",
-   "date_only": true
-  },
-  {
-   "url": "https://www.cna.com.tw/postwrite/chi/452741",
-   "title": "管樂走入城市 嘉義市國際管樂節街區巡演熱鬧開跑 LED廣告車週末巡迴商圈",
-   "source": "中央社",
-   "published_at": "2026-12-11T00:00:00+08:00",
-   "event_key": "art:13bdbe76e86ca9c7a93f558c2a1cc5de8a9bf43f262a04d1f647c9fe72176a9c",
-   "primary": false,
-   "summary": "(中央社訊息服務[聯絡資訊已隱去] 17:49:04) 2026嘉義市國際管樂節以「全嘉一起飛 Let's Play in Chiayi」為主題,除規劃國際團隊、室內外音樂會及踩街嘉年華,更將管樂帶進城市日常,透過街區巡演串聯在地店家與外縣市優秀表演團隊,讓音樂走入商圈、街道與生活場域。首波街區巡演已於12月7日登場,",
-   "cities": [
-    "嘉義市"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261211323423",
-   "title": "管樂走入城市 嘉義市國際管樂節街區巡演熱鬧開跑 LED廣告車週末巡迴商圈",
-   "source": "蕃新聞・地方",
-   "published_at": "2026-12-11T00:00:00+08:00",
-   "event_key": "art:13bdbe76e86ca9c7a93f558c2a1cc5de8a9bf43f262a04d1f647c9fe72176a9c",
-   "primary": false,
-   "summary": "(中央社訊息服務[聯絡資訊已隱去] 17:49:04) 2026嘉義市國際管樂節以「全嘉一起飛 Let's Play in Chiayi」為主題,除規劃國際團隊、室內外音樂會及踩街嘉年華,更將管樂帶進城市日常,透過街區巡演串聯在地店家與外縣市優秀表演團隊,讓音樂走入商圈、街道與生活場域。首波街區巡演已於12月7日登場,",
-   "cities": [
-    "嘉義市"
-   ],
    "date_only": true
   },
   {
@@ -678,8 +665,8 @@
    "title": "高雄玉竹商圈轉型變調?酒吧深夜噪音擾民 里長陳情求助新市府",
    "source": "工商時報",
    "published_at": "2026-12-11T00:00:00+08:00",
-   "event_key": "art:387d2b9a29a57125abf664881f3de0dba8f1dc5c630467c8e52cd36a0a5e5608",
-   "primary": true,
+   "event_key": "art:f7d6fe03ef34a9837544c2fa7ab8b938074f26dc1b9cbc52572a897406af7ab7",
+   "primary": false,
    "summary": "高雄市新興區玉竹商圈近年轉型帶動夜間人潮,卻因部分酒吧深夜播放音樂及酒客喧嘩,影響周邊住戶安寧。當地玉衡里長蔡瑞彬說,噪音影響睡眠,居民身心受到影響,過去他曾赴市府陳情、抗議仍未改善,隨著新任市長賴瑞隆即將上任,期盼新市府團隊能重視基層聲音,否則不排除採取更強烈的抗議手段。",
    "cities": [
     "高雄市"
@@ -691,13 +678,35 @@
    "title": "高雄玉竹商圈轉型變調?酒吧深夜噪音擾民 里長陳情求助新市府",
    "source": "中時新聞網",
    "published_at": "2026-12-11T00:00:00+08:00",
-   "event_key": "art:387d2b9a29a57125abf664881f3de0dba8f1dc5c630467c8e52cd36a0a5e5608",
+   "event_key": "art:f7d6fe03ef34a9837544c2fa7ab8b938074f26dc1b9cbc52572a897406af7ab7",
    "primary": false,
    "summary": "高雄市新興區玉竹商圈近年轉型帶動夜間人潮,卻因部分酒吧深夜播放音樂及酒客喧嘩,影響周邊住戶安寧。當地玉衡里長蔡瑞彬說,噪音影響睡眠,居民身心受到影響,過去他曾赴市府陳情、抗議仍未改善,隨著新任市長賴瑞隆即將上任,期盼新市府團隊能重視基層聲音,否則不排除採取更強烈的抗議手段。",
    "cities": [
     "高雄市"
    ],
    "date_only": true
+  },
+  {
+   "url": "https://n.yam.com/Article/20261211323423",
+   "title": "管樂走入城市 嘉義市國際管樂節街區巡演熱鬧開跑 LED廣告車週末巡迴商圈",
+   "source": "蕃新聞・地方",
+   "published_at": "2026-12-11T00:00:00+08:00",
+   "event_key": "art:78b1454ea27053ba9759255dba7b9a8b13dbaee819f965a09ee81a8fa40abc6d",
+   "primary": true,
+   "cities": [
+    "嘉義市"
+   ]
+  },
+  {
+   "url": "https://www.cna.com.tw/postwrite/chi/452741",
+   "title": "管樂走入城市 嘉義市國際管樂節街區巡演熱鬧開跑 LED廣告車週末巡迴商圈",
+   "source": "中央社",
+   "published_at": "2026-12-11T00:00:00+08:00",
+   "event_key": "art:78b1454ea27053ba9759255dba7b9a8b13dbaee819f965a09ee81a8fa40abc6d",
+   "primary": false,
+   "cities": [
+    "嘉義市"
+   ]
   },
   {
    "url": "https://new-reporter.com/news/336159/",
@@ -743,7 +752,7 @@
    "title": "沒去九份、安平!內行推1低調老街「風景美很放鬆、好買好逛美食多」,停車方便值得再訪",
    "source": "風傳媒",
    "published_at": "2026-12-10T17:22:00+08:00",
-   "event_key": "archive:79107fa27ed62774",
+   "event_key": "art:30cd1c333d31cceb07f7871a21adc3f2de6d72f4498c30bc652f72ce62da47ad",
    "primary": true,
    "summary": "嘉義阿里山奮起湖老街向來是國內外旅客必訪的觀光勝地,其中「百年檜木甜甜圈」更是遊客上山必買的人氣美食之一,不過,近日有網友在平日前往奮起湖時,竟為了買這款甜甜圈足足排隊超過1個半小時,讓他忍不住驚呼當地「就像沒有平日一樣」,貼文曝光後隨即掀起熱烈討論,不少老饕也大方分享免排隊的隱藏秘訣。阿里山奮起湖老街又爆紅!美食平日",
    "date_only": true
@@ -761,9 +770,9 @@
    "title": "山邊媽祖12日淡水老街遶境 下午1時起彈性交管",
    "source": "中央社",
    "published_at": "2026-12-10T15:43:00+08:00",
-   "event_key": "art:fe9678bcca35c4818f8b925fa39d432150011e257b7747aa3c00c09e52744c63",
-   "primary": false,
-   "summary": "(中央社記者曹亞沿新北10日電)苗栗山邊媽祖12日將到新北淡水徒步遶境,沿途將參拜3間宮廟,清水街與中正路老街部分路段開放信眾鑽轎腳。警方將從下午1時起部分路段實施彈性交管,呼籲汽機車避開管制路段。 苗栗縣山邊媽祖宮12日舉辦「大台北懷古贊境之旅」遶境參香活動,將以步巡遊行方式沿淡水老街及周邊路段遶行約2.1公里,參拜",
+   "event_key": "art:2cda7881352c03cc305d980ab61d0c583897164f39df40537bf0be157f49893c",
+   "primary": true,
+   "summary": "新北市警察局淡水分局指出,當天下午1時至晚間7時,管制進入淡水中正路老街、中山路、清水街、中山路129巷與三民街車輛,並在9處重點路口設崗彈性管制汽、機車進入及引導改道。",
    "date_only": true
   },
   {
@@ -779,9 +788,9 @@
    "title": "山邊媽祖12日淡水老街遶境 下午1時起彈性交管",
    "source": "華視新聞網",
    "published_at": "2026-12-10T15:40:00+08:00",
-   "event_key": "art:fe9678bcca35c4818f8b925fa39d432150011e257b7747aa3c00c09e52744c63",
-   "primary": true,
-   "summary": "(中央社記者曹亞沿新北10日電)苗栗山邊媽祖12日將到新北淡水徒步遶境,沿途將參拜3間宮廟,清水街與中正路老街部分路段開放信眾鑽轎腳。警方將從下午1時起部分路段實施彈性交管,呼籲汽機車避開管制路段。 苗栗縣山邊媽祖宮12日舉辦「大台北懷古贊境之旅」遶境參香活動,將以步巡遊行方式沿淡水老街及周邊路段遶行約2.1公里,參拜",
+   "event_key": "art:2cda7881352c03cc305d980ab61d0c583897164f39df40537bf0be157f49893c",
+   "primary": false,
+   "summary": "新北市警察局淡水分局指出,當天下午1時至晚間7時,管制進入淡水中正路老街、中山路、清水街、中山路129巷與三民街車輛,並在9處重點路口設崗彈性管制汽、機車進入及引導改道。",
    "date_only": true
   },
   {
@@ -829,9 +838,9 @@
    "title": "山邊媽祖12日淡水老街遶境 下午1時起彈性交管",
    "source": "中央社",
    "published_at": "2026-12-10T07:44:21+08:00",
-   "event_key": "art:fe9678bcca35c4818f8b925fa39d432150011e257b7747aa3c00c09e52744c63",
+   "event_key": "art:2cda7881352c03cc305d980ab61d0c583897164f39df40537bf0be157f49893c",
    "primary": false,
-   "summary": "(中央社記者曹亞沿新北10日電)苗栗山邊媽祖12日將到新北淡水徒步遶境,沿途將參拜3間宮廟,清水街與中正路老街部分路段開放信眾鑽轎腳。警方將從下午1時起部分路段實施彈性交管,呼籲汽機車避開管制路段。 苗栗縣山邊媽祖宮12日舉辦「大台北懷古贊境之旅」遶境參香活動,將以步巡遊行方式沿淡水老街及周邊路段遶行約2.1公里,參拜",
+   "summary": "新北市警察局淡水分局指出,當天下午1時至晚間7時,管制進入淡水中正路老街、中山路、清水街、中山路129巷與三民街車輛,並在9處重點路口設崗彈性管制汽、機車進入及引導改道。",
    "date_only": true
   },
   {
@@ -863,9 +872,12 @@
    "title": "詐團大姐頭涉「黑吃黑」搶190萬北逃 台北車站商圈遭警圍捕",
    "source": "TVBS新聞網",
    "published_at": "2026-12-10T00:10:00+08:00",
-   "event_key": "archive:a684c2b78933f881",
+   "event_key": "art:7116e094c5e834d11b23036ead018eaba6b38723eab89656c04685077204dd9b",
    "primary": true,
    "summary": "台北車站商圈11月26日晚間驚傳街頭圍捕行動,警方大陣仗攔截一輛白色轎車,逮捕31歲黃姓女子及30歲賴姓男子。據調查,這起案件疑似詐騙集團內部「黑吃黑」,黃姓女子涉嫌擔任詐騙集團收水手的大姐頭,在台中指揮手下埋伏搶走190萬元贓款後北逃,遭車手報警而落網。",
+   "cities": [
+    "台北市"
+   ],
    "date_only": true
   },
   {
