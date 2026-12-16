@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-16T12:30:00+08:00",
+  "updated_at": "2026-12-16T16:56:33+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -1108,11 +1108,31 @@
           ]
         },
         {
+          "id": "20261216-ciaotou-prosecutor-oil",
+          "representative": "https://www.cna.com.tw/news/asoc/202612160154.aspx",
+          "urls": [
+            "https://www.cna.com.tw/news/asoc/202612160154.aspx",
+            "https://www.ettoday.net/news/20261216/3289783.htm",
+            "https://www.knews.com.tw/news/6B3C5E0AB17438F50F48A1577C986D6B"
+          ],
+          "note": "橋頭地檢署稽查高雄2家食用油盤商，防囤貨哄抬"
+        },
+        {
+          "id": "20261216-taichung-mountain-oil-check",
+          "representative": "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E5%82%B3%E9%A3%86%E6%BC%B2-%E4%B8%AD%E5%B8%82%E5%BA%9C%E6%93%B4%E7%B7%A8%E5%B1%B1%E7%B7%9A%E7%A8%BD%E6%9F%A5-%E6%9C%AA%E8%A6%8B%E5%9B%A4%E8%B2%A8%E5%93%84%E6%8A%AC-073756313.html",
+          "urls": [
+            "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E5%82%B3%E9%A3%86%E6%BC%B2-%E4%B8%AD%E5%B8%82%E5%BA%9C%E6%93%B4%E7%B7%A8%E5%B1%B1%E7%B7%9A%E7%A8%BD%E6%9F%A5-%E6%9C%AA%E8%A6%8B%E5%9B%A4%E8%B2%A8%E5%93%84%E6%8A%AC-073756313.html"
+          ],
+          "note": "台中市府擴編山線稽查桶裝沙拉油，未見囤貨哄抬"
+        },
+        {
           "id": "20261216-consumer-foundation-oil",
           "representative": "https://udn.com/news/story/7266/9943274",
           "urls": [
             "https://udn.com/news/story/7266/9943274",
-            "https://www.chinatimes.com/realtimenews/20261216001553-260405"
+            "https://www.chinatimes.com/realtimenews/20261216001553-260405",
+            "https://news.cts.com.tw/cts/life/202612/202612163112429.html",
+            "https://news.houseprice.tw/13226/"
           ],
           "note": "消基會呼籲政府啟動跨部會專案調查沙拉油缺貨漲價"
         },
