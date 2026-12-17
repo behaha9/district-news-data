@@ -1,25 +1,27 @@
 {
- "fetched_at": "2026-12-17T20:50:17+08:00",
+ "fetched_at": "2026-12-17T21:32:24+08:00",
  "stats": {
-  "queries": 4,
-  "query_errors": [
-   "商店街: 429"
-  ],
-  "raw": 73,
-  "kept": 39,
+  "queries": 5,
+  "query_errors": [],
+  "raw": 95,
+  "kept": 38,
   "resolved": 36,
-  "items": 39,
+  "items": 38,
   "resolve_this_run": {
-   "online": 6,
-   "error": 3,
-   "examples": [
-    "error:429",
-    "error:429",
-    "error:429"
-   ]
+   "online": 1
   }
  },
  "items": [
+  {
+   "title": "北市南西商圈男童高樓墜落 無生命跡象送醫不治",
+   "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS1pXNHVyQlBtYm1GR3h5b2J1bUZSTlJWbEpnWkIxRHpUaU5QOWFBalRsbk10NVJJMllUUGNBRDl3dlBXd2RJeUlhNF9EWWdYYzBaY25DclpVRjdzRFZWeU14NG9nTWsyWktDT1FmRURIb09FUzU4S2tIQ3FBdGhGTHJDT3dwZU11VllJ?oc=5",
+   "source": "PChome Online 新聞",
+   "source_site": "https://news.pchome.com.tw",
+   "published_at": "2026-12-17T20:50+08:00",
+   "query": "商圈",
+   "url": "https://news.pchome.com.tw/society/ctinews/20261217/index-79751181581217309002.html",
+   "resolved": true
+  },
   {
    "title": "北市南西商圈男童高樓墜落 無生命跡象送醫搶救",
    "google_url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQbDlMOFlNOUYzWnFQVmtJbjkzZXNzZ09IclZHZVZBQ1hYcXEwcU5vQTBEOTc5eFVyNHhyNHNmOUo4VXpMQjFRdWhPeS02eWlxcjFEcWpIcmNoN281aVpDWktkNEFreklaa2lxaENVVlFHM20xZ1o0VmVWX0ZuRE1nY1EwVkFYY1VoRjFLOENITVFWd2NqVU5ZT1dQYlZsU0I5U3dReW1iZTV3Q0RQNllIU1VkblN3SFVUcHlMcS1vcEFrN0p1Y2tTVDNVTXdpU0p4YWdBbDdramFQWnFScDZ4RVVJcWwwbjNfZk9qV1VMeHptbE1laGhrRjk2UjhzRm1CV2RTdGQ0ZmNaMXZfLUpuQkF2M1NlMU1vdnU0WTNVenEwMFdSLXJsNlZodE8yZkpRai1MOVFJMlJveFhILUQwb09ZSWJkLVdTWXg5LU9kT2E?oc=5",
@@ -59,16 +61,6 @@
    "query": "商圈",
    "url": "https://ssno1.net/news_detail.php?NewsID=94324",
    "resolved": true
-  },
-  {
-   "title": "JINS 加開二店 進駐屏東地王太平洋百貨 加碼佈局高雄輕軌鼎山商圈",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50enFpYXBCMENNc1dEcFZGTmxzTDdOOGhNVlVCaU1hcVVLQXlEZWFLWUt5SWlLQVBhR1N6alpEU2JoWktTcFI0Q2RBX3JQcTV1THc?oc=5",
-   "source": "蕃新聞",
-   "source_site": "https://n.yam.com",
-   "published_at": "2026-12-17T20:04+08:00",
-   "query": "商圈",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50enFpYXBCMENNc1dEcFZGTmxzTDdOOGhNVlVCaU1hcVVLQXlEZWFLWUt5SWlLQVBhR1N6alpEU2JoWktTcFI0Q2RBX3JQcTV1THc?oc=5",
-   "resolved": false
   },
   {
    "title": "天母商圈1840坪大變身！士林三玉公辦都更案公開草案　預估投資逾60億元",
@@ -361,6 +353,16 @@
    "resolved": true
   },
   {
+   "title": "演唱會散場，好康不散場！小巨蛋票根留著用「小巨蛋食宿PASS」開跑！商店街消費滿500元再送限量聯名好禮",
+   "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9laDcxVVlocXhlUkVGX1JiM0J1MGNJRk5ESE1GaVFOUnJDVTl1R3RZYVgwOXhJSHVndkNqamk1bFZzX0NNNm9qM0VNTzlZWGYydmZDR09wd0l6NkxrNnVF?oc=5",
+   "source": "臺北旅遊網",
+   "source_site": "https://www.travel.taipei",
+   "published_at": "2026-12-16T14:57+08:00",
+   "query": "商店街",
+   "url": "https://www.travel.taipei/zh-tw/news/details/68500",
+   "resolved": true
+  },
+  {
    "title": "2500萬元重振舊金山聯合廣場商圈 首批6商戶簽長約",
    "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WMlZhd2dhbTRaUkdna04zUUtMZHhLX2wxVlpmcEpkQXNPZjZzVk9GTlJMVTJYcHVlTm1reHVtRG5FRjIxekxkOERZd3RjU05uY1dhSGVDeDZ0MjRkMWpyTGViMGtxOW_SAWdBVV95cUxNVjJWYXdnYW00WlJHZ2tOM1FLTGR4S19sMVZaZnBKZEFzT2Y2c1ZPRk5STFUyWHB1ZU5ta3h1bURuRUYyMXpMZDhEWXd0Y1NObmNXYUhlQ3g2dDI0ZDFqckxlYjBrcTlv?oc=5",
    "source": "世界新聞網",
@@ -381,16 +383,6 @@
    "resolved": true
   },
   {
-   "title": "ETtoday新聞雲. . 【台積電加碼南科！科技家庭選屋重點 分享】\n台積電持續擴大南科先進製程布局，南科營業額年增36.5%，就業人口突破10萬人。對準備成家育兒的科技家庭來說，上班通勤、孩子上學和日常採買，都是選屋時要一起考量的事。\n位於新和重劃區的「曦湖」，距南科約3分鐘車程，也鄰近新市成熟商圈。全案規劃24至39坪、2至3房，兩房配置雙衛浴，39坪三房多留一個彈性空間，可作書房或親子遊戲區。\n社區規劃870坪高綠覆空間，忙完一天，回到家就能在一片綠意裡放慢腳步。\n了解更多➡️ https://house.ettoday.net/news/3282681",
-   "google_url": "https://news.google.com/rss/articles/CBMi3wdBVV95cUxQd2tiQlZJRlpKTHU5TENSNVl5bjU0RmNPUTBCdDBqV0p6WDNCa3dhbjQybmotajNoNTdSRThLd3lzQjhzZHQ5ZDVfdG5JRmpsNlJmRUtPZEZieDdrcURSMGFpb1BaY2Z6bHdOT0ZIZjU2X2hjTlZGVm1jLVpKUWt1c2x3TWw5TmdnbE9uZTFPR2ZJQmMyUnRNY0t0V1NDb0RoOVlCc1BxZWwzREdkalUtV0N0LXh3dkw4QmxqZERKSTl4Wk15NWNuOU5IWEJ4WVpia1I3ekVINW1ZOTVlOUphSE9sQ1BZU3lfdUpDMjVyQmVsVXB0R3lZUVNoVWVWWmQtWnMxeEF4N2JfY3NCV0lsd2EzT3RqS3M4dlRJWkM2NWVNMXVWcDJ1UW5DbjNaeFM2eVI1QzYyVGxxOWR1cVp5ZmhQeWxIbEtpWjg5TmU2TTR1S0FGZVVnS25lOHNrMndNR0hYX0lESVg4b3pTVnhFXzVObTlPcWdJNnBLRl9iZWpuLThGdnZodmhNUVpHWkRWaXFCSjE3U0F2a3ctelJjRUVsb3lqamRiTDd6VE9xS2xObG43WkVtZW5uTkwwNC1pLW1tMldEcjJGZXhSTXpmWlRxc25lREVTT25ENG9SdXRVM0tBV3BQMGhCWi1jdVAyajJhYXFrUDdkRG96R2RlQkNGbnJ2cS1XVVREWm8yX2RMQlUxUkZsckhGUXRHMDllR1ZaM0ZRdnJIemt4WjhCSDlBdE90Vk9KcWJRbW9HQk1aek5kNndLaEc3LWp4Mzk3WERJVFZEYmYtMVd1c3FGdHBzU3JZeW0yWmYxNGFwQ0l6cDlXREpXdnAta2FENWhXa1ljVi1mRzNWLWhIZHRDcHJlaTJWaDhORElEdERmbHFVazJvQzVkNm5BUzVLeVZzQzRYVkg2TXA5YnlPTlpKRFFYTjhhYlU2aW1WeXN1X0dyRUhfT1Btc1BCY3JVa3NORjdSLXJGc3JPcGZoWGUzVG5iTnUyYzZWV1Y5X3RWSkJSYVNsNVhIZURBaG96LV9ZdDlfZ3JzejBUTGowdEJwQVVqdFdpRTZPOTRkRTFqR1F4Qk5kRTlhUnZxdzc3TW1rNl92LUFhTzBqRVJmdW9tcWFMVGNtMTM0LXJUb3Q5a2NURkd1ZWNtNF82Y2NmZDZpSm85S1p1ZjR0RS04am1Hc0k2V01menk3SnFZdXA1eGNuUFpvbU1JQVBnRDNYS3JJeHRicmFzQUpyYzlTQy16SFN2Z1ZLcVI1Zzd2TUlmWHJKNFZGajRkOG9iUXVHOXEzcTlIYi13WjlPdlhjMHV3?oc=5",
-   "source": "Facebook",
-   "source_site": "https://www.facebook.com",
-   "published_at": "2026-12-16T10:19+08:00",
-   "query": "商圈",
-   "url": "https://www.facebook.com/ETtoday/videos/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8A%A0%E7%A2%BC%E5%8D%97%E7%A7%91%E7%A7%91%E6%8A%80%E5%AE%B6%E5%BA%AD%E9%81%B8%E5%B1%8B%E9%87%8D%E9%BB%9E-%E5%88%86%E4%BA%AB-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%8C%81%E7%BA%8C%E6%93%B4%E5%A4%A7%E5%8D%97%E7%A7%91%E5%85%88%E9%80%B2%E8%A3%BD%E7%A8%8B%E5%B8%83%E5%B1%80%E5%8D%97%E7%A7%91%E7%87%9F%E6%A5%AD%E9%A1%8D%E5%B9%B4%E5%A2%9E365%E5%B0%B1%E6%A5%AD%E4%BA%BA%E5%8F%A3%E7%AA%81%E7%A0%B410%E8%90%AC%E4%BA%BA%E5%B0%8D%E6%BA%96%E5%82%99%E6%88%90%E5%AE%B6%E8%82%B2%E5%85%92%E7%9A%84%E7%A7%91%E6%8A%80%E5%AE%B6%E5%BA%AD%E4%BE%86%E8%AA%AA%E4%B8%8A%E7%8F%AD%E9%80%9A%E5%8B%A4%E5%AD%A9%E5%AD%90%E4%B8%8A%E5%AD%B8%E5%92%8C%E6%97%A5%E5%B8%B8%E6%8E%A1/1798712524549825/",
-   "resolved": true
-  },
-  {
    "title": "屏東 里港老街 拚串聯單車道救觀光",
    "google_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTTBYWVNyUzdFT3VFX1dwMG5lQy1qMlVvZEYzSjN2c3UtM2Q2VHFZLXlmN01uS2V3VHVmV2VJM2ozVzR6Y1k2elhlTGs2Z1NXWG9LSkRvVXlqVDdSZU5RMDc5dm1YUXVvUzZ5c21lT082ckRlbGdxNmIwdmp2cldHSFpjQ3hrb3lRVTlZS01MVW1BdmJJWlIwRmxnQ21LbUNydjZkRTB2OUdpMGlIOE51RjlWdTFNVy1jNUJ6OC1EbHp4UndxZWtJX2dwTWpDa01FaUhWeWxYZ0N3WVM5bmNZY3RfOHFFcjJQa2tFdjM3eU8xY0JMdDVSS0tZYVoxU2hIeVBOY3I5cTlMdw?oc=5",
    "source": "Yahoo新聞",
@@ -398,16 +390,6 @@
    "published_at": "2026-12-16T04:10+08:00",
    "query": "老街",
    "url": "https://tw.news.yahoo.com/%E5%B1%8F%E6%9D%B1-%E9%87%8C%E6%B8%AF%E8%80%81%E8%A1%97-%E6%8B%9A%E4%B8%B2%E8%81%AF%E5%96%AE%E8%BB%8A%E9%81%93%E6%95%91%E8%A7%80%E5%85%89-201000545.html",
-   "resolved": true
-  },
-  {
-   "title": "高雄旗山老街 紅磚街屋見證香蕉城歲月",
-   "google_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jVFVnTU1HNGRBYnNVcHN4LXh0RmFlNlV2bWNLcHBoNDdhWmExZWg2Z1ZhWDJDSzRxXzBMdGUzUGk4UzZQQ0I0S3UxSndGS3lpSUlueFp2enJadnI0YmlzQlp30gFnQVVfeXFMTjZjVWRYSWgyNkRvQi0yUHRvWEpvemdKc3AwS190ZS1pUEFieU04RkY5dWFkcUxSQV83WjUzNnNlTUZHdVNSYWpSb19rNkJKalpFVEJ5bGtSY1Y4V1l5NDc5MGRweDJoWQ?oc=5",
-   "source": "大紀元新聞網",
-   "source_site": "https://www.epochtimes.com",
-   "published_at": "2026-12-15T21:26+08:00",
-   "query": "老街",
-   "url": "https://www.epochtimes.com/b5/26/12/15/n14907604.htm",
    "resolved": true
   }
  ]

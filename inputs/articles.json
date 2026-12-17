@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T20:50:27+08:00",
+ "fetched_at": "2026-12-17T21:32:34+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-17T20:50+08:00",
@@ -14478,6 +14478,80 @@
    "districts": [],
    "body_chars": 884,
    "image": null,
+   "image_checked": true,
+   "date_hint": "2026-12-17",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.pchome.com.tw/society/ctinews/20261217/index-79751181581217309002.html": {
+   "checked_at": "2026-12-17T21:32+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://n.yam.com/Article/20261217227463": {
+   "checked_at": "2026-12-17T21:32+08:00",
+   "status": 200,
+   "published_at": "2026-12-17T20:04+08:00",
+   "site_name": "蕃新聞",
+   "description": "【點傳媒／記者李祖東報導】日本第一眼鏡品牌 JINS 看好「大南方新矽谷計畫」，持續投資位於半導體S",
+   "cities": {
+    "屏東縣": 17,
+    "高雄市": 11,
+    "金門縣": 1
+   },
+   "districts": [],
+   "body_chars": 1024,
+   "image": "https://ni.yam.com/20261217/jins---1500x1125-2bd9a0f5f4105124.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-17",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E8%87%BA%E4%B8%AD%E8%80%B6%E8%AA%95%E5%A4%A7%E7%A6%AE%E7%99%BE%E8%90%AC-%E9%80%B1%E6%97%A5%E5%95%86%E5%9C%88%E6%AD%A1%E5%BA%A6%E5%98%89%E5%B9%B4%E8%8F%AF-120602805.html": {
+   "checked_at": "2026-12-17T21:32+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T20:06+08:00",
+   "site_name": "Yahoo News",
+   "description": "耶誕節最棒的大禮，就是把百萬元現金帶回家！2026臺中購物節進入最後倒數，市府攜手台中市商圈總會，將於本週日(20)在草悟道舉辦「2026台中商圈嘉年華」，首度集結全市商圈共度耶誕，打造特色市集與節慶派對。活動當天更將抽出本屆最後2位「月月抽百萬」現金得主，並揭曉第3位外籍專屬1萬美元幸運得主，現場集結25攤特色商圈市",
+   "cities": {
+    "台中市": 14,
+    "台北市": 4,
+    "雲林縣": 2
+   },
+   "districts": [
+    "赤峰街商圈（台北市）"
+   ],
+   "body_chars": 3391,
+   "image": "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/society/breakingnews/5676238": {
+   "checked_at": "2026-12-17T21:32+08:00",
+   "status": 200,
+   "published_at": "2026-12-17T20:56+08:00",
+   "site_name": "自由時報電子報",
+   "description": "花蓮縣私立國光商工因招生困難，於2014年停辦以後，向教育部申請改辦為文化藝術基金會，歷經7年、多次修改計畫書，仍遭教育部否決。國光商工不服，提起行政訴訟，一審台北高等行政法院判校方勝訴，教育部提起上訴，最高行政法院今廢棄原判決，逆轉改判國光商工敗訴確定。國光商工成立於1966年，受到少子化及人口外移影響，2011年停",
+   "cities": {
+    "花蓮縣": 6,
+    "台北市": 3
+   },
+   "districts": [],
+   "body_chars": 1168,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/17/phpfjvwuZ.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-17",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.sohu.com/a/1115957797_122921843": {
+   "checked_at": "2026-12-17T21:32+08:00",
+   "status": 200,
+   "published_at": "2026-12-17T18:21+08:00",
+   "site_name": "搜狐网",
+   "description": "荆门晚报讯（通讯员杨艳琴）“走过路过，学一手救命本领！”12月11日，东宝区红十字会“急救地摊”在荆门银泰百货一楼入客大厅开摊，过往市民、企业员工、商家等驻足观摩、学习体验（如图）。大家都应该掌握心肺复苏这项…",
+   "cities": {},
+   "districts": [],
+   "body_chars": 581,
+   "image": "https://q3.itc.cn/images01/20261217/d167358a834b4014bcbae5f6ece3bb2b.jpeg",
    "image_checked": true,
    "date_hint": "2026-12-17",
    "date_hint_from": "原文時間"
