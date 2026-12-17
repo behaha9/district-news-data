@@ -1,10 +1,18 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-17T20:55:00+08:00",
+  "updated_at": "2026-12-18T07:40:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
+        {
+          "id": "20261218-oil-egg-price-halfyear",
+          "note": "沙拉油缺貨漲價延燒半年，蛋價逼近蛋荒最高點",
+          "representative": "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E6%BC%B2%E5%83%B9%E7%87%92%E5%8D%8A%E5%B9%B4-%E8%9B%8B%E5%83%B9%E9%80%BC%E8%BF%91%E8%9B%8B%E8%8D%92%E6%9C%80%E9%AB%98%E9%BB%9E-184320054.html",
+          "urls": [
+            "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E6%BC%B2%E5%83%B9%E7%87%92%E5%8D%8A%E5%B9%B4-%E8%9B%8B%E5%83%B9%E9%80%BC%E8%BF%91%E8%9B%8B%E8%8D%92%E6%9C%80%E9%AB%98%E9%BB%9E-184320054.html"
+          ]
+        },
         {
           "id": "20261217-shilin-prosecutor-oil",
           "note": "士林地檢署會同調查處、北市府稽查內湖2量販店食用油與蛋品供貨價格",
@@ -1177,6 +1185,14 @@
             "https://life.tw/article/%E9%A3%9F%E7%94%A8%E6%B2%B9%E4%BE%9B%E6%87%89%E5%90%83%E7%B7%8A%E5%83%B9%E6%A0%BC%E6%B3%A2%E5%8B%95-%E6%B6%88%E5%9F%BA%E6%9C%83%E7%B1%B2%E6%98%A5%E7%AF%80%E5%89%8D%E5%BB%BA%E7%AB%8B%E5%82%99%E6%8F%B4%E6%A9%9F%E5%88%B6-3268012"
           ],
           "note": "消基會籲春節前建立食用油備援機制"
+        },
+        {
+          "id": "20261212-taitung-prosecutor-oil",
+          "note": "台東縣府會同檢警調訪查4家食用油店，嚴防囤積哄抬",
+          "representative": "https://n.yam.com/Article/20261212560257",
+          "urls": [
+            "https://n.yam.com/Article/20261212560257"
+          ]
         }
       ],
       "exclude": [

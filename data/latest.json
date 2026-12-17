@@ -1,7 +1,133 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T20:52:34+08:00",
+ "generated_at": "2026-12-18T07:19:19+08:00",
  "items": [
+  {
+   "id": "20261217-yizhong-sidewalk-works",
+   "title": "中科大、一中商圈人行道改善工程進度達7成",
+   "summary": "台中市政府表示，中科大與一中商圈人行道改善工程進度已達7成，投入近8,000萬元打造友善步行網。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-18T03:54:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    {
+     "name": "一中街商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "一中街商圈為115年補助名單，周邊人行道施工中，可留意對活動動線與執行期程的可能影響。",
+   "sources": [
+    {
+     "outlet": "商傳媒",
+     "url": "https://sunmedia.tw/news/collaborative/2xuYGIVnGFSDZepyhGJD4jpSKkWrspUb1darEDyg8fkQLimFbEYGBu9sD",
+     "published_at": "2026-12-18T03:54:00+08:00"
+    },
+    {
+     "outlet": "PChome Online新聞",
+     "url": "https://news.pchome.com.tw/living/m00363/20261218/index-79753724033781363009.html",
+     "published_at": "2026-12-18T03:52:00+08:00"
+    },
+    {
+     "outlet": "風傳媒",
+     "url": "https://www.storm.mg/article/11191967",
+     "published_at": "2026-12-17T16:57:00+08:00"
+    },
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5675900",
+     "published_at": "2026-12-17T16:34:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E4%B8%AD%E5%95%86%E5%9C%88%E4%BA%BA%E8%A1%8C%E9%81%93%E6%94%B9%E5%96%84%E9%80%B2%E5%BA%A6%E9%81%947%E6%88%90-%E4%B8%89%E6%B0%91%E8%B7%AF%E4%BA%94%E5%B2%94%E8%B7%AF%E5%8F%A3%E6%98%8E%E5%B9%B41%E6%9C%88%E5%8B%95%E5%B7%A5-073955305.html",
+     "published_at": "2026-12-17T15:39:00+08:00"
+    },
+    {
+     "outlet": "墨新聞",
+     "url": "https://more-news.tw/795528/",
+     "published_at": "2026-12-17T14:49:00+08:00"
+    },
+    {
+     "outlet": "臺中市政府",
+     "url": "https://www.taichung.gov.tw/3433774/post",
+     "published_at": "2026-12-17T12:05:00+08:00"
+    }
+   ],
+   "image": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/17358/article_1797508456761.jpg"
+  },
+  {
+   "id": "20261218-taipei-xmas-park-district",
+   "title": "台北商圈餐飲業者打造耶誕公園，營造浪漫節慶氛圍",
+   "summary": "報導指台北市商圈餐飲業者布置耶誕公園，營造節慶氛圍。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-18T00:59:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "民視新聞網",
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C17L16M1",
+     "published_at": "2026-12-18T00:59:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "20261218-shamei-light-route",
+   "title": "金沙鎮公所規劃沙美商圈「光之路線」，以燈飾活絡夜間經濟",
+   "summary": "金沙鎮公所擬以主題燈飾與街道光環境設計串聯沙美商圈周邊街道，提升夜遊風貌。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-18T00:07:00+08:00",
+   "cities": [
+    "金門縣"
+   ],
+   "districts": [
+    {
+     "name": "沙美商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "金門日報",
+     "url": "https://www.kmdn.gov.tw/1117/1271/1272/592622",
+     "published_at": "2026-12-18T00:07:00+08:00"
+    }
+   ],
+   "image": "https://www.kmdn.gov.tw/media/114285082/1151218c1.jpg"
+  },
+  {
+   "id": "20261217-zhongshan-xmas-dessert",
+   "title": "中山商圈攜會員店家推甜點，打造台灣味聖誕活動",
+   "summary": "中山商圈發展協會主辦「台北風情聖誕」，結合會員店家以甜點營造專屬聖誕氛圍。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-17T22:50:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "中山商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "中山商圈為115年補助名單，商圈活動辦理情形可作為執行佐證參考。",
+   "sources": [
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6-%E7%94%A8%E7%94%9C%E9%BB%9E%E6%89%93%E9%80%A0%E5%B0%88%E5%B1%AC%E5%8F%B0%E7%81%A3%E8%81%96%E8%AA%95%E5%91%B3-145040204.html",
+     "published_at": "2026-12-17T22:50:00+08:00"
+    }
+   ],
+   "image": "https://media.zenfs.com/en/innews_com_tw_7/c2b6d8836298bbd2506a6b798fba51ec.jpg_up.jpg"
+  },
   {
    "id": "20261217-decathlon-shilin",
    "title": "迪卡儂看好北士科商圈，士林開出全台第21間門市",
@@ -102,6 +228,11 @@
      "published_at": "2026-12-17T03:32:00+08:00"
     },
     {
+     "outlet": "PChome Online新聞",
+     "url": "https://news.pchome.com.tw/living/m00361/20261217/index-79745700790070361009.html",
+     "published_at": "2026-12-17T00:00:00+08:00"
+    },
+    {
      "outlet": "中時新聞網",
      "url": "https://www.msn.com/zh-tw/news/living/%E5%BA%9C%E4%B8%AD%E5%95%86%E5%9C%88%E6%B2%92%E8%90%BD-%E7%89%9B%E8%82%89%E7%87%B4%E9%A3%AF55%E5%85%83-50%E5%B9%B4%E9%87%91%E6%89%B6%E8%BC%AA%E5%AE%A3%E5%B8%83%E7%86%84%E7%87%88-%E9%9A%94%E5%A3%81%E9%90%B5%E6%9D%BF%E7%87%92%E4%B9%9F%E6%92%90%E4%B8%8D%E4%BD%8F/ar-AA2jHQTi",
      "published_at": "2026-12-16T00:00:00+08:00"
@@ -110,50 +241,54 @@
    "image": "https://attach.setn.com/newsimages/2026/12/17/5828938-PH.jpg"
   },
   {
-   "id": "20261217-yizhong-sidewalk-works",
-   "title": "中科大、一中商圈人行道改善工程進度達7成",
-   "summary": "台中市政府表示，中科大與一中商圈人行道改善工程進度已達7成，投入近8,000萬元打造友善步行網。",
-   "category": "營運與政策",
+   "id": "20261204-douliu-dounan-boxart",
+   "title": "斗南商圈與斗六高中合作彩繪變電箱，為老街增添活力",
+   "summary": "斗南商圈攜手斗六高中彩繪變電箱，盼以青年創意為老街注入新活力。",
+   "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-17T16:57:00+08:00",
+   "published_at": "2026-12-17T16:50:00+08:00",
    "cities": [
-    "台中市"
+    "雲林縣"
    ],
    "districts": [
     {
-     "name": "一中街商圈",
-     "priority": true
+     "name": "斗南商圈",
+     "priority": false
     }
    ],
-   "admin_note": "一中街商圈為115年補助名單，周邊人行道施工中，可留意對活動動線與執行期程的可能影響。",
    "sources": [
     {
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/article/11191967",
-     "published_at": "2026-12-17T16:57:00+08:00"
+     "outlet": "華視新聞網",
+     "url": "https://news.cts.com.tw/cts/local/202612/202612173113018.html",
+     "published_at": "2026-12-17T16:50:00+08:00"
     },
     {
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5675900",
-     "published_at": "2026-12-17T16:34:00+08:00"
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261205930582",
+     "published_at": "2026-12-05T15:06:00+08:00"
     },
     {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E4%B8%AD%E5%95%86%E5%9C%88%E4%BA%BA%E8%A1%8C%E9%81%93%E6%94%B9%E5%96%84%E9%80%B2%E5%BA%A6%E9%81%947%E6%88%90-%E4%B8%89%E6%B0%91%E8%B7%AF%E4%BA%94%E5%B2%94%E8%B7%AF%E5%8F%A3%E6%98%8E%E5%B9%B41%E6%9C%88%E5%8B%95%E5%B7%A5-073955305.html",
-     "published_at": "2026-12-17T15:39:00+08:00"
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261205913183",
+     "published_at": "2026-12-05T15:00:00+08:00"
     },
     {
-     "outlet": "墨新聞",
-     "url": "https://more-news.tw/795528/",
-     "published_at": "2026-12-17T14:49:00+08:00"
+     "outlet": "雲林縣政府",
+     "url": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&sms=9662&s=616034",
+     "published_at": "2026-12-04T23:32:00+08:00"
     },
     {
-     "outlet": "臺中市政府",
-     "url": "https://www.taichung.gov.tw/3433774/post",
-     "published_at": "2026-12-17T12:05:00+08:00"
+     "outlet": "大宇宙新聞",
+     "url": "https://macrocosm.tw/%E8%A1%97%E8%A7%92%E6%8F%9B%E4%B8%8A%E6%96%B0%E8%A1%A3%E6%96%97%E5%8D%97%E4%BA%AE%E5%87%BA%E5%85%89%E8%8A%92-%E6%96%97%E5%8D%97%E5%95%86%E5%9C%88%E6%94%9C%E6%89%8B%E6%96%97%E5%85%AD%E9%AB%98%E4%B8%AD/",
+     "published_at": "2026-12-04T21:53:00+08:00"
+    },
+    {
+     "outlet": "tynews.com.tw",
+     "url": "https://www.tynews.com.tw/index/News/Show/id/198828",
+     "published_at": "2026-12-04T15:23:00+08:00"
     }
    ],
-   "image": "https://images.storm.mg/cloud/110e63634aa3bac4a8b3bbaf4482344f6348f1ca.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2274540%2Fuw7yvABrGpt5Xorre1FhInIHMKKcaPEwZqEIwwQr.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg"
+   "image": "https://ni.yam.com/20261205/yunlin-cover-261205055859184-74a858d5bee38293.webp"
   },
   {
    "id": "20261216-tuku-oldstreet-puzzle",
@@ -301,6 +436,30 @@
    "image": "https://i0.wp.com/tyenews.com/wp-content/uploads/2026/12/wrwr.webp"
   },
   {
+   "id": "20261217-xinyi-buffet-brands",
+   "title": "多個高價吃到飽品牌同開信義商圈，報導探討自家品牌是否互搶客源",
+   "summary": "饗賓旭集、饗饗、URBAN PARADISE 都開在信義商圈，報導探討業者為何不怕自家品牌搶客。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-17T11:00:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "信義商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "未來商務",
+     "url": "https://fc.bnext.com.tw/articles/view/5118",
+     "published_at": "2026-12-17T11:00:00+08:00"
+    }
+   ]
+  },
+  {
    "id": "20261213-xiluo-art-fair-opened",
    "title": "西螺老街首屆當代藝術博覽會登場，16家藝廊進駐老街",
    "summary": "首屆「阿嬤的家」當代藝術博覽會12月11日在西螺老街登場，報導指16家國際藝廊進駐，帶動老街人潮。",
@@ -388,12 +547,17 @@
      "published_at": "2026-12-17T06:18:00+08:00"
     },
     {
+     "outlet": "Yahoo奇摩新聞",
+     "url": "https://tw.news.yahoo.com/%E8%87%BA%E4%B8%AD%E8%80%B6%E8%AA%95%E5%A4%A7%E7%A6%AE%E7%99%BE%E8%90%AC-%E9%80%B1%E6%97%A5%E5%95%86%E5%9C%88%E6%AD%A1%E5%BA%A6%E5%98%89%E5%B9%B4%E8%8F%AF-120602805.html",
+     "published_at": "2026-12-16T20:06:00+08:00"
+    },
+    {
      "outlet": "LIFE 生活網",
      "url": "https://life.tw/article/%E5%8F%B0%E4%B8%AD%E8%A5%BF%E5%8D%8012%E6%9C%8820%E6%97%A5%E8%8D%89%E6%82%9F%E9%81%93%E8%88%89%E8%BE%A6%E5%95%86%E5%9C%88%E5%98%89%E5%B9%B4%E8%8F%AF-%E5%B0%87%E6%8A%BD%E5%87%BA%E7%99%BE%E8%90%AC%E7%8F%BE%E9%87%91%E5%BE%97%E4%B8%BB-3267805",
      "published_at": "2026-12-16T16:04:00+08:00"
     }
    ],
-   "image": "https://static.life.tw/photo/origin/11HFCB4UFOIO00WCCOG8K.jpeg"
+   "image": "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png"
   },
   {
    "id": "20261216-wulianzhuang-zhongshan",
@@ -1949,7 +2113,7 @@
      "published_at": "2026-12-09T16:34:00+08:00"
     }
    ],
-   "image": "https://i01.ftnn.com.tw/a/26/342/26342111343426970cab58.png"
+   "image": "https://media.zenfs.com/ko/ftnn_com_tw_939/8528085230af36ea253545c02e0225b7.jpg_up.jpg"
   },
   {
    "id": "20261208-xinyi-foam",
@@ -2019,7 +2183,7 @@
      "published_at": "2026-12-08T00:00:00+08:00"
     }
    ],
-   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/09123444/taipei-cover-261209043408105.jpeg"
+   "image": "https://ni.yam.com/20261209/taipei-cover-261209043408105-03ef4394dd16eb97.webp"
   },
   {
    "id": "20261209-wufenpu-sinkhole",
@@ -2095,7 +2259,7 @@
      "published_at": "2026-12-03T00:00:00+08:00"
     }
    ],
-   "image": "https://img3.ikh.tw/fion/t_fion_zvc2xg1mlsth_.jpg"
+   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/03172924/86009a-20261203134825619-2-1024x655.jpg"
   },
   {
    "id": "20261209-jiji-line-workshop",
@@ -2676,51 +2840,6 @@
    "image": "https://today-obs.line-scdn.net/0hB_xR-uIgHXBFKwHixkxiJ319EQF2TQd5Z0VRF2Z8RUVtBwggLB1OEzctQVw4SQ4jZUUAQWYuREc9Hw92KQ/w1200"
   },
   {
-   "id": "20261204-douliu-dounan-boxart",
-   "title": "斗南商圈與斗六高中合作彩繪變電箱，為老街增添活力",
-   "summary": "斗南商圈攜手斗六高中彩繪變電箱，盼以青年創意為老街注入新活力。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-05T15:06:00+08:00",
-   "cities": [
-    "雲林縣"
-   ],
-   "districts": [
-    {
-     "name": "斗南商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261205930582",
-     "published_at": "2026-12-05T15:06:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261205913183",
-     "published_at": "2026-12-05T15:00:00+08:00"
-    },
-    {
-     "outlet": "雲林縣政府",
-     "url": "https://www.yunlin.gov.tw/News_Content.aspx?n=1244&sms=9662&s=616034",
-     "published_at": "2026-12-04T23:32:00+08:00"
-    },
-    {
-     "outlet": "大宇宙新聞",
-     "url": "https://macrocosm.tw/%E8%A1%97%E8%A7%92%E6%8F%9B%E4%B8%8A%E6%96%B0%E8%A1%A3%E6%96%97%E5%8D%97%E4%BA%AE%E5%87%BA%E5%85%89%E8%8A%92-%E6%96%97%E5%8D%97%E5%95%86%E5%9C%88%E6%94%9C%E6%89%8B%E6%96%97%E5%85%AD%E9%AB%98%E4%B8%AD/",
-     "published_at": "2026-12-04T21:53:00+08:00"
-    },
-    {
-     "outlet": "tynews.com.tw",
-     "url": "https://www.tynews.com.tw/index/News/Show/id/198828",
-     "published_at": "2026-12-04T15:23:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261205/yunlin-cover-261205055859184-74a858d5bee38293.webp"
-  },
-  {
    "id": "20261204-baishatun-sanxia-oldstreet",
    "title": "白沙屯媽祖連3天贊境三峽鶯歌，鑾轎走進三峽老街",
    "summary": "報導指苗栗白沙屯媽祖12/4至12/6到新北三峽、鶯歌贊境，粉紅超跑走進老街，信眾人潮擠滿街道。",
@@ -2900,7 +3019,7 @@
     }
    ],
    "published_at": "2026-12-05T06:29:00+08:00",
-   "image": "https://ocacnews.net/storage/thumbnail/2A585115-FCFB-FE18-0BAA-6157F7A6E146.png"
+   "image": "https://ni.yam.com/20261203/EYVO2CtzR4ZnIlgsYTfC-123d96596830dcee.webp"
   },
   {
    "id": "20261205-wulai-oldstreet-quiet",
@@ -3121,65 +3240,6 @@
     }
    ],
    "image": "https://i0.wp.com/tyenews.com/wp-content/uploads/2026/12/1000086764_result.webp"
-  },
-  {
-   "id": "20261204-xinpu-tile-fall",
-   "title": "板橋新埔捷運站旁大樓外牆磁磚掉落，險砸中人車",
-   "summary": "新北市板橋新埔捷運站商圈一棟大樓7樓外牆磁磚突然掉落，警方獲報到場確認無人受傷。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-04T00:00:00+08:00",
-   "cities": [
-    "新北市"
-   ],
-   "districts": [
-    {
-     "name": "新埔捷運站商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "EBC 東森新聞",
-     "url": "https://www.msn.com/zh-tw/news/other/%E6%9C%80%E6%96%B0-%E6%96%B0%E5%9F%94%E6%8D%B7%E9%81%8B%E7%AB%99%E5%95%86%E5%9C%88%E4%BA%BA%E6%BD%AE%E5%A4%9A-%E5%A4%A7%E6%A8%93%E7%A3%81%E7%A3%9A%E5%B4%A9-%E9%9A%AA%E7%A0%B8%E4%BA%BA%E8%BB%8A-newsebc/vi-AA2iQKgW",
-     "published_at": "2026-12-04T00:00:00+08:00"
-    }
-   ]
-  },
-  {
-   "id": "20261203-yingge-center-renovation",
-   "title": "鶯歌同慶市民活動中心改造啟用，盼活化老街城市美學",
-   "summary": "新北市鶯歌區公所表示，位於鶯歌老街節點的同慶市民活動中心改造啟用，盼民眾走訪老街時感受城市特色。",
-   "category": "商圈動向",
-   "alert": null,
-   "cities": [
-    "新北市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/article/11187628",
-     "published_at": "2026-12-03T22:31:00+08:00"
-    },
-    {
-     "outlet": "壹蘋新聞網",
-     "url": "https://news.nextapple.com/life/20261203/AFB80825994DEF6AC7C73BDC6753FB8E",
-     "published_at": "2026-12-03T15:20:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E7%B5%90%E5%90%88%E9%B6%AF%E6%AD%8C%E8%80%81%E8%A1%97%E8%A7%80%E5%85%89%E8%88%87%E6%95%99%E8%82%B2%E9%9C%80%E6%B1%82-%E5%90%8C%E6%85%B6%E5%B8%82%E6%B0%91%E6%B4%BB%E5%8B%95%E4%B8%AD%E5%BF%83%E5%A4%9A%E5%8A%9F%E8%83%BD%E4%BA%AE%E7%9B%B8-065508166.html",
-     "published_at": "2026-12-03T14:55:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/news/aloc/202612030097.aspx",
-     "published_at": "2026-12-03T11:52:00+08:00"
-    }
-   ],
-   "published_at": "2026-12-03T22:31:00+08:00",
-   "image": "https://images.storm.mg/cloud/7370c2a3446e3ec0a37650f67371edcecc5afac8.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2266494%2FaHd9CUrYZ6eia9XpkfcjyMhnPpPPUQg2Wyr5OZwH.jpg&g=fp&h=900&resize=fill&w=1600&x=0.5&y=0.5781&zoom=1&format=jpg"
   }
  ],
  "discussions": []
