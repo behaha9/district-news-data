@@ -1,18 +1,31 @@
 {
- "fetched_at": "2026-12-17T16:49:58+08:00",
- "generated_at": "2026-12-17T16:49:58+08:00",
+ "fetched_at": "2026-12-17T20:50:13+08:00",
+ "generated_at": "2026-12-17T20:50:12+08:00",
  "window": "7d",
- "event_count": 61,
- "article_count": 88,
+ "event_count": 65,
+ "article_count": 94,
  "items": [
   {
    "url": "https://news.ltn.com.tw/news/life/breakingnews/5675900",
    "title": "友善逛街環境 台中「一中商圈」人行道改善進度達7成",
-   "source": "自由時報・生活",
-   "published_at": "2026-12-17T16:34:40+08:00",
+   "source": "自由時報",
+   "published_at": "2026-12-17T16:34:00+08:00",
    "event_key": "art:5b28ede4cc1a9ed90db121605e2364d1ed291b6e707dfce8d217fba56e3a0014",
    "primary": true,
-   "summary": "台中市政府建設局投入7990萬元,推動「三民路三段(太平路至五權路)道路、共桿建置及人行道改善工程」,目前整體進度已達7成。其中,太平路至育才北路段已率先完成人行道拓寬及道路鋪......",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ]
+  },
+  {
+   "url": "https://more-news.tw/795528/",
+   "title": "中科大、一中商圈人行道改善工程進度達7成! 中市斥資近8,000萬元打造友善步行網",
+   "source": "墨新聞-MORE News",
+   "published_at": "2026-12-17T14:49:00+08:00",
+   "event_key": "art:aae3309fc004dadc1f03a0ece6bdf7e229054f6959d91587bf74e88a54452971",
+   "primary": true,
    "cities": [
     "台中市"
    ],
@@ -32,12 +45,28 @@
    ]
   },
   {
+   "url": "https://sunmedia.tw/news/collaborative/2xuYGIVnGFSDZepyhGJD4jpSKkWrspUb1darEDyg8fkQLimFbEYGBu9sD",
+   "title": "一中商圈這段人行道已拓寬 三民路五岔口預計2027年1月接著施工",
+   "source": "商傳媒",
+   "published_at": "2026-12-17T12:49:00+08:00",
+   "event_key": "art:f2c84eb2dc6ad4552dcdcdc1b68a120676dbaa0bb70d9f4f6c4919c03fba4277",
+   "primary": true,
+   "summary": "從台中科大走往一中商圈,三民路三段從太平路到育才北路這一段,人行道已經拓寬,車道鋪面也一併整理了。再往五權路走,車流交會的五岔路口還有工程要做。台中市建設局12月17日公布,三民路三段整體改善進度約七成,五岔路口預計2027年1月接續施工,還要等交通配置及設計方案確認。 太平路到育才北路先做好,七成是整項工程的進度 工",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ],
+   "date_only": true
+  },
+  {
    "url": "https://www.taichung.gov.tw/3433774/post",
    "title": "中科大、一中商圈人行道改善工程進度達7成!中市斥資近8,000萬元打造友善步行網",
    "source": "臺中市政府全球資訊網",
    "published_at": "2026-12-17T12:05:00+08:00",
-   "event_key": "art:446ced8f6a24a123faba7aedb4dd0c27aef99684eb35ec2b19d63959ee84d921",
-   "primary": true,
+   "event_key": "art:aae3309fc004dadc1f03a0ece6bdf7e229054f6959d91587bf74e88a54452971",
+   "primary": false,
    "cities": [
     "台中市"
    ],
@@ -54,12 +83,56 @@
    "primary": true
   },
   {
+   "url": "https://ctinews.com/news/items/4bnbgJBEWP",
+   "title": "北市南西商圈男子高樓墜落 無生命跡象送醫搶救",
+   "source": "中天新聞網",
+   "published_at": "2026-12-17T06:33:00+08:00",
+   "event_key": "art:f4c0c359c45bc59078158394e20075399f0a09099af59bc39d6af1152cbb9dc0",
+   "primary": true,
+   "summary": "台北市今(17)日發生一起墜樓意外,晚間7時許南西商圈南京西路與赤峰街口,一名男子被發現倒臥地面多處外傷,消防局獲報立刻派遣人車趕赴現場,救護人員抵達時男子已無呼吸心跳,緊急送往馬偕醫院搶救,轄區警方封鎖現場進行採證,初步了解男子疑從8 樓墜落至地面,身分與原因仍待調查釐清。",
+   "date_only": true
+  },
+  {
+   "url": "https://www.sohu.com/a/1115792825_122546696",
+   "title": "东宝区红十字会“急救地摊”走进商圈 打破急救培训的时空限制",
+   "source": "搜狐",
+   "published_at": "2026-12-17T04:05:00+08:00",
+   "event_key": "art:fea70b0044c68e72baf6f37afdaf1aba58596a10ce950546ebe88f98fcee8bec",
+   "primary": true,
+   "summary": "荆门晚报讯(通讯员杨艳琴)“走过路过,学一手救命本领!”12月11日,东宝区红十字会“急救地摊”在荆门银泰百货一楼入客大厅开摊,过往市民、企业员工、商家等驻足观摩、学习体验(如图)。 东宝区红十字专业救护师资化身“急救摊主”,借助心肺复苏模拟人、AED训练机等教具,配合发放宣传手册,重点讲解心肺复苏(CPR)、自动体外",
+   "date_only": true
+  },
+  {
    "url": "https://www.chinatimes.com/realtimenews/20261217000257-260405",
    "title": "府中商圈沒落牛肉燴飯55元...50年金扶輪宣布熄燈隔壁鐵板燒也撐不住- 生活",
    "source": "中時新聞網",
    "published_at": "2026-12-17T03:32:00+08:00",
    "event_key": "art:d80569a1f7c9ee504c445f510db51aaafbc07ea5c749b3fa018d61137c0b5fee",
    "primary": true
+  },
+  {
+   "url": "https://www.storm.mg/article/11191967",
+   "title": "打造友善步行網 中科大、一中商圈人行道改善工程進度達7成",
+   "source": "風傳媒",
+   "published_at": "2026-12-17T02:57:00+08:00",
+   "event_key": "art:aae3309fc004dadc1f03a0ece6bdf7e229054f6959d91587bf74e88a54452971",
+   "primary": false,
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ]
+  },
+  {
+   "url": "https://news.cts.com.tw/cts/local/202612/202612173113018.html",
+   "title": "【台語新聞】變電箱換新衣! 木屐.布袋戲.美食深入斗南商圈",
+   "source": "華視新聞網",
+   "published_at": "2026-12-17T02:50:00+08:00",
+   "event_key": "art:8136eea267c1db4cef1e7f26cbf410aa114315b803888ba75d21636f1005c904",
+   "primary": true,
+   "summary": "變電箱大變身!雲林斗南形象商圈,邀請學生將斗南獨有的木屐工藝、布袋戲文化及在地美食元素繪入街頭變電箱。 斗南形象商圈舉辦「變電箱彩繪成果發表會」,以「街角換上新衣斗南亮出光芒」為主題,展示跨界合作的豐碩成果。計畫將斗南具代表性的木屐工藝、布袋戲文化及在地美食等元素,生動繪到街頭變電箱上,讓平凡的公共設施化身為傳遞地方故",
+   "date_only": true
   },
   {
    "url": "https://www.epochtimes.com.tw/n520410/%E5%98%89%E5%B8%82%E5%9C%8B%E9%9A%9B%E7%AE%A1%E6%A8%82%E7%AF%80%E8%A1%97%E5%8D%80%E5%B7%A1%E6%BC%94--LED%E5%BB%A3%E5%91%8A%E8%BB%8A%E9%80%B1%E6%9C%AB%E5%B7%A1%E5%95%86%E5%9C%88.html",
@@ -214,7 +287,7 @@
    "title": "年貨大街打工竟開出「日薪5000元」?商圈總幹事揭真實行情",
    "source": "三立新聞",
    "published_at": "2026-12-15T15:59:00+08:00",
-   "event_key": "art:8ae9dc975536651b670e63505215b080b2994338a33dfbfdff4ba06b7d23479d",
+   "event_key": "archive:b6bff30ed2ec88db",
    "primary": true
   },
   {
@@ -222,7 +295,7 @@
    "title": "年貨大街「日薪5千」?商圈總幹事解答了",
    "source": "鏡週刊Mirror Media",
    "published_at": "2026-12-15T15:59:00+08:00",
-   "event_key": "art:4801c99eb55b6a3dd71d2ff51d1ca3164a07b0c1c1e0a28d9a0e950a30181c93",
+   "event_key": "archive:78f216207e305830",
    "primary": true
   },
   {
@@ -230,11 +303,8 @@
    "title": "逛街要注意!臺北四大商圈禁菸範圍一次看 指定吸菸區手機就查得到",
    "source": "ETtoday新聞雲",
    "published_at": "2026-12-15T15:53:00+08:00",
-   "event_key": "art:23b17d43728fb9dd8eb01cfd5525e8a9779cd592767d4c36b53da5626790e4f0",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ]
+   "event_key": "archive:82f0c49e465ebf28",
+   "primary": true
   },
   {
    "url": "https://n.yam.com/Article/20261215568921",
@@ -260,7 +330,7 @@
    "title": "年貨大街打工竟開出「日薪5000元」? 商圈總幹事揭真實行情",
    "source": "三立新聞網",
    "published_at": "2026-12-15T07:59:00+08:00",
-   "event_key": "art:8ae9dc975536651b670e63505215b080b2994338a33dfbfdff4ba06b7d23479d",
+   "event_key": "archive:b6bff30ed2ec88db",
    "primary": false
   },
   {
