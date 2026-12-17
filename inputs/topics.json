@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T21:32:31+08:00",
+ "updated_at": "2026-12-18T07:17:31+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,15 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "沙拉油缺貨漲價燒半年 蛋價逼近蛋荒最高點",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPdmZOOUFXS3c5M2doRmQ0UUNJd2M0RTNPLTdWMmg3MU1ubUVDbmVNY1ZKT3o1ZGhsNzdhWjlFclFTZzRfRUZzSGd4SzlKM0c4X2NiMXVvRzhTcjRUOTJFQWowZGItNURPZmMwaGZ1M2VzOVE0TWFaWVNjRDgyLW8zN0FsWmZiODFpbXBBdlFxcFFWQ0dkdTJRZ3Ztak9acjQ0YTh6Um5ISW02VC1CUkpMOUphV3dncE9pcVRrSXhEbUpDV0pBUUducFdIMkpIeGRhNElncUZoTVN0Sy0zemM2aHNvc0loampVM3lUX01OcDJ3eHVOZzFkWXFZZGJBeDhta182ZUV1ZFA0MnQ2a1ZlcmpSWUhTUXZ3dHhIcmlwNXhKQkFQU1hzTVNTalhzcnFCSnFGNG1JaFo?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-18T02:43+08:00",
+     "url": "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E6%BC%B2%E5%83%B9%E7%87%92%E5%8D%8A%E5%B9%B4-%E8%9B%8B%E5%83%B9%E9%80%BC%E8%BF%91%E8%9B%8B%E8%8D%92%E6%9C%80%E9%AB%98%E9%BB%9E-184320054.html",
+     "resolved": true
+    },
     {
      "title": "防範囤油抬價 士檢今聯合稽查2量販店食用油、雞蛋等民生物資",
      "kind": "價格動態",
@@ -258,6 +267,15 @@
      "source": "ETtoday新聞雲",
      "published_at": "2026-12-13T08:45+08:00",
      "url": "https://www.ettoday.net/news/20261213/3287839.htm",
+     "resolved": true
+    },
+    {
+     "title": "台東縣府檢警調訪查4家食用油店 嚴防囤積哄抬",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EQ1JHU1N4czFDOEI3NFJreXhmU2NSYWFyaHV3LW02aTRBNzlQc3BEcWptS1N1Yk9rYlZoRTN5VHpKVS1CWmxCSnI1VUlFaHMxelE?oc=5",
+     "source": "蕃新聞",
+     "published_at": "2026-12-12T21:26+08:00",
+     "url": "https://n.yam.com/Article/20261212560257",
      "resolved": true
     },
     {
