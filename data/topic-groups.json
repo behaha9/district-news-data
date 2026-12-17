@@ -1,10 +1,18 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-17T17:00:00+08:00",
+  "updated_at": "2026-12-17T20:55:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
+        {
+          "id": "20261217-shilin-prosecutor-oil",
+          "note": "士林地檢署會同調查處、北市府稽查內湖2量販店食用油與蛋品供貨價格",
+          "representative": "https://udn.com/news/story/7321/9946850",
+          "urls": [
+            "https://udn.com/news/story/7321/9946850"
+          ]
+        },
         {
           "id": "20261215-matsu-prosecutor-oil",
           "note": "馬祖調查站聯合縣府訪查食用油供應，供貨尚足但價格明顯上漲",
