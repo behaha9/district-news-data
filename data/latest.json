@@ -1,7 +1,127 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T07:18:57+08:00",
+ "generated_at": "2026-12-17T12:18:13+08:00",
  "items": [
+  {
+   "id": "20261217-yizhong-sidewalk-works",
+   "title": "中科大、一中商圈人行道改善工程進度達7成",
+   "summary": "台中市政府表示，中科大與一中商圈人行道改善工程進度已達7成，投入近8,000萬元打造友善步行網。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-17T12:05:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    {
+     "name": "一中街商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "一中街商圈為115年補助名單，周邊人行道施工中，可留意對活動動線與執行期程的可能影響。",
+   "sources": [
+    {
+     "outlet": "臺中市政府",
+     "url": "https://www.taichung.gov.tw/3433774/post",
+     "published_at": "2026-12-17T12:05:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "20261216-tuku-oldstreet-puzzle",
+   "title": "土庫鎮公所推實境解謎包，串聯土庫老街景點與店家",
+   "summary": "土庫鎮公所12月16日發表「土庫萬事屋」實境解謎包，結合AI與數位互動，串聯土庫老街景點及創生店家。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-17T11:09:00+08:00",
+   "cities": [
+    "雲林縣"
+   ],
+   "districts": [
+    {
+     "name": "土庫老街",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261217315912",
+     "published_at": "2026-12-17T11:09:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/ai-%E7%B5%90%E5%90%88%E8%80%81%E8%A1%97-%E5%9C%9F%E5%BA%AB%E8%90%AC%E4%BA%8B%E5%B1%8B-%E5%AF%A6%E5%A2%83%E8%A7%A3%E8%AC%8E%E5%8C%85%E7%99%BB%E5%A0%B4-%E9%8E%AE%E9%95%B7%E8%A6%AA%E8%87%AA%E9%AB%94%E9%A9%97-004732110.html",
+     "published_at": "2026-12-17T09:03:00+08:00"
+    },
+    {
+     "outlet": "元丰傳媒",
+     "url": "https://yuanfengmedia.tw/detail.php?type=gallery&id=64349",
+     "published_at": "2026-12-17T00:07:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261216615170",
+     "published_at": "2026-12-16T23:04:00+08:00"
+    },
+    {
+     "outlet": "記者新聞網",
+     "url": "https://newsdaily.tw/news/feb03khn9x6",
+     "published_at": "2026-12-16T22:01:00+08:00"
+    },
+    {
+     "outlet": "PChome Online 新聞",
+     "url": "https://news.pchome.com.tw/travel/pronews/20261216/index-79742968886796353015.html",
+     "published_at": "2026-12-16T22:01:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/ai%E7%A7%91%E6%8A%80%E7%8E%A9%E8%BD%89%E5%9C%9F%E5%BA%AB%E8%80%81%E8%A1%97-%E5%9C%9F%E5%BA%AB%E8%90%AC%E4%BA%8B%E5%B1%8B-%E5%AF%A6%E5%A2%83%E8%A7%A3%E8%AC%8E%E5%8C%85%E4%BA%AE%E7%9B%B8-095609344.html",
+     "published_at": "2026-12-16T17:56:00+08:00"
+    },
+    {
+     "outlet": "上下游新聞",
+     "url": "https://www.newsmarket.com.tw/blog/245687/",
+     "published_at": "2026-12-16T00:00:00+08:00"
+    }
+   ],
+   "image": "https://ni.yam.com/20261217/20261217110321_73-scaled-098de7297a3e6884.webp"
+  },
+  {
+   "id": "20261213-xiluo-art-fair-opened",
+   "title": "西螺老街首屆當代藝術博覽會登場，16家藝廊進駐老街",
+   "summary": "首屆「阿嬤的家」當代藝術博覽會12月11日在西螺老街登場，報導指16家國際藝廊進駐，帶動老街人潮。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-17T10:01:00+08:00",
+   "cities": [
+    "雲林縣"
+   ],
+   "districts": [
+    {
+     "name": "西螺老街",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "經濟日報",
+     "url": "https://money.udn.com/money/story/5637/9944263",
+     "published_at": "2026-12-17T10:01:00+08:00"
+    },
+    {
+     "outlet": "財訊",
+     "url": "https://www.wealth.com.tw/articles/7b5e9919-8ba3-45a5-b0ff-eabf349d8447",
+     "published_at": "2026-12-14T11:32:00+08:00"
+    },
+    {
+     "outlet": "今周刊",
+     "url": "https://www.businesstoday.com.tw/article/category/183031/post/202612130011/",
+     "published_at": "2026-12-13T18:46:00+08:00"
+    }
+   ],
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/16/35618756.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1050&exp=3600"
+  },
   {
    "id": "20261216-taichung-district-carnival",
    "title": "2026台中商圈嘉年華12/20於草悟道舉行，並抽出百萬現金得主",
@@ -104,49 +224,29 @@
    "image": "https://ni.yam.com/20261217/588426b22b8c5eb075-26bf11bc7ef5b7c6.webp"
   },
   {
-   "id": "20261216-tuku-oldstreet-puzzle",
-   "title": "土庫鎮公所推實境解謎包，串聯土庫老街景點與店家",
-   "summary": "土庫鎮公所12月16日發表「土庫萬事屋」實境解謎包，結合AI與數位互動，串聯土庫老街景點及創生店家。",
-   "category": "活動與街區",
+   "id": "20261217-jins-pingtung-dingshan",
+   "title": "JINS於屏東與高雄鼎山商圈再開兩店",
+   "summary": "報導指眼鏡品牌JINS看好高屏半導體與觀光發展，於屏東及高雄鼎山商圈再開兩家門市。",
+   "category": "開店與消費",
    "alert": null,
-   "published_at": "2026-12-17T00:07:00+08:00",
+   "published_at": "2026-12-17T00:00:00+08:00",
    "cities": [
-    "雲林縣"
+    "屏東縣",
+    "高雄市"
    ],
    "districts": [
     {
-     "name": "土庫老街",
+     "name": "鼎山商圈",
      "priority": false
     }
    ],
    "sources": [
     {
-     "outlet": "元丰傳媒",
-     "url": "https://yuanfengmedia.tw/detail.php?type=gallery&id=64349",
-     "published_at": "2026-12-17T00:07:00+08:00"
-    },
-    {
-     "outlet": "記者新聞網",
-     "url": "https://newsdaily.tw/news/feb03khn9x6",
-     "published_at": "2026-12-16T22:01:00+08:00"
-    },
-    {
-     "outlet": "PChome Online 新聞",
-     "url": "https://news.pchome.com.tw/travel/pronews/20261216/index-79742968886796353015.html",
-     "published_at": "2026-12-16T22:01:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/ai%E7%A7%91%E6%8A%80%E7%8E%A9%E8%BD%89%E5%9C%9F%E5%BA%AB%E8%80%81%E8%A1%97-%E5%9C%9F%E5%BA%AB%E8%90%AC%E4%BA%8B%E5%B1%8B-%E5%AF%A6%E5%A2%83%E8%A7%A3%E8%AC%8E%E5%8C%85%E4%BA%AE%E7%9B%B8-095609344.html",
-     "published_at": "2026-12-16T17:56:00+08:00"
-    },
-    {
-     "outlet": "上下游新聞",
-     "url": "https://www.newsmarket.com.tw/blog/245687/",
-     "published_at": "2026-12-16T00:00:00+08:00"
+     "outlet": "ZEEK玩家誌",
+     "url": "https://zeekmagazine.com/archives/270624",
+     "published_at": "2026-12-17T00:00:00+08:00"
     }
-   ],
-   "image": "https://yuanfengmedia.tw/uploadfiles/l/20261216220206_04298.jpg"
+   ]
   },
   {
    "id": "20261216-wulianzhuang-zhongshan",
@@ -676,36 +776,6 @@
    ],
    "alert": null,
    "image": "https://www.taiwanhot.net/cache/1323889/lgnw/medias-20261214-6b1f6e34b2124.jpeg"
-  },
-  {
-   "id": "20261213-xiluo-art-fair-opened",
-   "title": "西螺老街首屆當代藝術博覽會登場，16家藝廊進駐老街",
-   "summary": "首屆「阿嬤的家」當代藝術博覽會12月11日在西螺老街登場，報導指16家國際藝廊進駐，帶動老街人潮。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-14T11:32:00+08:00",
-   "cities": [
-    "雲林縣"
-   ],
-   "districts": [
-    {
-     "name": "西螺老街",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "財訊",
-     "url": "https://www.wealth.com.tw/articles/7b5e9919-8ba3-45a5-b0ff-eabf349d8447",
-     "published_at": "2026-12-14T11:32:00+08:00"
-    },
-    {
-     "outlet": "今周刊",
-     "url": "https://www.businesstoday.com.tw/article/category/183031/post/202612130011/",
-     "published_at": "2026-12-13T18:46:00+08:00"
-    }
-   ],
-   "image": "https://doqvf81n9htmm.cloudfront.net/data/annekuo_282/202612/938123684_29427666920226729_772292400100283358_n.jpg"
   },
   {
    "id": "20261211-kamakura-zhongshan",
@@ -1972,7 +2042,7 @@
      "published_at": "2026-12-08T16:29:00+08:00"
     }
    ],
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/08/35592850.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&sl=W&fw=1050&exp=3600"
+   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a2551e-62ba-7f81-b5c6-72080c37b349.jpg?t=16x9&c=0,128,1567,1009&w=1200&h=675"
   },
   {
    "id": "20261208-eslite-gongguan",
@@ -2243,7 +2313,7 @@
      "published_at": "2026-12-03T00:00:00+08:00"
     }
    ],
-   "image": "https://ni.yam.com/20261206/taipei-cover-261206044834729-7a16dd9569549f31.webp"
+   "image": "https://www.travel.taipei/content/images/articles/585622/1024x768_articles-image-fxqyxrvld0slvuzpxge20g.jpg"
   },
   {
    "id": "20261206-yongkang-mrt-sign",
@@ -3008,24 +3078,6 @@
     }
    ],
    "image": "https://images.ctee.com.tw/newsphoto/2026-12-03/1024/20261203702256.jpg"
-  },
-  {
-   "id": "20261203-district-boundary-oped",
-   "title": "投書：商圈與麥田圈，談地方商業邊界如何劃設",
-   "summary": "桃園電子報刊出投書，以「商圈與麥田圈」為題探討地方商業的邊界。",
-   "category": "商圈動向",
-   "alert": null,
-   "cities": [],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "桃園電子報",
-     "url": "https://tyenews.com/2026/12/1436845/",
-     "published_at": "2026-12-03T09:00:00+08:00"
-    }
-   ],
-   "published_at": "2026-12-03T09:00:00+08:00",
-   "image": "https://i0.wp.com/tyenews.com/wp-content/uploads/2026/12/ywwr-2.webp"
   }
  ],
  "discussions": []
