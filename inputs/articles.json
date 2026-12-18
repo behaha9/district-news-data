@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T20:50:23+08:00",
+ "fetched_at": "2026-12-18T21:05:17+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-18T20:50+08:00",
@@ -14662,6 +14662,83 @@
    "districts": [],
    "body_chars": 1032,
    "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.msn.cn/zh-cn/lifestyle/lifestyle/%E4%B8%80%E5%B9%B4%E8%BF%9110%E4%B8%87%E4%BA%BA%E8%B5%B0%E8%BF%9B%E6%9D%A5-%E5%A4%A7%E6%A0%85%E6%A0%8F%E5%95%86%E5%9C%88%E5%85%9A%E7%BE%A4%E6%9C%8D%E5%8A%A1%E4%B8%AD%E5%BF%83%E7%9A%84%E5%91%A8%E5%B2%81%E8%B4%A6%E5%A5%BD%E7%9C%8B%E4%B9%9F%E5%AE%9E%E5%9C%A8/ar-AA2jDppS": {
+   "checked_at": "2026-12-18T21:05+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.pchome.com.tw/living/imedia/20261218/index-79756694031942287009.html": {
+   "checked_at": "2026-12-18T21:05+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://www.contentplatform.info/articles/626379/%E5%8C%97%E5%B8%82%E5%BA%9C%E8%81%AF%E5%90%88%E5%AE%A3%E5%B0%8E%E9%A4%90%E9%A3%B2%E6%A5%AD%E8%80%85%E8%A3%9D%E8%A8%AD%E6%B2%B9%E8%84%82%E6%88%AA%E7%95%99%E5%99%A8%E3%80%80%E9%8E%96%E5%AE%9A%E5%85%AD/": {
+   "checked_at": "2026-12-18T21:05+08:00",
+   "status": 200,
+   "published_at": "2026-12-18T14:20+08:00",
+   "site_name": "報新聞 Mega News",
+   "description": "為維護污水下水道系統正常運作及都市環境衛生，臺北市政府跨局處聯合宣導，針對士林夜市、晴光商圈、景美市場、西門町、艋舺夜市及南機場夜市等六大美食熱區周圍的餐飲店家，全面加強聯合稽查與宣導輔導。市府重點在強化餐飲業者的油脂管理，推動裝設並妥善維護「油脂截留器」，從源頭減少油脂進入污水下水道，徹底降低公…",
+   "cities": {
+    "台北市": 2
+   },
+   "districts": [
+    "南機場商圈（台北市）",
+    "晴光商圈（台北市）",
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 1055,
+   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/18122816/taipei-cover-261218042814489.jpeg",
+   "image_checked": true,
+   "date_hint": "2026-12-18",
+   "date_hint_from": "原文時間"
+  },
+  "https://travel.udn.com/travel/story/7193/9944402": {
+   "checked_at": "2026-12-18T21:05+08:00",
+   "status": 200,
+   "published_at": "2026-12-17T11:30+08:00",
+   "site_name": "旅遊",
+   "description": "台北中山港式茶樓「五連莊」12月19日開幕，主打手工港點與粵菜；開幕前三日摸中紅中或發，內用整桌免單。",
+   "cities": {
+    "台北市": 8,
+    "台中市": 1,
+    "台東縣": 1
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 1828,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/16/35619036.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-17",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=652897": {
+   "checked_at": "2026-12-18T21:05+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "青年日報",
+   "description": "記者劉昕翊／臺北報導　插畫家Kurt Wu迎來創作生涯10週年里程碑。《你的愛有幾KURT？》Kurt Wu10週年展覽將於明年1月31日至3月14日，在臺北中山商圈PPP藝文空間正式登場，集結10年間的創作歷程，搭配大型立體裝置及趣味互動體驗，邀請民眾展開一場關於愛的探索旅程。　迎來創作10週年，Kurt Wu將這些",
+   "cities": {
+    "台北市": 4
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 614,
+   "image": "https://www.ydn.com.tw/api/ugc_imagehandler.ashx?NFID=1070439",
    "image_checked": true,
    "date_hint": null,
    "date_hint_from": null

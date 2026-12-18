@@ -1,15 +1,13 @@
 {
- "fetched_at": "2026-12-18T20:50:10+08:00",
+ "fetched_at": "2026-12-18T21:05:08+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 113,
+  "raw": 112,
   "kept": 54,
   "resolved": 54,
   "items": 54,
-  "resolve_this_run": {
-   "online": 11
-  }
+  "resolve_this_run": {}
  },
  "items": [
   {
@@ -128,7 +126,7 @@
    "source": "風傳媒",
    "source_site": "https://www.storm.mg",
    "published_at": "2026-12-18T11:00+08:00",
-   "query": "商圈",
+   "query": "老街",
    "url": "https://www.storm.mg/lifestyle/11192129",
    "resolved": true
   },
