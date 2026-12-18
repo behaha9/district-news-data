@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T21:05:14+08:00",
+ "updated_at": "2026-12-19T07:17:30+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -9,12 +9,48 @@
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
     {
+     "title": "中聯油脂獲准試產 驗證油全數轉非食用，何時能恢復供應還沒定",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHpJNl9pWDRkMWx4eW1SYTk5Nk5OU3BKYm02MWlhUWNRejNCbkpiaHRtODNobHFLRGtzd2FTQ1JIaVFhTDA0RG92cTN1OUN3SnYzUlk5U2Y4b0w4NmhxTVRSWmNLWFY3ZXdPUVFGbGV5RS16R3h5RHFqTkJUN2tOVUlqZmctOG1r?oc=5",
+     "source": "PChome Online 新聞",
+     "published_at": "2026-12-19T06:30+08:00",
+     "url": "https://news.pchome.com.tw/living/m00363/20261219/index-79763282056185363009.html",
+     "resolved": true
+    },
+    {
+     "title": "討論牆 | 中聯油脂申請復工終過關！停工近半年油價狂飆 中市府：僅驗證生產「非食用」不上市",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hc0lZNEl4YlNCRnlESTk1Vl9lelV2NFgwZFpNbmdRT0NyTTd6SnpBNEk4aWRGaERIWXdhcldEaU1ja25HQkZYc3NqRjE5eEV3TldPVXlWTGpVRkJWQTFoTWRNRk4?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-18T23:26+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/peMgRXp",
+     "resolved": true
+    },
+    {
+     "title": "討論牆 | 快訊／中聯油脂停工近半年今獲准復工 台中衛生局：符合食安才能上市",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83Zmx1cjBZQm9yVTRtMGVpVUYyQVhLekNJM0dhVFE5NjZCd0JqYTZyRmJyYnpjcVZkZ1FFWTVYWVh3R1ZQZ1htUGhpTUN0a2c2VjFHUnpuMGg5WUlhV2MzUWFsbWo?oc=5",
+     "source": "LINE TODAY",
+     "published_at": "2026-12-18T19:48+08:00",
+     "url": "https://today.line.me/tw/v3/posts/list/article/GgPGaoQ",
+     "resolved": true
+    },
+    {
      "title": "食用油別想亂漲 南檢突襲稽查市場",
      "kind": "價格動態",
      "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfZzRJUzNzb1NEeDN1bk5WZElCREJaRVFtX0JqRlRGUnFQUDVNREh5eGdlZmZzUVVqUVBUSUx4a0JwSWYxRFhweVdzeWVnOU1JeWp4QlliQmZXYVJqQ3piVkRoSkI2dXfSAWxBVV95cUxNZDNpVGZXbENsWmUtUnlFY3NFUHNqYkRYQmphTWN1eFJlM0ZsZEpUVDBnc25xUklUb09OZUx6SU9WNzN6UWo3bGJuRnFrMVhvU0ZPRHVmOF83dmgxWEY2c1A4aUVaX0t4STZpSkg?oc=5",
      "source": "自由時報",
      "published_at": "2026-12-18T19:34+08:00",
      "url": "https://news.ltn.com.tw/news/Tainan/breakingnews/5677153",
+     "resolved": true
+    },
+    {
+     "title": "南檢啟動查緝民生犯罪聯繫平臺機制 跨機關查訪食用油業者",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96UDZ5YU9UXzExVTJGNWFVSXJaWHl4N2x6M1FRLV9xYnhZaFN2NXVMZU5xTlpYZy1iWHZxS2V3WFZSRUZVdWYxeVloUFVyOUwzY044WGdLdUUtUkdvZ2VpZHVJZUlRYzVi?oc=5",
+     "source": "博識高科技",
+     "published_at": "2026-12-18T17:48+08:00",
+     "url": "https://0916776467.posu.tw/uninews_view.php?new_sn=153455",
      "resolved": true
     },
     {
@@ -321,6 +357,15 @@
      "source": "蕃新聞",
      "published_at": "2026-12-12T21:26+08:00",
      "url": "https://n.yam.com/Article/20261212560257",
+     "resolved": true
+    },
+    {
+     "title": "財經時事／價格翻倍還買不到沙拉油荒掀全台外食漲價風暴| 財經",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5jSVBMOFV2TDZ0VDV6OTY2eXBTMVpOcGROd0Y1OEExQmJzWTdvbzhaajdjcWNsQk51dzEyWTFxOUhHM0lUSVVfSg?oc=5",
+     "source": "三立新聞",
+     "published_at": "2026-12-12T09:55+08:00",
+     "url": "https://www.setn.com/news/1954560",
      "resolved": true
     },
     {
