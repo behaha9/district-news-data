@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-18T07:40:00+08:00",
+  "updated_at": "2026-12-18T12:40:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -10,7 +10,8 @@
           "note": "沙拉油缺貨漲價延燒半年，蛋價逼近蛋荒最高點",
           "representative": "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E6%BC%B2%E5%83%B9%E7%87%92%E5%8D%8A%E5%B9%B4-%E8%9B%8B%E5%83%B9%E9%80%BC%E8%BF%91%E8%9B%8B%E8%8D%92%E6%9C%80%E9%AB%98%E9%BB%9E-184320054.html",
           "urls": [
-            "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E6%BC%B2%E5%83%B9%E7%87%92%E5%8D%8A%E5%B9%B4-%E8%9B%8B%E5%83%B9%E9%80%BC%E8%BF%91%E8%9B%8B%E8%8D%92%E6%9C%80%E9%AB%98%E9%BB%9E-184320054.html"
+            "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E6%BC%B2%E5%83%B9%E7%87%92%E5%8D%8A%E5%B9%B4-%E8%9B%8B%E5%83%B9%E9%80%BC%E8%BF%91%E8%9B%8B%E8%8D%92%E6%9C%80%E9%AB%98%E9%BB%9E-184320054.html",
+            "https://today.line.me/tw/v3/posts/list/article/Kwvk17G"
           ]
         },
         {
@@ -1003,7 +1004,8 @@
           "urls": [
             "https://cnews.com.tw/250261211a04/",
             "https://www.hsnews.com.tw/lifestyle-and-community/hua-jian-shi-de-zou-fang-ge-mai-chang-yan-fang-shi-yong-you-pin-bu-fa-dun-ji-yu-hong-tai-wu-jia.html",
-            "https://today.line.me/tw/v3/article/WBOGJ3v"
+            "https://today.line.me/tw/v3/article/WBOGJ3v",
+            "https://news.pchome.com.tw/politics/cnews/20261211/index-79697699462788227001.html"
           ]
         },
         {
