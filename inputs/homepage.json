@@ -1,10 +1,32 @@
 {
- "fetched_at": "2026-12-18T12:17:08+08:00",
- "generated_at": "2026-12-18T12:17:08+08:00",
+ "fetched_at": "2026-12-18T13:39:47+08:00",
+ "generated_at": "2026-12-18T13:39:46+08:00",
  "window": "7d",
- "event_count": 64,
- "article_count": 92,
+ "event_count": 67,
+ "article_count": 96,
  "items": [
+  {
+   "url": "https://n.yam.com/Article/20261218673974",
+   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
+   "source": "蕃新聞",
+   "published_at": "2026-12-18T10:41:00+08:00",
+   "event_key": "art:479083cee9ae32d8ed5af2ab703ef46101006e8786d2e42291c1d24e296a03cf",
+   "primary": true,
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ]
+  },
+  {
+   "url": "https://www.tcpttw.com/article/r0G2uPsXz2",
+   "title": "「板新商圈新地標」板橋最大捷運開發案動工 侯友宜:以軌道經濟帶動商業發展",
+   "source": "警政時報",
+   "published_at": "2026-12-18T09:19:00+08:00",
+   "event_key": "art:a090aebae2a8dd80c56f3b963c54abd1841f95e077ef744f138821e9800c24d0",
+   "primary": true
+  },
   {
    "url": "https://more-news.tw/796071/",
    "title": "板新商圈新地標!板橋最大捷運開發案開工 侯友宜:新北軌道經濟發展 帶動商業動能",
@@ -49,7 +71,7 @@
    "source": "金門日報",
    "published_at": "2026-12-18T00:07:00+08:00",
    "event_key": "art:b8bc7d9e6a13db515cb94fc4d99a41c2492fcfa158668f33fafa01472575567d",
-   "primary": false
+   "primary": true
   },
   {
    "url": "https://www.kmdn.gov.tw/1117/1271/1272/592622/",
@@ -57,21 +79,7 @@
    "source": "金門日報",
    "published_at": "2026-12-18T00:01:00+08:00",
    "event_key": "art:b8bc7d9e6a13db515cb94fc4d99a41c2492fcfa158668f33fafa01472575567d",
-   "primary": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261218673974",
-   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
-   "source": "蕃新聞・地方",
-   "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:479083cee9ae32d8ed5af2ab703ef46101006e8786d2e42291c1d24e296a03cf",
-   "primary": true,
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    "一中街商圈"
-   ]
+   "primary": false
   },
   {
    "url": "https://n.yam.com/Article/20261218602660",
@@ -88,19 +96,35 @@
    ]
   },
   {
-   "url": "https://innews.com.tw/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D%EF%BC%81%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6%E3%80%81%E7%94%A8%E7%94%9C/",
-   "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
-   "source": "引新聞",
-   "published_at": "2026-12-17T22:50:00+08:00",
-   "event_key": "art:57d00e0bffc195b6e20adf443c1a8502b36bb23f2595360b1619bc467dbc9e09",
+   "url": "https://n.yam.com/Article/20261218971967",
+   "title": "深坑多福宴12月18日老街開席 以辦桌文化帶動商圈消費",
+   "source": "蕃新聞・生活",
+   "published_at": "2026-12-18T00:00:00+08:00",
+   "event_key": "art:2b81beec6f0727a286a3bcbdd53df649a28804abc4c0ed955f6270057acf2264",
    "primary": true
+  },
+  {
+   "url": "https://n.yam.com/Article/20261218724658",
+   "title": "深坑多福宴12月18日老街開席 以辦桌文化帶動商圈消費",
+   "source": "蕃新聞・生活",
+   "published_at": "2026-12-18T00:00:00+08:00",
+   "event_key": "art:2b81beec6f0727a286a3bcbdd53df649a28804abc4c0ed955f6270057acf2264",
+   "primary": false
   },
   {
    "url": "https://tw.news.yahoo.com/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6-%E7%94%A8%E7%94%9C%E9%BB%9E%E6%89%93%E9%80%A0%E5%B0%88%E5%B1%AC%E5%8F%B0%E7%81%A3%E8%81%96%E8%AA%95%E5%91%B3-145040204.html",
    "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
    "source": "Yahoo新聞",
    "published_at": "2026-12-17T22:50:00+08:00",
-   "event_key": "art:57d00e0bffc195b6e20adf443c1a8502b36bb23f2595360b1619bc467dbc9e09",
+   "event_key": "art:f65b4e146fd57e0bcb2e89e111fab28a41c58b931841f811193ca94b8f9ba503",
+   "primary": true
+  },
+  {
+   "url": "https://innews.com.tw/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D%EF%BC%81%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6%E3%80%81%E7%94%A8%E7%94%9C/",
+   "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
+   "source": "引新聞",
+   "published_at": "2026-12-17T22:50:00+08:00",
+   "event_key": "art:f65b4e146fd57e0bcb2e89e111fab28a41c58b931841f811193ca94b8f9ba503",
    "primary": false
   },
   {
@@ -155,6 +179,17 @@
    "primary": true,
    "summary": "荆门晚报讯(通讯员杨艳琴)“走过路过,学一手救命本领!”12月11日,东宝区红十字会“急救地摊”在荆门银泰百货一楼入客大厅开摊,过往市民、企业员工、商家等驻足观摩、学习体验(如图)。 东宝区红十字专业救护师资化身“急救摊主”,借助心肺复苏模拟人、AED训练机等教具,配合发放宣传手册,重点讲解心肺复苏(CPR)、自动体外",
    "date_only": true
+  },
+  {
+   "url": "https://www.ulifestyle.com.hk/community/detailpost/3351de04-92df-485a-9c0c-ef017b86dc4f/%E5%8F%B0%E5%8C%97%E6%94%BB%E7%95%A5/%E4%BD%8D%E6%96%BC%E5%8F%B0%E5%8C%97%E5%A4%A7%E5%AE%89%E5%8D%80%E6%9D%B1%E9%96%80%E5%95%86/TONG-APPLE/227140",
+   "title": "位於台北大安區東門商圈的古典玫瑰園永康店英,這裡主打正統英式... | U Community 社群平台",
+   "source": "U Lifestyle",
+   "published_at": "2026-12-17T18:09:00+08:00",
+   "event_key": "art:976ac891105129e647674c61ecf7f727e7dbd96dd260b998a020ca7b6a0a1ef3",
+   "primary": true,
+   "cities": [
+    "台北市"
+   ]
   },
   {
    "url": "https://www.storm.mg/article/11191967",
@@ -291,7 +326,7 @@
    "title": "嘉市國際管樂節街區巡演 LED廣告車週末巡商圈",
    "source": "台灣大紀元",
    "published_at": "2026-12-17T01:03:00+08:00",
-   "event_key": "art:b05bf2b89ea2d6be47d48cbdd0919ad6bffac770caefa88b159c19ed60d17fef",
+   "event_key": "archive:94d8bd2c2eec7ebd",
    "primary": true
   },
   {
@@ -299,7 +334,7 @@
    "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
    "source": "蕃新聞・生活",
    "published_at": "2026-12-17T00:00:00+08:00",
-   "event_key": "art:57d00e0bffc195b6e20adf443c1a8502b36bb23f2595360b1619bc467dbc9e09",
+   "event_key": "art:f65b4e146fd57e0bcb2e89e111fab28a41c58b931841f811193ca94b8f9ba503",
    "primary": false
   },
   {
@@ -307,7 +342,7 @@
    "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
    "source": "蕃新聞・生活",
    "published_at": "2026-12-17T00:00:00+08:00",
-   "event_key": "art:57d00e0bffc195b6e20adf443c1a8502b36bb23f2595360b1619bc467dbc9e09",
+   "event_key": "art:f65b4e146fd57e0bcb2e89e111fab28a41c58b931841f811193ca94b8f9ba503",
    "primary": false
   },
   {
