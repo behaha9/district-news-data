@@ -1,10 +1,18 @@
 {
- "fetched_at": "2026-12-18T13:39:47+08:00",
- "generated_at": "2026-12-18T13:39:46+08:00",
+ "fetched_at": "2026-12-18T16:50:01+08:00",
+ "generated_at": "2026-12-18T16:50:00+08:00",
  "window": "7d",
  "event_count": 67,
- "article_count": 96,
+ "article_count": 97,
  "items": [
+  {
+   "url": "https://n.yam.com/Article/20261218971967",
+   "title": "深坑多福宴12月18日老街開席 以辦桌文化帶動商圈消費",
+   "source": "蕃新聞",
+   "published_at": "2026-12-18T11:43:00+08:00",
+   "event_key": "art:2b81beec6f0727a286a3bcbdd53df649a28804abc4c0ed955f6270057acf2264",
+   "primary": true
+  },
   {
    "url": "https://n.yam.com/Article/20261218673974",
    "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
@@ -82,6 +90,14 @@
    "primary": false
   },
   {
+   "url": "https://n.yam.com/Article/20261218724658",
+   "title": "深坑多福宴12月18日老街開席 以辦桌文化帶動商圈消費",
+   "source": "蕃新聞・生活",
+   "published_at": "2026-12-18T00:00:00+08:00",
+   "event_key": "art:2b81beec6f0727a286a3bcbdd53df649a28804abc4c0ed955f6270057acf2264",
+   "primary": false
+  },
+  {
    "url": "https://n.yam.com/Article/20261218602660",
    "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
    "source": "蕃新聞・地方",
@@ -94,22 +110,6 @@
    "districts": [
     "一中街商圈"
    ]
-  },
-  {
-   "url": "https://n.yam.com/Article/20261218971967",
-   "title": "深坑多福宴12月18日老街開席 以辦桌文化帶動商圈消費",
-   "source": "蕃新聞・生活",
-   "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:2b81beec6f0727a286a3bcbdd53df649a28804abc4c0ed955f6270057acf2264",
-   "primary": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261218724658",
-   "title": "深坑多福宴12月18日老街開席 以辦桌文化帶動商圈消費",
-   "source": "蕃新聞・生活",
-   "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:2b81beec6f0727a286a3bcbdd53df649a28804abc4c0ed955f6270057acf2264",
-   "primary": false
   },
   {
    "url": "https://tw.news.yahoo.com/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6-%E7%94%A8%E7%94%9C%E9%BB%9E%E6%89%93%E9%80%A0%E5%B0%88%E5%B1%AC%E5%8F%B0%E7%81%A3%E8%81%96%E8%AA%95%E5%91%B3-145040204.html",
@@ -326,7 +326,7 @@
    "title": "嘉市國際管樂節街區巡演 LED廣告車週末巡商圈",
    "source": "台灣大紀元",
    "published_at": "2026-12-17T01:03:00+08:00",
-   "event_key": "archive:94d8bd2c2eec7ebd",
+   "event_key": "art:b05bf2b89ea2d6be47d48cbdd0919ad6bffac770caefa88b159c19ed60d17fef",
    "primary": true
   },
   {
@@ -344,6 +344,22 @@
    "published_at": "2026-12-17T00:00:00+08:00",
    "event_key": "art:f65b4e146fd57e0bcb2e89e111fab28a41c58b931841f811193ca94b8f9ba503",
    "primary": false
+  },
+  {
+   "url": "https://life.tw/article/%E4%B8%AD%E7%A7%91%E5%A4%A7-%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88%E4%BA%BA%E8%A1%8C%E9%81%93%E6%94%B9%E5%96%84%E5%B7%A5%E7%A8%8B%E9%80%B2%E5%BA%A6%E9%81%947%E6%88%90-%E4%B8%AD%E5%B8%82%E6%96%A5%E8%B3%87%E8%BF%918000-3269581",
+   "title": "中科大、一中商圈人行道改善工程進度達7成! 中市斥資近8,000萬元打造友善步行網",
+   "source": "LIFE 生活網",
+   "published_at": "2026-12-17T00:00:00+08:00",
+   "event_key": "art:cfe6a7a3b4d05388b8c9e0f25b8b7d5b2bd53271931e27995d679d267e11eab9",
+   "primary": false,
+   "summary": "為改善台中科技大學、台中一中及周邊百貨商圈的步行環境,台中市政府建設局投入7,990萬元,推動「三民路三段(太平路至五權路)道路、共桿建置及人行道改善工程」,目前整體進度已達7成。其中,太平路至育才北路段已率先完成人行道拓寬及道路鋪面改善,三民路五岔路口則預計於116年1月接續施工。",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.newsmarket.com.tw/blog/245687/",
@@ -544,7 +560,7 @@
    "title": "年貨大街「日薪5千」?商圈總幹事解答了",
    "source": "鏡週刊",
    "published_at": "2026-12-15T00:45:00+08:00",
-   "event_key": "art:4801c99eb55b6a3dd71d2ff51d1ca3164a07b0c1c1e0a28d9a0e950a30181c93",
+   "event_key": "archive:78f216207e305830",
    "primary": true,
    "summary": "農曆春節與寒假將至,網路出現標榜台北迪化街年貨大街日薪高達五千元的徵才廣告,換算時薪約五百元,引發網友熱議。對此,迪化街商圈發展促進會總幹事陳仕哲表示,目前年貨大街臨時工時薪行情約落在二百零五至二百五十元之間,該廣告薪資異常偏高且未標明招募單位,提醒求職學生與民眾提高警覺,應徵前務必確認相關資訊,以免受騙上當。",
    "date_only": true
@@ -556,6 +572,17 @@
    "published_at": "2026-12-15T00:08:00+08:00",
    "event_key": "archive:306c90439c7ce522",
    "primary": true
+  },
+  {
+   "url": "https://n.yam.com/Article/20261215906167",
+   "title": "演唱會票根變優惠券!臺北小巨蛋「食宿PASS」登場 商店街消費滿500元再享限量聯名好禮",
+   "source": "蕃新聞・生活",
+   "published_at": "2026-12-15T00:00:00+08:00",
+   "event_key": "art:f183090296ab5bbc3d774b99d365d495e444fc70fc0c1005f2d73b773cdf3689",
+   "primary": true,
+   "cities": [
+    "台北市"
+   ]
   },
   {
    "url": "https://www.ettoday.net/news/20261215/3284797.htm",
@@ -607,34 +634,20 @@
    "date_only": true
   },
   {
-   "url": "https://n.yam.com/Article/20261215906167",
-   "title": "演唱會票根變優惠券!臺北小巨蛋「食宿PASS」登場 商店街消費滿500元再享限量聯名好禮",
-   "source": "蕃新聞・生活",
-   "published_at": "2026-12-15T00:00:00+08:00",
-   "event_key": "archive:22f65638b425f546",
-   "primary": true
-  },
-  {
    "url": "https://www.limedia.tw/comm/76473/",
    "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
    "source": "立報傳媒",
    "published_at": "2026-12-14T21:11:00+08:00",
-   "event_key": "art:3c40723ad24fcbf1b82ae2b0b74212ff1f257ab5214d68d7f3f4607c6540659d",
-   "primary": false,
-   "cities": [
-    "台北市"
-   ]
+   "event_key": "archive:8db5034770107ed1",
+   "primary": true
   },
   {
    "url": "https://tw.news.yahoo.com/%E5%9D%AA%E6%9E%97%E8%8C%B6%E6%BA%AAspa-%E8%8C%B6%E5%B1%B1-%E8%80%81%E8%A1%97%E8%88%87-%E5%B8%AD%E5%8C%85%E7%A8%AE%E8%8C%B6-%E8%87%BA%E5%8C%97%E6%96%87%E5%89%B5%E8%A8%98%E6%86%B6%E4%B8%AD%E5%BF%83%E5%B8%B6%E8%B7%AF%E8%B5%B0%E8%AE%80%E8%8C%B6%E9%84%89-131150760.html",
    "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
    "source": "Yahoo新聞",
    "published_at": "2026-12-14T21:11:00+08:00",
-   "event_key": "art:3c40723ad24fcbf1b82ae2b0b74212ff1f257ab5214d68d7f3f4607c6540659d",
-   "primary": false,
-   "cities": [
-    "台北市"
-   ]
+   "event_key": "archive:8db5034770107ed1",
+   "primary": false
   },
   {
    "url": "https://today.line.me/tw/v3/article/DRqvJOo",
@@ -718,20 +731,12 @@
    "date_only": true
   },
   {
-   "url": "https://www.storm.mg/article/11190547",
-   "title": "日本製造工藝進駐中山商圈!鎌倉襯衫台北專門店迎開幕 推限定襯衫與訂製體驗",
-   "source": "風傳媒",
+   "url": "https://n.yam.com/Article/20261214287240",
+   "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
+   "source": "蕃新聞・生活",
    "published_at": "2026-12-14T00:00:00+08:00",
-   "event_key": "art:fb81683d23d0e7cd54e98a05a44e213b782d42d217fbc7667db42de2ee26accf",
-   "primary": true,
-   "summary": "來自日本的高品質襯衫品牌 Maker's Shirt Kamakura 台灣鎌倉襯衫,宣布台北專門店正式開幕,目前已展開試營運。全新門市坐落於中山商圈,延續品牌對日本製造工藝與高品質服裝的堅持,以更完整的商品系列與細緻的服務體驗,為台灣消費者帶來兼具質感、舒適與實穿性的日常衣著提案。為慶祝台北專門店正式開幕,Maker",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "中山商圈"
-   ],
-   "date_only": true
+   "event_key": "archive:8db5034770107ed1",
+   "primary": false
   },
   {
    "url": "https://www.storm.mg/lifestyle/11188352",
@@ -744,17 +749,6 @@
    "date_only": true
   },
   {
-   "url": "https://n.yam.com/Article/20261214287240",
-   "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
-   "source": "蕃新聞・生活",
-   "published_at": "2026-12-14T00:00:00+08:00",
-   "event_key": "art:3c40723ad24fcbf1b82ae2b0b74212ff1f257ab5214d68d7f3f4607c6540659d",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ]
-  },
-  {
    "url": "https://www.ctee.com.tw/news/20261214700143-439901",
    "title": "捷運環狀線 促雙北商圈版圖洗牌",
    "source": "工商時報",
@@ -762,6 +756,16 @@
    "event_key": "art:71b7c032f176b6e4064267b747572fa596166a954e66f266a8a8ac40d6045146",
    "primary": true,
    "summary": "捷運環狀線正改變雙北商圈版圖。據統計,今年前十月台北捷運各站進站人次整體年增約1.2%,不過各站人潮消長差異顯著,環狀線為最大亮點,11個站點進站人次年增逾14.2%,躋身北捷年增率前14名;國父紀念館受惠大巨蛋商機,三重、海山、紅樹林等站則有新興住宅聚落支撐,忠孝敦化、士林等傳統商圈人潮下滑,雙北 ...",
+   "date_only": true
+  },
+  {
+   "url": "https://www.storm.mg/article/11190547",
+   "title": "日本製造工藝進駐中山商圈!鎌倉襯衫台北專門店迎開幕 推限定襯衫與訂製體驗",
+   "source": "風傳媒",
+   "published_at": "2026-12-14T00:00:00+08:00",
+   "event_key": "archive:d18f4fed3b39dc3c",
+   "primary": true,
+   "summary": "來自日本的高品質襯衫品牌 Maker's Shirt Kamakura 台灣鎌倉襯衫,宣布台北專門店正式開幕,目前已展開試營運。全新門市坐落於中山商圈,延續品牌對日本製造工藝與高品質服裝的堅持,以更完整的商品系列與細緻的服務體驗,為台灣消費者帶來兼具質感、舒適與實穿性的日常衣著提案。為慶祝台北專門店正式開幕,Maker",
    "date_only": true
   },
   {
@@ -832,7 +836,7 @@
    "title": "冰雪为媒促消费 商圈福利再“加码”",
    "source": "人民网",
    "published_at": "2026-12-13T03:00:10+08:00",
-   "event_key": "art:25cbefa6a6f26dc35fc03f90e7a0be2d68137260f6f030a16ad231cb1a00b002",
+   "event_key": "archive:aa43744c1c934891",
    "primary": true,
    "summary": "本文转自:乌鲁木齐晚报落雪时节的乌鲁木齐,商圈内外已是一派热闹景象。第二十四届乌鲁木齐丝绸之路冰雪风情节启幕,恰逢中小学迎来雪假,各大商场、超市、餐饮企业集中推出促消费活动,从12月1日延续至12月31日,涵盖百货、生鲜、餐饮和亲子体验等多个领域。商圈变身冬日“遛娃场”乌鲁木齐中小学生雪假,叠加前后 ...",
    "date_only": true
@@ -931,15 +935,9 @@
    "title": "台.北.新.餐.廳-私廚轉攻精品牛肉麵館晴光商圈川生渝味好吃不只牛肉麵- 專題周報- 工商時報",
    "source": "中時新聞網",
    "published_at": "2026-12-12T04:10:00+08:00",
-   "event_key": "art:282f19b082c2082932d95285942a50b25092c50b7b9425416bd9a16162baa907",
-   "primary": false,
+   "event_key": "archive:25549e808546410a",
+   "primary": true,
    "summary": "「川生渝味」的店裝簡約雅致,且不像一般小吃店吵雜。圖/姚舜「蟲草鮮雞湯」用老母雞熬出鮮醇湯底,再加入蟲草、花枝、干貝與白菇,有時還會加入銀杏,湯清味鮮、甘潤順口。圖/姚舜「川生渝味經典牛肉麵」內的牛肋條,筋膜與油脂較多,小火慢燉後油脂融化、筋膜轉為軟嫩膠質,湯汁也會更濃郁。圖/姚舜「川生渝味經典牛肉 ...",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "晴光商圈"
-   ],
    "date_only": true
   },
   {
@@ -976,15 +974,9 @@
    "title": "私廚轉攻精品牛肉麵館 晴光商圈川生渝味好吃不只牛肉麵",
    "source": "工商時報",
    "published_at": "2026-12-12T00:00:00+08:00",
-   "event_key": "art:282f19b082c2082932d95285942a50b25092c50b7b9425416bd9a16162baa907",
-   "primary": true,
+   "event_key": "archive:25549e808546410a",
+   "primary": false,
    "summary": "「川生渝味」的店裝簡約雅致,且不像一般小吃店吵雜。圖/姚舜「蟲草鮮雞湯」用老母雞熬出鮮醇湯底,再加入蟲草、花枝、干貝與白菇,有時還會加入銀杏,湯清味鮮、甘潤順口。圖/姚舜「川生渝味經典牛肉麵」內的牛肋條,筋膜與油脂較多,小火慢燉後油脂融化、筋膜轉為軟嫩膠質,湯汁也會更濃郁。圖/姚舜「川生渝味經典牛肉 ...",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "晴光商圈"
-   ],
    "date_only": true
   }
  ]
