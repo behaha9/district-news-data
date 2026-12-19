@@ -1,10 +1,26 @@
 {
- "fetched_at": "2026-12-19T07:17:18+08:00",
- "generated_at": "2026-12-19T07:17:18+08:00",
+ "fetched_at": "2026-12-19T08:43:35+08:00",
+ "generated_at": "2026-12-19T08:43:34+08:00",
  "window": "7d",
  "event_count": 68,
- "article_count": 97,
+ "article_count": 100,
  "items": [
+  {
+   "url": "https://house.udn.com/house/story/123590/9949227",
+   "title": "蘆洲光華商圈發展成熟| 區域觀測站",
+   "source": "udn房地產",
+   "published_at": "2026-12-19T02:17:00+08:00",
+   "event_key": "art:d80c8736958c72098d7f9b1550fc11b884edefaa44d5f83d62f1d7a0e3d6faed",
+   "primary": true
+  },
+  {
+   "url": "https://money.udn.com/money/story/5930/9949227",
+   "title": "蘆洲光華商圈 發展成熟",
+   "source": "經濟日報",
+   "published_at": "2026-12-19T00:00:00+08:00",
+   "event_key": "art:d80c8736958c72098d7f9b1550fc11b884edefaa44d5f83d62f1d7a0e3d6faed",
+   "primary": false
+  },
   {
    "url": "https://tw.news.yahoo.com/%E8%94%A3%E8%90%AC%E5%AE%89%E5%87%BA%E5%B8%AD%E6%9D%B1%E5%8D%80%E5%95%86%E5%9C%88%E6%B4%BB%E5%8B%95%E9%BB%9E%E7%87%88-%E5%8F%97%E8%A8%AA%E5%9B%9E%E6%87%89%E6%99%82%E4%BA%8B-%E5%9C%96-122337325.html",
    "title": "蔣萬安出席東區商圈活動點燈 受訪回應時事 (圖)",
@@ -98,11 +114,11 @@
    "primary": false
   },
   {
-   "url": "https://n.yam.com/Article/20261218673974",
+   "url": "https://focus.586.com.tw/2026/12/18/p416270/",
    "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
-   "source": "蕃新聞",
+   "source": "焦點時報",
    "published_at": "2026-12-18T10:41:00+08:00",
-   "event_key": "art:479083cee9ae32d8ed5af2ab703ef46101006e8786d2e42291c1d24e296a03cf",
+   "event_key": "art:ca1f7192536425298fa332e3cc58dee030d04bc0589bc145229594f97f0a0e6d",
    "primary": true,
    "cities": [
     "台中市"
@@ -112,14 +128,18 @@
    ]
   },
   {
-   "url": "https://money.udn.com/money/story/5930/9949227",
-   "title": "蘆洲光華商圈 發展成熟",
-   "source": "經濟日報",
-   "published_at": "2026-12-18T10:00:00+08:00",
-   "event_key": "art:fe9ec7f388fb9d3c17792ba3d251af8246ca6ee110474d38ca1b77fd857fc314",
-   "primary": true,
-   "summary": "信義房屋蘆洲光華店主任陳永濬表示,光華商圈為新北市早期發展成熟的住宅區域,地理位置剛好座落在重劃區及舊商圈的交會處,新舊並陳是一大特色。其中,光華路介於中正路及長榮路交界,毗鄰百年大廟蘆洲湧蓮寺,圍繞信仰中心的繁華香火,附近也發展出深具歷史的商圈,早有早市、晚有夜市,攤商雲集、充滿生活氣息。",
-   "date_only": true
+   "url": "https://n.yam.com/Article/20261218673974",
+   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
+   "source": "蕃新聞",
+   "published_at": "2026-12-18T10:41:00+08:00",
+   "event_key": "art:ca1f7192536425298fa332e3cc58dee030d04bc0589bc145229594f97f0a0e6d",
+   "primary": false,
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ]
   },
   {
    "url": "https://www.tcpttw.com/article/r0G2uPsXz2",
@@ -167,7 +187,7 @@
    "source": "金門日報",
    "published_at": "2026-12-18T00:07:00+08:00",
    "event_key": "art:b8bc7d9e6a13db515cb94fc4d99a41c2492fcfa158668f33fafa01472575567d",
-   "primary": true
+   "primary": false
   },
   {
    "url": "https://www.kmdn.gov.tw/1117/1271/1272/592622/",
@@ -175,7 +195,7 @@
    "source": "金門日報",
    "published_at": "2026-12-18T00:01:00+08:00",
    "event_key": "art:b8bc7d9e6a13db515cb94fc4d99a41c2492fcfa158668f33fafa01472575567d",
-   "primary": false
+   "primary": true
   },
   {
    "url": "https://n.yam.com/Article/20261218523003",
@@ -193,7 +213,7 @@
    "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
    "source": "蕃新聞・地方",
    "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:479083cee9ae32d8ed5af2ab703ef46101006e8786d2e42291c1d24e296a03cf",
+   "event_key": "art:ca1f7192536425298fa332e3cc58dee030d04bc0589bc145229594f97f0a0e6d",
    "primary": false,
    "cities": [
     "台中市"
@@ -203,19 +223,19 @@
    ]
   },
   {
-   "url": "https://tw.news.yahoo.com/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6-%E7%94%A8%E7%94%9C%E9%BB%9E%E6%89%93%E9%80%A0%E5%B0%88%E5%B1%AC%E5%8F%B0%E7%81%A3%E8%81%96%E8%AA%95%E5%91%B3-145040204.html",
-   "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
-   "source": "Yahoo新聞",
-   "published_at": "2026-12-17T22:50:00+08:00",
-   "event_key": "art:f65b4e146fd57e0bcb2e89e111fab28a41c58b931841f811193ca94b8f9ba503",
-   "primary": true
-  },
-  {
    "url": "https://innews.com.tw/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D%EF%BC%81%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6%E3%80%81%E7%94%A8%E7%94%9C/",
    "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
    "source": "引新聞",
    "published_at": "2026-12-17T22:50:00+08:00",
-   "event_key": "art:f65b4e146fd57e0bcb2e89e111fab28a41c58b931841f811193ca94b8f9ba503",
+   "event_key": "art:57d00e0bffc195b6e20adf443c1a8502b36bb23f2595360b1619bc467dbc9e09",
+   "primary": true
+  },
+  {
+   "url": "https://tw.news.yahoo.com/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6-%E7%94%A8%E7%94%9C%E9%BB%9E%E6%89%93%E9%80%A0%E5%B0%88%E5%B1%AC%E5%8F%B0%E7%81%A3%E8%81%96%E8%AA%95%E5%91%B3-145040204.html",
+   "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
+   "source": "Yahoo新聞",
+   "published_at": "2026-12-17T22:50:00+08:00",
+   "event_key": "art:57d00e0bffc195b6e20adf443c1a8502b36bb23f2595360b1619bc467dbc9e09",
    "primary": false
   },
   {
@@ -243,7 +263,9 @@
    "source": "Yahoo新聞",
    "published_at": "2026-12-17T20:37:00+08:00",
    "event_key": "art:f4c0c359c45bc59078158394e20075399f0a09099af59bc39d6af1152cbb9dc0",
-   "primary": false
+   "primary": false,
+   "summary": "台北市今(17)日發生一起墜樓意外,晚間7時許南西商圈南京西路與赤峰街口,一名10歲男童被發現倒臥地面多處外傷,消防局獲報立刻派遣人車趕赴現場,救護人員抵達時男子已無呼吸心跳,緊急送往馬偕醫院搶救仍宣告不治,轄區警方封鎖現場進行採證,初步了解男童疑因與家人爭吵從8樓墜落至地面,後續將報請地檢署相驗釐清死因。",
+   "date_only": true
   },
   {
    "url": "https://www.storm.mg/article/11192054",
@@ -255,11 +277,13 @@
   },
   {
    "url": "https://ctinews.com/news/items/4bnbgJBEWP",
-   "title": "影/北市南西商圈男童高樓墜落 無生命跡象送醫不治",
+   "title": "北市南西商圈男童高樓墜落 無生命跡象送醫不治",
    "source": "中天新聞網",
-   "published_at": "2026-12-17T20:34:00+08:00",
+   "published_at": "2026-12-17T20:35:00+08:00",
    "event_key": "art:f4c0c359c45bc59078158394e20075399f0a09099af59bc39d6af1152cbb9dc0",
-   "primary": true
+   "primary": true,
+   "summary": "台北市今(17)日發生一起墜樓意外,晚間7時許南西商圈南京西路與赤峰街口,一名10歲男童被發現倒臥地面多處外傷,消防局獲報立刻派遣人車趕赴現場,救護人員抵達時男子已無呼吸心跳,緊急送往馬偕醫院搶救仍宣告不治,轄區警方封鎖現場進行採證,初步了解男童疑因與家人爭吵從8樓墜落至地面,後續將報請地檢署相驗釐清死因。",
+   "date_only": true
   },
   {
    "url": "https://www.sohu.com/a/1115957797_122921843",
@@ -372,11 +396,8 @@
    "title": "投書/從生活需求重建桃園舊城經濟:超越狹義商圈的再生思維",
    "source": "桃園電子報",
    "published_at": "2026-12-17T13:00:00+08:00",
-   "event_key": "art:f5ff7ab6dc3d7f275e5fe4babf56311c439380cd99f70ef0596dee539b9645aa",
-   "primary": true,
-   "cities": [
-    "桃園市"
-   ]
+   "event_key": "archive:f55f4eaebcbea585",
+   "primary": true
   },
   {
    "url": "https://www.taichung.gov.tw/8868/8872/9962/3433774",
@@ -433,7 +454,7 @@
    "title": "府中商圈沒落牛肉燴飯55元...50年金扶輪宣布熄燈隔壁鐵板燒也撐不住- 生活",
    "source": "中時新聞網",
    "published_at": "2026-12-17T03:32:00+08:00",
-   "event_key": "art:d80569a1f7c9ee504c445f510db51aaafbc07ea5c749b3fa018d61137c0b5fee",
+   "event_key": "archive:d5dc607317e67f5a",
    "primary": true
   },
   {
@@ -449,7 +470,7 @@
    "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
    "source": "蕃新聞・生活",
    "published_at": "2026-12-17T00:00:00+08:00",
-   "event_key": "art:f65b4e146fd57e0bcb2e89e111fab28a41c58b931841f811193ca94b8f9ba503",
+   "event_key": "art:57d00e0bffc195b6e20adf443c1a8502b36bb23f2595360b1619bc467dbc9e09",
    "primary": false
   },
   {
@@ -457,7 +478,7 @@
    "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
    "source": "蕃新聞・生活",
    "published_at": "2026-12-17T00:00:00+08:00",
-   "event_key": "art:f65b4e146fd57e0bcb2e89e111fab28a41c58b931841f811193ca94b8f9ba503",
+   "event_key": "art:57d00e0bffc195b6e20adf443c1a8502b36bb23f2595360b1619bc467dbc9e09",
    "primary": false
   },
   {
@@ -497,11 +518,8 @@
    "title": "當百年老街遇上實境解謎:雲林土庫如何用一場遊戲,重新定義小鎮觀光?",
    "source": "上下游",
    "published_at": "2026-12-16T22:44:00+08:00",
-   "event_key": "art:07f11ce8904b7864e5a1fc77ca7c22f5f58e52a512f506782382dd994e22efe5",
-   "primary": true,
-   "cities": [
-    "雲林縣"
-   ]
+   "event_key": "archive:7a161ac9b57ca9eb",
+   "primary": true
   },
   {
    "url": "https://tw.news.yahoo.com/%E8%87%BA%E4%B8%AD%E8%80%B6%E8%AA%95%E5%A4%A7%E7%A6%AE%E7%99%BE%E8%90%AC-%E9%80%B1%E6%97%A5%E5%95%86%E5%9C%88%E6%AD%A1%E5%BA%A6%E5%98%89%E5%B9%B4%E8%8F%AF-120602805.html",
@@ -514,12 +532,22 @@
    "date_only": true
   },
   {
+   "url": "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E5%BA%9C%E4%B8%AD%E5%95%86%E5%9C%88%E6%B2%92%E8%90%BD-%E7%89%9B%E8%82%89%E7%87%B4%E9%A3%AF55%E5%85%83-50%E5%B9%B4%E9%87%91%E6%89%B6%E8%BC%AA%E5%AE%A3%E5%B8%83%E7%86%84%E7%87%88-%E9%9A%94%E5%A3%81%E9%90%B5%E6%9D%BF%E7%87%92%E4%B9%9F%E6%92%90%E4%B8%8D%E4%BD%8F/ar-AA2jHQTi",
+   "title": "府中商圈沒落 牛肉燴飯55元 50年金扶輪宣布熄燈 隔壁鐵板燒也撐不住",
+   "source": "中時新聞網",
+   "published_at": "2026-12-16T19:32:14+08:00",
+   "event_key": "art:29c8fb28ca37ff387aa0c86429110e580a06a843702d9dcb818f9dd319ea17d7",
+   "primary": true,
+   "summary": "府中商圈過往是板橋人潮最多的商圈之一,但近年來衰退速度極快,許多店家先後宣布結束營業。近日開業50年的金扶輪燴飯宣布即將熄燈,隔壁的金扶輪鐵板燒則表示,自己也撐不了多久,讓許多老饕錯愕不已。",
+   "date_only": true
+  },
+  {
    "url": "https://www.msn.com/zh-tw/news/living/%E5%BA%9C%E4%B8%AD%E5%95%86%E5%9C%88%E6%B2%92%E8%90%BD-%E7%89%9B%E8%82%89%E7%87%B4%E9%A3%AF55%E5%85%83-50%E5%B9%B4%E9%87%91%E6%89%B6%E8%BC%AA%E5%AE%A3%E5%B8%83%E7%86%84%E7%87%88-%E9%9A%94%E5%A3%81%E9%90%B5%E6%9D%BF%E7%87%92%E4%B9%9F%E6%92%90%E4%B8%8D%E4%BD%8F/ar-AA2jHQTi",
    "title": "府中商圈沒落 牛肉燴飯55元 50年金扶輪宣布熄燈 隔壁鐵板燒也撐不住",
    "source": "中時新聞網",
    "published_at": "2026-12-16T19:32:14+08:00",
-   "event_key": "archive:b9d7326f27c424c",
-   "primary": true,
+   "event_key": "art:29c8fb28ca37ff387aa0c86429110e580a06a843702d9dcb818f9dd319ea17d7",
+   "primary": false,
    "summary": "府中商圈過往是板橋人潮最多的商圈之一,但近年來衰退速度極快,許多店家先後宣布結束營業。近日開業50年的金扶輪燴飯宣布即將熄燈,隔壁的金扶輪鐵板燒則表示,自己也撐不了多久,讓許多老饕錯愕不已。",
    "date_only": true
   },
