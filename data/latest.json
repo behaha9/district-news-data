@@ -1,19 +1,75 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T12:18:31+08:00",
+ "generated_at": "2026-12-19T16:51:43+08:00",
  "items": [
+  {
+   "id": "20261219-yilan-shennong-arcade",
+   "title": "宜蘭神農商圈騎樓攤販頻遭檢舉，民代籲修法納管，縣府稱保障行人通行",
+   "summary": "神農商圈部分店家在騎樓擺攤頻遭檢舉，議長與民代建議修訂攤販自治條例並研擬騎樓自治條例，縣府表示將在保障行人通行前提下處理。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-19T15:06:00+08:00",
+   "cities": [
+    "宜蘭縣"
+   ],
+   "districts": [
+    {
+     "name": "神農商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "神農商圈為115年補助名單，騎樓攤販納管修法可能影響商圈環境與經營，可留意後續動向。",
+   "sources": [
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/Yilan/breakingnews/5677865",
+     "published_at": "2026-12-19T15:06:00+08:00"
+    },
+    {
+     "outlet": "公視新聞網",
+     "url": "https://news.pts.org.tw/article/840721",
+     "published_at": "2026-12-19T13:20:00+08:00"
+    }
+   ],
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/19/5677865_1_1.jpg"
+  },
+  {
+   "id": "20261219-kaohsiung-xiong-hao-guang",
+   "title": "高雄「雄好逛」串聯30大商圈，推動觀光消費",
+   "summary": "報導指高雄推出「雄好逛」，串聯30大商圈以活絡庶民經濟、帶動觀光消費（依標題整理）。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-19T13:59:00+08:00",
+   "cities": [
+    "高雄市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "波新聞",
+     "url": "https://www.bo6s.com.tw/news_detail.php?NewsID=120129",
+     "published_at": "2026-12-19T13:59:00+08:00"
+    }
+   ],
+   "image": "https://www.bo6s.com.tw/images/newsimg/small/20261219135938.jpg"
+  },
   {
    "id": "20261219-miaoli-lantern-stamp",
    "title": "苗栗台灣燈會串聯8大商圈推出集章活動，明年1月16日起辦理",
    "summary": "苗栗縣政府為2027台灣燈會推出「集章遊苗栗」，串聯全縣八大商圈、約200家合作店家，明年1月16日至3月7日消費集章有機會獲得小物。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-19T11:19:00+08:00",
+   "published_at": "2026-12-19T12:52:00+08:00",
    "cities": [
     "苗栗縣"
    ],
    "districts": [],
    "sources": [
+    {
+     "outlet": "視傳媒",
+     "url": "https://nvns.net/news_view.php?new_sn=153538&new_csn=1467",
+     "published_at": "2026-12-19T12:52:00+08:00"
+    },
     {
      "outlet": "中時新聞網",
      "url": "https://www.chinatimes.com/realtimenews/20261219001575-260405",
@@ -25,7 +81,29 @@
      "published_at": "2026-12-19T00:00:00+08:00"
     }
    ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-19/1600/20261219001588.jpg"
+   "image": "https://uploads.posu.tw/73/738/b2026121912500190.jpg"
+  },
+  {
+   "id": "20261219-chifeng-rent",
+   "title": "赤峰商圈房租上漲，業者苦撐",
+   "summary": "台視「熱線追蹤」報導赤峰商圈房租飆漲，業者經營辛苦（影音報導，依標題整理）。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-19T11:21:00+08:00",
+   "cities": [],
+   "districts": [
+    {
+     "name": "赤峰商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "台視新聞",
+     "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=962664&sid=222",
+     "published_at": "2026-12-19T11:21:00+08:00"
+    }
+   ]
   },
   {
    "id": "20261219-shenkeng-feast",
@@ -75,6 +153,11 @@
      "outlet": "蕃新聞",
      "url": "https://n.yam.com/Article/20261219449720",
      "published_at": "2026-12-19T09:48:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261219930406",
+     "published_at": "2026-12-19T09:15:00+08:00"
     },
     {
      "outlet": "LIFE 生活網",
@@ -799,6 +882,36 @@
    "image": "https://ni.yam.com/20261205/yunlin-cover-261205055859184-74a858d5bee38293.webp"
   },
   {
+   "id": "20261220-taichung-caowudao-carnival",
+   "title": "台中商圈嘉年華12/20在草悟道登場，市府攜手商圈總會共度耶誕",
+   "summary": "報導指台中市政府與台中市商圈總會將於12月20日在草悟道舉辦「2026台中商圈嘉年華」，首度集結全市商圈，並結合購物節抽獎。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-17T13:34:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    {
+     "name": "草悟道商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "行銷人",
+     "url": "https://www.marketersgo.com/%E5%AA%92%E9%AB%94%E6%96%B0%E8%81%9E/202612/%E5%8F%B0%E4%B8%AD%E8%B3%BC%E7%89%A9%E7%AF%80%E6%9C%88%E6%9C%88%E6%8A%BD%E7%99%BE%E8%90%AC%E3%80%8012%E6%9C%8820%E6%97%A5%E8%8D%89%E6%82%9F%E9%81%93%E5%95%86%E5%9C%88%E5%98%89%E5%B9%B4",
+     "published_at": "2026-12-17T13:34:00+08:00"
+    },
+    {
+     "outlet": "報新聞",
+     "url": "https://www.contentplatform.info/articles/624332/%E5%8F%B0%E4%B8%AD%E8%B3%BC%E7%89%A9%E7%AF%80%E6%9C%88%E6%9C%88%E6%8A%BD%E7%99%BE%E8%90%AC%E3%80%8012%E6%9C%8820%E6%97%A5%E8%8D%89%E6%82%9F%E9%81%93%E5%95%86%E5%9C%88%E5%98%89%E5%B9%B4%E8%8F%AF/",
+     "published_at": "2026-12-17T13:27:00+08:00"
+    }
+   ],
+   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/17122928/taichung-cover-261217042925833.jpeg"
+  },
+  {
    "id": "20261216-xinhua-newyear-street",
    "title": "台南新化年貨大街明年1/29登場，邀民眾逛老街迎新春",
    "summary": "第16屆新化年貨大街將於2027年1月29日至2月4日在新化老街登場，台南市長黃偉哲邀請民眾逛老街迎新春。",
@@ -862,31 +975,6 @@
     }
    ],
    "image": "https://ni.yam.com/20261217/tainan-cover-261217044451307-3945835f9a057000.webp"
-  },
-  {
-   "id": "20261220-taichung-caowudao-carnival",
-   "title": "台中商圈嘉年華12/20在草悟道登場，市府攜手商圈總會共度耶誕",
-   "summary": "報導指台中市政府與台中市商圈總會將於12月20日在草悟道舉辦「2026台中商圈嘉年華」，首度集結全市商圈，並結合購物節抽獎。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-17T13:27:00+08:00",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    {
-     "name": "草悟道商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "報新聞",
-     "url": "https://www.contentplatform.info/articles/624332/%E5%8F%B0%E4%B8%AD%E8%B3%BC%E7%89%A9%E7%AF%80%E6%9C%88%E6%9C%88%E6%8A%BD%E7%99%BE%E8%90%AC%E3%80%8012%E6%9C%8820%E6%97%A5%E8%8D%89%E6%82%9F%E9%81%93%E5%95%86%E5%9C%88%E5%98%89%E5%B9%B4%E8%8F%AF/",
-     "published_at": "2026-12-17T13:27:00+08:00"
-    }
-   ],
-   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/17122928/taichung-cover-261217042925833.jpeg"
   },
   {
    "id": "20261217-taoyuan-oldtown-oped",
@@ -3274,108 +3362,6 @@
    ],
    "admin_note": "條通商圈為115年補助名單，條通祭舉辦情形可能可作為執行佐證參考。",
    "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/05200032/73334a-20261205142614398-1-1024x683.jpg"
-  },
-  {
-   "id": "20261205-gimme-xinyi",
-   "title": "欣食旅新品牌「GIMME」進軍信義商圈，主打輕社交餐飲",
-   "summary": "報導指欣食旅推出新品牌GIMME進軍信義商圈，提供地中海小盤菜與台灣烏龍茶創意調酒。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-05T15:30:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "信義商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "LINE TODAY",
-     "url": "https://today.line.me/tw/v3/posts/list/article/BEmXJkz",
-     "published_at": "2026-12-05T15:30:00+08:00"
-    }
-   ],
-   "image": "https://today-obs.line-scdn.net/0hB_xR-uIgHXBFKwHixkxiJ319EQF2TQd5Z0VRF2Z8RUVtBwggLB1OEzctQVw4SQ4jZUUAQWYuREc9Hw92KQ/w1200"
-  },
-  {
-   "id": "20261204-baishatun-sanxia-oldstreet",
-   "title": "白沙屯媽祖連3天贊境三峽鶯歌，鑾轎走進三峽老街",
-   "summary": "報導指苗栗白沙屯媽祖12/4至12/6到新北三峽、鶯歌贊境，粉紅超跑走進老街，信眾人潮擠滿街道。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-05T14:51:00+08:00",
-   "cities": [
-    "新北市"
-   ],
-   "districts": [
-    {
-     "name": "三峽民權老街商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "中天新聞網",
-     "url": "https://ctinews.com/news/items/GVxoMDKQW8",
-     "published_at": "2026-12-05T14:51:00+08:00"
-    },
-    {
-     "outlet": "ETtoday新聞雲",
-     "url": "https://www.ettoday.net/news/20261205/3283619.htm",
-     "published_at": "2026-12-05T13:52:00+08:00"
-    },
-    {
-     "outlet": "TEEPR 亮新聞",
-     "url": "https://www.teepr.com/1963336/teepr/%E7%99%BD%E6%B2%99%E5%B1%AF%E5%AA%BD%E7%A5%96%E7%9B%B4%E6%92%AD/",
-     "published_at": "2026-12-05T09:32:00+08:00"
-    },
-    {
-     "outlet": "ETtoday新聞雲（MSN）",
-     "url": "https://www.msn.com/zh-tw/travel/%E4%B8%80%E8%88%AC/live-%E7%B2%89%E7%B4%85%E8%B6%85%E8%B7%91-%E8%B4%8A%E5%A2%83%E6%96%B0%E5%8C%97d2-%E5%B0%87%E8%B5%B0%E9%80%B2%E4%B8%89%E5%B3%BD%E8%80%81%E8%A1%97/ar-AA2iUwlr",
-     "published_at": "2026-12-05T00:00:00+08:00"
-    },
-    {
-     "outlet": "中天新聞網",
-     "url": "https://ctinews.com/news/items/BexXQDw7nb",
-     "published_at": "2026-12-04T16:56:00+08:00"
-    }
-   ],
-   "admin_note": "三峽民權老街商圈為115年補助名單，遶境帶來人潮，可留意商圈活動成效與交通安排。",
-   "image": "https://cdn2.ettoday.net/images/9045/e9045585.jpg"
-  },
-  {
-   "id": "20261203-guguan-shopping-festival",
-   "title": "台中購物節谷關場登場，谷關商圈活動延續至明年3月底",
-   "summary": "台中市政府12月5日於和平區谷關舉辦台中購物節活動，鼓勵遊客泡湯遊山城；報導指商圈活動延續至明年3月底。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-05T13:52:00+08:00",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    {
-     "name": "谷關商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "谷關商圈為115年補助名單，相關活動可能可作為執行佐證參考。",
-   "sources": [
-    {
-     "outlet": "PChome Online 新聞",
-     "url": "https://news.pchome.com.tw/living/m00363/20261205/index-79647662066349363009.html",
-     "published_at": "2026-12-05T13:52:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261203291403",
-     "published_at": "2026-12-03T13:14:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261203/taichung-3424730-1-2df708ea39e5ad6b.webp"
   }
  ],
  "discussions": []
