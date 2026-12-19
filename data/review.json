@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-19T16:51:50+08:00",
+ "updated_at": "2026-12-20T07:18:42+08:00",
  "reviewed": {
   "http://ah.people.com.cn/BIG5/n2/2026/1216/c374164-41780967.html": {
    "decision": "hidden",
@@ -62,6 +62,11 @@
    "item": "20261217-yizhong-sidewalk-works",
    "at": "2026-12-19"
   },
+  "https://g18.village.tw/uninews_view.php?new_sn=153538&lang=TS": {
+   "decision": "kept",
+   "item": "20261219-miaoli-lantern-stamp",
+   "at": "2026-12-20"
+  },
   "https://house.ettoday.net/news/3286136": {
    "decision": "hidden",
    "reason": "房地產",
@@ -121,11 +126,6 @@
    "decision": "hidden",
    "reason": "業配遊記",
    "at": "2026-12-18"
-  },
-  "https://money.udn.com/money/story/5930/9921009": {
-   "decision": "hidden",
-   "reason": "房地產",
-   "at": "2026-12-05"
   },
   "https://money.udn.com/money/story/5930/9935266": {
    "decision": "hidden",
@@ -566,11 +566,6 @@
    "decision": "hidden",
    "reason": "非商圈",
    "at": "2026-12-12"
-  },
-  "https://www.ftvnews.com.tw/news/detail/2026C04W0295": {
-   "decision": "hidden",
-   "reason": "業配遊記",
-   "at": "2026-12-05"
   },
   "https://www.ftvnews.com.tw/news/detail/2026C08I16M1": {
    "decision": "hidden",
