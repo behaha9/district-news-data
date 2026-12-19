@@ -1,10 +1,38 @@
 {
- "fetched_at": "2026-12-19T13:29:59+08:00",
- "generated_at": "2026-12-19T13:29:58+08:00",
+ "fetched_at": "2026-12-19T16:50:09+08:00",
+ "generated_at": "2026-12-19T16:50:09+08:00",
  "window": "7d",
- "event_count": 74,
- "article_count": 108,
+ "event_count": 76,
+ "article_count": 111,
  "items": [
+  {
+   "url": "https://news.pts.org.tw/article/840721",
+   "title": "民代籲納管神農商圈騎樓攤販 宜縣府:保障行人通行前提修法",
+   "source": "公視新聞網",
+   "published_at": "2026-12-19T13:43:30+08:00",
+   "event_key": "art:6c4a18c35a0c89eab8a32970fcc9437a36273594d7fe20e4c70427fa11c25b4f",
+   "primary": true,
+   "summary": "宜蘭縣神農商圈是宜蘭市核心區域,知名店家林立,但部分店家選擇在騎樓擺攤,近期更頻繁被檢舉。有民代就建議縣府,應透過修法及制定相關法規,將騎樓攤販納管;縣政府則回應,會在保障行人通行權益的前提下,完成修法。"
+  },
+  {
+   "url": "https://nvns.net/news_view.php?new_sn=153538&new_csn=1467",
+   "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票",
+   "source": "視傳媒",
+   "published_at": "2026-12-19T12:52:00+08:00",
+   "event_key": "art:4b950e2afebc8b2993dfab4053cead9d1d92e97e3c48e3a64bf2b2aab3c1cef6",
+   "primary": true,
+   "cities": [
+    "苗栗縣"
+   ]
+  },
+  {
+   "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=962664&sid=222",
+   "title": "熱線追蹤-赤峰商圈 房租飆漲業者苦撐",
+   "source": "台視全球資訊網",
+   "published_at": "2026-12-19T11:21:00+08:00",
+   "event_key": "art:ff1fb5861c55fbfa008b2f1f59d789c7b3fa61cb0902aec1d0a54c87cf693166",
+   "primary": true
+  },
   {
    "url": "https://www.chinatimes.com/realtimenews/20261219001575-260405",
    "title": "台灣燈會重返苗栗!集齊8大商圈限定小物 拼出隱藏驚喜",
@@ -82,16 +110,6 @@
    "primary": false
   },
   {
-   "url": "https://news.pts.org.tw/article/840721",
-   "title": "民代籲納管神農商圈騎樓攤販 宜縣府:保障行人通行前提修法",
-   "source": "公視新聞網 PNN",
-   "published_at": "2026-12-18T23:22:00+08:00",
-   "event_key": "art:6c4a18c35a0c89eab8a32970fcc9437a36273594d7fe20e4c70427fa11c25b4f",
-   "primary": true,
-   "summary": "即便騎樓擺攤已留行人通道,攤位也非固定式,但根據《道交條例》規定,違規在騎樓擺攤,可罰1200元到2400元罰鍰,燒仙草店家無奈說,只要被開單,等於當天要多賣70碗才回本,收入大受影響。",
-   "date_only": true
-  },
-  {
    "url": "https://tw.news.yahoo.com/%E8%94%A3%E8%90%AC%E5%AE%89%E5%87%BA%E5%B8%AD%E6%9D%B1%E5%8D%80%E5%95%86%E5%9C%88%E6%B4%BB%E5%8B%95%E9%BB%9E%E7%87%88-%E5%8F%97%E8%A8%AA%E5%9B%9E%E6%87%89%E6%99%82%E4%BA%8B-%E5%9C%96-122337325.html",
    "title": "蔣萬安出席東區商圈活動點燈 受訪回應時事 (圖)",
    "source": "Yahoo新聞",
@@ -123,11 +141,8 @@
    "title": "2027台灣燈會在苗栗!逛八大商圈集章抽iPhone、送機票",
    "source": "Yahoo新聞",
    "published_at": "2026-12-18T19:29:00+08:00",
-   "event_key": "art:1902264a2e54c8bc4b921ad7ddcb2e18d833765445c485dea20d46e509e4b739",
-   "primary": true,
-   "cities": [
-    "苗栗縣"
-   ]
+   "event_key": "archive:ab5db47b6a842224",
+   "primary": true
   },
   {
    "url": "https://www.wealth.com.tw/articles/7c0283ba-9b75-4d23-921b-ebd8fe114adb",
@@ -289,11 +304,8 @@
    "title": "2027台灣燈會在苗栗!逛八大商圈集章抽iPhone、送機票",
    "source": "蕃新聞・生活",
    "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:1902264a2e54c8bc4b921ad7ddcb2e18d833765445c485dea20d46e509e4b739",
-   "primary": false,
-   "cities": [
-    "苗栗縣"
-   ]
+   "event_key": "archive:ab5db47b6a842224",
+   "primary": false
   },
   {
    "url": "https://n.yam.com/Article/20261218602660",
@@ -346,8 +358,8 @@
    "title": "北市南西商圈男童高樓墜落 無生命跡象送醫搶救",
    "source": "Yahoo新聞",
    "published_at": "2026-12-17T20:37:00+08:00",
-   "event_key": "archive:b02c96552599cd50",
-   "primary": true,
+   "event_key": "art:f4c0c359c45bc59078158394e20075399f0a09099af59bc39d6af1152cbb9dc0",
+   "primary": false,
    "summary": "台北市今(17)日發生一起墜樓意外,晚間7時許南西商圈南京西路與赤峰街口,一名10歲男童被發現倒臥地面多處外傷,消防局獲報立刻派遣人車趕赴現場,救護人員抵達時男子已無呼吸心跳,緊急送往馬偕醫院搶救仍宣告不治,轄區警方封鎖現場進行採證,初步了解男童疑因與家人爭吵從8樓墜落至地面,後續將報請地檢署相驗釐清死因。",
    "date_only": true
   },
@@ -364,8 +376,8 @@
    "title": "北市南西商圈男童高樓墜落 無生命跡象送醫不治",
    "source": "中天新聞網",
    "published_at": "2026-12-17T20:35:00+08:00",
-   "event_key": "archive:b02c96552599cd50",
-   "primary": false,
+   "event_key": "art:f4c0c359c45bc59078158394e20075399f0a09099af59bc39d6af1152cbb9dc0",
+   "primary": true,
    "summary": "台北市今(17)日發生一起墜樓意外,晚間7時許南西商圈南京西路與赤峰街口,一名10歲男童被發現倒臥地面多處外傷,消防局獲報立刻派遣人車趕赴現場,救護人員抵達時男子已無呼吸心跳,緊急送往馬偕醫院搶救仍宣告不治,轄區警方封鎖現場進行採證,初步了解男童疑因與家人爭吵從8樓墜落至地面,後續將報請地檢署相驗釐清死因。",
    "date_only": true
   },
@@ -481,12 +493,23 @@
    "date_only": true
   },
   {
+   "url": "https://www.marketersgo.com/%E5%AA%92%E9%AB%94%E6%96%B0%E8%81%9E/202612/%E5%8F%B0%E4%B8%AD%E8%B3%BC%E7%89%A9%E7%AF%80%E6%9C%88%E6%9C%88%E6%8A%BD%E7%99%BE%E8%90%AC%E3%80%8012%E6%9C%8820%E6%97%A5%E8%8D%89%E6%82%9F%E9%81%93%E5%95%86%E5%9C%88%E5%98%89%E5%B9%B4%E8%8F%AF/",
+   "title": "台中購物節月月抽百萬 12月20日草悟道商圈嘉年華登場",
+   "source": "行銷人",
+   "published_at": "2026-12-17T13:34:00+08:00",
+   "event_key": "art:d9e1d6f627b8a014f886c9a39705d5cc65c551e97ccb0bd37d400a3f1ff5cda1",
+   "primary": true,
+   "cities": [
+    "台中市"
+   ]
+  },
+  {
    "url": "https://www.contentplatform.info/articles/624332/%E5%8F%B0%E4%B8%AD%E8%B3%BC%E7%89%A9%E7%AF%80%E6%9C%88%E6%9C%88%E6%8A%BD%E7%99%BE%E8%90%AC%E3%80%8012%E6%9C%8820%E6%97%A5%E8%8D%89%E6%82%9F%E9%81%93%E5%95%86%E5%9C%88%E5%98%89%E5%B9%B4%E8%8F%AF/",
    "title": "台中購物節月月抽百萬 12月20日草悟道商圈嘉年華登場",
    "source": "報新聞 Mega News",
    "published_at": "2026-12-17T13:27:00+08:00",
-   "event_key": "art:e83ff5a7b99fc01c39aed27347e3d24c1f4c72a80d423656987ebf4f1ce22779",
-   "primary": true,
+   "event_key": "art:d9e1d6f627b8a014f886c9a39705d5cc65c551e97ccb0bd37d400a3f1ff5cda1",
+   "primary": false,
    "cities": [
     "台中市"
    ]
