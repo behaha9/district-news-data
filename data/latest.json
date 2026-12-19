@@ -1,7 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T16:51:43+08:00",
+ "generated_at": "2026-12-19T20:50:13+08:00",
  "items": [
+  {
+   "id": "20261219-kaohsiung-xiong-hao-guang",
+   "title": "高雄「雄好逛」串聯30大商圈，推動觀光消費",
+   "summary": "報導指高雄推出「雄好逛」，串聯30大商圈以活絡庶民經濟、帶動觀光消費（依標題整理）。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-19T19:51:00+08:00",
+   "cities": [
+    "高雄市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "Yahoo奇摩新聞",
+     "url": "https://tw.news.yahoo.com/%E4%B8%B2%E8%81%AF30%E5%A4%A7%E5%95%86%E5%9C%88-2026%E7%A7%8B%E6%94%B6%E9%AB%98%E9%9B%84-%E9%9B%84%E5%A5%BD%E9%80%9B-%E9%A0%92%E7%8D%8E%E8%A1%A8%E6%8F%9A%E6%98%9F%E5%BA%97-%E5%85%B1%E5%89%B5%E5%9C%B0%E6%96%B9%E7%B6%93%E6%BF%9F%E6%A6%AE%E6%99%AF-115101016.html",
+     "published_at": "2026-12-19T19:51:00+08:00"
+    },
+    {
+     "outlet": "波新聞",
+     "url": "https://www.bo6s.com.tw/news_detail.php?NewsID=120129",
+     "published_at": "2026-12-19T13:59:00+08:00"
+    }
+   ],
+   "image": "https://media.zenfs.com/ko/newstaiwandigi_com_938/6ad96e444e75dec74e9b17109a9e8cd8.jpg_up.jpg"
+  },
   {
    "id": "20261219-yilan-shennong-arcade",
    "title": "宜蘭神農商圈騎樓攤販頻遭檢舉，民代籲修法納管，縣府稱保障行人通行",
@@ -34,24 +59,70 @@
    "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/19/5677865_1_1.jpg"
   },
   {
-   "id": "20261219-kaohsiung-xiong-hao-guang",
-   "title": "高雄「雄好逛」串聯30大商圈，推動觀光消費",
-   "summary": "報導指高雄推出「雄好逛」，串聯30大商圈以活絡庶民經濟、帶動觀光消費（依標題整理）。",
-   "category": "營運與政策",
+   "id": "20261218-east-district-sheep-night",
+   "title": "東區「奇幻尋羊夜」點燈儀式在瑠公公園登場，邀民眾走訪東區商圈",
+   "summary": "報導指東區商圈「東區奇幻尋羊夜」18日晚間在台北市大安區瑠公公園舉行點燈儀式，現場設置耶誕主題燈飾與互動體驗。",
+   "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-19T13:59:00+08:00",
+   "published_at": "2026-12-19T14:22:00+08:00",
    "cities": [
-    "高雄市"
+    "台北市"
    ],
-   "districts": [],
-   "sources": [
+   "districts": [
     {
-     "outlet": "波新聞",
-     "url": "https://www.bo6s.com.tw/news_detail.php?NewsID=120129",
-     "published_at": "2026-12-19T13:59:00+08:00"
+     "name": "東區商圈",
+     "priority": true
     }
    ],
-   "image": "https://www.bo6s.com.tw/images/newsimg/small/20261219135938.jpg"
+   "admin_note": "東區商圈為115年補助名單，點燈活動已公開辦理，可作為執行佐證參考。",
+   "sources": [
+    {
+     "outlet": "報新聞 Mega News",
+     "url": "https://www.contentplatform.info/articles/628334/%E6%9D%B1%E5%8D%80%E5%A5%87%E5%B9%BB%E5%B0%8B%E7%BE%8A%E5%A4%9C%E9%BB%9E%E7%87%88%E3%80%80%E4%BA%94%E5%A4%A7%E6%BD%AE%E7%BE%8A%E7%87%88%E9%A3%BE%E5%B1%95%E8%87%B32%E6%9C%8821%E6%97%A5/",
+     "published_at": "2026-12-19T14:22:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261219449720",
+     "published_at": "2026-12-19T09:48:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261219930406",
+     "published_at": "2026-12-19T09:15:00+08:00"
+    },
+    {
+     "outlet": "LIFE 生活網",
+     "url": "https://life.tw/article/%E6%9D%B1%E5%8D%80%E5%A5%87%E5%B9%BB%E5%B0%8B%E7%BE%8A%E5%A4%9C%E9%BB%9E%E7%87%88-%E8%94%A3%E8%90%AC%E5%AE%89%E6%8E%A8%E5%8B%95%E7%91%A0%E5%85%AC%E7%B6%A0%E5%BB%8A%E4%B8%B2%E8%81%AF%E5%95%86%E5%9C%88-3272881",
+     "published_at": "2026-12-19T09:07:00+08:00"
+    },
+    {
+     "outlet": "自立晚報",
+     "url": "https://www.idn.com.tw/news/news_content.aspx?artid=20261218carey100011",
+     "published_at": "2026-12-19T00:00:00+08:00"
+    },
+    {
+     "outlet": "上報",
+     "url": "https://www.upmedia.mg/tw/focus/comprehensive/277341",
+     "published_at": "2026-12-18T22:21:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E8%94%A3%E8%90%AC%E5%AE%89%E5%87%BA%E5%B8%AD%E6%9D%B1%E5%8D%80%E5%95%86%E5%9C%88%E6%B4%BB%E5%8B%95%E9%BB%9E%E7%87%88-%E5%8F%97%E8%A8%AA%E5%9B%9E%E6%87%89%E6%99%82%E4%BA%8B-%E5%9C%96-122337325.html",
+     "published_at": "2026-12-18T20:23:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7323/9949260",
+     "published_at": "2026-12-18T20:03:00+08:00"
+    },
+    {
+     "outlet": "臺北市政府",
+     "url": "https://www.gov.taipei/News_Content.aspx?n=2044902FC839D045&sms=72544237BBE4C5F6&s=49B29CC32A513B16",
+     "published_at": "2026-12-18T00:00:00+08:00"
+    }
+   ],
+   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/19121802/taipei-cover-261219041759378.jpeg"
   },
   {
    "id": "20261219-miaoli-lantern-stamp",
@@ -59,12 +130,17 @@
    "summary": "苗栗縣政府為2027台灣燈會推出「集章遊苗栗」，串聯全縣八大商圈、約200家合作店家，明年1月16日至3月7日消費集章有機會獲得小物。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-19T12:52:00+08:00",
+   "published_at": "2026-12-19T13:17:00+08:00",
    "cities": [
     "苗栗縣"
    ],
    "districts": [],
    "sources": [
+    {
+     "outlet": "崗山社區發展協會",
+     "url": "https://g10.village.tw/uninews_view.php?new_sn=153538&lang=TS",
+     "published_at": "2026-12-19T13:17:00+08:00"
+    },
     {
      "outlet": "視傳媒",
      "url": "https://nvns.net/news_view.php?new_sn=153538&new_csn=1467",
@@ -81,7 +157,7 @@
      "published_at": "2026-12-19T00:00:00+08:00"
     }
    ],
-   "image": "https://uploads.posu.tw/73/738/b2026121912500190.jpg"
+   "image": "https://uploads.posu.tw/1/1/202210311317303534.png"
   },
   {
    "id": "20261219-chifeng-rent",
@@ -130,67 +206,6 @@
     }
    ],
    "image": "https://ni.yam.com/20261219/img_01-7-425904f52da88011.webp"
-  },
-  {
-   "id": "20261218-east-district-sheep-night",
-   "title": "東區「奇幻尋羊夜」點燈儀式在瑠公公園登場，邀民眾走訪東區商圈",
-   "summary": "報導指東區商圈「東區奇幻尋羊夜」18日晚間在台北市大安區瑠公公園舉行點燈儀式，現場設置耶誕主題燈飾與互動體驗。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-19T09:48:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "東區商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "東區商圈為115年補助名單，點燈活動已公開辦理，可作為執行佐證參考。",
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261219449720",
-     "published_at": "2026-12-19T09:48:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261219930406",
-     "published_at": "2026-12-19T09:15:00+08:00"
-    },
-    {
-     "outlet": "LIFE 生活網",
-     "url": "https://life.tw/article/%E6%9D%B1%E5%8D%80%E5%A5%87%E5%B9%BB%E5%B0%8B%E7%BE%8A%E5%A4%9C%E9%BB%9E%E7%87%88-%E8%94%A3%E8%90%AC%E5%AE%89%E6%8E%A8%E5%8B%95%E7%91%A0%E5%85%AC%E7%B6%A0%E5%BB%8A%E4%B8%B2%E8%81%AF%E5%95%86%E5%9C%88-3272881",
-     "published_at": "2026-12-19T09:07:00+08:00"
-    },
-    {
-     "outlet": "自立晚報",
-     "url": "https://www.idn.com.tw/news/news_content.aspx?artid=20261218carey100011",
-     "published_at": "2026-12-19T00:00:00+08:00"
-    },
-    {
-     "outlet": "上報",
-     "url": "https://www.upmedia.mg/tw/focus/comprehensive/277341",
-     "published_at": "2026-12-18T22:21:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E8%94%A3%E8%90%AC%E5%AE%89%E5%87%BA%E5%B8%AD%E6%9D%B1%E5%8D%80%E5%95%86%E5%9C%88%E6%B4%BB%E5%8B%95%E9%BB%9E%E7%87%88-%E5%8F%97%E8%A8%AA%E5%9B%9E%E6%87%89%E6%99%82%E4%BA%8B-%E5%9C%96-122337325.html",
-     "published_at": "2026-12-18T20:23:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7323/9949260",
-     "published_at": "2026-12-18T20:03:00+08:00"
-    },
-    {
-     "outlet": "臺北市政府",
-     "url": "https://www.gov.taipei/News_Content.aspx?n=2044902FC839D045&sms=72544237BBE4C5F6&s=49B29CC32A513B16",
-     "published_at": "2026-12-18T00:00:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261219/taipei-90997798F3F30C61-1-aafc3e5e22df0eef.webp"
   },
   {
    "id": "20261219-hsinchu-zhongzheng-market",
@@ -3321,47 +3336,6 @@
     }
    ],
    "admin_note": "深坑老街商圈為115年補助名單，報導指人潮與生意佳，可作為活動成效參考。"
-  },
-  {
-   "id": "20261205-tiaotong-festival",
-   "title": "2026條通祭12/13起登場，連續3個週末串聯音樂、酒食與聖誕活動",
-   "summary": "台北條通商圈舉辦2026條通祭，12月連續3個週末推出音樂派對、微醺散步與條通聖誕城等活動。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-05T20:01:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "條通商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "中華新聞雲",
-     "url": "https://www.cdns.com.tw/articles/1501301",
-     "published_at": "2026-12-05T20:01:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261205883078",
-     "published_at": "2026-12-05T14:37:00+08:00"
-    },
-    {
-     "outlet": "ETtoday新聞雲",
-     "url": "https://www.ettoday.net/news/20261205/3283906.htm",
-     "published_at": "2026-12-05T13:22:00+08:00"
-    },
-    {
-     "outlet": "自由時報",
-     "url": "https://ent.ltn.com.tw/news/breakingnews/5663807",
-     "published_at": "2026-12-05T12:53:00+08:00"
-    }
-   ],
-   "admin_note": "條通商圈為115年補助名單，條通祭舉辦情形可能可作為執行佐證參考。",
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/05200032/73334a-20261205142614398-1-1024x683.jpg"
   }
  ],
  "discussions": []
