@@ -1,20 +1,58 @@
 {
- "fetched_at": "2026-12-20T07:17:19+08:00",
- "generated_at": "2026-12-20T07:17:18+08:00",
+ "fetched_at": "2026-12-20T07:56:10+08:00",
+ "generated_at": "2026-12-20T07:56:09+08:00",
  "window": "7d",
- "event_count": 74,
- "article_count": 109,
+ "event_count": 77,
+ "article_count": 114,
  "items": [
+  {
+   "url": "https://www.chinatimes.com/newspapers/20261220000473-260107",
+   "title": "台灣燈會在苗栗 串聯8大商圈",
+   "source": "中時新聞網",
+   "published_at": "2026-12-20T04:10:00+08:00",
+   "event_key": "art:aac6e13e3d992f81a8865de6f7126ede5b8cf0f65f49d6329da2d8a8ab47f2d9",
+   "primary": true,
+   "cities": [
+    "苗栗縣"
+   ]
+  },
+  {
+   "url": "https://www.tdm.com.mo/pt/news-detail/1274748?lang=zh&isvideo=&category=all&shortvideo=0",
+   "title": "陀螺嘉年華冀結合市集帶動北區商圈",
+   "source": "TDM",
+   "published_at": "2026-12-19T20:57:00+08:00",
+   "event_key": "art:6bf148f64db7a19bdb296ad89eef2b9b11961ca1176dac21be44a6b3c80a8b5c",
+   "primary": true
+  },
+  {
+   "url": "https://newstaiwan.net/2026/12/19/512850/",
+   "title": "串聯30大商圈「2026秋收高雄・雄好逛」頒獎表揚星店 共創地方經濟榮景",
+   "source": "台灣好報",
+   "published_at": "2026-12-19T19:51:00+08:00",
+   "event_key": "art:1fd69bc90911c980327f9f5dfc151d2cef9986bf5a4350ff6d5e14eccfc855a8",
+   "primary": true,
+   "cities": [
+    "高雄市"
+   ]
+  },
   {
    "url": "https://tw.news.yahoo.com/%E4%B8%B2%E8%81%AF30%E5%A4%A7%E5%95%86%E5%9C%88-2026%E7%A7%8B%E6%94%B6%E9%AB%98%E9%9B%84-%E9%9B%84%E5%A5%BD%E9%80%9B-%E9%A0%92%E7%8D%8E%E8%A1%A8%E6%8F%9A%E6%98%9F%E5%BA%97-%E5%85%B1%E5%89%B5%E5%9C%B0%E6%96%B9%E7%B6%93%E6%BF%9F%E6%A6%AE%E6%99%AF-115101016.html",
    "title": "串聯30大商圈「2026秋收高雄・雄好逛」頒獎表揚星店 共創地方經濟榮景",
    "source": "Yahoo新聞",
    "published_at": "2026-12-19T19:51:00+08:00",
-   "event_key": "art:f957a3c9990f5b8149f3b4bb7a33761eed21a17cb65f31e349a912379a8f0a88",
-   "primary": true,
+   "event_key": "art:1fd69bc90911c980327f9f5dfc151d2cef9986bf5a4350ff6d5e14eccfc855a8",
+   "primary": false,
    "cities": [
     "高雄市"
    ]
+  },
+  {
+   "url": "https://www.epochtimes.com.tw/n520985/2026%E6%BC%AB%E6%9C%88%E7%BE%8E%E8%A1%8C%E5%8B%95%E9%96%8B%E5%B9%95-%E8%8A%B1%E7%8F%BE%E9%B9%BD%E6%B0%B4%E6%96%B0%E9%A2%A8%E6%99%AF.html",
+   "title": "2026「漫月美行動」開幕花現鹽水新風景| 月之美術館鹽水老街巷弄市集互動裝置",
+   "source": "台灣大紀元",
+   "published_at": "2026-12-19T19:00:00+08:00",
+   "event_key": "art:4e34a2e283a03f3fbcbec94782fb1031f7fd6e6f50908bf3f7b729258bece717",
+   "primary": true
   },
   {
    "url": "https://g18.village.tw/uninews_view.php?new_sn=153538&lang=TS",
@@ -74,7 +112,7 @@
    "title": "熱線追蹤-赤峰商圈 房租飆漲業者苦撐",
    "source": "台視全球資訊網",
    "published_at": "2026-12-19T11:21:00+08:00",
-   "event_key": "art:ff1fb5861c55fbfa008b2f1f59d789c7b3fa61cb0902aec1d0a54c87cf693166",
+   "event_key": "archive:8688030bda007620",
    "primary": true
   },
   {
@@ -95,19 +133,6 @@
    "published_at": "2026-12-19T10:50:00+08:00",
    "event_key": "archive:7beef01ca505065",
    "primary": true
-  },
-  {
-   "url": "https://www.chinatimes.com/newspapers/20261220000473-260107",
-   "title": "台灣燈會在苗栗 串聯8大商圈",
-   "source": "中時新聞網",
-   "published_at": "2026-12-19T10:01:00+08:00",
-   "event_key": "art:aac6e13e3d992f81a8865de6f7126ede5b8cf0f65f49d6329da2d8a8ab47f2d9",
-   "primary": true,
-   "summary": "睽違16年台灣燈會明年將重返苗栗,苗栗縣政府除規畫夜間賞燈,也推出集章遊苗栗活動,串聯全縣八大商圈、約200家合作店家,明年1月16日至3月7日,民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券,另有9款限定 ...",
-   "cities": [
-    "苗栗縣"
-   ],
-   "date_only": true
   },
   {
    "url": "https://n.yam.com/Article/20261219449720",
@@ -194,6 +219,14 @@
    ]
   },
   {
+   "url": "https://agora0.github.io/news/cna/2026/12/18/CNA-%E6%97%A5%E8%97%A5%E6%9C%AC%E8%88%96%E9%80%B2%E9%A7%90%E6%96%B0%E7%AB%B9%E6%99%B6%E5%93%81%E5%9F%8E-%E6%B7%B1%E5%8C%96%E7%AB%99%E5%89%8D%E5%95%86%E5%9C%88%E5%B8%83%E5%B1%80.html",
+   "title": "日藥本舖進駐新竹晶品城深化站前商圈布局| 零新聞",
+   "source": "GitHub",
+   "published_at": "2026-12-18T19:37:00+08:00",
+   "event_key": "art:7b993822b3ae93f3d632979a5eacf9dce5fc242be120a882397abb69951f53ec",
+   "primary": true
+  },
+  {
    "url": "https://tw.news.yahoo.com/2027%E5%8F%B0%E7%81%A3%E7%87%88%E6%9C%83%E5%9C%A8%E8%8B%97%E6%A0%97-%E9%80%9B%E5%85%AB%E5%A4%A7%E5%95%86%E5%9C%88%E9%9B%86%E7%AB%A0%E6%8A%BDiphone-%E9%80%81%E6%A9%9F%E7%A5%A8-112908822.html",
    "title": "2027台灣燈會在苗栗!逛八大商圈集章抽iPhone、送機票",
    "source": "Yahoo新聞",
@@ -217,7 +250,7 @@
    "title": "王府井外卡支付覆蓋率98% 15分鐘退稅商圈已成型- 財經",
    "source": "香港文匯報",
    "published_at": "2026-12-18T16:56:00+08:00",
-   "event_key": "art:a7ff8610f8452506e0d8e6af6d42915c833f879c3256b7a22bcd6b03c96319a4",
+   "event_key": "archive:90a744c0993eb507",
    "primary": true
   },
   {
@@ -247,8 +280,11 @@
    "title": "信義商圈金黃花海祕境現身 400盆多花性向日葵與黃金蒲桃同框台北101",
    "source": "住展雜誌",
    "published_at": "2026-12-18T12:13:00+08:00",
-   "event_key": "archive:6241d7b696058241",
-   "primary": true
+   "event_key": "art:c4bfa97c4b461f2893b0492a2486b43a5773330a5adb2ef46d338b022870a82a",
+   "primary": true,
+   "cities": [
+    "台北市"
+   ]
   },
   {
    "url": "https://n.yam.com/Article/20261218724658",
@@ -334,18 +370,15 @@
    "title": "台北市也有耶誕公園! 商圈餐飲業者打造浪漫節慶氛圍",
    "source": "民視新聞網",
    "published_at": "2026-12-18T00:59:00+08:00",
-   "event_key": "art:46f7d921d4dde2a3fa0c870ca737fc6539383da6bb9bbee28cda085bd89625cb",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ]
+   "event_key": "archive:d32d3fad764817dd",
+   "primary": true
   },
   {
    "url": "https://www.kmdn.gov.tw/1117/1271/1272/592622",
    "title": "-光之路線串聯沙美商圈 以視覺設計營造夜遊風貌",
    "source": "金門日報",
    "published_at": "2026-12-18T00:07:00+08:00",
-   "event_key": "art:b8bc7d9e6a13db515cb94fc4d99a41c2492fcfa158668f33fafa01472575567d",
+   "event_key": "archive:2efab3a7daa6a721",
    "primary": true
   },
   {
@@ -353,7 +386,7 @@
    "title": "-光之路線串聯沙美商圈 以視覺設計營造夜遊風貌",
    "source": "金門日報",
    "published_at": "2026-12-18T00:01:00+08:00",
-   "event_key": "art:b8bc7d9e6a13db515cb94fc4d99a41c2492fcfa158668f33fafa01472575567d",
+   "event_key": "archive:2efab3a7daa6a721",
    "primary": false
   },
   {
@@ -382,28 +415,24 @@
    ]
   },
   {
-   "url": "https://innews.com.tw/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D%EF%BC%81%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6%E3%80%81%E7%94%A8%E7%94%9C/",
-   "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
-   "source": "引新聞",
-   "published_at": "2026-12-17T22:50:00+08:00",
-   "event_key": "art:57d00e0bffc195b6e20adf443c1a8502b36bb23f2595360b1619bc467dbc9e09",
-   "primary": true
-  },
-  {
    "url": "https://tw.news.yahoo.com/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6-%E7%94%A8%E7%94%9C%E9%BB%9E%E6%89%93%E9%80%A0%E5%B0%88%E5%B1%AC%E5%8F%B0%E7%81%A3%E8%81%96%E8%AA%95%E5%91%B3-145040204.html",
    "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
    "source": "Yahoo新聞",
    "published_at": "2026-12-17T22:50:00+08:00",
-   "event_key": "art:57d00e0bffc195b6e20adf443c1a8502b36bb23f2595360b1619bc467dbc9e09",
-   "primary": false
+   "event_key": "art:8fc748b8d6e34e5baccb622a36023c2d6ff2da523305d09ba76c6535f8a31ec5",
+   "primary": false,
+   "summary": "(記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖 [...] (記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖誕嘉年華」,將於12月19日至20日每日中午12時至晚上8時,在圓山花博入口廣場登場。",
+   "date_only": true
   },
   {
-   "url": "https://tw.news.yahoo.com/%E9%81%8B%E5%8B%95%E9%9B%B6%E5%94%AE%E6%8B%9A%E9%AB%94%E9%A9%97-%E8%BF%AA%E5%8D%A1%E5%84%82%E7%9C%8B%E5%A5%BD%E5%8C%97%E5%A3%AB%E7%A7%91%E5%95%86%E5%9C%88-%E5%A3%AB%E6%9E%97%E5%BA%97%E4%B8%BB%E6%89%93%E6%BB%91%E9%9B%AA%E8%A3%9D%E5%82%99%E8%A9%A6%E7%A9%BF-%E8%B7%91%E9%9E%8B%E6%AD%A5%E6%85%8B%E5%88%86%E6%9E%90-143635568.html",
-   "title": "運動零售拚體驗!迪卡儂看好北士科商圈,士林店主打滑雪裝備試穿、跑鞋步態分析",
-   "source": "Yahoo新聞",
-   "published_at": "2026-12-17T22:36:00+08:00",
-   "event_key": "art:aa291b8c7175b7b788b54dbfd746b024c62f20212ff92621657f8d48e2255dac",
-   "primary": true
+   "url": "https://innews.com.tw/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D%EF%BC%81%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6%E3%80%81%E7%94%A8%E7%94%9C/",
+   "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
+   "source": "引新聞",
+   "published_at": "2026-12-17T22:50:00+08:00",
+   "event_key": "art:8fc748b8d6e34e5baccb622a36023c2d6ff2da523305d09ba76c6535f8a31ec5",
+   "primary": false,
+   "summary": "(記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖 [...] (記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖誕嘉年華」,將於12月19日至20日每日中午12時至晚上8時,在圓山花博入口廣場登場。",
+   "date_only": true
   },
   {
    "url": "https://www.kingtop.com.tw/detail.php?type=lastest&id=56825",
@@ -411,6 +440,14 @@
    "source": "台灣華報",
    "published_at": "2026-12-17T22:36:00+08:00",
    "event_key": "archive:eedcaebbed57586f",
+   "primary": true
+  },
+  {
+   "url": "https://tw.news.yahoo.com/%E9%81%8B%E5%8B%95%E9%9B%B6%E5%94%AE%E6%8B%9A%E9%AB%94%E9%A9%97-%E8%BF%AA%E5%8D%A1%E5%84%82%E7%9C%8B%E5%A5%BD%E5%8C%97%E5%A3%AB%E7%A7%91%E5%95%86%E5%9C%88-%E5%A3%AB%E6%9E%97%E5%BA%97%E4%B8%BB%E6%89%93%E6%BB%91%E9%9B%AA%E8%A3%9D%E5%82%99%E8%A9%A6%E7%A9%BF-%E8%B7%91%E9%9E%8B%E6%AD%A5%E6%85%8B%E5%88%86%E6%9E%90-143635568.html",
+   "title": "運動零售拚體驗!迪卡儂看好北士科商圈,士林店主打滑雪裝備試穿、跑鞋步態分析",
+   "source": "Yahoo新聞",
+   "published_at": "2026-12-17T22:36:00+08:00",
+   "event_key": "archive:6a32283ea096901",
    "primary": true
   },
   {
@@ -428,7 +465,7 @@
    "title": "運動零售拚體驗!迪卡儂看好北士科商圈,士林店主打滑雪裝備試穿、跑鞋步態分析| 魏鑫陽 | 新聞",
    "source": "風傳媒",
    "published_at": "2026-12-17T20:36:00+08:00",
-   "event_key": "art:aa291b8c7175b7b788b54dbfd746b024c62f20212ff92621657f8d48e2255dac",
+   "event_key": "archive:6a32283ea096901",
    "primary": false
   },
   {
@@ -515,6 +552,16 @@
    "cities": [
     "台北市"
    ],
+   "date_only": true
+  },
+  {
+   "url": "https://www.mnews.tw/external/innews_305458",
+   "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
+   "source": "鏡新聞",
+   "published_at": "2026-12-17T14:50:00+08:00",
+   "event_key": "art:8fc748b8d6e34e5baccb622a36023c2d6ff2da523305d09ba76c6535f8a31ec5",
+   "primary": true,
+   "summary": "(記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖 [...] (記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖誕嘉年華」,將於12月19日至20日每日中午12時至晚上8時,在圓山花博入口廣場登場。",
    "date_only": true
   },
   {
@@ -618,22 +665,6 @@
    "primary": true
   },
   {
-   "url": "https://n.yam.com/Article/20261217794359",
-   "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
-   "source": "蕃新聞・生活",
-   "published_at": "2026-12-17T00:00:00+08:00",
-   "event_key": "art:57d00e0bffc195b6e20adf443c1a8502b36bb23f2595360b1619bc467dbc9e09",
-   "primary": false
-  },
-  {
-   "url": "https://n.yam.com/Article/20261217123582",
-   "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
-   "source": "蕃新聞・生活",
-   "published_at": "2026-12-17T00:00:00+08:00",
-   "event_key": "art:57d00e0bffc195b6e20adf443c1a8502b36bb23f2595360b1619bc467dbc9e09",
-   "primary": false
-  },
-  {
    "url": "https://more-news.tw/795528/",
    "title": "中科大、一中商圈人行道改善工程進度達7成! 中市斥資近8,000萬元打造友善步行網",
    "source": "more-news",
@@ -666,6 +697,26 @@
    "date_only": true
   },
   {
+   "url": "https://n.yam.com/Article/20261217794359",
+   "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
+   "source": "蕃新聞・生活",
+   "published_at": "2026-12-17T00:00:00+08:00",
+   "event_key": "art:8fc748b8d6e34e5baccb622a36023c2d6ff2da523305d09ba76c6535f8a31ec5",
+   "primary": false,
+   "summary": "(記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖 [...] (記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖誕嘉年華」,將於12月19日至20日每日中午12時至晚上8時,在圓山花博入口廣場登場。",
+   "date_only": true
+  },
+  {
+   "url": "https://n.yam.com/Article/20261217123582",
+   "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
+   "source": "蕃新聞・生活",
+   "published_at": "2026-12-17T00:00:00+08:00",
+   "event_key": "art:8fc748b8d6e34e5baccb622a36023c2d6ff2da523305d09ba76c6535f8a31ec5",
+   "primary": false,
+   "summary": "(記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖 [...] (記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖誕嘉年華」,將於12月19日至20日每日中午12時至晚上8時,在圓山花博入口廣場登場。",
+   "date_only": true
+  },
+  {
    "url": "https://www.newsmarket.com.tw/blog/245687/",
    "title": "當百年老街遇上實境解謎:雲林土庫如何用一場遊戲,重新定義小鎮觀光?",
    "source": "上下游",
@@ -678,19 +729,12 @@
    "title": "臺中耶誕大禮百萬 週日商圈歡度嘉年華",
    "source": "Yahoo奇摩新聞",
    "published_at": "2026-12-16T20:06:02+08:00",
-   "event_key": "archive:c01edd7ba664cddb",
+   "event_key": "art:f7fc99f106d40b741a0c1f50b37cc81df96d1e0cdef4a19eb3a2d153134426a8",
    "primary": true,
    "summary": "耶誕節最棒的大禮,就是把百萬元現金帶回家!2026臺中購物節進入最後倒數,市府攜手台中市商圈總會,將於本週日(20)在草悟道舉辦「2026台中商圈嘉年華」,首度集結全市商圈共度耶誕,打造特色市集與節慶派對。活動當天更將抽出本屆最後2位「月月抽百萬」現金得主,並揭曉第3位外籍專屬1萬美元幸運得主,現場集結25攤特色商圈市",
-   "date_only": true
-  },
-  {
-   "url": "https://www.msn.com/zh-tw/news/living/%E5%BA%9C%E4%B8%AD%E5%95%86%E5%9C%88%E6%B2%92%E8%90%BD-%E7%89%9B%E8%82%89%E7%87%B4%E9%A3%AF55%E5%85%83-50%E5%B9%B4%E9%87%91%E6%89%B6%E8%BC%AA%E5%AE%A3%E5%B8%83%E7%86%84%E7%87%88-%E9%9A%94%E5%A3%81%E9%90%B5%E6%9D%BF%E7%87%92%E4%B9%9F%E6%92%90%E4%B8%8D%E4%BD%8F/ar-AA2jHQTi",
-   "title": "府中商圈沒落 牛肉燴飯55元 50年金扶輪宣布熄燈 隔壁鐵板燒也撐不住",
-   "source": "中時新聞網",
-   "published_at": "2026-12-16T19:32:14+08:00",
-   "event_key": "archive:b9d7326f27c424c",
-   "primary": true,
-   "summary": "府中商圈過往是板橋人潮最多的商圈之一,但近年來衰退速度極快,許多店家先後宣布結束營業。近日開業50年的金扶輪燴飯宣布即將熄燈,隔壁的金扶輪鐵板燒則表示,自己也撐不了多久,讓許多老饕錯愕不已。",
+   "cities": [
+    "台中市"
+   ],
    "date_only": true
   },
   {
@@ -698,7 +742,17 @@
    "title": "府中商圈沒落 牛肉燴飯55元 50年金扶輪宣布熄燈 隔壁鐵板燒也撐不住",
    "source": "中時新聞網",
    "published_at": "2026-12-16T19:32:14+08:00",
-   "event_key": "archive:b9d7326f27c424c",
+   "event_key": "art:29c8fb28ca37ff387aa0c86429110e580a06a843702d9dcb818f9dd319ea17d7",
+   "primary": true,
+   "summary": "府中商圈過往是板橋人潮最多的商圈之一,但近年來衰退速度極快,許多店家先後宣布結束營業。近日開業50年的金扶輪燴飯宣布即將熄燈,隔壁的金扶輪鐵板燒則表示,自己也撐不了多久,讓許多老饕錯愕不已。",
+   "date_only": true
+  },
+  {
+   "url": "https://www.msn.com/zh-tw/news/living/%E5%BA%9C%E4%B8%AD%E5%95%86%E5%9C%88%E6%B2%92%E8%90%BD-%E7%89%9B%E8%82%89%E7%87%B4%E9%A3%AF55%E5%85%83-50%E5%B9%B4%E9%87%91%E6%89%B6%E8%BC%AA%E5%AE%A3%E5%B8%83%E7%86%84%E7%87%88-%E9%9A%94%E5%A3%81%E9%90%B5%E6%9D%BF%E7%87%92%E4%B9%9F%E6%92%90%E4%B8%8D%E4%BD%8F/ar-AA2jHQTi",
+   "title": "府中商圈沒落 牛肉燴飯55元 50年金扶輪宣布熄燈 隔壁鐵板燒也撐不住",
+   "source": "中時新聞網",
+   "published_at": "2026-12-16T19:32:14+08:00",
+   "event_key": "art:29c8fb28ca37ff387aa0c86429110e580a06a843702d9dcb818f9dd319ea17d7",
    "primary": false,
    "summary": "府中商圈過往是板橋人潮最多的商圈之一,但近年來衰退速度極快,許多店家先後宣布結束營業。近日開業50年的金扶輪燴飯宣布即將熄燈,隔壁的金扶輪鐵板燒則表示,自己也撐不了多久,讓許多老饕錯愕不已。",
    "date_only": true
@@ -784,21 +838,11 @@
    "primary": false
   },
   {
-   "url": "https://www.chinatimes.com/newspapers/20261216000628-260107",
-   "title": "屏東 里港老街 拚串聯單車道救觀光",
-   "source": "中時新聞網",
-   "published_at": "2026-12-16T04:10:00+08:00",
-   "event_key": "archive:2496b8f617bc9612",
-   "primary": true,
-   "summary": "屏東縣「里港老街」昔日因水運商貿繁華一時,後來隨商圈外移而沒落,如今遊客多半吃完扁食就離去,即便屏東縣政府修復日據時期「里港郵便局」,不過帶動人潮仍有限。立委鍾佳濱日前邀集文化部與運動部考察,並與由議員轉戰里港鄉長成功的陳明達研商,盼能結合老街文化與自行車路線,為地方注入觀光活水。 里港舊稱「阿里港」,清代位居下淡水溪",
-   "date_only": true
-  },
-  {
    "url": "https://www.msn.cn/zh-cn/lifestyle/lifestyle/%E4%B8%80%E5%B9%B4%E8%BF%9110%E4%B8%87%E4%BA%BA%E8%B5%B0%E8%BF%9B%E6%9D%A5-%E5%A4%A7%E6%A0%85%E6%A0%8F%E5%95%86%E5%9C%88%E5%85%9A%E7%BE%A4%E6%9C%8D%E5%8A%A1%E4%B8%AD%E5%BF%83%E7%9A%84%E5%91%A8%E5%B2%81%E8%B4%A6%E5%A5%BD%E7%9C%8B%E4%B9%9F%E5%AE%9E%E5%9C%A8/ar-AA2jDppS",
    "title": "一年近10万人走进来,大栅栏商圈党群服务中心的周岁账好看也实在",
    "source": "京报网",
    "published_at": "2026-12-16T03:39:51+08:00",
-   "event_key": "archive:fb15b41fdd5f92",
+   "event_key": "art:96930f6b4f1f0c79c4302af559eea7844f8696b066e6cd9e1d33760dd40f9657",
    "primary": true,
    "summary": "12月12日,西城区大栅栏街道商圈党群服务中心一层,一场葫芦丝专场音乐会开演--没有舞台,几个小板凳一摆,谁来得早谁坐前面。吹曲子的是住周边胡同的街坊,台下也多是熟脸。一位老人把水杯搁在脚边,听到熟悉的调子,手指在膝盖上轻轻点。散场后没人急着走,几个人围着老师问指法、问下周还来不来。 这天,中心揭牌刚满一年,活动从早排",
    "date_only": true
@@ -831,6 +875,19 @@
    "published_at": "2026-12-15T15:59:00+08:00",
    "event_key": "archive:b6bff30ed2ec88db",
    "primary": true
+  },
+  {
+   "url": "https://www.chinatimes.com/newspapers/20261216000628-260107",
+   "title": "屏東 里港老街 拚串聯單車道救觀光",
+   "source": "中時新聞網",
+   "published_at": "2026-12-15T14:10:00+08:00",
+   "event_key": "art:eefec432c34dd3ee320ccd6a73df33190909cfd6f4a76cb18e03b777d4614f1e",
+   "primary": true,
+   "summary": "屏東縣「里港老街」昔日因水運商貿繁華一時,後來隨商圈外移而沒落,如今遊客多半吃完扁食就離去,即便屏東縣政府修復日據時期「里港郵便局」,不過帶動人潮仍有限。立委鍾佳濱日前邀集文化部與運動部考察,並與由議員轉戰里港鄉長成功的陳明達研商,盼能結合老街文化與自行車路線,為地方注入觀光活水。 里港舊稱「阿里港」,清代位居下淡水溪",
+   "cities": [
+    "屏東縣"
+   ],
+   "date_only": true
   },
   {
    "url": "https://n.yam.com/Article/20261215568921",
@@ -941,22 +998,16 @@
    "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
    "source": "立報傳媒",
    "published_at": "2026-12-14T21:11:00+08:00",
-   "event_key": "art:3c40723ad24fcbf1b82ae2b0b74212ff1f257ab5214d68d7f3f4607c6540659d",
-   "primary": false,
-   "cities": [
-    "台北市"
-   ]
+   "event_key": "archive:8db5034770107ed1",
+   "primary": true
   },
   {
    "url": "https://tw.news.yahoo.com/%E5%9D%AA%E6%9E%97%E8%8C%B6%E6%BA%AAspa-%E8%8C%B6%E5%B1%B1-%E8%80%81%E8%A1%97%E8%88%87-%E5%B8%AD%E5%8C%85%E7%A8%AE%E8%8C%B6-%E8%87%BA%E5%8C%97%E6%96%87%E5%89%B5%E8%A8%98%E6%86%B6%E4%B8%AD%E5%BF%83%E5%B8%B6%E8%B7%AF%E8%B5%B0%E8%AE%80%E8%8C%B6%E9%84%89-131150760.html",
    "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
    "source": "Yahoo新聞",
    "published_at": "2026-12-14T21:11:00+08:00",
-   "event_key": "art:3c40723ad24fcbf1b82ae2b0b74212ff1f257ab5214d68d7f3f4607c6540659d",
-   "primary": false,
-   "cities": [
-    "台北市"
-   ]
+   "event_key": "archive:8db5034770107ed1",
+   "primary": false
   },
   {
    "url": "https://today.line.me/tw/v3/article/DRqvJOo",
@@ -1040,6 +1091,14 @@
    "date_only": true
   },
   {
+   "url": "https://n.yam.com/Article/20261214287240",
+   "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
+   "source": "蕃新聞・地方",
+   "published_at": "2026-12-14T00:00:00+08:00",
+   "event_key": "archive:8db5034770107ed1",
+   "primary": false
+  },
+  {
    "url": "https://www.storm.mg/lifestyle/11188352",
    "title": "不是信義區、西門町!年輕人逛街都去1商圈「街道乾淨衛生、小店美食多」:約會聚餐首選",
    "source": "風傳媒",
@@ -1048,17 +1107,6 @@
    "primary": true,
    "summary": "過去在台北提到逛街,不少人第一時間會想到信義商圈、西門町,不過近年中山商圈的討論度也逐漸增加。從捷運中山站周邊一路延伸至赤峰街,街區內有不少店家進駐,也形成不同於大型百貨的逛街樣貌。近日有網友在Threads發文分享他覺得現在的中山商圈已經不輸信義,貼文發出也引起了眾多網友在底下討論。這位網友貼出了他造訪中山商圈的照片",
    "date_only": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261214287240",
-   "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
-   "source": "蕃新聞・地方",
-   "published_at": "2026-12-14T00:00:00+08:00",
-   "event_key": "art:3c40723ad24fcbf1b82ae2b0b74212ff1f257ab5214d68d7f3f4607c6540659d",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ]
   },
   {
    "url": "https://www.ctee.com.tw/news/20261214700143-439901",
