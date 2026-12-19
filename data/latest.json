@@ -1,14 +1,65 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T07:18:53+08:00",
+ "generated_at": "2026-12-19T12:18:31+08:00",
  "items": [
+  {
+   "id": "20261219-miaoli-lantern-stamp",
+   "title": "苗栗台灣燈會串聯8大商圈推出集章活動，明年1月16日起辦理",
+   "summary": "苗栗縣政府為2027台灣燈會推出「集章遊苗栗」，串聯全縣八大商圈、約200家合作店家，明年1月16日至3月7日消費集章有機會獲得小物。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-19T11:19:00+08:00",
+   "cities": [
+    "苗栗縣"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20261219001575-260405",
+     "published_at": "2026-12-19T11:19:00+08:00"
+    },
+    {
+     "outlet": "中時新聞網（MSN）",
+     "url": "https://www.msn.com/zh-tw/travel/%E4%B8%80%E8%88%AC/%E5%8F%B0%E7%81%A3%E7%87%88%E6%9C%83%E9%87%8D%E8%BF%94%E8%8B%97%E6%A0%97-%E9%9B%86%E9%BD%8A8%E5%A4%A7%E5%95%86%E5%9C%88%E9%99%90%E5%AE%9A%E5%B0%8F%E7%89%A9-%E6%8B%BC%E5%87%BA%E9%9A%B1%E8%97%8F%E9%A9%9A%E5%96%9C/ar-AA2jTO5U",
+     "published_at": "2026-12-19T00:00:00+08:00"
+    }
+   ],
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-19/1600/20261219001588.jpg"
+  },
+  {
+   "id": "20261219-shenkeng-feast",
+   "title": "深坑老街店家聯手推出歲末多福宴，共席用餐獲好評",
+   "summary": "報導指深坑老街店家聯手推出歲末多福宴，以共席方式端出歲末料理，獲得好評。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-19T10:50:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "深坑老街商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "深坑老街商圈為115年補助名單，老街店家聯合辦理活動，可作為執行佐證參考。",
+   "sources": [
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261219193797",
+     "published_at": "2026-12-19T10:50:00+08:00"
+    }
+   ],
+   "image": "https://ni.yam.com/20261219/img_01-7-425904f52da88011.webp"
+  },
   {
    "id": "20261218-east-district-sheep-night",
    "title": "東區「奇幻尋羊夜」點燈儀式在瑠公公園登場，邀民眾走訪東區商圈",
    "summary": "報導指東區商圈「東區奇幻尋羊夜」18日晚間在台北市大安區瑠公公園舉行點燈儀式，現場設置耶誕主題燈飾與互動體驗。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-18T20:23:00+08:00",
+   "published_at": "2026-12-19T09:48:00+08:00",
    "cities": [
     "台北市"
    ],
@@ -20,6 +71,26 @@
    ],
    "admin_note": "東區商圈為115年補助名單，點燈活動已公開辦理，可作為執行佐證參考。",
    "sources": [
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261219449720",
+     "published_at": "2026-12-19T09:48:00+08:00"
+    },
+    {
+     "outlet": "LIFE 生活網",
+     "url": "https://life.tw/article/%E6%9D%B1%E5%8D%80%E5%A5%87%E5%B9%BB%E5%B0%8B%E7%BE%8A%E5%A4%9C%E9%BB%9E%E7%87%88-%E8%94%A3%E8%90%AC%E5%AE%89%E6%8E%A8%E5%8B%95%E7%91%A0%E5%85%AC%E7%B6%A0%E5%BB%8A%E4%B8%B2%E8%81%AF%E5%95%86%E5%9C%88-3272881",
+     "published_at": "2026-12-19T09:07:00+08:00"
+    },
+    {
+     "outlet": "自立晚報",
+     "url": "https://www.idn.com.tw/news/news_content.aspx?artid=20261218carey100011",
+     "published_at": "2026-12-19T00:00:00+08:00"
+    },
+    {
+     "outlet": "上報",
+     "url": "https://www.upmedia.mg/tw/focus/comprehensive/277341",
+     "published_at": "2026-12-18T22:21:00+08:00"
+    },
     {
      "outlet": "Yahoo新聞",
      "url": "https://tw.news.yahoo.com/%E8%94%A3%E8%90%AC%E5%AE%89%E5%87%BA%E5%B8%AD%E6%9D%B1%E5%8D%80%E5%95%86%E5%9C%88%E6%B4%BB%E5%8B%95%E9%BB%9E%E7%87%88-%E5%8F%97%E8%A8%AA%E5%9B%9E%E6%87%89%E6%99%82%E4%BA%8B-%E5%9C%96-122337325.html",
@@ -36,7 +107,27 @@
      "published_at": "2026-12-18T00:00:00+08:00"
     }
    ],
-   "image": "https://media.zenfs.com/ko/cna.com.tw/6795db72cc9e7c02f03e3cd72432101b.jpg_up.jpg"
+   "image": "https://ni.yam.com/20261219/taipei-90997798F3F30C61-1-aafc3e5e22df0eef.webp"
+  },
+  {
+   "id": "20261219-hsinchu-zhongzheng-market",
+   "title": "新竹市府回應中正市場、晶品城人潮不足，表示招商進行中並雙軌振興商圈",
+   "summary": "新竹市中正市場BOT案由市府收回產權後啟動整體活化並開放招商，報導指地方民眾認為人潮不足，市府表示招商進行中。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-19T08:21:00+08:00",
+   "cities": [
+    "新竹市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7324/9949767",
+     "published_at": "2026-12-19T08:21:00+08:00"
+    }
+   ],
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/19/35626699.jpg&M=1&s=Y&x=0&y=0&sw=1062&sh=708&exp=3600"
   },
   {
    "id": "20261218-yanshui-manyuemei",
@@ -590,6 +681,23 @@
    "image": "https://ni.yam.com/20261217/jins---1500x1125-2bd9a0f5f4105124.webp"
   },
   {
+   "id": "20261217-hanlai-district-expansion",
+   "title": "漢來美食鎖定六都商圈展店，下一步將進駐兩地",
+   "summary": "報導指漢來美食展店策略鎖定六都商圈，並揭露下一步將進駐的兩處據點。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-17T17:38:00+08:00",
+   "cities": [],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "好房網News",
+     "url": "https://news.housefun.com.tw/news/article/650210492283.html",
+     "published_at": "2026-12-17T17:38:00+08:00"
+    }
+   ]
+  },
+  {
    "id": "20261216-fuzhong-district-decline",
    "title": "板橋府中商圈多家店家歇業，50年老店金扶輪燴飯宣布熄燈",
    "summary": "報導指府中商圈近年人潮衰退、店家陸續結束營業，開業50年的金扶輪燴飯即將熄燈，隔壁鐵板燒店也表示難以久撐。",
@@ -960,6 +1068,25 @@
    "image": "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png"
   },
   {
+   "id": "20261217-taipei-xmas-park",
+   "title": "台北商圈餐飲業者打造耶誕公園，營造浪漫節慶氛圍",
+   "summary": "民視新聞報導臺北市商圈餐飲業者打造耶誕公園，營造浪漫節慶氛圍。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-17T00:00:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "民視新聞（MSN）",
+     "url": "https://www.msn.com/zh-tw/entertainment/%E4%B8%80%E8%88%AC/%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B9%9F%E6%9C%89%E8%80%B6%E8%AA%95%E5%85%AC%E5%9C%92-%E5%95%86%E5%9C%88%E9%A4%90%E9%A3%B2%E6%A5%AD%E8%80%85%E6%89%93%E9%80%A0%E6%B5%AA%E6%BC%AB%E7%AF%80%E6%85%B6%E6%B0%9B%E5%9C%8D-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2jNab2",
+     "published_at": "2026-12-17T00:00:00+08:00"
+    }
+   ]
+  },
+  {
    "id": "20261216-wulianzhuang-zhongshan",
    "title": "港式茶樓「五連莊」於台北中山商圈開幕，設麻將主題包廂",
    "summary": "主打老香港風情的港式茶樓「五連莊」在中山商圈開幕，推出麻將主題港點與經典粵菜。",
@@ -1194,6 +1321,31 @@
     }
    ],
    "image": "https://cdn2.ettoday.net/images/9049/e9049451.jpg"
+  },
+  {
+   "id": "20261215-sanfeng-newyear-market",
+   "title": "高雄三鳳中街公開招租2027春節市集攤位，1月23日至2月4日",
+   "summary": "市集資訊網站刊出高雄市三鳳中街2027春節市集攤位招租，擺攤日期為明年1月23日至2月4日。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-15T00:00:00+08:00",
+   "cities": [
+    "高雄市"
+   ],
+   "districts": [
+    {
+     "name": "三鳳中街",
+     "priority": true
+    }
+   ],
+   "admin_note": "三鳳中街為115年補助名單，春節市集已公開招商，可作為執行佐證參考。",
+   "sources": [
+    {
+     "outlet": "台灣市集網",
+     "url": "https://www.twmarket.tw/2027-01-2302-04-%e9%ab%98%e9%9b%84%e5%b8%82-%e4%b8%89%e9%b3%b3%e4%b8%ad%e8%a1%97-2027%e4%b8%89%e9%b3%b3%e4%b8%ad%e8%a1%97%e6%98%a5%e7%af%80%e5%b8%82%e9%9b%86%e6%94%a4%e4%bd%8d%e6%8b%9b%e7%a7%9f/",
+     "published_at": "2026-12-15T00:00:00+08:00"
+    }
+   ]
   },
   {
    "id": "20261214-pingtung-sandi-mall",
@@ -2202,7 +2354,7 @@
      "published_at": "2026-12-01T00:00:00+08:00"
     }
    ],
-   "image": "https://i.epochtimes.com/assets/uploads/2026/12/id14898873-888350-1200x951.jpg"
+   "image": "https://ia.marieclaire.com.tw/assets/mc/202612/6B1A78B4994421796896948.jpeg"
   },
   {
    "id": "20261210-eastdistrict-cafe-close",
@@ -2322,7 +2474,7 @@
      "published_at": "2026-12-09T14:29:00+08:00"
     }
    ],
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35595377.jpg&M=1&s=Y&x=0&y=0&sw=1209&sh=869&sl=W&fw=1050&exp=3600"
+   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a25abb-5a08-78bc-9343-b8bdeebed1a3.jpg?t=4x3&c=25,0,1174,862&w=1200&h=675"
   },
   {
    "id": "20261209-gongguan-noise",
@@ -2397,7 +2549,7 @@
      "published_at": "2026-12-04T11:38:00+08:00"
     }
    ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-05/1024/20261205001203.jpg"
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35583846.jpg&M=1&s=Y&x=0&y=0&sw=1079&sh=719&sl=W&fw=1200&exp=3600"
   },
   {
    "id": "20261209-kaohsiung-station-hotel",
@@ -2637,7 +2789,7 @@
      "published_at": "2026-12-07T05:36:00+08:00"
     }
    ],
-   "image": "https://ni.yam.com/20261208/chiayi-cover-261208052817586-9663d10ef2794fc4.webp"
+   "image": "https://www.kingtop.com.tw/uploadfiles/l/20261207234603_47826.jpg"
   },
   {
    "id": "20261208-taichung-shopfest-video",
@@ -3224,60 +3376,6 @@
     }
    ],
    "image": "https://ni.yam.com/20261203/taichung-3424730-1-2df708ea39e5ad6b.webp"
-  },
-  {
-   "id": "20261205-taipei-district-carnival-10th",
-   "title": "「童遊台北．嗨玩商圈」北市商圈嘉年華歡慶十週年",
-   "summary": "台視報導台北市商圈嘉年華以「童遊台北．嗨玩商圈」為主題歡慶十週年。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-05T11:41:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "台視",
-     "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=873344&sid=5",
-     "published_at": "2026-12-05T11:41:00+08:00"
-    },
-    {
-     "outlet": "台視全球資訊網",
-     "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=873344&sid=5&from=707",
-     "published_at": "2026-12-05T11:41:00+08:00"
-    }
-   ]
-  },
-  {
-   "id": "20261205-toucheng-taigi-photo",
-   "title": "宜蘭「台語攝影訓練營」12月於頭城老街登場",
-   "summary": "宜蘭舉辦「台語攝影訓練營」，12月在頭城老街登場，結合鏡頭與台語走讀街區。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-05T09:15:00+08:00",
-   "cities": [
-    "宜蘭縣"
-   ],
-   "districts": [
-    {
-     "name": "頭城老街",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "報新聞",
-     "url": "https://www.contentplatform.info/articles/604371/%E7%94%A8%E9%8F%A1%E9%A0%AD%E8%AA%AA%E5%8F%B0%E8%AA%9E%EF%BC%81%E5%AE%9C%E8%98%AD%E3%80%8C%E5%8F%B0%E8%AA%9E%E6%94%9D%E5%BD%B1%E8%A8%93%E7%B7%B4%E7%87%9F%E3%80%8D12%E6%9C%88%E9%A0%AD%E5%9F%8E%E8%80%81/",
-     "published_at": "2026-12-05T09:15:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261205981401",
-     "published_at": "2026-12-05T09:06:00+08:00"
-    }
-   ],
-   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/05091515/2026120501.jpg"
   }
  ],
  "discussions": []
