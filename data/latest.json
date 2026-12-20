@@ -1,31 +1,29 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T16:51:44+08:00",
+ "generated_at": "2026-12-20T20:50:12+08:00",
  "items": [
   {
-   "id": "20261220-yizhong-tourism-stats",
-   "title": "115年10月觀光據點統計：一中商圈人次大增95%，老街與廟宇人次下滑",
-   "summary": "報導引述交通部觀光署115年10月據點統計，指一中商圈人次較去年同期成長95%，夜市人氣上升，老街與廟宇則呈退燒。",
-   "category": "商圈動向",
+   "id": "20261220-guizu-linkou-changgeng",
+   "title": "貴族世家傳出第2家旗艦店進駐林口長庚商圈，目前招募員工中",
+   "summary": "報導指貴族世家第2家旗艦店將插旗林口長庚商圈，目前正在招募員工。",
+   "category": "開店與消費",
    "alert": null,
-   "published_at": "2026-12-20T13:13:00+08:00",
-   "cities": [
-    "台中市"
-   ],
+   "published_at": "2026-12-20T16:00:00+08:00",
+   "cities": [],
    "districts": [
     {
-     "name": "一中商圈",
+     "name": "長庚商圈",
      "priority": false
     }
    ],
    "sources": [
     {
-     "outlet": "知新聞",
-     "url": "https://www.knews.com.tw/news/AAA320F07DBE4C0D4CDB275F9AE630ED",
-     "published_at": "2026-12-20T13:13:00+08:00"
+     "outlet": "ETtoday旅遊雲",
+     "url": "https://travel.ettoday.net/article/3291957.htm",
+     "published_at": "2026-12-20T16:00:00+08:00"
     }
    ],
-   "image": "https://static.kmedia.com.tw/prd/2026/0124/79726CB213CAD5C3A69459B4CFE95706/4c517b88a839d79471e4b2674e31e9fa.jpg"
+   "image": "https://cdn2.ettoday.net/images/8299/e8299961.jpg"
   },
   {
    "id": "20261219-miaoli-lantern-stamp",
@@ -33,12 +31,17 @@
    "summary": "苗栗縣政府為2027台灣燈會推出「集章遊苗栗」，串聯全縣八大商圈、約200家合作店家，明年1月16日至3月7日消費集章有機會獲得小物。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-20T04:10:00+08:00",
+   "published_at": "2026-12-20T15:54:00+08:00",
    "cities": [
     "苗栗縣"
    ],
    "districts": [],
    "sources": [
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E4%BA%8C0%E4%BA%8C%E4%B8%83%E5%8F%B0%E7%81%A3%E7%87%88%E6%9C%83%E5%9C%A8%E8%8B%97%E6%A0%97-%E9%80%9B%E5%85%AB%E5%A4%A7%E5%95%86%E5%9C%88%E9%9B%86%E7%AB%A0%E6%8A%BDiphone-%E9%80%81%E6%A9%9F%E7%A5%A8-075408526.html",
+     "published_at": "2026-12-20T15:54:00+08:00"
+    },
     {
      "outlet": "中時新聞網",
      "url": "https://www.chinatimes.com/newspapers/20261220000473-260107",
@@ -75,7 +78,32 @@
      "published_at": "2026-12-19T00:00:00+08:00"
     }
    ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-20/1600/B21A00_P_04_02.jpg"
+   "image": "https://media.zenfs.com/ko/tssdnews.com.tw/3783c1100c476ae17994f6ca4f47f5f9.jpg"
+  },
+  {
+   "id": "20261220-yizhong-tourism-stats",
+   "title": "115年10月觀光據點統計：一中商圈人次大增95%，老街與廟宇人次下滑",
+   "summary": "報導引述交通部觀光署115年10月據點統計，指一中商圈人次較去年同期成長95%，夜市人氣上升，老街與廟宇則呈退燒。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-20T13:13:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    {
+     "name": "一中商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "知新聞",
+     "url": "https://www.knews.com.tw/news/AAA320F07DBE4C0D4CDB275F9AE630ED",
+     "published_at": "2026-12-20T13:13:00+08:00"
+    }
+   ],
+   "image": "https://static.kmedia.com.tw/prd/2026/0124/79726CB213CAD5C3A69459B4CFE95706/4c517b88a839d79471e4b2674e31e9fa.jpg"
   },
   {
    "id": "20261220-taichung-shenji-xincun",
@@ -214,6 +242,11 @@
      "outlet": "蕃新聞",
      "url": "https://n.yam.com/Article/20261219449720",
      "published_at": "2026-12-19T09:48:00+08:00"
+    },
+    {
+     "outlet": "LIFE 生活網",
+     "url": "https://life.tw/article/%E8%87%BA%E5%8C%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%95%86%E5%9C%88%E5%86%AC%E5%AD%A3%E7%87%88%E9%A3%BE%E6%B4%BB%E5%8B%95%E9%96%8B%E5%B9%95-%E9%BB%9E%E7%87%88%E8%BF%8E%E5%86%AC%E5%AD%A3%E4%BD%B3%E7%AF%80-%E5%90%B8%E5%BC%95%E5%B8%82%E6%B0%91%E8%A7%80%E5%85%89-3272865",
+     "published_at": "2026-12-19T09:41:00+08:00"
     },
     {
      "outlet": "蕃新聞",
@@ -1096,6 +1129,51 @@
    "image": "https://i0.wp.com/tyenews.com/wp-content/uploads/2026/12/wrwr.webp"
   },
   {
+   "id": "20261216-wulianzhuang-zhongshan",
+   "title": "港式茶樓「五連莊」於台北中山商圈開幕，設麻將主題包廂",
+   "summary": "主打老香港風情的港式茶樓「五連莊」在中山商圈開幕，推出麻將主題港點與經典粵菜。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-17T11:30:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "中山商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "聯合新聞網旅遊",
+     "url": "https://travel.udn.com/travel/story/7193/9944402",
+     "published_at": "2026-12-17T11:30:00+08:00"
+    },
+    {
+     "outlet": "儂儂",
+     "url": "https://www.bella.tw/articles/travel&foodies/61711/zhongshan-hong-kong",
+     "published_at": "2026-12-16T22:05:00+08:00"
+    },
+    {
+     "outlet": "欣傳媒",
+     "url": "https://www.xinmedia.com/article/306998",
+     "published_at": "2026-12-16T16:59:00+08:00"
+    },
+    {
+     "outlet": "Yahoo奇摩新聞",
+     "url": "https://tw.news.yahoo.com/%E7%8E%89%E6%BE%A4%E6%BC%94%E4%B9%9F%E4%BE%86%E5%90%83-%E9%BA%BB%E5%B0%87%E8%8C%B6%E6%A8%93-%E4%BA%94%E9%80%A3%E8%8E%8A-%E6%8F%92%E6%97%97%E5%8F%B0%E5%8C%97%E4%B8%AD%E5%B1%B1-%E6%91%B8%E4%B8%AD%E7%B4%85%E4%B8%AD-084300581.html",
+     "published_at": "2026-12-16T16:43:00+08:00"
+    },
+    {
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/external/setn_1956690",
+     "published_at": "2026-12-16T16:38:00+08:00"
+    }
+   ],
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/16/35619036.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600"
+  },
+  {
    "id": "20261217-xinyi-buffet-brands",
    "title": "多個高價吃到飽品牌同開信義商圈，報導探討自家品牌是否互搶客源",
    "summary": "饗賓旭集、饗饗、URBAN PARADISE 都開在信義商圈，報導探討業者為何不怕自家品牌搶客。",
@@ -1272,46 +1350,6 @@
      "published_at": "2026-12-17T00:00:00+08:00"
     }
    ]
-  },
-  {
-   "id": "20261216-wulianzhuang-zhongshan",
-   "title": "港式茶樓「五連莊」於台北中山商圈開幕，設麻將主題包廂",
-   "summary": "主打老香港風情的港式茶樓「五連莊」在中山商圈開幕，推出麻將主題港點與經典粵菜。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-16T22:05:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "中山商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "儂儂",
-     "url": "https://www.bella.tw/articles/travel&foodies/61711/zhongshan-hong-kong",
-     "published_at": "2026-12-16T22:05:00+08:00"
-    },
-    {
-     "outlet": "欣傳媒",
-     "url": "https://www.xinmedia.com/article/306998",
-     "published_at": "2026-12-16T16:59:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E7%8E%89%E6%BE%A4%E6%BC%94%E4%B9%9F%E4%BE%86%E5%90%83-%E9%BA%BB%E5%B0%87%E8%8C%B6%E6%A8%93-%E4%BA%94%E9%80%A3%E8%8E%8A-%E6%8F%92%E6%97%97%E5%8F%B0%E5%8C%97%E4%B8%AD%E5%B1%B1-%E6%91%B8%E4%B8%AD%E7%B4%85%E4%B8%AD-084300581.html",
-     "published_at": "2026-12-16T16:43:00+08:00"
-    },
-    {
-     "outlet": "鏡週刊",
-     "url": "https://www.mirrormedia.mg/external/setn_1956690",
-     "published_at": "2026-12-16T16:38:00+08:00"
-    }
-   ],
-   "image": "https://bellawebsite.s3.ap-northeast-1.amazonaws.com/ogimage/5365cdfc-f953-11f1-a71a-06fff40b2857.webp"
   },
   {
    "id": "20261215-taichung-yangjichang-close",
@@ -3283,61 +3321,6 @@
     }
    ],
    "image": "https://www.travel.taipei/content/images/articles/585622/1024x768_articles-image-fxqyxrvld0slvuzpxge20g.jpg"
-  },
-  {
-   "id": "20261206-yongkang-mrt-sign",
-   "title": "永康商圈捷運指標英文用語遭網友指出拼音與用法有誤",
-   "summary": "報導指永康商圈捷運指標的英文翻譯被網友揪出拼音與用法錯誤。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-06T19:34:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "永康商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "NextTV",
-     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-06/2547940.html",
-     "published_at": "2026-12-06T19:34:00+08:00"
-    }
-   ],
-   "image": "https://image.nexttv.com.tw/material/news/img/2026/12/afe8b5ebe6e4332368a01d5b838e27e6.jpg"
-  },
-  {
-   "id": "20261206-yujing-oldstreet-procession",
-   "title": "玉井北極殿與兄弟廟遶境，老街湧現大批信眾人潮",
-   "summary": "報導指台南玉井大武壠北極殿與下營上帝廟、彰化三玄宮舉辦兄弟會親遶境，老街人潮相當熱鬧。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-06T18:14:00+08:00",
-   "cities": [
-    "台南市"
-   ],
-   "districts": [
-    {
-     "name": "玉井商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5664834",
-     "published_at": "2026-12-06T18:14:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E7%9A%87%E9%9D%88%E5%90%8C%E8%84%88-%E7%8E%84%E5%A4%A9%E4%B8%8A%E5%B8%9D%E5%9C%A8%E8%8A%92%E6%9E%9C%E6%95%85%E9%84%89%E5%85%84%E5%BC%9F%E6%9C%83%E8%A6%AA-%E9%81%B6%E5%A2%83%E4%BA%BA%E6%BD%AE%E6%93%A0%E7%88%86%E8%80%81%E8%A1%97-101437691.html",
-     "published_at": "2026-12-06T18:14:00+08:00"
-    }
-   ],
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/06/5664834_1_1.jpg"
   }
  ],
  "discussions": []
