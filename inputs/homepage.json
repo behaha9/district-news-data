@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-20T13:23:03+08:00",
- "generated_at": "2026-12-20T13:23:02+08:00",
+ "fetched_at": "2026-12-20T16:50:04+08:00",
+ "generated_at": "2026-12-20T16:50:04+08:00",
  "window": "7d",
  "event_count": 81,
  "article_count": 123,
@@ -108,11 +108,10 @@
   {
    "url": "https://news.pts.org.tw/article/840721",
    "title": "民代籲納管神農商圈騎樓攤販 宜縣府:保障行人通行前提修法",
-   "source": "公視新聞網",
-   "published_at": "2026-12-19T13:43:30+08:00",
+   "source": "公視新聞",
+   "published_at": "2026-12-19T13:20:00+08:00",
    "event_key": "art:6c4a18c35a0c89eab8a32970fcc9437a36273594d7fe20e4c70427fa11c25b4f",
-   "primary": true,
-   "summary": "宜蘭縣神農商圈是宜蘭市核心區域,知名店家林立,但部分店家選擇在騎樓擺攤,近期更頻繁被檢舉。有民代就建議縣府,應透過修法及制定相關法規,將騎樓攤販納管;縣政府則回應,會在保障行人通行權益的前提下,完成修法。"
+   "primary": true
   },
   {
    "url": "https://g10.village.tw/uninews_view.php?new_sn=153538&lang=TS",
@@ -282,11 +281,8 @@
    "title": "2027台灣燈會在苗栗!逛八大商圈集章抽iPhone、送機票",
    "source": "Yahoo新聞",
    "published_at": "2026-12-18T19:29:00+08:00",
-   "event_key": "art:0352ee26e5f0e6ec770ea9183b00ed0ae590fd8fc94af1fed7c8b9116f1e82d0",
-   "primary": false,
-   "cities": [
-    "苗栗縣"
-   ]
+   "event_key": "archive:ab5db47b6a842224",
+   "primary": true
   },
   {
    "url": "https://www.wealth.com.tw/articles/7c0283ba-9b75-4d23-921b-ebd8fe114adb",
@@ -331,7 +327,7 @@
    "title": "「板新商圈新地標」板橋最大捷運開發案動工 侯友宜:以軌道經濟帶動商業發展",
    "source": "記者爆料網",
    "published_at": "2026-12-18T13:00:00+08:00",
-   "event_key": "art:ccca53c84261247b321fe1c1efe4537894ca1eea4e55c0b3c42245da9676f7be",
+   "event_key": "archive:6a28cf7e4bfc7954",
    "primary": true
   },
   {
@@ -363,38 +359,43 @@
    "title": "2027台灣燈會在苗栗!逛八大商圈集章抽iPhone、送機票",
    "source": "hoomedia",
    "published_at": "2026-12-18T11:29:00+08:00",
-   "event_key": "art:0352ee26e5f0e6ec770ea9183b00ed0ae590fd8fc94af1fed7c8b9116f1e82d0",
-   "primary": false,
-   "cities": [
-    "苗栗縣"
-   ]
+   "event_key": "archive:ab5db47b6a842224",
+   "primary": false
   },
   {
    "url": "https://n.yam.com/Article/20261218673974",
    "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
    "source": "蕃新聞",
    "published_at": "2026-12-18T10:41:00+08:00",
-   "event_key": "archive:be25fd77f0a5ca9e",
-   "primary": true,
-   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
-   "date_only": true
+   "event_key": "art:abc637db36c71201b009a5d059847e06c2e4051c9918d73dffe4af5710e47dde",
+   "primary": false,
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ]
   },
   {
    "url": "https://focus.586.com.tw/2026/12/18/p416270/",
    "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
    "source": "焦點時報",
    "published_at": "2026-12-18T10:41:00+08:00",
-   "event_key": "archive:be25fd77f0a5ca9e",
+   "event_key": "art:abc637db36c71201b009a5d059847e06c2e4051c9918d73dffe4af5710e47dde",
    "primary": false,
-   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
-   "date_only": true
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ]
   },
   {
    "url": "https://www.tcpttw.com/article/r0G2uPsXz2",
    "title": "「板新商圈新地標」板橋最大捷運開發案動工 侯友宜:以軌道經濟帶動商業發展",
    "source": "警政時報",
    "published_at": "2026-12-18T09:19:00+08:00",
-   "event_key": "art:ccca53c84261247b321fe1c1efe4537894ca1eea4e55c0b3c42245da9676f7be",
+   "event_key": "archive:6a28cf7e4bfc7954",
    "primary": false
   },
   {
@@ -451,24 +452,12 @@
    "primary": false
   },
   {
-   "url": "https://times.586.com.tw/2026/12/1027620/",
-   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
-   "source": "times.586.com.tw",
+   "url": "https://n.yam.com/Article/20261218523003",
+   "title": "2027台灣燈會在苗栗!逛八大商圈集章抽iPhone、送機票",
+   "source": "蕃新聞・生活",
    "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "archive:be25fd77f0a5ca9e",
-   "primary": false,
-   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
-   "date_only": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261218602660",
-   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
-   "source": "蕃新聞・地方",
-   "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "archive:be25fd77f0a5ca9e",
-   "primary": false,
-   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
-   "date_only": true
+   "event_key": "archive:ab5db47b6a842224",
+   "primary": false
   },
   {
    "url": "https://mknews.com.tw/2026/12/1035325/",
@@ -484,14 +473,31 @@
    "date_only": true
   },
   {
-   "url": "https://n.yam.com/Article/20261218523003",
-   "title": "2027台灣燈會在苗栗!逛八大商圈集章抽iPhone、送機票",
-   "source": "蕃新聞・生活",
+   "url": "https://n.yam.com/Article/20261218602660",
+   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
+   "source": "蕃新聞・地方",
    "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:0352ee26e5f0e6ec770ea9183b00ed0ae590fd8fc94af1fed7c8b9116f1e82d0",
+   "event_key": "art:abc637db36c71201b009a5d059847e06c2e4051c9918d73dffe4af5710e47dde",
    "primary": true,
    "cities": [
-    "苗栗縣"
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ]
+  },
+  {
+   "url": "https://times.586.com.tw/2026/12/1027620/",
+   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
+   "source": "times.586.com.tw",
+   "published_at": "2026-12-18T00:00:00+08:00",
+   "event_key": "art:abc637db36c71201b009a5d059847e06c2e4051c9918d73dffe4af5710e47dde",
+   "primary": false,
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
    ]
   },
   {
@@ -649,7 +655,7 @@
    "title": "瑞芳一日遊 公館商圈美食與古老空軍村探索",
    "source": "play-and-eat",
    "published_at": "2026-12-17T13:47:58+08:00",
-   "event_key": "archive:1652613123468ea8",
+   "event_key": "art:31dac37e6103d1c7ae90ddb3cb81c07eb22ed6683e6912def1ca205282a6ee83",
    "primary": true,
    "summary": "安排一趟瑞芳一日遊,探索公館商圈的在地美食,並走訪充滿歷史氛圍的古老空軍村。從特色街區到懷舊建築,感受瑞芳的人文風景與地方魅力。#瑞芳一日遊 #公館商圈 #古老空軍村 ...",
    "date_only": true
@@ -921,9 +927,12 @@
    "title": "屏東 里港老街 拚串聯單車道救觀光",
    "source": "中時新聞網",
    "published_at": "2026-12-16T04:10:00+08:00",
-   "event_key": "archive:2496b8f617bc9612",
+   "event_key": "art:eefec432c34dd3ee320ccd6a73df33190909cfd6f4a76cb18e03b777d4614f1e",
    "primary": true,
    "summary": "屏東縣「里港老街」昔日因水運商貿繁華一時,後來隨商圈外移而沒落,如今遊客多半吃完扁食就離去,即便屏東縣政府修復日據時期「里港郵便局」,不過帶動人潮仍有限。立委鍾佳濱日前邀集文化部與運動部考察,並與由議員轉戰里港鄉長成功的陳明達研商,盼能結合老街文化與自行車路線,為地方注入觀光活水。 里港舊稱「阿里港」,清代位居下淡水溪",
+   "cities": [
+    "屏東縣"
+   ],
    "date_only": true
   },
   {
@@ -1003,7 +1012,7 @@
    "title": "年貨大街「日薪5千」?商圈總幹事解答了",
    "source": "鏡週刊",
    "published_at": "2026-12-15T00:45:00+08:00",
-   "event_key": "archive:78f216207e305830",
+   "event_key": "art:4801c99eb55b6a3dd71d2ff51d1ca3164a07b0c1c1e0a28d9a0e950a30181c93",
    "primary": true,
    "summary": "農曆春節與寒假將至,網路出現標榜台北迪化街年貨大街日薪高達五千元的徵才廣告,換算時薪約五百元,引發網友熱議。對此,迪化街商圈發展促進會總幹事陳仕哲表示,目前年貨大街臨時工時薪行情約落在二百零五至二百五十元之間,該廣告薪資異常偏高且未標明招募單位,提醒求職學生與民眾提高警覺,應徵前務必確認相關資訊,以免受騙上當。",
    "date_only": true
@@ -1177,6 +1186,22 @@
    "date_only": true
   },
   {
+   "url": "https://www.storm.mg/article/11190547",
+   "title": "日本製造工藝進駐中山商圈!鎌倉襯衫台北專門店迎開幕 推限定襯衫與訂製體驗",
+   "source": "風傳媒",
+   "published_at": "2026-12-14T00:00:00+08:00",
+   "event_key": "art:fb81683d23d0e7cd54e98a05a44e213b782d42d217fbc7667db42de2ee26accf",
+   "primary": true,
+   "summary": "來自日本的高品質襯衫品牌 Maker's Shirt Kamakura 台灣鎌倉襯衫,宣布台北專門店正式開幕,目前已展開試營運。全新門市坐落於中山商圈,延續品牌對日本製造工藝與高品質服裝的堅持,以更完整的商品系列與細緻的服務體驗,為台灣消費者帶來兼具質感、舒適與實穿性的日常衣著提案。為慶祝台北專門店正式開幕,Maker",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    "中山商圈"
+   ],
+   "date_only": true
+  },
+  {
    "url": "https://www.storm.mg/lifestyle/11188352",
    "title": "不是信義區、西門町!年輕人逛街都去1商圈「街道乾淨衛生、小店美食多」:約會聚餐首選",
    "source": "風傳媒",
@@ -1189,7 +1214,7 @@
   {
    "url": "https://n.yam.com/Article/20261214287240",
    "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
-   "source": "蕃新聞・地方",
+   "source": "蕃新聞・生活",
    "published_at": "2026-12-14T00:00:00+08:00",
    "event_key": "art:3c40723ad24fcbf1b82ae2b0b74212ff1f257ab5214d68d7f3f4607c6540659d",
    "primary": true,
@@ -1205,16 +1230,6 @@
    "event_key": "art:71b7c032f176b6e4064267b747572fa596166a954e66f266a8a8ac40d6045146",
    "primary": true,
    "summary": "捷運環狀線正改變雙北商圈版圖。據統計,今年前十月台北捷運各站進站人次整體年增約1.2%,不過各站人潮消長差異顯著,環狀線為最大亮點,11個站點進站人次年增逾14.2%,躋身北捷年增率前14名;國父紀念館受惠大巨蛋商機,三重、海山、紅樹林等站則有新興住宅聚落支撐,忠孝敦化、士林等傳統商圈人潮下滑,雙北 ...",
-   "date_only": true
-  },
-  {
-   "url": "https://www.storm.mg/article/11190547",
-   "title": "日本製造工藝進駐中山商圈!鎌倉襯衫台北專門店迎開幕 推限定襯衫與訂製體驗",
-   "source": "風傳媒",
-   "published_at": "2026-12-14T00:00:00+08:00",
-   "event_key": "archive:d18f4fed3b39dc3c",
-   "primary": true,
-   "summary": "來自日本的高品質襯衫品牌 Maker's Shirt Kamakura 台灣鎌倉襯衫,宣布台北專門店正式開幕,目前已展開試營運。全新門市坐落於中山商圈,延續品牌對日本製造工藝與高品質服裝的堅持,以更完整的商品系列與細緻的服務體驗,為台灣消費者帶來兼具質感、舒適與實穿性的日常衣著提案。為慶祝台北專門店正式開幕,Maker",
    "date_only": true
   }
  ]
