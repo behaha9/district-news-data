@@ -1,19 +1,346 @@
 {
- "fetched_at": "2026-12-20T07:56:14+08:00",
+ "fetched_at": "2026-12-20T12:17:24+08:00",
  "stats": {
-  "queries": 0,
-  "query_errors": [
-   "商圈: 503",
-   "老街: 503",
-   "商店街: 503",
-   "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延: 503",
-   "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業: 503"
-  ],
-  "raw": 0,
-  "kept": 0,
-  "resolved": 0,
-  "items": 0,
-  "resolve_this_run": {}
+  "queries": 5,
+  "query_errors": [],
+  "raw": 125,
+  "kept": 33,
+  "resolved": 33,
+  "items": 33,
+  "resolve_this_run": {
+   "online": 6
+  }
  },
- "items": []
+ "items": [
+  {
+   "title": "茄苳入石柳×信義街 府城百年工藝挺文化老街",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jWk5pMlZfNUFucVVrYmJIOUZIcXhLeFhyUlFrT3NhRjA4VGlySTdJUEI5WGVZOUhmZnlOTGRSOXdlaHVkbzJfR2ZoSjFlNXNua2FrZHpWNHBlTE5tRDlCaWt1UmLSAWpBVV95cUxPenQwa2JoYnRYY2k5cm5LcXdqbG1iNTcwNGRrVVl4VTF3QTNLaHp5dktNcDRPd0RPb256TWxLRm16U3NLRHI3Z0pHTmxiMjlpNWtOX19KRTlXNE94X3l3QU12M210Vm9TbFpn?oc=5",
+   "source": "自由時報",
+   "source_site": "https://news.ltn.com.tw",
+   "published_at": "2026-12-20T12:05+08:00",
+   "query": "老街",
+   "url": "https://news.ltn.com.tw/news/life/breakingnews/5678346",
+   "resolved": true
+  },
+  {
+   "title": "人潮擠爆！ 蔡英文前進一中商圈「助攻」何欣純",
+   "google_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmcGZIT3drWHJhSUR6d3RFNHVGZzl4MGhrY0x4c21HU2FCcnNlTVRqTFR0Qk9tMGd1d1l0SWt6ODBkaU81dTk1RHFwaE9BMk53eFVWM0wzNURzS04xNE9FYjZIWDJ2NDl2STY4Wmg1a0Q4cnNwM0NfclNKSWU?oc=5",
+   "source": "台視全球資訊網",
+   "source_site": "https://www.ttv.com.tw",
+   "published_at": "2026-12-20T09:19+08:00",
+   "query": "商圈",
+   "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=954045&sid=5&from=707",
+   "resolved": true
+  },
+  {
+   "title": "TWA00 加權指數- 騎車經過公館商圈發現實體街邊店面的黃金時代已過去- 股市爆料同學會",
+   "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjNFRFakR1eFQ1MlFOb2xpTS1LOTZPSFBjRnA2aWhfeE1rdWxXQzBTT1pIWXVaT09pLTF4X2dvRmNxRV9oSV9VSmMtQ2gwTkg0RzYydXlXY00?oc=5",
+   "source": "CMoney",
+   "source_site": "https://www.cmoney.tw",
+   "published_at": "2026-12-20T08:27+08:00",
+   "query": "商圈",
+   "url": "https://www.cmoney.tw/forum/article/191977438",
+   "resolved": true
+  },
+  {
+   "title": "（一家之言）軟硬兼備助商圈引流消費",
+   "google_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tb2ZqYVpuaURmdm9ELXZQaHV4RGotMUtsN0t0TGJvdG1GZ182elhIaVU1cTRqQlNQZ1pTV2tfb2V5cWtnSWdsODd6ekNkdmhuQm5aRnp4aWFkRUZGSkZMc0U4cERpWHps?oc=5",
+   "source": "澳門日報",
+   "source_site": "https://www.macaodaily.com",
+   "published_at": "2026-12-20T07:23+08:00",
+   "query": "商圈",
+   "url": "https://www.macaodaily.com/content/202612/20/c635006.html",
+   "resolved": true
+  },
+  {
+   "title": "大溪老街的建築風格，反映了哪些歷史因素？",
+   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZUwwQUM0bHFiOTFGd0JYY0NvV05PN0ljQkI5ekkzOGVieFAxcnF4R01FaXBWSUVZbGVxNkRxVzdPYm4xeGpmcnhoVXFFeWV0MGprTFdBM3lTejRsck12aGJ3QXUyMW5pMW1QOHVZTnpMVlZpWTd0a3lWRGpubFBUOHloNGp5cnVkOE96TWtOUWlPbnFDbUFmSWdEUk1XeE9IT2R5UnpQQkg?oc=5",
+   "source": "Bella.tw儂儂",
+   "source_site": "https://www.bella.tw",
+   "published_at": "2026-12-20T04:58+08:00",
+   "query": "老街",
+   "url": "https://www.bella.tw/articles/aigc/answer/%E5%A4%A7%E6%BA%AA%E8%80%81%E8%A1%97%E7%9A%84%E5%BB%BA-61035674",
+   "resolved": true
+  },
+  {
+   "title": "花鳥生態長廊點綴深圳商圈 六畫師耗時月餘畫150米天花 一筆一染手繪「簷下生息」 一步一停邂逅「鬧市花園」",
+   "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fZjBPMUF4WVpZVmo1LWN1Y1R0WWszdTU4M2gwV1RueEhGZWs3dmVlQm52NS1uNm5mLXRsRE1abWktNEQ3U19kOXZxV1JwVjdRNDVWTU5RTnlOSmJ2ekEtRGFiOHR2SFVuTjFGalVhWmhqZTdWWko4?oc=5",
+   "source": "香港文匯報",
+   "source_site": "https://www.wenweipo.com",
+   "published_at": "2026-12-20T04:30+08:00",
+   "query": "商圈",
+   "url": "https://www.wenweipo.com/a/202612/20/AP6b26e980e4b028ec0198bf43.html",
+   "resolved": true
+  },
+  {
+   "title": "台灣燈會在苗栗 串聯8大商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIaDJLV2JyX0dWMXJmQmNBaUtKS25zbUNhMllYY2l5b2hGTnZ2d1FnMmdvbEowMTdoa3I2ZEFUWGlKV2FxeGI0Y0FNOFR0Z0Z4V0ZQS200Z3VaMl9KWlFkS1JnTGg5Y1pSRDNF?oc=5",
+   "source": "中時新聞網",
+   "source_site": "https://www.chinatimes.com",
+   "published_at": "2026-12-20T04:10+08:00",
+   "query": "商圈",
+   "url": "https://www.chinatimes.com/newspapers/20261220000473-260107",
+   "resolved": true
+  },
+  {
+   "title": "陀螺嘉年華冀結合市集帶動北區商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM0JfTEphdEQ2RWxMUllsbzAwTWNzSVBWZVJuZEl2Y0J3b3pNTDUyOFdlWkxNVVFZeHJvc0Y2MGRmU0x1Y1FWM2ctMDRGNjlIelozSkI1OHdNOVFmazlwaUM5OXU1WVNHbEhzaVh6LXFaZVFCb3lYZldiT042ZWE4VzZ3dzVEd0d3dEE5WlBGbWNrZw?oc=5",
+   "source": "TDM",
+   "source_site": "https://www.tdm.com.mo",
+   "published_at": "2026-12-19T20:57+08:00",
+   "query": "商圈",
+   "url": "https://www.tdm.com.mo/pt/news-detail/1274748?lang=zh&isvideo=&category=all&shortvideo=0",
+   "resolved": true
+  },
+  {
+   "title": "串聯30大商圈「2026秋收高雄・雄好逛」頒獎表揚星店 共創地方經濟榮景",
+   "google_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nME15WHI1TGxNOUxwUGxGdnJXMGNuaV94bjkxMDFsOTg2MzlpcWM4eHZZZU9tSElzU3cyZE1SRTZtMnZLTC1nRmxuUmh2SmxiVE9J?oc=5",
+   "source": "台灣好報",
+   "source_site": "https://newstaiwan.net",
+   "published_at": "2026-12-19T19:51+08:00",
+   "query": "商圈",
+   "url": "https://newstaiwan.net/2026/12/19/512850/",
+   "resolved": true
+  },
+  {
+   "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票",
+   "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SM0NURF9sa0ZtajcyaHVVMXpmaWEwT0RES2xZZmFsMjN5dmY0N2tuWmNlRzlvX1BULVA4bk96cFlyMU1oZ1dtNkNsVm84emhlOXRjcWlPSmRHTlVRMTBtRC1MamstMldkYV9aVVpn?oc=5",
+   "source": "茄萣區萬福社區發展協會",
+   "source_site": "https://g18.village.tw",
+   "published_at": "2026-12-19T14:54+08:00",
+   "query": "商圈",
+   "url": "https://g18.village.tw/uninews_view.php?new_sn=153538&lang=TS",
+   "resolved": true
+  },
+  {
+   "title": "串聯30大商圈、激發庶民經濟活力 「雄好逛」打造高雄觀光消費新亮點",
+   "google_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUNzluUHExemROcXdlcUxGaEdJZUptclc4d21rWEVKbVNpc3dRMGpMZ2wtb3c2RVdOVEZGMkNtRG05eThqX3BpWlVCb05OS05kUl9vYjQwN0tzQW9nZTBpV2swMA?oc=5",
+   "source": "波新聞",
+   "source_site": "https://www.bo6s.com.tw",
+   "published_at": "2026-12-19T13:59+08:00",
+   "query": "商圈",
+   "url": "https://www.bo6s.com.tw/news_detail.php?NewsID=120129",
+   "resolved": true
+  },
+  {
+   "title": "Valve不批准第三方Steam試玩活動 遞補取消的新品節計畫落空",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKUkRKbUVicGZtVWlSckgyb2dYdktuQm52VVRjUXN3cUhGZUo2ZFNpWG5ZdTdSNm1jVHo4Z2JsSk8xcGdWZ1d1OWhCY0tlNlhUWEE?oc=5",
+   "source": "蕃新聞",
+   "source_site": "https://n.yam.com",
+   "published_at": "2026-12-19T13:40+08:00",
+   "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
+   "url": "https://n.yam.com/Article/20261219483647",
+   "resolved": true
+  },
+  {
+   "title": "民代籲納管神農商圈騎樓攤販 宜縣府：保障行人通行前提修法",
+   "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pRnMtTGNpZk00Y1dROTh4R3FQbUF3VXBGT0VZLTRmYmN4WnUtTUw5ZUtXaDVaZXU3dGo1T29Mb0VybHFJZ1h2dE9HSm9IZ0U?oc=5",
+   "source": "公視新聞",
+   "source_site": "https://news.pts.org.tw",
+   "published_at": "2026-12-19T13:20+08:00",
+   "query": "商圈",
+   "url": "https://news.pts.org.tw/article/840721",
+   "resolved": true
+  },
+  {
+   "title": "台灣燈會重返苗栗！集齊8大商圈限定小物 拼出隱藏驚喜",
+   "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5INkZMQV9WbFR2ZVVndGJEaERJR1RMUXNVQXlXampCZ1Jpcmh4TjUyaFQ2UDVGRjh5SWVtM19iZ2NLcWtHQ3h3ZGk2ZVlpVEFEWlg2a0ZIUTRUSDI3QzZxVFFKMHdjLUVOemxCaVRn?oc=5",
+   "source": "中時新聞網",
+   "source_site": "https://www.chinatimes.com",
+   "published_at": "2026-12-19T11:19+08:00",
+   "query": "商圈",
+   "url": "https://www.chinatimes.com/realtimenews/20261219001575-260405",
+   "resolved": true
+  },
+  {
+   "title": "深坑多福宴老街共席獲好評老街店家聯手端出歲末好味道- 社會新聞",
+   "google_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHBIb2pyYlJwZ2g2QXA0YVowaXJDMUY4UTNubzJvS3dkSkRLOFF6Tkp4WjFab2tUOWh5azktejQyVncyU0hsTEhvY3lyeFRyOUlDTHo5ZkhUdl83Z2pZY2kzZ0I2OHVBYTlta0dwejYxaXhHZGRpdUhiQ0FDczZ0LV9RRGhmaVkxTk4xLVJPZw?oc=5",
+   "source": "PChome Online 新聞",
+   "source_site": "https://news.pchome.com.tw",
+   "published_at": "2026-12-19T10:50+08:00",
+   "query": "老街",
+   "url": "https://news.pchome.com.tw/society/thehubnews/20261219/index-79764864148396306009.html",
+   "resolved": true
+  },
+  {
+   "title": "臺北市東區商圈冬季燈飾活動開幕 點燈迎冬季佳節 吸引市民觀光消費",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HWUxQZTVpWFhKRTNJa01hd0o5WE5kWjgzeTFXNVlWZzJPbU9xSzNpbzdHU3h2WVN1Rldad1JIYjl6SkEyZmdEVFg2M0YtN2czclE?oc=5",
+   "source": "蕃新聞",
+   "source_site": "https://n.yam.com",
+   "published_at": "2026-12-19T09:48+08:00",
+   "query": "商圈",
+   "url": "https://n.yam.com/Article/20261219449720",
+   "resolved": true
+  },
+  {
+   "title": "東區奇幻尋羊夜點燈 蔣萬安推動瑠公綠廊串聯商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FdWxRQVBhS0h1dEtxX3djMVNVZVlkTC1QSEtpaUItRFdnNEczQ1ZySEpjNmlUNU1VVnVSbFpTOE5naEc4NEZVbG8ySEtlSmZBMWc?oc=5",
+   "source": "蕃新聞",
+   "source_site": "https://n.yam.com",
+   "published_at": "2026-12-19T09:15+08:00",
+   "query": "商圈",
+   "url": "https://n.yam.com/Article/20261219930406",
+   "resolved": true
+  },
+  {
+   "title": "中正市場、晶品城冷清？竹市府：招商進行中、雙軌振興商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0Tk5hcUZSakpGM2gwN2d5d3hsTXE0SEFHUVRLcGlWbHpicWtPX21MLVhrT2kwT1BGY1AtWVhxZHZTeHVaWkRGSzBQcVNRX1NC0gFWQVVfeXFMUFZVR2dWcDZoU0F0Q2NVR201X2VydjJySWowVUxtVnBlS3pMWWhnSHRYRFpNdHNoNE1MU2pFTXlUakc5Y01tdVF1MmZ0MjI5dFJ1NnFSQUE?oc=5",
+   "source": "UDN",
+   "source_site": "https://udn.com",
+   "published_at": "2026-12-19T08:21+08:00",
+   "query": "商圈",
+   "url": "https://udn.com/news/story/7324/9949767",
+   "resolved": true
+  },
+  {
+   "title": "深坑線如何滿足深坑老街觀光客的交通需求？",
+   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOHZ5cGtYYXY3MzdJaGRTdDhMYXM4ZElDLVZVaDFYUlQzT3dCeTB6UkpkYXJoV0J1dF9ibUJYMWh3aXpIOG5QUWVjeU5EbVJiRjZnMmZQSXRvdWVFVGYxckZrWFhnS09ubDh4ZzJVbkFoaFhLYWhyM1BfdldlRjQybS1QTWQ2ejFSWDhXckJDQm50VjYtRDJrZjh4QU5Gb0t2WVE2akQ4cGc?oc=5",
+   "source": "Bella.tw儂儂",
+   "source_site": "https://www.bella.tw",
+   "published_at": "2026-12-19T06:46+08:00",
+   "query": "老街",
+   "url": "https://www.bella.tw/articles/aigc/answer/%E6%B7%B1%E5%9D%91%E7%B7%9A%E5%A6%82%E4%BD%95%E6%BB%BF-61030106",
+   "resolved": true
+  },
+  {
+   "title": "蘆洲光華商圈發展成熟| 區域觀測站",
+   "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UQXhCS19jRFpHR1VkTk5OZEJtQVphTmp5N0FBSHhtYnB0cjhyNkdRbVcwZmluRWhnVjlMVXhGeEN4Q2Q2MkJSaE1hc2ZsdlVHcXk3c1hZdEp2RFRx?oc=5",
+   "source": "udn房地產",
+   "source_site": "https://house.udn.com",
+   "published_at": "2026-12-19T00:58+08:00",
+   "query": "商圈",
+   "url": "https://house.udn.com/house/story/123590/9949227",
+   "resolved": true
+  },
+  {
+   "title": "討論牆 | 蔣萬安出席東區商圈活動點燈 受訪回應時事(圖)",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41c2FLSDhtcEk4RHAwRXUwVDVJRl9mZmFydkFReUVlbHowZGxpem5mVzdIS0MtS3d5Q3hGNzg5NVA5dlV2bkYxZnM2LWpkOEtwUmQyLTRiSWJRUDk0R19DVTBKUXg?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-18T22:20+08:00",
+   "query": "商圈",
+   "url": "https://today.line.me/tw/v3/posts/list/article/mWv3llZ",
+   "resolved": true
+  },
+  {
+   "title": "「東區奇幻尋羊夜」點燈 蔣萬安：打造瑠公綠廊串聯商圈 東區未來發展無可限量",
+   "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMG1YcEJyN18xcUtnUWpLZFU1dWQ5Ykh2aHhDTkZXTTVrRVNUb25URUEtTzAxWkg5S1BlMTZ1QnBJSy1BM3hnS3ZzQi1wY3M0RWt2RjR1dW5XbkYwR1NWSnhsS1ZBVGt0OUhIWXVjcF9KZHQ3WjVmZHY5SUFOWjBwU0tpVTUzY0FiNjlzM0VsTmdwRzZrNFU5T3F2T0MyckpU?oc=5",
+   "source": "臺北市政府全球資訊網",
+   "source_site": "https://www.gov.taipei",
+   "published_at": "2026-12-18T21:43+08:00",
+   "query": "商圈",
+   "url": "https://www.gov.taipei/News_Content.aspx?n=2044902FC839D045&sms=72544237BBE4C5F6&s=49B29CC32A513B16",
+   "resolved": true
+  },
+  {
+   "title": "蔣萬安出席東區商圈活動點燈 受訪回應時事 (圖)",
+   "google_url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxORjJsMkNhcW9KYW9nN3pXT1lzeEZZd3BtdDRPYW1mUHZab2w2M01HRWtZZUg3NkdiRldLQm9QZVo4WlhvbjV0YlJqT19ORlh2d0dBYU5JSUczbGFMUEtEV2pOMFllemMwOGlITWhjd2FPZlowZHRVSFltdFNtRjRfUjJuYmJIVTdWZEctZ3laWWtrYU5RMzRaTVVFVU9XZW1MeGJDd1c2TlVYc0lET0diZkkxVkF1S2lET0QyTFNud3pYcVBRZkFuY0h0NWNQSjdLZzdtaW5mbHFMRVd5RHJ1MXpNTGl4MWI4eU41c2lCbDB6VHJQNDYwTkhOXzltRnFCRi12YUhhbXdVZWxESFQtQUx5VVJfNzNmdVB5cFRzY0RWbXZZdmpyNnZ5NDdUZmh0TGJhMHJBenRUb3dWVFpOTmo2ME1Qdw?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-18T20:23+08:00",
+   "query": "商圈",
+   "url": "https://tw.news.yahoo.com/%E8%94%A3%E8%90%AC%E5%AE%89%E5%87%BA%E5%B8%AD%E6%9D%B1%E5%8D%80%E5%95%86%E5%9C%88%E6%B4%BB%E5%8B%95%E9%BB%9E%E7%87%88-%E5%8F%97%E8%A8%AA%E5%9B%9E%E6%87%89%E6%99%82%E4%BA%8B-%E5%9C%96-122337325.html",
+   "resolved": true
+  },
+  {
+   "title": "蔣萬安出席「東區奇幻尋羊夜」點燈儀式 邀民眾走訪東區商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WMVFSaFdiVU9ydVg5b1RvbnlVQ1pUbDNEOXMwYUF3RlRJSHFmQWdyTnhfeVl4Ymk2SVRVSXNVeFUxVnM3d2tzTUUtdEZnRFhu0gFWQVVfeXFMTmo3VTVmYS1SQ3dzamE4aWxhZ2dySlZ3d1RGWjh4bmRJb1RBZWc3N2xQNU51dnB2SU92WnNCR09HWkZyd2RfcEFkVVJHVVAwZWZkVHdLZkE?oc=5",
+   "source": "UDN",
+   "source_site": "https://udn.com",
+   "published_at": "2026-12-18T20:03+08:00",
+   "query": "商圈",
+   "url": "https://udn.com/news/story/7323/9949260",
+   "resolved": true
+  },
+  {
+   "title": "台南老街藏數字密碼！「鹽水漫月美」6新作登場還能到店家採花- 瘋台灣",
+   "google_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VS3kzTnJkTUtEalhwYk5NYUR3Zzktb2JfNUtPREFwdVdMdFNaTW14THVZZDA1NTc4dHk0bGNKNWxNYVJvT3hTNGVtUFNWYjJwR1B2ODNVajRESzVFZEpWYm1TalBSOUVfT3pfdQ?oc=5",
+   "source": "觸mii",
+   "source_site": "https://truemii.chinatimes.com",
+   "published_at": "2026-12-18T20:03+08:00",
+   "query": "老街",
+   "url": "https://truemii.chinatimes.com/content/20261218004351-265001",
+   "resolved": true
+  },
+  {
+   "title": "日藥本舖進駐新竹晶品城深化站前商圈布局| 全球中央",
+   "google_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RYzMyYlV5NlZRSEptbGVpaXdoZGVZRGNkYm5uWmVpNXk4WFIwUU5VeTFyb1k5VDBISzA1alVYSDkzb0NjcVlOTmk2am9JSzBsWkRyZGllSHc0Z2V0dU12YnhRMHdlZw?oc=5",
+   "source": "中央社 CNA",
+   "source_site": "https://www.cna.com.tw",
+   "published_at": "2026-12-18T19:37+08:00",
+   "query": "商圈",
+   "url": "https://www.cna.com.tw/news/newsworld/20261218n020.aspx",
+   "resolved": true
+  },
+  {
+   "title": "日藥本舖進駐新竹晶品城深化站前商圈布局| 零新聞",
+   "google_url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNVXdxNE5xaXVMZ1VsUDRNaDgydzNfa0NUMVhmMU15Q1FvX3ZxbG92WUVHQnBUa1RXVHBKc21xc1FXSG5OZUVUVzA1Z2xjS0ZVVm5WcWJtOUd2VmxENGRfT1ZFRnNxWkhtTW1tSERmN2NjZDh4QnZyRGNHVllKb0phd0VkMVNBM2F1dmY3WEtWVlZZazYtMzlyZmtyVnpEZVBQTjVzQ3VnMkFCS0E3VFF6ci1aTWRtNm1pTGtWTUtyeERkdm55UUZvc0lzMldaeGN2UEZxRzFIVUxyS0dWVmk1Q3BRU3V4eW10UXRzek1CZS00ZEdhVmxRODNhR2hyX3N5VVAtdjFpaVl4SDgtUWJla0cxYTBlRU5QaVI4V3ZqSzhqeDJnYXNOYjBuQmsxaUZSZG1ySDZZZm9yMmZBZmU5Y1J3b1liSHgxUnc?oc=5",
+   "source": "GitHub",
+   "source_site": "https://agora0.github.io",
+   "published_at": "2026-12-18T19:37+08:00",
+   "query": "商店街",
+   "url": "https://agora0.github.io/news/cna/2026/12/18/CNA-%E6%97%A5%E8%97%A5%E6%9C%AC%E8%88%96%E9%80%B2%E9%A7%90%E6%96%B0%E7%AB%B9%E6%99%B6%E5%93%81%E5%9F%8E-%E6%B7%B1%E5%8C%96%E7%AB%99%E5%89%8D%E5%95%86%E5%9C%88%E5%B8%83%E5%B1%80.html",
+   "resolved": true
+  },
+  {
+   "title": "雙北商圈版圖大洗牌！忠孝敦化、士林人潮退燒 捷運「這站」年增31％奪冠",
+   "google_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yN1FYMkZ2ZmQwMUJhbEtjTkJISWlmeU5tOVJsdVg5Y1pfbTNEQWszMXVFandqTjVBdWMxTVlZZ2Q4T0MwTHRkNUlWRDhWd1dkYlphWHBfVFpzc0RqZjNFNm1GMS1aYnlCclA1Y1FkQ3VVR091clZxVlV3Zw?oc=5",
+   "source": "財訊",
+   "source_site": "https://www.wealth.com.tw",
+   "published_at": "2026-12-18T17:15+08:00",
+   "query": "商圈",
+   "url": "https://www.wealth.com.tw/articles/7c0283ba-9b75-4d23-921b-ebd8fe114adb",
+   "resolved": true
+  },
+  {
+   "title": "王府井外卡支付覆蓋率98% 15分鐘退稅商圈已成型- 財經",
+   "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XVVpseUFOWHljNWwwaDBNT29zRnpGM3lxNldjc3BfZFVxTnNKNzdrbG92cWdtcTdYaUd0MTNCRWZLV3QtM0RYaE0zcnZUZVV3SzNqV3pvUFhtLXh4ZGxTME05eGxuTi1NSjdFMUZ3eWw5TEQ0WmN3?oc=5",
+   "source": "香港文匯報",
+   "source_site": "https://www.wenweipo.com",
+   "published_at": "2026-12-18T16:56+08:00",
+   "query": "商圈",
+   "url": "https://www.wenweipo.com/a/202612/18/AP6b24f53ae4b028ec01989690.html",
+   "resolved": true
+  },
+  {
+   "title": "雲林首套實境解謎包「土庫萬事屋」正式發表 數位科技助攻老街觀光轉型！",
+   "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mdmZoVEhGV01pczM5WF9ROHRBNlZWemZ3TVFmNENBYVAzSHR3UHVuVFpmVDZ3bHBWdDdyMTdHalcwXzRPNVRQcE1RQjNYUFMwZXNFWDlTTVFHSmtKaGxvRl9lMVFTT0dVSmsw?oc=5",
+   "source": "台灣華報",
+   "source_site": "https://www.kingtop.com.tw",
+   "published_at": "2026-12-18T16:43+08:00",
+   "query": "老街",
+   "url": "https://www.kingtop.com.tw/detail.php?type=gallery&id=56825",
+   "resolved": true
+  },
+  {
+   "title": "2026全台熱門商圈Top10！台北中山僅第十名，冠軍出人意料",
+   "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56al84Rm9sdzNLRmZxZG9iQkxXYVYtY1E1Ry1VQVhuVW5lU0hfRlJkdHQwTTUwblZ5UE1qOWh4TEZKNzFjZ21NUl9GbFJ4UQ?oc=5",
+   "source": "天下雜誌",
+   "source_site": "https://www.cw.com.tw",
+   "published_at": "2026-12-18T15:00+08:00",
+   "query": "商圈",
+   "url": "https://www.cw.com.tw/article/5145721",
+   "resolved": true
+  },
+  {
+   "title": "「板新商圈新地標」板橋最大捷運開發案動工 侯友宜：以軌道經濟帶動商業發展",
+   "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zRUQ3YnhUSjhpTzY5S1VBOGJJMy1nVk9VeGR4NGNUdWYybjh5bklQejA4dHZacVp6OUFkUDJWOVE3UGFVT0MyWEY1c2RWQQ?oc=5",
+   "source": "記者爆料網",
+   "source_site": "https://new-reporter.com",
+   "published_at": "2026-12-18T13:00+08:00",
+   "query": "商圈",
+   "url": "https://new-reporter.com/news/336818/",
+   "resolved": true
+  },
+  {
+   "title": "深坑多福宴12月18日老街開席 以辦桌文化帶動商圈消費",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLT2ZfWi1fN1lxN2U1OWdQZlRLS3lGczFxelpGVEliT0NDbGtvamFXSVQxSkctS0wtTWN5U1ZqRjBEUEMwNHd4clNqUU1IUTNOVHc?oc=5",
+   "source": "勢傳媒",
+   "source_site": "https://chinatrends.news",
+   "published_at": "2026-12-18T12:35+08:00",
+   "query": "商圈",
+   "url": "https://chinatrends.news/archives/100767",
+   "resolved": true
+  }
+ ]
 }
