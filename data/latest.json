@@ -1,7 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T12:18:37+08:00",
+ "generated_at": "2026-12-20T16:51:44+08:00",
  "items": [
+  {
+   "id": "20261220-yizhong-tourism-stats",
+   "title": "115年10月觀光據點統計：一中商圈人次大增95%，老街與廟宇人次下滑",
+   "summary": "報導引述交通部觀光署115年10月據點統計，指一中商圈人次較去年同期成長95%，夜市人氣上升，老街與廟宇則呈退燒。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-20T13:13:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    {
+     "name": "一中商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "知新聞",
+     "url": "https://www.knews.com.tw/news/AAA320F07DBE4C0D4CDB275F9AE630ED",
+     "published_at": "2026-12-20T13:13:00+08:00"
+    }
+   ],
+   "image": "https://static.kmedia.com.tw/prd/2026/0124/79726CB213CAD5C3A69459B4CFE95706/4c517b88a839d79471e4b2674e31e9fa.jpg"
+  },
   {
    "id": "20261219-miaoli-lantern-stamp",
    "title": "苗栗台灣燈會串聯8大商圈推出集章活動，明年1月16日起辦理",
@@ -18,6 +43,11 @@
      "outlet": "中時新聞網",
      "url": "https://www.chinatimes.com/newspapers/20261220000473-260107",
      "published_at": "2026-12-20T04:10:00+08:00"
+    },
+    {
+     "outlet": "茄萣區萬福社區發展協會",
+     "url": "https://g18.village.tw/uninews_view.php?new_sn=153538&lang=TS",
+     "published_at": "2026-12-19T14:54:00+08:00"
     },
     {
      "outlet": "崗山社區發展協會",
@@ -87,6 +117,11 @@
      "outlet": "台灣好報",
      "url": "https://newstaiwan.net/2026/12/19/512850/",
      "published_at": "2026-12-19T19:51:00+08:00"
+    },
+    {
+     "outlet": "樂聯網",
+     "url": "https://leho.com.tw/archives/457835",
+     "published_at": "2026-12-19T18:53:00+08:00"
     },
     {
      "outlet": "波新聞",
@@ -395,6 +430,41 @@
    ]
   },
   {
+   "id": "20261218-banxin-mrt-dev",
+   "title": "板橋最大捷運開發案開工，侯友宜指以軌道經濟帶動板新商圈商業動能",
+   "summary": "新北環狀線通車後運量穩定成長，板橋最大捷運開發案開工，新北市長侯友宜表示將以軌道經濟帶動商業發展。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-18T13:00:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "板新商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "記者爆料網",
+     "url": "https://new-reporter.com/news/336818/",
+     "published_at": "2026-12-18T13:00:00+08:00"
+    },
+    {
+     "outlet": "墨新聞",
+     "url": "https://more-news.tw/796071/",
+     "published_at": "2026-12-18T08:00:00+08:00"
+    },
+    {
+     "outlet": "警政時報",
+     "url": "https://www.tcpttw.com/article/r0G2uPsXz2",
+     "published_at": "2026-12-18T00:00:00+08:00"
+    }
+   ],
+   "image": "https://d3h0lptj307thd.cloudfront.net/tcpttw/imports/a57d1f49-1026-4b23-8675-b8348aa83659.jpg"
+  },
+  {
    "id": "20261214-xinyi-sunflower",
    "title": "信義商圈苗圃花徑換上金黃花海，400盆向日葵與黃金蒲桃同框台北101",
    "summary": "報導指信義路5段南側至松德路間的公園苗圃花徑，近期有400盆多花性向日葵與黃金蒲桃盛開，可與台北101同框。",
@@ -560,36 +630,6 @@
     }
    ],
    "image": "https://ni.yam.com/20261218/unname33d12-1024x576-efd411fa99c4844d.webp"
-  },
-  {
-   "id": "20261218-banxin-mrt-dev",
-   "title": "板橋最大捷運開發案開工，侯友宜指以軌道經濟帶動板新商圈商業動能",
-   "summary": "新北環狀線通車後運量穩定成長，板橋最大捷運開發案開工，新北市長侯友宜表示將以軌道經濟帶動商業發展。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-18T08:00:00+08:00",
-   "cities": [
-    "新北市"
-   ],
-   "districts": [
-    {
-     "name": "板新商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "墨新聞",
-     "url": "https://more-news.tw/796071/",
-     "published_at": "2026-12-18T08:00:00+08:00"
-    },
-    {
-     "outlet": "警政時報",
-     "url": "https://www.tcpttw.com/article/r0G2uPsXz2",
-     "published_at": "2026-12-18T00:00:00+08:00"
-    }
-   ],
-   "image": "https://more-news.tw/more-news-media/2026/12/IMG_8088.jpeg"
   },
   {
    "id": "20261218-taipei-xmas-park-district",
@@ -3298,32 +3338,6 @@
     }
    ],
    "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/06/5664834_1_1.jpg"
-  },
-  {
-   "id": "20261206-taoyuan-station-attraction",
-   "title": "桃園站前商圈入榜桃園最強景點，報導指吸引1142萬人次",
-   "summary": "風傳媒報導桃園站前商圈名列桃園景點人氣榜首，遊客稱好吃好逛、交通便利。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-06T14:30:00+08:00",
-   "cities": [
-    "桃園市"
-   ],
-   "districts": [
-    {
-     "name": "桃園站前商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/lifestyle/11188194",
-     "published_at": "2026-12-06T14:30:00+08:00"
-    }
-   ],
-   "admin_note": "桃園站前商圈為115年補助名單，人氣排名可作為成效參考。",
-   "image": "https://images.storm.mg/cloud/2251fb5ccf794ab6b0cda829ebe8de09802f39e4.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2198725%2Fl0lfxgzKtptZH6CaQXger7VO3teerU5AN6Den3nx.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg"
   }
  ],
  "discussions": []

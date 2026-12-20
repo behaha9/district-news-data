@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-20T12:18:37+08:00",
+ "updated_at": "2026-12-20T16:51:44+08:00",
  "reviewed": {
   "http://ah.people.com.cn/BIG5/n2/2026/1216/c374164-41780967.html": {
    "decision": "hidden",
@@ -66,11 +66,6 @@
    "decision": "kept",
    "item": "20261217-yizhong-sidewalk-works",
    "at": "2026-12-19"
-  },
-  "https://g18.village.tw/uninews_view.php?new_sn=153538&lang=TS": {
-   "decision": "kept",
-   "item": "20261219-miaoli-lantern-stamp",
-   "at": "2026-12-20"
   },
   "https://hoomedia.com.tw/2026/12/18/187470/": {
    "decision": "kept",
@@ -477,6 +472,11 @@
    "item": "20261210-tamsui-shanbian-mazu",
    "at": "2026-12-10"
   },
+  "https://www.cmoney.tw/forum/article/191977438": {
+   "decision": "hidden",
+   "reason": "非商圈",
+   "at": "2026-12-20"
+  },
   "https://www.cna.com.tw/news/aloc/202612100232.aspx": {
    "decision": "hidden",
    "reason": "非商圈",
@@ -636,6 +636,11 @@
    "decision": "hidden",
    "reason": "非商圈",
    "at": "2026-12-15"
+  },
+  "https://www.macaodaily.com/content/202612/20/c635006.html": {
+   "decision": "hidden",
+   "reason": "國外",
+   "at": "2026-12-20"
   },
   "https://www.marketersgo.com/%E5%AA%92%E9%AB%94%E6%96%B0%E8%81%9E/202612/%E5%8F%B0%E4%B8%AD%E8%B3%BC%E7%89%A9%E7%AF%80%E6%9C%88%E6%9C%88%E6%8A%BD%E7%99%BE%E8%90%AC%E3%80%8012%E6%9C%8820%E6%97%A5%E8%8D%89%E6%82%9F%E9%81%93%E5%95%86%E5%9C%88%E5%98%89%E5%B9%B4%E8%8F%AF/": {
    "decision": "kept",
@@ -851,6 +856,11 @@
    "decision": "hidden",
    "reason": "非商圈",
    "at": "2026-12-18"
+  },
+  "https://www.ttv.com.tw/videocity/video_play.asp?id=954045&sid=5": {
+   "decision": "hidden",
+   "reason": "選舉",
+   "at": "2026-12-20"
   },
   "https://www.ulifestyle.com.hk/community/detailpost/3351de04-92df-485a-9c0c-ef017b86dc4f/%E5%8F%B0%E5%8C%97%E6%94%BB%E7%95%A5/%E4%BD%8D%E6%96%BC%E5%8F%B0%E5%8C%97%E5%A4%A7%E5%AE%89%E5%8D%80%E6%9D%B1%E9%96%80%E5%95%86/TONG-APPLE/227140": {
    "decision": "hidden",
