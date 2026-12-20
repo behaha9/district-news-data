@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T16:50:56+08:00",
+ "fetched_at": "2026-12-20T19:00:32+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-20T13:23+08:00",
@@ -12725,7 +12725,7 @@
    "date_hint_from": "原文時間"
   },
   "https://www.bella.tw/articles/travel&foodies/61711/zhongshan-hong-kong": {
-   "checked_at": "2026-12-20T12:17+08:00",
+   "checked_at": "2026-12-20T19:00+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -14794,6 +14794,104 @@
    "districts": [],
    "body_chars": 727,
    "image": "https://cdn2.ettoday.net/images/9067/e9067373.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-20",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ludens.com.tw/kochikame-shotengai-monogatari-new-trailer/": {
+   "checked_at": "2026-12-20T19:00+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://life.tw/article/%E8%87%BA%E5%8C%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%95%86%E5%9C%88%E5%86%AC%E5%AD%A3%E7%87%88%E9%A3%BE%E6%B4%BB%E5%8B%95%E9%96%8B%E5%B9%95-%E9%BB%9E%E7%87%88%E8%BF%8E%E5%86%AC%E5%AD%A3%E4%BD%B3%E7%AF%80-%E5%90%B8%E5%BC%95%E5%B8%82%E6%B0%91%E8%A7%80%E5%85%89-3272865": {
+   "checked_at": "2026-12-20T19:00+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T09:41+08:00",
+   "site_name": "LIFE 生活網",
+   "description": "臺北市東區商圈舉辦「東區奇幻尋羊夜」點燈記者會，啟動冬季主題燈飾，以生肖羊為主題，結合時尚、美食與生活美學。",
+   "cities": {
+    "台北市": 18,
+    "花蓮縣": 3
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 2201,
+   "image": "https://img.talknews.app/2026/12/taipei-90997798F3F30C61-1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E4%BA%8C0%E4%BA%8C%E4%B8%83%E5%8F%B0%E7%81%A3%E7%87%88%E6%9C%83%E5%9C%A8%E8%8B%97%E6%A0%97-%E9%80%9B%E5%85%AB%E5%A4%A7%E5%95%86%E5%9C%88%E9%9B%86%E7%AB%A0%E6%8A%BDiphone-%E9%80%81%E6%A9%9F%E7%A5%A8-075408526.html": {
+   "checked_at": "2026-12-20T19:00+08:00",
+   "status": 200,
+   "published_at": "2026-12-20T15:54+08:00",
+   "site_name": "Yahoo News",
+   "description": "晚上賞花燈、白天逛商圈！睽違十六年，台灣燈會將於二0二七年再次回到苗栗，苗栗縣政府特別推出「集章遊苗栗」活動，串聯全縣八大商圈、約二百家合作店家，自二0二七年一月十六日至三月七日，民眾只要消費集章，就有機會抽中iPhone十八、萬元機票及住宿券等好禮，還能收藏九款限定磁鐵，拼出完整的苗栗縣地圖。為協助合作店家掌握活動內",
+   "cities": {
+    "苗栗縣": 23,
+    "台北市": 6,
+    "台中市": 2,
+    "高雄市": 2,
+    "新竹縣": 2
+   },
+   "districts": [
+    "桂花巷商圈（苗栗縣）"
+   ],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/ko/tssdnews.com.tw/3783c1100c476ae17994f6ca4f47f5f9.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-20",
+   "date_hint_from": "原文時間"
+  },
+  "https://mknews.com.tw/2026/12/1035379/": {
+   "checked_at": "2026-12-20T19:00+08:00",
+   "status": 200,
+   "published_at": "2026-12-18T11:21+08:00",
+   "site_name": "天天上新聞",
+   "description": "(焦點時報/記者鄒志中報導) 為營造人本交通環境，更有效改 … Read More",
+   "cities": {
+    "台中市": 19
+   },
+   "districts": [],
+   "body_chars": 790,
+   "image": null,
+   "image_checked": true,
+   "date_hint": "2026-12-18",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/NewTaipei/breakingnews/5678295": {
+   "checked_at": "2026-12-20T19:00+08:00",
+   "status": 200,
+   "published_at": "2026-12-20T11:17+08:00",
+   "site_name": "自由時報電子報",
+   "description": "新北市新莊宏匯廣場地下四樓停車場昨出現淹水狀況，多位民眾在網路社群反映，整個地板都超滑、油油臭臭的，感覺不是一般淹水，往出口上坡直接打滑，甚至差點撞到後面的車，影響到行車安全；對此，宏匯廣場回應，經查是因地下四樓截油槽排水管堵塞，導致管內壓力過高、清潔口鬆脫所致，已陸續進行積水排除及環境清潔，並安排廠商儘速維修及相關管",
+   "cities": {
+    "新北市": 3
+   },
+   "districts": [],
+   "body_chars": 798,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/20/5678295_1_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-20",
+   "date_hint_from": "原文時間"
+  },
+  "https://travel.ettoday.net/article/3291957.htm": {
+   "checked_at": "2026-12-20T19:00+08:00",
+   "status": 200,
+   "published_at": "2026-12-20T16:00+08:00",
+   "site_name": "ETtoday旅遊雲",
+   "description": "貴族世家去年7月在板橋開出首家主打排餐與百道菜吃到飽的旗艦店，近期傳出第2家將進駐林口長庚商圈，距長庚醫院約1公里，目前正積極招募員工。另外，我家牛排台南新店預計2027年開幕，是否採旗艦店型仍未獲官..",
+   "cities": {
+    "台南市": 3,
+    "桃園市": 2,
+    "高雄市": 2,
+    "台北市": 1,
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 1129,
+   "image": "https://cdn2.ettoday.net/images/8299/e8299961.jpg",
    "image_checked": true,
    "date_hint": "2026-12-20",
    "date_hint_from": "原文時間"

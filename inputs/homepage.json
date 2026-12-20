@@ -1,30 +1,24 @@
 {
- "fetched_at": "2026-12-20T16:50:04+08:00",
- "generated_at": "2026-12-20T16:50:04+08:00",
+ "fetched_at": "2026-12-20T19:00:18+08:00",
+ "generated_at": "2026-12-20T19:00:17+08:00",
  "window": "7d",
  "event_count": 81,
- "article_count": 123,
+ "article_count": 125,
  "items": [
   {
    "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=954045&sid=5",
    "title": "人潮擠爆! 蔡英文前進一中商圈「助攻」何欣純",
    "source": "台視全球資訊網",
    "published_at": "2026-12-20T09:19:00+08:00",
-   "event_key": "art:97ce8cdd31097c67adce896dd05247d264a061822991a3420234fc447707ad11",
-   "primary": true,
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    "一中街商圈"
-   ]
+   "event_key": "archive:ed9c14672fbe2f29",
+   "primary": true
   },
   {
    "url": "https://www.cmoney.tw/forum/article/191977438",
    "title": "TWA00 加權指數- 騎車經過公館商圈發現實體街邊店面的黃金時代已過去- 股市爆料同學會",
    "source": "CMoney",
    "published_at": "2026-12-20T08:27:00+08:00",
-   "event_key": "art:fe870db9b5a6ab6bf705f598c9b74443f818fa188cb8223facc6a48e4c06b658",
+   "event_key": "archive:a4eba3d907395854",
    "primary": true
   },
   {
@@ -32,19 +26,8 @@
    "title": "(一家之言)軟硬兼備助商圈引流消費",
    "source": "澳門日報",
    "published_at": "2026-12-20T07:23:00+08:00",
-   "event_key": "art:b9d6b8e5471b75e013b5e6c30276a75ace9ba74272a5ca9552445cf3c22aa935",
+   "event_key": "archive:eac61c16bfc6bd24",
    "primary": true
-  },
-  {
-   "url": "https://www.chinatimes.com/newspapers/20261220000473-260107",
-   "title": "台灣燈會在苗栗 串聯8大商圈",
-   "source": "中時新聞網",
-   "published_at": "2026-12-20T04:10:00+08:00",
-   "event_key": "art:aac6e13e3d992f81a8865de6f7126ede5b8cf0f65f49d6329da2d8a8ab47f2d9",
-   "primary": true,
-   "cities": [
-    "苗栗縣"
-   ]
   },
   {
    "url": "https://www.msn.com/zh-tw/money/%E4%B8%80%E8%88%AC/%E5%AF%A9%E8%A8%88%E6%96%B0%E6%9D%91-%E5%8F%B0%E5%91%B3%E5%90%B8%E5%AE%A2-%E7%94%9F%E6%B4%BB%E6%84%9F%E7%BF%BB%E8%BD%89%E5%95%86%E5%9C%88-%E5%B9%B4%E5%89%B52%E5%84%84%E5%95%86%E6%A9%9F-newsebc/vi-AA2jXM2t",
@@ -57,11 +40,24 @@
    "date_only": true
   },
   {
+   "url": "https://www.chinatimes.com/newspapers/20261220000473-260107",
+   "title": "台灣燈會在苗栗 串聯8大商圈",
+   "source": "中時新聞網",
+   "published_at": "2026-12-20T00:00:00+08:00",
+   "event_key": "art:aac6e13e3d992f81a8865de6f7126ede5b8cf0f65f49d6329da2d8a8ab47f2d9",
+   "primary": true,
+   "summary": "睽違16年台灣燈會明年將重返苗栗,苗栗縣政府除規畫夜間賞燈,也推出集章遊苗栗活動,串聯全縣八大商圈、約200家合作店家,明年1月16日至3月7日,民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券,另有9款限定 ...",
+   "cities": [
+    "苗栗縣"
+   ],
+   "date_only": true
+  },
+  {
    "url": "https://www.tdm.com.mo/pt/news-detail/1274748?lang=zh&isvideo=&category=all&shortvideo=0",
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "TDM",
    "published_at": "2026-12-19T20:57:00+08:00",
-   "event_key": "art:6bf148f64db7a19bdb296ad89eef2b9b11961ca1176dac21be44a6b3c80a8b5c",
+   "event_key": "archive:205f2add2dee4a8e",
    "primary": true
   },
   {
@@ -69,11 +65,13 @@
    "title": "串聯30大商圈「2026秋收高雄・雄好逛」頒獎表揚星店 共創地方經濟榮景",
    "source": "台灣好報",
    "published_at": "2026-12-19T19:51:00+08:00",
-   "event_key": "art:1fd69bc90911c980327f9f5dfc151d2cef9986bf5a4350ff6d5e14eccfc855a8",
-   "primary": true,
+   "event_key": "art:f957a3c9990f5b8149f3b4bb7a33761eed21a17cb65f31e349a912379a8f0a88",
+   "primary": false,
+   "summary": "Lamborghini 於2026年11月27日在東京羽田機場的活動中,讓 Temerario Spyder 在亞太地區首度亮相。新車首度採用電動收納硬頂,搭載4.0L V8雙渦輪與3具電動馬達,系統最大馬力920匹,最高時速343公里。日本售價與發售時期尚未公布。",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.epochtimes.com.tw/n520985/2026%E6%BC%AB%E6%9C%88%E7%BE%8E%E8%A1%8C%E5%8B%95%E9%96%8B%E5%B9%95-%E8%8A%B1%E7%8F%BE%E9%B9%BD%E6%B0%B4%E6%96%B0%E9%A2%A8%E6%99%AF.html",
@@ -88,63 +86,54 @@
    "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票",
    "source": "茄萣區萬福社區發展協會",
    "published_at": "2026-12-19T14:54:00+08:00",
-   "event_key": "art:125fecde0487dd7486f37eb18b04b769d19279fba2aaa8b8bb0160239c035e5e",
-   "primary": true,
-   "cities": [
-    "苗栗縣"
-   ]
+   "event_key": "archive:2b96102eba242e2",
+   "primary": true
   },
   {
    "url": "https://www.bo6s.com.tw/news_detail.php?NewsID=120129",
    "title": "串聯30大商圈、激發庶民經濟活力 「雄好逛」打造高雄觀光消費新亮點",
    "source": "波新聞",
    "published_at": "2026-12-19T13:59:00+08:00",
-   "event_key": "art:59e133f9bddfddec6f289cd4975d187b6d289df5b83ebb62814782f8d2efc90f",
-   "primary": true,
-   "cities": [
-    "高雄市"
-   ]
+   "event_key": "archive:99d66f0dd11b103e",
+   "primary": true
   },
   {
    "url": "https://news.pts.org.tw/article/840721",
    "title": "民代籲納管神農商圈騎樓攤販 宜縣府:保障行人通行前提修法",
-   "source": "公視新聞",
-   "published_at": "2026-12-19T13:20:00+08:00",
+   "source": "公視新聞網",
+   "published_at": "2026-12-19T13:43:30+08:00",
    "event_key": "art:6c4a18c35a0c89eab8a32970fcc9437a36273594d7fe20e4c70427fa11c25b4f",
-   "primary": true
+   "primary": true,
+   "summary": "宜蘭縣神農商圈是宜蘭市核心區域,知名店家林立,但部分店家選擇在騎樓擺攤,近期更頻繁被檢舉。有民代就建議縣府,應透過修法及制定相關法規,將騎樓攤販納管;縣政府則回應,會在保障行人通行權益的前提下,完成修法。"
   },
   {
    "url": "https://g10.village.tw/uninews_view.php?new_sn=153538&lang=TS",
    "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票",
    "source": "阿蓮區崗山社區發展協會",
    "published_at": "2026-12-19T13:17:00+08:00",
-   "event_key": "art:125fecde0487dd7486f37eb18b04b769d19279fba2aaa8b8bb0160239c035e5e",
-   "primary": false,
-   "cities": [
-    "苗栗縣"
-   ]
+   "event_key": "archive:2b96102eba242e2",
+   "primary": false
   },
   {
    "url": "https://nvns.net/news_view.php?new_sn=153538&new_csn=1467",
    "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票",
    "source": "視傳媒",
    "published_at": "2026-12-19T12:52:00+08:00",
-   "event_key": "art:125fecde0487dd7486f37eb18b04b769d19279fba2aaa8b8bb0160239c035e5e",
-   "primary": false,
-   "cities": [
-    "苗栗縣"
-   ]
+   "event_key": "archive:2b96102eba242e2",
+   "primary": false
   },
   {
    "url": "https://tw.news.yahoo.com/%E4%B8%B2%E8%81%AF30%E5%A4%A7%E5%95%86%E5%9C%88-2026%E7%A7%8B%E6%94%B6%E9%AB%98%E9%9B%84-%E9%9B%84%E5%A5%BD%E9%80%9B-%E9%A0%92%E7%8D%8E%E8%A1%A8%E6%8F%9A%E6%98%9F%E5%BA%97-%E5%85%B1%E5%89%B5%E5%9C%B0%E6%96%B9%E7%B6%93%E6%BF%9F%E6%A6%AE%E6%99%AF-115101016.html",
    "title": "串聯30大商圈「2026秋收高雄・雄好逛」頒獎表揚星店 共創地方經濟榮景",
    "source": "Yahoo奇摩新聞",
    "published_at": "2026-12-19T11:50:00+08:00",
-   "event_key": "art:1fd69bc90911c980327f9f5dfc151d2cef9986bf5a4350ff6d5e14eccfc855a8",
-   "primary": false,
+   "event_key": "art:f957a3c9990f5b8149f3b4bb7a33761eed21a17cb65f31e349a912379a8f0a88",
+   "primary": true,
+   "summary": "Lamborghini 於2026年11月27日在東京羽田機場的活動中,讓 Temerario Spyder 在亞太地區首度亮相。新車首度採用電動收納硬頂,搭載4.0L V8雙渦輪與3具電動馬達,系統最大馬力920匹,最高時速343公里。日本售價與發售時期尚未公布。",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=962664&sid=222",
@@ -159,11 +148,13 @@
    "title": "台灣燈會重返苗栗!集齊8大商圈限定小物 拼出隱藏驚喜",
    "source": "中時新聞網",
    "published_at": "2026-12-19T11:19:00+08:00",
-   "event_key": "art:214ce47198e61ae1cff26e5db07075a558478dbd154154be15fe5f53586bb631",
-   "primary": true,
+   "event_key": "art:84af93974533693b7343f44b79201b895d1400b525288ac19901a8d4b905d9f4",
+   "primary": false,
+   "summary": "睽違16年,台灣燈會2027年將重返苗栗,苗栗縣政府除規畫夜間賞燈,也推出「集章遊苗栗」活動,串聯全縣八大商圈、約200家合作店家,明年1月16日至3月7日,民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券,另有9款限定磁鐵等特色好禮,盼將燈會人潮帶進地方商圈帶動觀光消費。",
    "cities": [
     "苗栗縣"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://n.yam.com/Article/20261219193797",
@@ -178,75 +169,105 @@
    "title": "臺北市東區商圈冬季燈飾活動開幕 點燈迎冬季佳節 吸引市民觀光消費",
    "source": "蕃新聞",
    "published_at": "2026-12-19T09:48:00+08:00",
-   "event_key": "art:d625f22bf2173d15d1235e57f9509d5626ba004124955504f15678f8ba5cedd5",
-   "primary": true,
+   "event_key": "art:092a60fc0cf0b5057a96642d7488814033fdf1156320a12ddfc50f10b2877909",
+   "primary": false,
+   "summary": "臺北市長蔣萬安指出,東區是臺北最具時尚活力和夜間魅力的商圈,擁有百貨商場、特色餐飲及臺北大巨蛋等多元場域。市府與東區商圈組織共同推動「忠孝東區振興計畫」,透過跨局處資源整合,改善人行環境、優化公共空間及導入各類活動,逐步串聯復興南路瑠公綠廊帶至敦化南路、光復南路及大巨蛋周邊的友善步行空間。瑠公綠廊的人行環境改造工程已於",
    "cities": [
     "台北市"
    ],
    "districts": [
     "東區商圈"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://n.yam.com/Article/20261219930406",
    "title": "東區奇幻尋羊夜點燈 蔣萬安推動瑠公綠廊串聯商圈",
    "source": "蕃新聞",
    "published_at": "2026-12-19T09:15:00+08:00",
-   "event_key": "art:fa61ba75d8a61f78c7e6ce21da8df647ae6ee336d3adde52f4dd3cf8efed0a36",
-   "primary": true
+   "event_key": "art:9124e8ea0ed1c6ebd1ef8e311ceddb9873a2a2187730d1a374c6b39dc2a80f3e",
+   "primary": false,
+   "summary": "【記者 潘靖茹/臺北報導】臺北市長蔣萬安昨 (18)日出席「東區奇幻尋羊夜」點燈儀式記者會,指出市府在過去四年中積極推動「瑠公綠廊」的改造計畫,旨在串聯東區的主要百貨商場及臺北大巨蛋,提升步行環境的舒適性與安全性。他歡迎市民朋友在耶誕及跨年期間來到東區,享受節慶氛圍及多樣的特色美食。",
+   "date_only": true
   },
   {
    "url": "https://www.msn.com/zh-tw/travel/%E4%B8%80%E8%88%AC/%E5%8F%B0%E7%81%A3%E7%87%88%E6%9C%83%E9%87%8D%E8%BF%94%E8%8B%97%E6%A0%97-%E9%9B%86%E9%BD%8A8%E5%A4%A7%E5%95%86%E5%9C%88%E9%99%90%E5%AE%9A%E5%B0%8F%E7%89%A9-%E6%8B%BC%E5%87%BA%E9%9A%B1%E8%97%8F%E9%A9%9A%E5%96%9C/ar-AA2jTO5U",
    "title": "台灣燈會重返苗栗!集齊8大商圈限定小物 拼出隱藏驚喜",
    "source": "中時新聞網",
    "published_at": "2026-12-19T03:19:51+08:00",
-   "event_key": "art:214ce47198e61ae1cff26e5db07075a558478dbd154154be15fe5f53586bb631",
+   "event_key": "art:84af93974533693b7343f44b79201b895d1400b525288ac19901a8d4b905d9f4",
    "primary": false,
+   "summary": "睽違16年,台灣燈會2027年將重返苗栗,苗栗縣政府除規畫夜間賞燈,也推出「集章遊苗栗」活動,串聯全縣八大商圈、約200家合作店家,明年1月16日至3月7日,民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券,另有9款限定磁鐵等特色好禮,盼將燈會人潮帶進地方商圈帶動觀光消費。",
    "cities": [
     "苗栗縣"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://house.udn.com/house/story/123590/9949227",
    "title": "蘆洲光華商圈發展成熟| 區域觀測站",
    "source": "udn房地產",
    "published_at": "2026-12-19T00:58:00+08:00",
-   "event_key": "art:d80c8736958c72098d7f9b1550fc11b884edefaa44d5f83d62f1d7a0e3d6faed",
-   "primary": true
-  },
-  {
-   "url": "https://www.ctee.com.tw/news/20261219700515-431401",
-   "title": "台灣燈會重返苗栗!集齊8大商圈限定小物 拼出隱藏驚喜",
-   "source": "工商時報",
-   "published_at": "2026-12-19T00:00:00+08:00",
-   "event_key": "art:214ce47198e61ae1cff26e5db07075a558478dbd154154be15fe5f53586bb631",
+   "event_key": "art:fe9ec7f388fb9d3c17792ba3d251af8246ca6ee110474d38ca1b77fd857fc314",
    "primary": false,
-   "cities": [
-    "苗栗縣"
-   ]
-  },
-  {
-   "url": "https://life.tw/article/%E6%9D%B1%E5%8D%80%E5%A5%87%E5%B9%BB%E5%B0%8B%E7%BE%8A%E5%A4%9C%E9%BB%9E%E7%87%88-%E8%94%A3%E8%90%AC%E5%AE%89%E6%8E%A8%E5%8B%95%E7%91%A0%E5%85%AC%E7%B6%A0%E5%BB%8A%E4%B8%B2%E8%81%AF%E5%95%86%E5%9C%88-3272881",
-   "title": "東區奇幻尋羊夜點燈 蔣萬安推動瑠公綠廊串聯商圈",
-   "source": "LIFE 生活網",
-   "published_at": "2026-12-19T00:00:00+08:00",
-   "event_key": "art:fa61ba75d8a61f78c7e6ce21da8df647ae6ee336d3adde52f4dd3cf8efed0a36",
-   "primary": false
+   "summary": "信義房屋蘆洲光華店主任陳永濬表示,光華商圈為新北市早期發展成熟的住宅區域,地理位置剛好座落在重劃區及舊商圈的交會處,新舊並陳是一大特色。其中,光華路介於中正路及長榮路交界,毗鄰百年大廟蘆洲湧蓮寺,圍繞信仰中心的繁華香火,附近也發展出深具歷史的商圈,早有早市、晚有夜市,攤商雲集、充滿生活氣息。",
+   "date_only": true
   },
   {
    "url": "https://money.udn.com/money/story/5930/9949227",
    "title": "蘆洲光華商圈 發展成熟",
    "source": "經濟日報",
    "published_at": "2026-12-19T00:00:00+08:00",
-   "event_key": "art:d80c8736958c72098d7f9b1550fc11b884edefaa44d5f83d62f1d7a0e3d6faed",
-   "primary": false
+   "event_key": "art:fe9ec7f388fb9d3c17792ba3d251af8246ca6ee110474d38ca1b77fd857fc314",
+   "primary": true,
+   "summary": "信義房屋蘆洲光華店主任陳永濬表示,光華商圈為新北市早期發展成熟的住宅區域,地理位置剛好座落在重劃區及舊商圈的交會處,新舊並陳是一大特色。其中,光華路介於中正路及長榮路交界,毗鄰百年大廟蘆洲湧蓮寺,圍繞信仰中心的繁華香火,附近也發展出深具歷史的商圈,早有早市、晚有夜市,攤商雲集、充滿生活氣息。",
+   "date_only": true
+  },
+  {
+   "url": "https://www.ctee.com.tw/news/20261219700515-431401",
+   "title": "台灣燈會重返苗栗!集齊8大商圈限定小物 拼出隱藏驚喜",
+   "source": "工商時報",
+   "published_at": "2026-12-19T00:00:00+08:00",
+   "event_key": "art:84af93974533693b7343f44b79201b895d1400b525288ac19901a8d4b905d9f4",
+   "primary": true,
+   "summary": "睽違16年,台灣燈會2027年將重返苗栗,苗栗縣政府除規畫夜間賞燈,也推出「集章遊苗栗」活動,串聯全縣八大商圈、約200家合作店家,明年1月16日至3月7日,民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券,另有9款限定磁鐵等特色好禮,盼將燈會人潮帶進地方商圈帶動觀光消費。",
+   "cities": [
+    "苗栗縣"
+   ],
+   "date_only": true
+  },
+  {
+   "url": "https://life.tw/article/%E6%9D%B1%E5%8D%80%E5%A5%87%E5%B9%BB%E5%B0%8B%E7%BE%8A%E5%A4%9C%E9%BB%9E%E7%87%88-%E8%94%A3%E8%90%AC%E5%AE%89%E6%8E%A8%E5%8B%95%E7%91%A0%E5%85%AC%E7%B6%A0%E5%BB%8A%E4%B8%B2%E8%81%AF%E5%95%86%E5%9C%88-3272881",
+   "title": "東區奇幻尋羊夜點燈 蔣萬安推動瑠公綠廊串聯商圈",
+   "source": "LIFE 生活網",
+   "published_at": "2026-12-19T00:00:00+08:00",
+   "event_key": "art:9124e8ea0ed1c6ebd1ef8e311ceddb9873a2a2187730d1a374c6b39dc2a80f3e",
+   "primary": true,
+   "summary": "【記者 潘靖茹/臺北報導】臺北市長蔣萬安昨 (18)日出席「東區奇幻尋羊夜」點燈儀式記者會,指出市府在過去四年中積極推動「瑠公綠廊」的改造計畫,旨在串聯東區的主要百貨商場及臺北大巨蛋,提升步行環境的舒適性與安全性。他歡迎市民朋友在耶誕及跨年期間來到東區,享受節慶氛圍及多樣的特色美食。",
+   "date_only": true
+  },
+  {
+   "url": "https://life.tw/article/%E8%87%BA%E5%8C%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%95%86%E5%9C%88%E5%86%AC%E5%AD%A3%E7%87%88%E9%A3%BE%E6%B4%BB%E5%8B%95%E9%96%8B%E5%B9%95-%E9%BB%9E%E7%87%88%E8%BF%8E%E5%86%AC%E5%AD%A3%E4%BD%B3%E7%AF%80-%E5%90%B8%E5%BC%95%E5%B8%82%E6%B0%91%E8%A7%80%E5%85%89-3272865",
+   "title": "臺北市東區商圈冬季燈飾活動開幕 點燈迎冬季佳節 吸引市民觀光消費",
+   "source": "LIFE 生活網",
+   "published_at": "2026-12-19T00:00:00+08:00",
+   "event_key": "art:092a60fc0cf0b5057a96642d7488814033fdf1156320a12ddfc50f10b2877909",
+   "primary": true,
+   "summary": "臺北市長蔣萬安指出,東區是臺北最具時尚活力和夜間魅力的商圈,擁有百貨商場、特色餐飲及臺北大巨蛋等多元場域。市府與東區商圈組織共同推動「忠孝東區振興計畫」,透過跨局處資源整合,改善人行環境、優化公共空間及導入各類活動,逐步串聯復興南路瑠公綠廊帶至敦化南路、光復南路及大巨蛋周邊的友善步行空間。瑠公綠廊的人行環境改造工程已於",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    "東區商圈"
+   ],
+   "date_only": true
   },
   {
    "url": "https://tw.news.yahoo.com/%E8%94%A3%E8%90%AC%E5%AE%89%E5%87%BA%E5%B8%AD%E6%9D%B1%E5%8D%80%E5%95%86%E5%9C%88%E6%B4%BB%E5%8B%95%E9%BB%9E%E7%87%88-%E5%8F%97%E8%A8%AA%E5%9B%9E%E6%87%89%E6%99%82%E4%BA%8B-%E5%9C%96-122337325.html",
    "title": "蔣萬安出席東區商圈活動點燈 受訪回應時事 (圖)",
    "source": "Yahoo新聞",
    "published_at": "2026-12-18T20:23:00+08:00",
-   "event_key": "art:577a46134a5f88302a124f1b3efc8299b79c7c2b5e05cc52b48d5df5d9c9687d",
+   "event_key": "archive:5fbe401765e7b873",
    "primary": true
   },
   {
@@ -254,7 +275,7 @@
    "title": "蔣萬安出席「東區奇幻尋羊夜」點燈儀式 邀民眾走訪東區商圈",
    "source": "UDN",
    "published_at": "2026-12-18T20:03:00+08:00",
-   "event_key": "art:3ab91bd84efa4d9db3631b22dafa8059dc65c776bb04521295741885c4e89389",
+   "event_key": "archive:44c7fc56206da318",
    "primary": true
   },
   {
@@ -262,18 +283,15 @@
    "title": "台南老街藏數字密碼!「鹽水漫月美」6新作登場還能到店家採花- 瘋台灣",
    "source": "觸mii",
    "published_at": "2026-12-18T20:03:00+08:00",
-   "event_key": "art:18d96b8cb74a6d79dddfb9d180ae5c3b3a241a12b31bb55298636898224ddba4",
-   "primary": true,
-   "cities": [
-    "台南市"
-   ]
+   "event_key": "archive:f17c2b553011dd3e",
+   "primary": true
   },
   {
    "url": "https://agora0.github.io/news/cna/2026/12/18/CNA-%E6%97%A5%E8%97%A5%E6%9C%AC%E8%88%96%E9%80%B2%E9%A7%90%E6%96%B0%E7%AB%B9%E6%99%B6%E5%93%81%E5%9F%8E-%E6%B7%B1%E5%8C%96%E7%AB%99%E5%89%8D%E5%95%86%E5%9C%88%E5%B8%83%E5%B1%80.html",
    "title": "日藥本舖進駐新竹晶品城深化站前商圈布局| 零新聞",
    "source": "GitHub",
    "published_at": "2026-12-18T19:37:00+08:00",
-   "event_key": "art:7b993822b3ae93f3d632979a5eacf9dce5fc242be120a882397abb69951f53ec",
+   "event_key": "archive:88622744957d93d7",
    "primary": true
   },
   {
@@ -289,7 +307,7 @@
    "title": "雙北商圈版圖大洗牌!忠孝敦化、士林人潮退燒 捷運「這站」年增31%奪冠",
    "source": "財訊",
    "published_at": "2026-12-18T17:15:00+08:00",
-   "event_key": "art:6b3aee86ba1a6d44bf5806b274db8bb50e9b90ad46c8e4dbfb03ee6d7273726b",
+   "event_key": "archive:6369ef2152a7fe2a",
    "primary": true
   },
   {
@@ -297,7 +315,7 @@
    "title": "王府井外卡支付覆蓋率98% 15分鐘退稅商圈已成型- 財經",
    "source": "香港文匯報",
    "published_at": "2026-12-18T16:56:00+08:00",
-   "event_key": "art:a7ff8610f8452506e0d8e6af6d42915c833f879c3256b7a22bcd6b03c96319a4",
+   "event_key": "archive:90a744c0993eb507",
    "primary": true
   },
   {
@@ -305,22 +323,16 @@
    "title": "雲林首套實境解謎包「土庫萬事屋」正式發表 數位科技助攻老街觀光轉型!",
    "source": "台灣華報",
    "published_at": "2026-12-18T16:43:00+08:00",
-   "event_key": "art:476b1432a0c3e392e5ee9083ed4b9aa35d45e496df9a54a0a6c45c695a0de41a",
-   "primary": true,
-   "cities": [
-    "雲林縣"
-   ]
+   "event_key": "archive:11f31c4b4a3e6219",
+   "primary": true
   },
   {
    "url": "https://www.cw.com.tw/article/5145721",
    "title": "2026全台熱門商圈Top10!台北中山僅第十名,冠軍出人意料",
    "source": "天下雜誌",
    "published_at": "2026-12-18T15:00:00+08:00",
-   "event_key": "art:fd58c1f0342353b9f1b2553b9536945640e2917d0d03e684f408c6c8fd95cb57",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ]
+   "event_key": "archive:42bb835e297a39f2",
+   "primary": true
   },
   {
    "url": "https://new-reporter.com/news/336818/",
@@ -367,28 +379,32 @@
    "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
    "source": "蕃新聞",
    "published_at": "2026-12-18T10:41:00+08:00",
-   "event_key": "art:abc637db36c71201b009a5d059847e06c2e4051c9918d73dffe4af5710e47dde",
+   "event_key": "art:05f66a324683bfcf325711272bd8536cd211954a0723e48a216a450da902be22",
    "primary": false,
+   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
    "cities": [
     "台中市"
    ],
    "districts": [
     "一中街商圈"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://focus.586.com.tw/2026/12/18/p416270/",
    "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
    "source": "焦點時報",
    "published_at": "2026-12-18T10:41:00+08:00",
-   "event_key": "art:abc637db36c71201b009a5d059847e06c2e4051c9918d73dffe4af5710e47dde",
+   "event_key": "art:05f66a324683bfcf325711272bd8536cd211954a0723e48a216a450da902be22",
    "primary": false,
+   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
    "cities": [
     "台中市"
    ],
    "districts": [
     "一中街商圈"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.tcpttw.com/article/r0G2uPsXz2",
@@ -460,6 +476,54 @@
    "primary": false
   },
   {
+   "url": "https://mknews.com.tw/2026/12/1035379/",
+   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
+   "source": "天天上新聞",
+   "published_at": "2026-12-18T00:00:00+08:00",
+   "event_key": "art:05f66a324683bfcf325711272bd8536cd211954a0723e48a216a450da902be22",
+   "primary": true,
+   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ],
+   "date_only": true
+  },
+  {
+   "url": "https://times.586.com.tw/2026/12/1027620/",
+   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
+   "source": "times.586.com.tw",
+   "published_at": "2026-12-18T00:00:00+08:00",
+   "event_key": "art:05f66a324683bfcf325711272bd8536cd211954a0723e48a216a450da902be22",
+   "primary": false,
+   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ],
+   "date_only": true
+  },
+  {
+   "url": "https://n.yam.com/Article/20261218602660",
+   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
+   "source": "蕃新聞・地方",
+   "published_at": "2026-12-18T00:00:00+08:00",
+   "event_key": "art:05f66a324683bfcf325711272bd8536cd211954a0723e48a216a450da902be22",
+   "primary": false,
+   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ],
+   "date_only": true
+  },
+  {
    "url": "https://mknews.com.tw/2026/12/1035325/",
    "title": "板新商圈新地標!板橋最大捷運開發案開工 侯友宜:新北軌道經濟發展 帶動商業動能",
    "source": "天天上新聞",
@@ -473,52 +537,20 @@
    "date_only": true
   },
   {
-   "url": "https://n.yam.com/Article/20261218602660",
-   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
-   "source": "蕃新聞・地方",
-   "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:abc637db36c71201b009a5d059847e06c2e4051c9918d73dffe4af5710e47dde",
-   "primary": true,
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    "一中街商圈"
-   ]
-  },
-  {
-   "url": "https://times.586.com.tw/2026/12/1027620/",
-   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
-   "source": "times.586.com.tw",
-   "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:abc637db36c71201b009a5d059847e06c2e4051c9918d73dffe4af5710e47dde",
-   "primary": false,
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    "一中街商圈"
-   ]
-  },
-  {
    "url": "https://tw.news.yahoo.com/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6-%E7%94%A8%E7%94%9C%E9%BB%9E%E6%89%93%E9%80%A0%E5%B0%88%E5%B1%AC%E5%8F%B0%E7%81%A3%E8%81%96%E8%AA%95%E5%91%B3-145040204.html",
    "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
    "source": "Yahoo新聞",
    "published_at": "2026-12-17T22:50:00+08:00",
-   "event_key": "art:8fc748b8d6e34e5baccb622a36023c2d6ff2da523305d09ba76c6535f8a31ec5",
-   "primary": false,
-   "summary": "(記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖 [...] (記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖誕嘉年華」,將於12月19日至20日每日中午12時至晚上8時,在圓山花博入口廣場登場。",
-   "date_only": true
+   "event_key": "art:0fecf2ed2e0f0da3697c1e2b0f630d09f76a79e6ca0a976729276b6529d46d1a",
+   "primary": false
   },
   {
    "url": "https://innews.com.tw/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D%EF%BC%81%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6%E3%80%81%E7%94%A8%E7%94%9C/",
    "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
    "source": "引新聞",
    "published_at": "2026-12-17T22:50:00+08:00",
-   "event_key": "art:8fc748b8d6e34e5baccb622a36023c2d6ff2da523305d09ba76c6535f8a31ec5",
-   "primary": false,
-   "summary": "(記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖 [...] (記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖誕嘉年華」,將於12月19日至20日每日中午12時至晚上8時,在圓山花博入口廣場登場。",
-   "date_only": true
+   "event_key": "art:0fecf2ed2e0f0da3697c1e2b0f630d09f76a79e6ca0a976729276b6529d46d1a",
+   "primary": false
   },
   {
    "url": "https://www.kingtop.com.tw/detail.php?type=lastest&id=56825",
@@ -645,10 +677,8 @@
    "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
    "source": "鏡新聞",
    "published_at": "2026-12-17T14:50:00+08:00",
-   "event_key": "art:8fc748b8d6e34e5baccb622a36023c2d6ff2da523305d09ba76c6535f8a31ec5",
-   "primary": true,
-   "summary": "(記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖 [...] (記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖誕嘉年華」,將於12月19日至20日每日中午12時至晚上8時,在圓山花博入口廣場登場。",
-   "date_only": true
+   "event_key": "art:0fecf2ed2e0f0da3697c1e2b0f630d09f76a79e6ca0a976729276b6529d46d1a",
+   "primary": false
   },
   {
    "url": "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E7%91%9E%E8%8A%B3%E4%B8%80%E6%97%A5%E9%81%8A-%E5%85%AC%E9%A4%A8%E5%95%86%E5%9C%88%E7%BE%8E%E9%A3%9F%E8%88%87%E5%8F%A4%E8%80%81%E7%A9%BA%E8%BB%8D%E6%9D%91%E6%8E%A2%E7%B4%A2/vi-AA2cKHeb",
@@ -743,9 +773,9 @@
    "primary": true
   },
   {
-   "url": "https://more-news.tw/795528/",
+   "url": "https://life.tw/article/%E4%B8%AD%E7%A7%91%E5%A4%A7-%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88%E4%BA%BA%E8%A1%8C%E9%81%93%E6%94%B9%E5%96%84%E5%B7%A5%E7%A8%8B%E9%80%B2%E5%BA%A6%E9%81%947%E6%88%90-%E4%B8%AD%E5%B8%82%E6%96%A5%E8%B3%87%E8%BF%918000-3269581",
    "title": "中科大、一中商圈人行道改善工程進度達7成! 中市斥資近8,000萬元打造友善步行網",
-   "source": "more-news",
+   "source": "LIFE 生活網",
    "published_at": "2026-12-17T00:00:00+08:00",
    "event_key": "art:cfe6a7a3b4d05388b8c9e0f25b8b7d5b2bd53271931e27995d679d267e11eab9",
    "primary": false,
@@ -759,9 +789,9 @@
    "date_only": true
   },
   {
-   "url": "https://life.tw/article/%E4%B8%AD%E7%A7%91%E5%A4%A7-%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88%E4%BA%BA%E8%A1%8C%E9%81%93%E6%94%B9%E5%96%84%E5%B7%A5%E7%A8%8B%E9%80%B2%E5%BA%A6%E9%81%947%E6%88%90-%E4%B8%AD%E5%B8%82%E6%96%A5%E8%B3%87%E8%BF%918000-3269581",
+   "url": "https://more-news.tw/795528/",
    "title": "中科大、一中商圈人行道改善工程進度達7成! 中市斥資近8,000萬元打造友善步行網",
-   "source": "LIFE 生活網",
+   "source": "more-news",
    "published_at": "2026-12-17T00:00:00+08:00",
    "event_key": "art:cfe6a7a3b4d05388b8c9e0f25b8b7d5b2bd53271931e27995d679d267e11eab9",
    "primary": false,
@@ -779,20 +809,16 @@
    "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
    "source": "蕃新聞・生活",
    "published_at": "2026-12-17T00:00:00+08:00",
-   "event_key": "art:8fc748b8d6e34e5baccb622a36023c2d6ff2da523305d09ba76c6535f8a31ec5",
-   "primary": false,
-   "summary": "(記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖 [...] (記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖誕嘉年華」,將於12月19日至20日每日中午12時至晚上8時,在圓山花博入口廣場登場。",
-   "date_only": true
+   "event_key": "art:0fecf2ed2e0f0da3697c1e2b0f630d09f76a79e6ca0a976729276b6529d46d1a",
+   "primary": true
   },
   {
    "url": "https://n.yam.com/Article/20261217123582",
    "title": "不讓信義區專美於前!中山商圈攜會員店家、用甜點打造專屬台灣聖誕味",
    "source": "蕃新聞・生活",
    "published_at": "2026-12-17T00:00:00+08:00",
-   "event_key": "art:8fc748b8d6e34e5baccb622a36023c2d6ff2da523305d09ba76c6535f8a31ec5",
-   "primary": false,
-   "summary": "(記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖 [...] (記者秦裕中/台北報導)由臺北市中山商圈發展協會主辦、臺北市商業處協辦、臺北市政府觀光傳播局補助的「台北風情聖誕嘉年華」,將於12月19日至20日每日中午12時至晚上8時,在圓山花博入口廣場登場。",
-   "date_only": true
+   "event_key": "art:0fecf2ed2e0f0da3697c1e2b0f630d09f76a79e6ca0a976729276b6529d46d1a",
+   "primary": false
   },
   {
    "url": "https://www.chinatimes.com/realtimenews/20261217000257-260405",
@@ -817,19 +843,12 @@
    "title": "臺中耶誕大禮百萬 週日商圈歡度嘉年華",
    "source": "Yahoo奇摩新聞",
    "published_at": "2026-12-16T20:06:02+08:00",
-   "event_key": "archive:c01edd7ba664cddb",
+   "event_key": "art:f7fc99f106d40b741a0c1f50b37cc81df96d1e0cdef4a19eb3a2d153134426a8",
    "primary": true,
    "summary": "耶誕節最棒的大禮,就是把百萬元現金帶回家!2026臺中購物節進入最後倒數,市府攜手台中市商圈總會,將於本週日(20)在草悟道舉辦「2026台中商圈嘉年華」,首度集結全市商圈共度耶誕,打造特色市集與節慶派對。活動當天更將抽出本屆最後2位「月月抽百萬」現金得主,並揭曉第3位外籍專屬1萬美元幸運得主,現場集結25攤特色商圈市",
-   "date_only": true
-  },
-  {
-   "url": "https://www.msn.com/zh-tw/news/living/%E5%BA%9C%E4%B8%AD%E5%95%86%E5%9C%88%E6%B2%92%E8%90%BD-%E7%89%9B%E8%82%89%E7%87%B4%E9%A3%AF55%E5%85%83-50%E5%B9%B4%E9%87%91%E6%89%B6%E8%BC%AA%E5%AE%A3%E5%B8%83%E7%86%84%E7%87%88-%E9%9A%94%E5%A3%81%E9%90%B5%E6%9D%BF%E7%87%92%E4%B9%9F%E6%92%90%E4%B8%8D%E4%BD%8F/ar-AA2jHQTi",
-   "title": "府中商圈沒落 牛肉燴飯55元 50年金扶輪宣布熄燈 隔壁鐵板燒也撐不住",
-   "source": "中時新聞網",
-   "published_at": "2026-12-16T19:32:14+08:00",
-   "event_key": "archive:b9d7326f27c424c",
-   "primary": true,
-   "summary": "府中商圈過往是板橋人潮最多的商圈之一,但近年來衰退速度極快,許多店家先後宣布結束營業。近日開業50年的金扶輪燴飯宣布即將熄燈,隔壁的金扶輪鐵板燒則表示,自己也撐不了多久,讓許多老饕錯愕不已。",
+   "cities": [
+    "台中市"
+   ],
    "date_only": true
   },
   {
@@ -837,7 +856,17 @@
    "title": "府中商圈沒落 牛肉燴飯55元 50年金扶輪宣布熄燈 隔壁鐵板燒也撐不住",
    "source": "中時新聞網",
    "published_at": "2026-12-16T19:32:14+08:00",
-   "event_key": "archive:b9d7326f27c424c",
+   "event_key": "art:29c8fb28ca37ff387aa0c86429110e580a06a843702d9dcb818f9dd319ea17d7",
+   "primary": true,
+   "summary": "府中商圈過往是板橋人潮最多的商圈之一,但近年來衰退速度極快,許多店家先後宣布結束營業。近日開業50年的金扶輪燴飯宣布即將熄燈,隔壁的金扶輪鐵板燒則表示,自己也撐不了多久,讓許多老饕錯愕不已。",
+   "date_only": true
+  },
+  {
+   "url": "https://www.msn.com/zh-tw/news/living/%E5%BA%9C%E4%B8%AD%E5%95%86%E5%9C%88%E6%B2%92%E8%90%BD-%E7%89%9B%E8%82%89%E7%87%B4%E9%A3%AF55%E5%85%83-50%E5%B9%B4%E9%87%91%E6%89%B6%E8%BC%AA%E5%AE%A3%E5%B8%83%E7%86%84%E7%87%88-%E9%9A%94%E5%A3%81%E9%90%B5%E6%9D%BF%E7%87%92%E4%B9%9F%E6%92%90%E4%B8%8D%E4%BD%8F/ar-AA2jHQTi",
+   "title": "府中商圈沒落 牛肉燴飯55元 50年金扶輪宣布熄燈 隔壁鐵板燒也撐不住",
+   "source": "中時新聞網",
+   "published_at": "2026-12-16T19:32:14+08:00",
+   "event_key": "art:29c8fb28ca37ff387aa0c86429110e580a06a843702d9dcb818f9dd319ea17d7",
    "primary": false,
    "summary": "府中商圈過往是板橋人潮最多的商圈之一,但近年來衰退速度極快,許多店家先後宣布結束營業。近日開業50年的金扶輪燴飯宣布即將熄燈,隔壁的金扶輪鐵板燒則表示,自己也撐不了多久,讓許多老饕錯愕不已。",
    "date_only": true
@@ -927,12 +956,9 @@
    "title": "屏東 里港老街 拚串聯單車道救觀光",
    "source": "中時新聞網",
    "published_at": "2026-12-16T04:10:00+08:00",
-   "event_key": "art:eefec432c34dd3ee320ccd6a73df33190909cfd6f4a76cb18e03b777d4614f1e",
+   "event_key": "archive:2496b8f617bc9612",
    "primary": true,
    "summary": "屏東縣「里港老街」昔日因水運商貿繁華一時,後來隨商圈外移而沒落,如今遊客多半吃完扁食就離去,即便屏東縣政府修復日據時期「里港郵便局」,不過帶動人潮仍有限。立委鍾佳濱日前邀集文化部與運動部考察,並與由議員轉戰里港鄉長成功的陳明達研商,盼能結合老街文化與自行車路線,為地方注入觀光活水。 里港舊稱「阿里港」,清代位居下淡水溪",
-   "cities": [
-    "屏東縣"
-   ],
    "date_only": true
   },
   {
@@ -940,7 +966,7 @@
    "title": "一年近10万人走进来,大栅栏商圈党群服务中心的周岁账好看也实在",
    "source": "京报网",
    "published_at": "2026-12-16T03:39:51+08:00",
-   "event_key": "archive:fb15b41fdd5f92",
+   "event_key": "art:96930f6b4f1f0c79c4302af559eea7844f8696b066e6cd9e1d33760dd40f9657",
    "primary": true,
    "summary": "12月12日,西城区大栅栏街道商圈党群服务中心一层,一场葫芦丝专场音乐会开演--没有舞台,几个小板凳一摆,谁来得早谁坐前面。吹曲子的是住周边胡同的街坊,台下也多是熟脸。一位老人把水杯搁在脚边,听到熟悉的调子,手指在膝盖上轻轻点。散场后没人急着走,几个人围着老师问指法、问下周还来不来。 这天,中心揭牌刚满一年,活动从早排",
    "date_only": true
@@ -1012,7 +1038,7 @@
    "title": "年貨大街「日薪5千」?商圈總幹事解答了",
    "source": "鏡週刊",
    "published_at": "2026-12-15T00:45:00+08:00",
-   "event_key": "art:4801c99eb55b6a3dd71d2ff51d1ca3164a07b0c1c1e0a28d9a0e950a30181c93",
+   "event_key": "archive:78f216207e305830",
    "primary": true,
    "summary": "農曆春節與寒假將至,網路出現標榜台北迪化街年貨大街日薪高達五千元的徵才廣告,換算時薪約五百元,引發網友熱議。對此,迪化街商圈發展促進會總幹事陳仕哲表示,目前年貨大街臨時工時薪行情約落在二百零五至二百五十元之間,該廣告薪資異常偏高且未標明招募單位,提醒求職學生與民眾提高警覺,應徵前務必確認相關資訊,以免受騙上當。",
    "date_only": true
@@ -1087,22 +1113,16 @@
    "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
    "source": "立報傳媒",
    "published_at": "2026-12-14T21:11:00+08:00",
-   "event_key": "art:3c40723ad24fcbf1b82ae2b0b74212ff1f257ab5214d68d7f3f4607c6540659d",
-   "primary": false,
-   "cities": [
-    "台北市"
-   ]
+   "event_key": "archive:8db5034770107ed1",
+   "primary": true
   },
   {
    "url": "https://tw.news.yahoo.com/%E5%9D%AA%E6%9E%97%E8%8C%B6%E6%BA%AAspa-%E8%8C%B6%E5%B1%B1-%E8%80%81%E8%A1%97%E8%88%87-%E5%B8%AD%E5%8C%85%E7%A8%AE%E8%8C%B6-%E8%87%BA%E5%8C%97%E6%96%87%E5%89%B5%E8%A8%98%E6%86%B6%E4%B8%AD%E5%BF%83%E5%B8%B6%E8%B7%AF%E8%B5%B0%E8%AE%80%E8%8C%B6%E9%84%89-131150760.html",
    "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
    "source": "Yahoo新聞",
    "published_at": "2026-12-14T21:11:00+08:00",
-   "event_key": "art:3c40723ad24fcbf1b82ae2b0b74212ff1f257ab5214d68d7f3f4607c6540659d",
-   "primary": false,
-   "cities": [
-    "台北市"
-   ]
+   "event_key": "archive:8db5034770107ed1",
+   "primary": false
   },
   {
    "url": "https://today.line.me/tw/v3/article/DRqvJOo",
@@ -1186,20 +1206,12 @@
    "date_only": true
   },
   {
-   "url": "https://www.storm.mg/article/11190547",
-   "title": "日本製造工藝進駐中山商圈!鎌倉襯衫台北專門店迎開幕 推限定襯衫與訂製體驗",
-   "source": "風傳媒",
+   "url": "https://n.yam.com/Article/20261214287240",
+   "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
+   "source": "蕃新聞・生活",
    "published_at": "2026-12-14T00:00:00+08:00",
-   "event_key": "art:fb81683d23d0e7cd54e98a05a44e213b782d42d217fbc7667db42de2ee26accf",
-   "primary": true,
-   "summary": "來自日本的高品質襯衫品牌 Maker's Shirt Kamakura 台灣鎌倉襯衫,宣布台北專門店正式開幕,目前已展開試營運。全新門市坐落於中山商圈,延續品牌對日本製造工藝與高品質服裝的堅持,以更完整的商品系列與細緻的服務體驗,為台灣消費者帶來兼具質感、舒適與實穿性的日常衣著提案。為慶祝台北專門店正式開幕,Maker",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "中山商圈"
-   ],
-   "date_only": true
+   "event_key": "archive:8db5034770107ed1",
+   "primary": false
   },
   {
    "url": "https://www.storm.mg/lifestyle/11188352",
@@ -1212,17 +1224,6 @@
    "date_only": true
   },
   {
-   "url": "https://n.yam.com/Article/20261214287240",
-   "title": "【坪林茶溪SPA】茶山、老街與一席包種茶 臺北文創記憶中心帶路走讀茶鄉",
-   "source": "蕃新聞・生活",
-   "published_at": "2026-12-14T00:00:00+08:00",
-   "event_key": "art:3c40723ad24fcbf1b82ae2b0b74212ff1f257ab5214d68d7f3f4607c6540659d",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ]
-  },
-  {
    "url": "https://www.ctee.com.tw/news/20261214700143-439901",
    "title": "捷運環狀線 促雙北商圈版圖洗牌",
    "source": "工商時報",
@@ -1230,6 +1231,16 @@
    "event_key": "art:71b7c032f176b6e4064267b747572fa596166a954e66f266a8a8ac40d6045146",
    "primary": true,
    "summary": "捷運環狀線正改變雙北商圈版圖。據統計,今年前十月台北捷運各站進站人次整體年增約1.2%,不過各站人潮消長差異顯著,環狀線為最大亮點,11個站點進站人次年增逾14.2%,躋身北捷年增率前14名;國父紀念館受惠大巨蛋商機,三重、海山、紅樹林等站則有新興住宅聚落支撐,忠孝敦化、士林等傳統商圈人潮下滑,雙北 ...",
+   "date_only": true
+  },
+  {
+   "url": "https://www.storm.mg/article/11190547",
+   "title": "日本製造工藝進駐中山商圈!鎌倉襯衫台北專門店迎開幕 推限定襯衫與訂製體驗",
+   "source": "風傳媒",
+   "published_at": "2026-12-14T00:00:00+08:00",
+   "event_key": "archive:d18f4fed3b39dc3c",
+   "primary": true,
+   "summary": "來自日本的高品質襯衫品牌 Maker's Shirt Kamakura 台灣鎌倉襯衫,宣布台北專門店正式開幕,目前已展開試營運。全新門市坐落於中山商圈,延續品牌對日本製造工藝與高品質服裝的堅持,以更完整的商品系列與細緻的服務體驗,為台灣消費者帶來兼具質感、舒適與實穿性的日常衣著提案。為慶祝台北專門店正式開幕,Maker",
    "date_only": true
   }
  ]
