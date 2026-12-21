@@ -1,7 +1,33 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T20:51:35+08:00",
+ "generated_at": "2026-12-22T07:18:25+08:00",
  "items": [
+  {
+   "id": "20261222-fuzhong-aguo-noodle",
+   "title": "板橋府中商圈深夜麵線店宣布明年1月底暫停營運",
+   "summary": "CTWANT報導，板橋府中商圈知名深夜美食店家表示長期受檢舉與開罰影響、無法恢復內用，決定明年1月30日起暫停營業。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-22T06:12:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "板橋府中商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "CTWANT",
+     "url": "https://www.ctwant.com/article/512476/",
+     "published_at": "2026-12-22T06:12:00+08:00"
+    }
+   ],
+   "admin_note": "板橋府中商圈為115年補助名單，店家歇業報導可能涉及商圈營運現況，可留意商圈活力與KPI。",
+   "image": "https://static.ctwant.com/images/cover/76/512476/lg-4439882bb957120f17b633e46c5016e2.jpg"
+  },
   {
    "id": "20261221-kaohsiung-xmas-districts",
    "title": "高雄聖誕生活節黃金週首個週末吸引逾16萬人次，串聯商圈與市集帶動歲末商機",
@@ -32,6 +58,11 @@
     {
      "outlet": "品觀點",
      "url": "https://www.pinview.com.tw/News/65779.html",
+     "published_at": "2026-12-21T00:00:00+08:00"
+    },
+    {
+     "outlet": "allnews",
+     "url": "https://allnews.tw/news/98439",
      "published_at": "2026-12-21T00:00:00+08:00"
     }
    ],
@@ -148,60 +179,22 @@
    "image": "https://www.taiwanhot.net/cache/1325179/lg/medias-20261221-6b28a1c593077.jpeg"
   },
   {
-   "id": "20261220-miaoli-lantern-briefing",
-   "title": "苗栗縣政府辦說明會，向合作店家說明八大商圈集章抽獎活動",
-   "summary": "苗栗縣政府為2027台灣燈會推出「集章遊苗栗」，串聯全縣八大商圈、約200家合作店家，並召開合作店家說明會，活動期間為明年1月16日至3月7日。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-20T20:29:00+08:00",
-   "cities": [
-    "苗栗縣"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E9%80%9B%E5%85%AB%E5%A4%A7%E5%95%86%E5%9C%88%E9%9B%86%E6%8A%BD%E5%A5%BD%E7%A6%AE-%E8%8B%97%E8%BE%A6%E5%90%88%E4%BD%9C%E5%BA%97%E5%AE%B6%E8%AA%AA%E6%98%8E%E6%9C%83-122943845.html",
-     "published_at": "2026-12-20T20:29:00+08:00"
-    }
-   ],
-   "image": "https://media.zenfs.com/ko/tssdnews.com.tw/f4e366b9eb578d0609a1b9b5465a7cd8.jpg"
-  },
-  {
-   "id": "20261220-guizu-linkou-changgeng",
-   "title": "貴族世家傳出第2家旗艦店進駐林口長庚商圈，目前招募員工中",
-   "summary": "報導指貴族世家第2家旗艦店將插旗林口長庚商圈，目前正在招募員工。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-20T16:00:00+08:00",
-   "cities": [],
-   "districts": [
-    {
-     "name": "長庚商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "ETtoday旅遊雲",
-     "url": "https://travel.ettoday.net/article/3291957.htm",
-     "published_at": "2026-12-20T16:00:00+08:00"
-    }
-   ],
-   "image": "https://cdn2.ettoday.net/images/8299/e8299961.jpg"
-  },
-  {
    "id": "20261219-miaoli-lantern-stamp",
    "title": "苗栗台灣燈會串聯8大商圈推出集章活動，明年1月16日起辦理",
    "summary": "苗栗縣政府為2027台灣燈會推出「集章遊苗栗」，串聯全縣八大商圈、約200家合作店家，明年1月16日至3月7日消費集章有機會獲得小物。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-20T15:54:00+08:00",
+   "published_at": "2026-12-21T08:46:00+08:00",
    "cities": [
     "苗栗縣"
    ],
    "districts": [],
    "sources": [
+    {
+     "outlet": "中國時報",
+     "url": "https://reader.turnnewsapp.com/ctl/20261220/b21aa9/q1rmxziwmjyxmjiwx0e5xzq1/share",
+     "published_at": "2026-12-21T08:46:00+08:00"
+    },
     {
      "outlet": "Yahoo新聞",
      "url": "https://tw.news.yahoo.com/%E4%BA%8C0%E4%BA%8C%E4%B8%83%E5%8F%B0%E7%81%A3%E7%87%88%E6%9C%83%E5%9C%A8%E8%8B%97%E6%A0%97-%E9%80%9B%E5%85%AB%E5%A4%A7%E5%95%86%E5%9C%88%E9%9B%86%E7%AB%A0%E6%8A%BDiphone-%E9%80%81%E6%A9%9F%E7%A5%A8-075408526.html",
@@ -248,7 +241,50 @@
      "published_at": "2026-12-19T00:00:00+08:00"
     }
    ],
-   "image": "https://media.zenfs.com/ko/tssdnews.com.tw/3783c1100c476ae17994f6ca4f47f5f9.jpg"
+   "image": "https://pad.chinatimes.com/action/l/20261220/b21aa9/img/04667_130331005.C19.T26C191303302H.jpg"
+  },
+  {
+   "id": "20261220-miaoli-lantern-briefing",
+   "title": "苗栗縣政府辦說明會，向合作店家說明八大商圈集章抽獎活動",
+   "summary": "苗栗縣政府為2027台灣燈會推出「集章遊苗栗」，串聯全縣八大商圈、約200家合作店家，並召開合作店家說明會，活動期間為明年1月16日至3月7日。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-20T20:29:00+08:00",
+   "cities": [
+    "苗栗縣"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E9%80%9B%E5%85%AB%E5%A4%A7%E5%95%86%E5%9C%88%E9%9B%86%E6%8A%BD%E5%A5%BD%E7%A6%AE-%E8%8B%97%E8%BE%A6%E5%90%88%E4%BD%9C%E5%BA%97%E5%AE%B6%E8%AA%AA%E6%98%8E%E6%9C%83-122943845.html",
+     "published_at": "2026-12-20T20:29:00+08:00"
+    }
+   ],
+   "image": "https://media.zenfs.com/ko/tssdnews.com.tw/f4e366b9eb578d0609a1b9b5465a7cd8.jpg"
+  },
+  {
+   "id": "20261220-guizu-linkou-changgeng",
+   "title": "貴族世家傳出第2家旗艦店進駐林口長庚商圈，目前招募員工中",
+   "summary": "報導指貴族世家第2家旗艦店將插旗林口長庚商圈，目前正在招募員工。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-20T16:00:00+08:00",
+   "cities": [],
+   "districts": [
+    {
+     "name": "長庚商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "ETtoday旅遊雲",
+     "url": "https://travel.ettoday.net/article/3291957.htm",
+     "published_at": "2026-12-20T16:00:00+08:00"
+    }
+   ],
+   "image": "https://cdn2.ettoday.net/images/8299/e8299961.jpg"
   },
   {
    "id": "20261220-yizhong-tourism-stats",
@@ -2126,7 +2162,7 @@
      "published_at": "2026-12-09T00:00:00+08:00"
     }
    ],
-   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a26a71-3217-74d9-83f5-b54ca0e4bdf9.png?t=16x9&wp=r,t&c=0,3,1841,1039&w=1200&h=675"
+   "image": "https://www.pinview.com.tw/Upload/Article/6b19147f2cb7a.jpg"
   },
   {
    "id": "20261211-kaohsiung-yuzhu-bar-noise",
@@ -2237,7 +2273,7 @@
      "published_at": "2026-12-12T13:07:00+08:00"
     }
    ],
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/13/63.jpg"
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/12/5670767_1_1.jpg"
   },
   {
    "id": "20261210-taichung-shopfest-daya",
