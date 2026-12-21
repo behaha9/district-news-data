@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-21T07:17:17+08:00",
- "generated_at": "2026-12-21T07:17:16+08:00",
+ "fetched_at": "2026-12-21T08:31:49+08:00",
+ "generated_at": "2026-12-21T08:31:48+08:00",
  "window": "7d",
  "event_count": 75,
- "article_count": 113,
+ "article_count": 114,
  "items": [
   {
    "url": "https://tw.news.yahoo.com/%E9%80%9B%E5%85%AB%E5%A4%A7%E5%95%86%E5%9C%88%E9%9B%86%E6%8A%BD%E5%A5%BD%E7%A6%AE-%E8%8B%97%E8%BE%A6%E5%90%88%E4%BD%9C%E5%BA%97%E5%AE%B6%E8%AA%AA%E6%98%8E%E6%9C%83-122943845.html",
@@ -87,8 +87,8 @@
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "澳門廣播電視股份有限公司",
    "published_at": "2026-12-19T20:57:00+08:00",
-   "event_key": "art:6bf148f64db7a19bdb296ad89eef2b9b11961ca1176dac21be44a6b3c80a8b5c",
-   "primary": true
+   "event_key": "art:bdca8623f882d8187fd8614776c8670e49751ac64d6193e237aa82e9c61e0bde",
+   "primary": false
   },
   {
    "url": "https://newstaiwan.net/2026/12/19/512850/",
@@ -110,12 +110,23 @@
    "primary": true
   },
   {
+   "url": "https://www.tdm.com.mo/pt/news-detail/1274748?lang=zh&isvideo=true&category=all&shortvideo=0",
+   "title": "陀螺嘉年華冀結合市集帶動北區商圈",
+   "source": "TDM",
+   "published_at": "2026-12-19T16:00:00+08:00",
+   "event_key": "art:bdca8623f882d8187fd8614776c8670e49751ac64d6193e237aa82e9c61e0bde",
+   "primary": true
+  },
+  {
    "url": "https://g18.village.tw/uninews_view.php?new_sn=153538&lang=TS",
    "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票",
    "source": "茄萣區萬福社區發展協會",
    "published_at": "2026-12-19T14:54:00+08:00",
-   "event_key": "archive:2b96102eba242e2",
-   "primary": true
+   "event_key": "art:4b950e2afebc8b2993dfab4053cead9d1d92e97e3c48e3a64bf2b2aab3c1cef6",
+   "primary": false,
+   "cities": [
+    "苗栗縣"
+   ]
   },
   {
    "url": "https://www.bo6s.com.tw/news_detail.php?NewsID=120129",
@@ -141,16 +152,22 @@
    "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票",
    "source": "阿蓮區崗山社區發展協會",
    "published_at": "2026-12-19T13:17:00+08:00",
-   "event_key": "archive:2b96102eba242e2",
-   "primary": false
+   "event_key": "art:4b950e2afebc8b2993dfab4053cead9d1d92e97e3c48e3a64bf2b2aab3c1cef6",
+   "primary": false,
+   "cities": [
+    "苗栗縣"
+   ]
   },
   {
    "url": "https://nvns.net/news_view.php?new_sn=153538&new_csn=1467",
    "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票",
    "source": "視傳媒",
    "published_at": "2026-12-19T12:52:00+08:00",
-   "event_key": "archive:2b96102eba242e2",
-   "primary": false
+   "event_key": "art:4b950e2afebc8b2993dfab4053cead9d1d92e97e3c48e3a64bf2b2aab3c1cef6",
+   "primary": true,
+   "cities": [
+    "苗栗縣"
+   ]
   },
   {
    "url": "https://tw.news.yahoo.com/%E4%B8%B2%E8%81%AF30%E5%A4%A7%E5%95%86%E5%9C%88-2026%E7%A7%8B%E6%94%B6%E9%AB%98%E9%9B%84-%E9%9B%84%E5%A5%BD%E9%80%9B-%E9%A0%92%E7%8D%8E%E8%A1%A8%E6%8F%9A%E6%98%9F%E5%BA%97-%E5%85%B1%E5%89%B5%E5%9C%B0%E6%96%B9%E7%B6%93%E6%BF%9F%E6%A6%AE%E6%99%AF-115101016.html",
@@ -228,8 +245,10 @@
    "title": "蘆洲光華商圈發展成熟| 區域觀測站",
    "source": "udn房地產",
    "published_at": "2026-12-19T00:58:00+08:00",
-   "event_key": "art:d80c8736958c72098d7f9b1550fc11b884edefaa44d5f83d62f1d7a0e3d6faed",
-   "primary": true
+   "event_key": "art:fe9ec7f388fb9d3c17792ba3d251af8246ca6ee110474d38ca1b77fd857fc314",
+   "primary": false,
+   "summary": "信義房屋蘆洲光華店主任陳永濬表示,光華商圈為新北市早期發展成熟的住宅區域,地理位置剛好座落在重劃區及舊商圈的交會處,新舊並陳是一大特色。其中,光華路介於中正路及長榮路交界,毗鄰百年大廟蘆洲湧蓮寺,圍繞信仰中心的繁華香火,附近也發展出深具歷史的商圈,早有早市、晚有夜市,攤商雲集、充滿生活氣息。",
+   "date_only": true
   },
   {
    "url": "https://www.ctee.com.tw/news/20261219700515-431401",
@@ -269,15 +288,17 @@
    "title": "蘆洲光華商圈 發展成熟",
    "source": "經濟日報",
    "published_at": "2026-12-19T00:00:00+08:00",
-   "event_key": "art:d80c8736958c72098d7f9b1550fc11b884edefaa44d5f83d62f1d7a0e3d6faed",
-   "primary": false
+   "event_key": "art:fe9ec7f388fb9d3c17792ba3d251af8246ca6ee110474d38ca1b77fd857fc314",
+   "primary": true,
+   "summary": "信義房屋蘆洲光華店主任陳永濬表示,光華商圈為新北市早期發展成熟的住宅區域,地理位置剛好座落在重劃區及舊商圈的交會處,新舊並陳是一大特色。其中,光華路介於中正路及長榮路交界,毗鄰百年大廟蘆洲湧蓮寺,圍繞信仰中心的繁華香火,附近也發展出深具歷史的商圈,早有早市、晚有夜市,攤商雲集、充滿生活氣息。",
+   "date_only": true
   },
   {
    "url": "https://tw.news.yahoo.com/%E8%94%A3%E8%90%AC%E5%AE%89%E5%87%BA%E5%B8%AD%E6%9D%B1%E5%8D%80%E5%95%86%E5%9C%88%E6%B4%BB%E5%8B%95%E9%BB%9E%E7%87%88-%E5%8F%97%E8%A8%AA%E5%9B%9E%E6%87%89%E6%99%82%E4%BA%8B-%E5%9C%96-122337325.html",
    "title": "蔣萬安出席東區商圈活動點燈 受訪回應時事 (圖)",
    "source": "Yahoo新聞",
    "published_at": "2026-12-18T20:23:00+08:00",
-   "event_key": "art:577a46134a5f88302a124f1b3efc8299b79c7c2b5e05cc52b48d5df5d9c9687d",
+   "event_key": "archive:5fbe401765e7b873",
    "primary": true
   },
   {
@@ -285,7 +306,7 @@
    "title": "蔣萬安出席「東區奇幻尋羊夜」點燈儀式 邀民眾走訪東區商圈",
    "source": "UDN",
    "published_at": "2026-12-18T20:03:00+08:00",
-   "event_key": "art:3ab91bd84efa4d9db3631b22dafa8059dc65c776bb04521295741885c4e89389",
+   "event_key": "archive:44c7fc56206da318",
    "primary": true
   },
   {
@@ -293,18 +314,15 @@
    "title": "台南老街藏數字密碼!「鹽水漫月美」6新作登場還能到店家採花- 瘋台灣",
    "source": "觸mii",
    "published_at": "2026-12-18T20:03:00+08:00",
-   "event_key": "art:18d96b8cb74a6d79dddfb9d180ae5c3b3a241a12b31bb55298636898224ddba4",
-   "primary": true,
-   "cities": [
-    "台南市"
-   ]
+   "event_key": "archive:f17c2b553011dd3e",
+   "primary": true
   },
   {
    "url": "https://agora0.github.io/news/cna/2026/12/18/CNA-%E6%97%A5%E8%97%A5%E6%9C%AC%E8%88%96%E9%80%B2%E9%A7%90%E6%96%B0%E7%AB%B9%E6%99%B6%E5%93%81%E5%9F%8E-%E6%B7%B1%E5%8C%96%E7%AB%99%E5%89%8D%E5%95%86%E5%9C%88%E5%B8%83%E5%B1%80.html",
    "title": "日藥本舖進駐新竹晶品城深化站前商圈布局| 零新聞",
    "source": "GitHub",
    "published_at": "2026-12-18T19:37:00+08:00",
-   "event_key": "art:7b993822b3ae93f3d632979a5eacf9dce5fc242be120a882397abb69951f53ec",
+   "event_key": "archive:88622744957d93d7",
    "primary": true
   },
   {
@@ -312,11 +330,8 @@
    "title": "2027台灣燈會在苗栗!逛八大商圈集章抽iPhone、送機票",
    "source": "Yahoo新聞",
    "published_at": "2026-12-18T19:29:00+08:00",
-   "event_key": "art:1902264a2e54c8bc4b921ad7ddcb2e18d833765445c485dea20d46e509e4b739",
-   "primary": true,
-   "cities": [
-    "苗栗縣"
-   ]
+   "event_key": "archive:ab5db47b6a842224",
+   "primary": true
   },
   {
    "url": "https://www.wealth.com.tw/articles/7c0283ba-9b75-4d23-921b-ebd8fe114adb",
@@ -387,43 +402,36 @@
    "title": "2027台灣燈會在苗栗!逛八大商圈集章抽iPhone、送機票",
    "source": "hoomedia",
    "published_at": "2026-12-18T11:29:00+08:00",
-   "event_key": "art:1902264a2e54c8bc4b921ad7ddcb2e18d833765445c485dea20d46e509e4b739",
-   "primary": false,
-   "cities": [
-    "苗栗縣"
-   ]
+   "event_key": "archive:ab5db47b6a842224",
+   "primary": false
   },
   {
    "url": "https://n.yam.com/Article/20261218673974",
    "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
    "source": "蕃新聞",
    "published_at": "2026-12-18T10:41:00+08:00",
-   "event_key": "art:cd94bf6312e0826fdf7ea7499c1dbc6e400877ef0729cadbe13a6b205f818f0d",
+   "event_key": "art:abc637db36c71201b009a5d059847e06c2e4051c9918d73dffe4af5710e47dde",
    "primary": false,
-   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
    "cities": [
     "台中市"
    ],
    "districts": [
     "一中街商圈"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://focus.586.com.tw/2026/12/18/p416270/",
    "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
    "source": "焦點時報",
    "published_at": "2026-12-18T10:41:00+08:00",
-   "event_key": "art:cd94bf6312e0826fdf7ea7499c1dbc6e400877ef0729cadbe13a6b205f818f0d",
+   "event_key": "art:abc637db36c71201b009a5d059847e06c2e4051c9918d73dffe4af5710e47dde",
    "primary": false,
-   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
    "cities": [
     "台中市"
    ],
    "districts": [
     "一中街商圈"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://www.tcpttw.com/article/r0G2uPsXz2",
@@ -478,11 +486,8 @@
    "title": "2027台灣燈會在苗栗!逛八大商圈集章抽iPhone、送機票",
    "source": "蕃新聞・生活",
    "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:1902264a2e54c8bc4b921ad7ddcb2e18d833765445c485dea20d46e509e4b739",
-   "primary": false,
-   "cities": [
-    "苗栗縣"
-   ]
+   "event_key": "archive:ab5db47b6a842224",
+   "primary": false
   },
   {
    "url": "https://more-news.tw/796071/",
@@ -511,52 +516,46 @@
    "date_only": true
   },
   {
-   "url": "https://times.586.com.tw/2026/12/1027620/",
-   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
-   "source": "times.586.com.tw",
-   "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:cd94bf6312e0826fdf7ea7499c1dbc6e400877ef0729cadbe13a6b205f818f0d",
-   "primary": true,
-   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    "一中街商圈"
-   ],
-   "date_only": true
-  },
-  {
    "url": "https://n.yam.com/Article/20261218602660",
    "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
    "source": "蕃新聞・地方",
    "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:cd94bf6312e0826fdf7ea7499c1dbc6e400877ef0729cadbe13a6b205f818f0d",
-   "primary": false,
-   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
+   "event_key": "art:abc637db36c71201b009a5d059847e06c2e4051c9918d73dffe4af5710e47dde",
+   "primary": true,
    "cities": [
     "台中市"
    ],
    "districts": [
     "一中街商圈"
+   ]
+  },
+  {
+   "url": "https://times.586.com.tw/2026/12/1027620/",
+   "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
+   "source": "times.586.com.tw",
+   "published_at": "2026-12-18T00:00:00+08:00",
+   "event_key": "art:abc637db36c71201b009a5d059847e06c2e4051c9918d73dffe4af5710e47dde",
+   "primary": false,
+   "cities": [
+    "台中市"
    ],
-   "date_only": true
+   "districts": [
+    "一中街商圈"
+   ]
   },
   {
    "url": "https://mknews.com.tw/2026/12/1035379/",
    "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
    "source": "天天上新聞",
    "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:cd94bf6312e0826fdf7ea7499c1dbc6e400877ef0729cadbe13a6b205f818f0d",
+   "event_key": "art:abc637db36c71201b009a5d059847e06c2e4051c9918d73dffe4af5710e47dde",
    "primary": false,
-   "summary": "台中市建設局長陳大田表示,台中市長盧秀燕高度重視台中市民通行安全,持續將 「人本交通」 理念落實於台中市區道路改善工程。此次工程也是中央 「永續提升行人安全計畫」 的重要一環,內政部國土管理署已於2026年10月正式核定台中市三民路五岔路口庇護島優化方案,工程經費由原核定的7,190萬元增至7,990萬元。",
    "cities": [
     "台中市"
    ],
    "districts": [
     "一中街商圈"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://tw.news.yahoo.com/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6-%E7%94%A8%E7%94%9C%E9%BB%9E%E6%89%93%E9%80%A0%E5%B0%88%E5%B1%AC%E5%8F%B0%E7%81%A3%E8%81%96%E8%AA%95%E5%91%B3-145040204.html",
@@ -673,7 +672,7 @@
    "primary": true
   },
   {
-   "url": "https://www.msn.com/zh-tw/news/other/%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B9%9F%E6%9C%89%E8%80%B6%E8%AA%95%E5%85%AC%E5%9C%92-%E5%95%86%E5%9C%88%E9%A4%90%E9%A3%B2%E6%A5%AD%E8%80%85%E6%89%93%E9%80%A0%E6%B5%AA%E6%BC%AB%E7%AF%80%E6%85%B6%E6%B0%9B%E5%9C%8D-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2jNab2",
+   "url": "https://www.msn.com/zh-tw/entertainment/%E4%B8%80%E8%88%AC/%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B9%9F%E6%9C%89%E8%80%B6%E8%AA%95%E5%85%AC%E5%9C%92-%E5%95%86%E5%9C%88%E9%A4%90%E9%A3%B2%E6%A5%AD%E8%80%85%E6%89%93%E9%80%A0%E6%B5%AA%E6%BC%AB%E7%AF%80%E6%85%B6%E6%B0%9B%E5%9C%8D-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2jNab2",
    "title": "台北市也有耶誕公園! 商圈餐飲業者打造浪漫節慶氛圍-民視新聞",
    "source": "FTV 民視新聞",
    "published_at": "2026-12-17T15:31:39+08:00",
@@ -686,7 +685,7 @@
    "date_only": true
   },
   {
-   "url": "https://www.msn.com/zh-tw/entertainment/%E4%B8%80%E8%88%AC/%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B9%9F%E6%9C%89%E8%80%B6%E8%AA%95%E5%85%AC%E5%9C%92-%E5%95%86%E5%9C%88%E9%A4%90%E9%A3%B2%E6%A5%AD%E8%80%85%E6%89%93%E9%80%A0%E6%B5%AA%E6%BC%AB%E7%AF%80%E6%85%B6%E6%B0%9B%E5%9C%8D-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2jNab2",
+   "url": "https://www.msn.com/zh-tw/news/other/%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B9%9F%E6%9C%89%E8%80%B6%E8%AA%95%E5%85%AC%E5%9C%92-%E5%95%86%E5%9C%88%E9%A4%90%E9%A3%B2%E6%A5%AD%E8%80%85%E6%89%93%E9%80%A0%E6%B5%AA%E6%BC%AB%E7%AF%80%E6%85%B6%E6%B0%9B%E5%9C%8D-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2jNab2",
    "title": "台北市也有耶誕公園! 商圈餐飲業者打造浪漫節慶氛圍-民視新聞",
    "source": "FTV 民視新聞",
    "published_at": "2026-12-17T15:31:39+08:00",
@@ -857,7 +856,7 @@
    "title": "府中商圈沒落 牛肉燴飯55元...50年金扶輪宣布熄燈 隔壁鐵板燒也撐不住",
    "source": "中時新聞網",
    "published_at": "2026-12-17T00:00:00+08:00",
-   "event_key": "art:d80569a1f7c9ee504c445f510db51aaafbc07ea5c749b3fa018d61137c0b5fee",
+   "event_key": "archive:d5dc607317e67f5a",
    "primary": true,
    "summary": "府中商圈過往是板橋人潮最多的商圈之一,但近年來衰退速度極快,許多店家先後宣布結束營業。近日開業50年的金扶輪燴飯宣布即將熄燈,隔壁的金扶輪鐵板燒則表示,自己也撐不了多久,讓許多老饕錯愕不已。",
    "date_only": true
@@ -1070,7 +1069,7 @@
    "title": "年貨大街「日薪5千」?商圈總幹事解答了",
    "source": "鏡週刊",
    "published_at": "2026-12-15T00:45:00+08:00",
-   "event_key": "archive:78f216207e305830",
+   "event_key": "art:4801c99eb55b6a3dd71d2ff51d1ca3164a07b0c1c1e0a28d9a0e950a30181c93",
    "primary": true,
    "summary": "農曆春節與寒假將至,網路出現標榜台北迪化街年貨大街日薪高達五千元的徵才廣告,換算時薪約五百元,引發網友熱議。對此,迪化街商圈發展促進會總幹事陳仕哲表示,目前年貨大街臨時工時薪行情約落在二百零五至二百五十元之間,該廣告薪資異常偏高且未標明招募單位,提醒求職學生與民眾提高警覺,應徵前務必確認相關資訊,以免受騙上當。",
    "date_only": true
@@ -1082,17 +1081,6 @@
    "published_at": "2026-12-15T00:08:00+08:00",
    "event_key": "archive:306c90439c7ce522",
    "primary": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261215906167",
-   "title": "演唱會票根變優惠券!臺北小巨蛋「食宿PASS」登場 商店街消費滿500元再享限量聯名好禮",
-   "source": "蕃新聞・生活",
-   "published_at": "2026-12-15T00:00:00+08:00",
-   "event_key": "art:f183090296ab5bbc3d774b99d365d495e444fc70fc0c1005f2d73b773cdf3689",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ]
   },
   {
    "url": "https://www.ettoday.net/news/20261215/3284797.htm",
@@ -1142,6 +1130,14 @@
     "台中市"
    ],
    "date_only": true
+  },
+  {
+   "url": "https://n.yam.com/Article/20261215906167",
+   "title": "演唱會票根變優惠券!臺北小巨蛋「食宿PASS」登場 商店街消費滿500元再享限量聯名好禮",
+   "source": "蕃新聞・生活",
+   "published_at": "2026-12-15T00:00:00+08:00",
+   "event_key": "archive:22f65638b425f546",
+   "primary": true
   }
  ]
 }
