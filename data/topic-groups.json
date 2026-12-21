@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-19T07:40:00+08:00",
+  "updated_at": "2026-12-21T16:58:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -1219,6 +1219,22 @@
             "https://today.line.me/tw/v3/posts/list/article/peMgRXp",
             "https://today.line.me/tw/v3/posts/list/article/GgPGaoQ"
           ]
+        },
+        {
+          "id": "20261219-cft-oil-flow",
+          "representative": "https://today.line.me/tw/v3/posts/list/article/peM3on7",
+          "urls": [
+            "https://today.line.me/tw/v3/posts/list/article/peM3on7"
+          ],
+          "note": "消基會籲徹查沙拉油流向，防釀蛋荒翻版"
+        },
+        {
+          "id": "20261221-oil-price-rumor",
+          "representative": "https://today.line.me/tw/v3/posts/list/article/gzWELPz",
+          "urls": [
+            "https://today.line.me/tw/v3/posts/list/article/gzWELPz"
+          ],
+          "note": "傳業者攤商抱怨沙拉油大漲，政府說明實情"
         }
       ],
       "exclude": [
