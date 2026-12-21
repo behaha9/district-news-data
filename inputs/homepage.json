@@ -1,17 +1,36 @@
 {
- "fetched_at": "2026-12-21T13:56:59+08:00",
- "generated_at": "2026-12-21T13:56:59+08:00",
+ "fetched_at": "2026-12-21T16:50:26+08:00",
+ "generated_at": "2026-12-21T16:50:25+08:00",
  "window": "7d",
- "event_count": 81,
- "article_count": 124,
+ "event_count": 82,
+ "article_count": 128,
  "items": [
+  {
+   "url": "https://www.taisounds.com/news/content/71/316433",
+   "title": "驚險!台中七期商圈工地「天降鋁片砸車」 都發局開罰1.8萬元| 政治焦點",
+   "source": "太報 TaiSounds",
+   "published_at": "2026-12-21T13:27:00+08:00",
+   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
+   "primary": true,
+   "cities": [
+    "台中市"
+   ]
+  },
+  {
+   "url": "https://www.taiwanhot.net/news/1157687/%E8%A1%8C%E6%86%B2%E7%B4%80%E5%BF%B5%E6%97%A5%E9%80%A3%E5%81%87%E5%A4%A7%E6%BA%AA%E8%BF%8E%E4%BA%BA%E6%BD%AE+%E8%80%81%E8%A1%97%E5%BE%92%E6%AD%A5%E5%8D%80%E3%80%81%E4%BA%A4%E9%80%9A%E7%96%8F%E5%B0%8E%E5%85%A8%E4%B8%8A%E8%B7%AF",
+   "title": "行憲紀念日連假大溪迎人潮 老街徒步區、交通疏導全上路",
+   "source": "台灣好新聞",
+   "published_at": "2026-12-21T12:10:00+08:00",
+   "event_key": "art:b66a3182cee7116d8a45aa175cf11e68b291f31fd8389ea795667d88abf75a81",
+   "primary": true
+  },
   {
    "url": "https://news.ltn.com.tw/news/Taichung/breakingnews/5679150",
    "title": "台中七期商圈工地天降鋁片砸車 都發局:開罰1.8萬元",
    "source": "自由時報",
    "published_at": "2026-12-21T12:05:00+08:00",
-   "event_key": "art:662de31f112c314c405fd85535627a4063abaa30ea715d07196a97897848d0d8",
-   "primary": true,
+   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
+   "primary": false,
    "cities": [
     "台中市"
    ]
@@ -21,18 +40,15 @@
    "title": "高雄聖誕生活節黃金週首周末湧現逾16萬人潮串聯商圈市集帶動歲末商機- 要聞",
    "source": "工商時報",
    "published_at": "2026-12-21T11:46:00+08:00",
-   "event_key": "art:9631235bd3f35abde3420d6d00531b8b19b3b9397be698194f46805e395aa0c7",
-   "primary": true,
-   "cities": [
-    "高雄市"
-   ]
+   "event_key": "archive:a09d15084e1d700",
+   "primary": true
   },
   {
    "url": "https://www.cna.com.tw/news/aloc/202612210066.aspx",
    "title": "台中七期商圈工地天降鋁片砸車 都發局:開罰1.8萬元",
    "source": "中央通訊社・地方",
    "published_at": "2026-12-21T11:41:29+08:00",
-   "event_key": "art:662de31f112c314c405fd85535627a4063abaa30ea715d07196a97897848d0d8",
+   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
    "primary": false,
    "cities": [
     "台中市"
@@ -45,6 +61,19 @@
    "published_at": "2026-12-21T11:36:00+08:00",
    "event_key": "art:990be74bfe91ebeeaad844b8488a595cd7070d78036da65d3daa3870ada3eb7d",
    "primary": true
+  },
+  {
+   "url": "https://www.pinview.com.tw/News/65779.html",
+   "title": "高雄聖誕生活節首週末湧16萬人潮 商圈市集買氣同步升溫",
+   "source": "品觀點",
+   "published_at": "2026-12-21T08:49:00+08:00",
+   "event_key": "art:7eb8f0c5a49348c61cd2b6bea146fdcb5de853dadffd17677422b0057970de56",
+   "primary": true,
+   "summary": "「2026高雄聖誕生活節」持續發燒,壓軸重頭戲「聖誕黃金週」19、20日在中央公園熱鬧登場,結合高達26公尺的主燈「星光之冠」、定時飄雪秀、特色市集及大型音樂演出,吸引大批民眾共襄盛舉,首週末兩天累計湧入超過16萬人次。活動人潮也進一步外溢至新堀江、玉竹及六合夜市等周邊商圈,帶動餐飲、零售及特色店家消費,展現高雄歲末節",
+   "cities": [
+    "高雄市"
+   ],
+   "date_only": true
   },
   {
    "url": "https://sunmedia.tw/news/collaborative/2xuYGIVnGFSDZepyhGJD4jpSKkWrspUb1darEDyg8fkQLimFbFebH07rY",
@@ -60,23 +89,20 @@
    "date_only": true
   },
   {
-   "url": "https://n.yam.com/Article/20261221662339",
-   "title": "高雄聖誕生活節黃金週首週末湧現逾16萬人潮 串聯商圈市集帶動歲末商機",
-   "source": "蕃新聞・地方",
-   "published_at": "2026-12-21T00:00:00+08:00",
-   "event_key": "art:9631235bd3f35abde3420d6d00531b8b19b3b9397be698194f46805e395aa0c7",
-   "primary": false,
-   "cities": [
-    "高雄市"
-   ]
-  },
-  {
    "url": "https://n.yam.com/Article/20261221185075",
    "title": "行憲紀念日連假大溪迎人潮 老街徒步區、交通疏導全上路",
    "source": "蕃新聞・地方",
    "published_at": "2026-12-21T00:00:00+08:00",
-   "event_key": "art:fb217e449805251dbe7fdae8651265ae938a67687c5698264cbbe7033c3f1b82",
-   "primary": true
+   "event_key": "art:b66a3182cee7116d8a45aa175cf11e68b291f31fd8389ea795667d88abf75a81",
+   "primary": false
+  },
+  {
+   "url": "https://n.yam.com/Article/20261221662339",
+   "title": "高雄聖誕生活節黃金週首週末湧現逾16萬人潮 串聯商圈市集帶動歲末商機",
+   "source": "蕃新聞・地方",
+   "published_at": "2026-12-21T00:00:00+08:00",
+   "event_key": "archive:a09d15084e1d700",
+   "primary": false
   },
   {
    "url": "https://tw.news.yahoo.com/%E9%80%9B%E5%85%AB%E5%A4%A7%E5%95%86%E5%9C%88%E9%9B%86%E6%8A%BD%E5%A5%BD%E7%A6%AE-%E8%8B%97%E8%BE%A6%E5%90%88%E4%BD%9C%E5%BA%97%E5%AE%B6%E8%AA%AA%E6%98%8E%E6%9C%83-122943845.html",
@@ -152,14 +178,6 @@
    "primary": true
   },
   {
-   "url": "https://www.chinatimes.com/newspapers/20261220000473-260107",
-   "title": "台灣燈會在苗栗 串聯8大商圈",
-   "source": "中時新聞網",
-   "published_at": "2026-12-20T04:10:00+08:00",
-   "event_key": "archive:3285b434b827506f",
-   "primary": true
-  },
-  {
    "url": "https://www.msn.com/zh-tw/money/%E4%B8%80%E8%88%AC/%E5%AF%A9%E8%A8%88%E6%96%B0%E6%9D%91-%E5%8F%B0%E5%91%B3%E5%90%B8%E5%AE%A2-%E7%94%9F%E6%B4%BB%E6%84%9F%E7%BF%BB%E8%BD%89%E5%95%86%E5%9C%88-%E5%B9%B4%E5%89%B52%E5%84%84%E5%95%86%E6%A9%9F-newsebc/vi-AA2jXM2t",
    "title": "「審計新村」台味吸客 生活感翻轉商圈 年創2億商機@newsebc",
    "source": "EBC 東森新聞",
@@ -170,19 +188,32 @@
    "date_only": true
   },
   {
+   "url": "https://www.chinatimes.com/newspapers/20261220000473-260107",
+   "title": "台灣燈會在苗栗 串聯8大商圈",
+   "source": "中時新聞網",
+   "published_at": "2026-12-20T00:00:00+08:00",
+   "event_key": "art:aac6e13e3d992f81a8865de6f7126ede5b8cf0f65f49d6329da2d8a8ab47f2d9",
+   "primary": true,
+   "summary": "睽違16年台灣燈會明年將重返苗栗,苗栗縣政府除規畫夜間賞燈,也推出集章遊苗栗活動,串聯全縣八大商圈、約200家合作店家,明年1月16日至3月7日,民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券,另有9款限定 ...",
+   "cities": [
+    "苗栗縣"
+   ],
+   "date_only": true
+  },
+  {
    "url": "https://www2.tdm.com.mo/zh-hant/news-detail/1274748?lang=zh&isvideo=true&category=all&shortvideo=0",
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "TDM",
    "published_at": "2026-12-19T22:55:00+08:00",
-   "event_key": "art:8854d1d24123403c0d38f124196c078792b7c64e7b709e193f0f10e261e744a5",
-   "primary": true
+   "event_key": "art:bdca8623f882d8187fd8614776c8670e49751ac64d6193e237aa82e9c61e0bde",
+   "primary": false
   },
   {
    "url": "https://www.tdm.com.mo/pt/news-detail/1274748?lang=zh&isvideo=&category=all&shortvideo=0",
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "澳門廣播電視股份有限公司",
    "published_at": "2026-12-19T20:57:00+08:00",
-   "event_key": "art:8854d1d24123403c0d38f124196c078792b7c64e7b709e193f0f10e261e744a5",
+   "event_key": "art:bdca8623f882d8187fd8614776c8670e49751ac64d6193e237aa82e9c61e0bde",
    "primary": false
   },
   {
@@ -201,7 +232,7 @@
    "title": "2026「漫月美行動」開幕花現鹽水新風景| 月之美術館鹽水老街巷弄市集互動裝置",
    "source": "台灣大紀元",
    "published_at": "2026-12-19T19:00:00+08:00",
-   "event_key": "archive:2cb6038e503ec66d",
+   "event_key": "art:4e34a2e283a03f3fbcbec94782fb1031f7fd6e6f50908bf3f7b729258bece717",
    "primary": true
   },
   {
@@ -209,16 +240,27 @@
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "TDM",
    "published_at": "2026-12-19T16:00:00+08:00",
-   "event_key": "art:8854d1d24123403c0d38f124196c078792b7c64e7b709e193f0f10e261e744a5",
-   "primary": false
+   "event_key": "art:bdca8623f882d8187fd8614776c8670e49751ac64d6193e237aa82e9c61e0bde",
+   "primary": true
   },
   {
    "url": "https://g18.village.tw/uninews_view.php?new_sn=153538&lang=TS",
    "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票",
    "source": "茄萣區萬福社區發展協會",
    "published_at": "2026-12-19T14:54:00+08:00",
-   "event_key": "art:4b950e2afebc8b2993dfab4053cead9d1d92e97e3c48e3a64bf2b2aab3c1cef6",
+   "event_key": "art:5b41efd6759bad425f4f0e0d5cf1a9cf924e72e0b56da015b4944f263be82260",
    "primary": false,
+   "cities": [
+    "苗栗縣"
+   ]
+  },
+  {
+   "url": "https://www.300c3.org.tw/uninews_view.php?new_sn=153538",
+   "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票",
+   "source": "國際獅子會300C-3區",
+   "published_at": "2026-12-19T14:48:00+08:00",
+   "event_key": "art:5b41efd6759bad425f4f0e0d5cf1a9cf924e72e0b56da015b4944f263be82260",
+   "primary": true,
    "cities": [
     "苗栗縣"
    ]
@@ -250,7 +292,7 @@
    "title": "民代籲納管神農商圈騎樓攤販 宜縣府:保障行人通行前提修法",
    "source": "公視新聞",
    "published_at": "2026-12-19T13:20:00+08:00",
-   "event_key": "art:6c4a18c35a0c89eab8a32970fcc9437a36273594d7fe20e4c70427fa11c25b4f",
+   "event_key": "archive:b6b26470575b0781",
    "primary": true
   },
   {
@@ -258,7 +300,7 @@
    "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票",
    "source": "阿蓮區崗山社區發展協會",
    "published_at": "2026-12-19T13:17:00+08:00",
-   "event_key": "art:4b950e2afebc8b2993dfab4053cead9d1d92e97e3c48e3a64bf2b2aab3c1cef6",
+   "event_key": "art:5b41efd6759bad425f4f0e0d5cf1a9cf924e72e0b56da015b4944f263be82260",
    "primary": false,
    "cities": [
     "苗栗縣"
@@ -269,8 +311,8 @@
    "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票",
    "source": "視傳媒",
    "published_at": "2026-12-19T12:52:00+08:00",
-   "event_key": "art:4b950e2afebc8b2993dfab4053cead9d1d92e97e3c48e3a64bf2b2aab3c1cef6",
-   "primary": true,
+   "event_key": "art:5b41efd6759bad425f4f0e0d5cf1a9cf924e72e0b56da015b4944f263be82260",
+   "primary": false,
    "cities": [
     "苗栗縣"
    ]
@@ -293,19 +335,6 @@
    "published_at": "2026-12-19T11:21:00+08:00",
    "event_key": "archive:8688030bda007620",
    "primary": true
-  },
-  {
-   "url": "https://www.chinatimes.com/realtimenews/20261219001575-260405",
-   "title": "台灣燈會重返苗栗!集齊8大商圈限定小物 拼出隱藏驚喜",
-   "source": "中時新聞網",
-   "published_at": "2026-12-19T11:19:00+08:00",
-   "event_key": "art:84af93974533693b7343f44b79201b895d1400b525288ac19901a8d4b905d9f4",
-   "primary": false,
-   "summary": "睽違16年,台灣燈會2027年將重返苗栗,苗栗縣政府除規畫夜間賞燈,也推出「集章遊苗栗」活動,串聯全縣八大商圈、約200家合作店家,明年1月16日至3月7日,民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券,另有9款限定磁鐵等特色好禮,盼將燈會人潮帶進地方商圈帶動觀光消費。",
-   "cities": [
-    "苗栗縣"
-   ],
-   "date_only": true
   },
   {
    "url": "https://n.yam.com/Article/20261219193797",
@@ -388,6 +417,19 @@
    "date_only": true
   },
   {
+   "url": "https://www.chinatimes.com/realtimenews/20261219001575-260405",
+   "title": "台灣燈會重返苗栗!集齊8大商圈限定小物 拼出隱藏驚喜",
+   "source": "中時新聞網",
+   "published_at": "2026-12-19T00:00:00+08:00",
+   "event_key": "art:84af93974533693b7343f44b79201b895d1400b525288ac19901a8d4b905d9f4",
+   "primary": false,
+   "summary": "睽違16年,台灣燈會2027年將重返苗栗,苗栗縣政府除規畫夜間賞燈,也推出「集章遊苗栗」活動,串聯全縣八大商圈、約200家合作店家,明年1月16日至3月7日,民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券,另有9款限定磁鐵等特色好禮,盼將燈會人潮帶進地方商圈帶動觀光消費。",
+   "cities": [
+    "苗栗縣"
+   ],
+   "date_only": true
+  },
+  {
    "url": "https://life.tw/article/%E6%9D%B1%E5%8D%80%E5%A5%87%E5%B9%BB%E5%B0%8B%E7%BE%8A%E5%A4%9C%E9%BB%9E%E7%87%88-%E8%94%A3%E8%90%AC%E5%AE%89%E6%8E%A8%E5%8B%95%E7%91%A0%E5%85%AC%E7%B6%A0%E5%BB%8A%E4%B8%B2%E8%81%AF%E5%95%86%E5%9C%88-3272881",
    "title": "東區奇幻尋羊夜點燈 蔣萬安推動瑠公綠廊串聯商圈",
    "source": "LIFE 生活網",
@@ -424,18 +466,12 @@
   {
    "url": "https://udn.com/news/story/7323/9949260",
    "title": "蔣萬安出席「東區奇幻尋羊夜」點燈儀式 邀民眾走訪東區商圈",
-   "source": "UDN",
+   "source": "聯合新聞網",
    "published_at": "2026-12-18T20:03:00+08:00",
-   "event_key": "archive:44c7fc56206da318",
-   "primary": true
-  },
-  {
-   "url": "https://truemii.chinatimes.com/content/20261218004351-265001",
-   "title": "台南老街藏數字密碼!「鹽水漫月美」6新作登場還能到店家採花- 瘋台灣",
-   "source": "觸mii",
-   "published_at": "2026-12-18T20:03:00+08:00",
-   "event_key": "archive:f17c2b553011dd3e",
-   "primary": true
+   "event_key": "art:3ab91bd84efa4d9db3631b22dafa8059dc65c776bb04521295741885c4e89389",
+   "primary": true,
+   "summary": "台北市長蔣萬安今晚出席「東區奇幻尋羊夜」點燈儀式,活動於台北市大安區瑠公公園登場,現場設置主題燈飾,結合耶誕節慶氛圍與互動體驗,吸引民眾駐足欣賞、拍照留念。蔣萬安也到場致詞,為活動揭開序幕,邀請民眾走訪東區商圈,感受年末節慶氣氛。",
+   "date_only": true
   },
   {
    "url": "https://agora0.github.io/news/cna/2026/12/18/CNA-%E6%97%A5%E8%97%A5%E6%9C%AC%E8%88%96%E9%80%B2%E9%A7%90%E6%96%B0%E7%AB%B9%E6%99%B6%E5%93%81%E5%9F%8E-%E6%B7%B1%E5%8C%96%E7%AB%99%E5%89%8D%E5%95%86%E5%9C%88%E5%B8%83%E5%B1%80.html",
@@ -503,6 +539,19 @@
    "published_at": "2026-12-18T12:13:00+08:00",
    "event_key": "archive:6241d7b696058241",
    "primary": true
+  },
+  {
+   "url": "https://truemii.chinatimes.com/content/20261218004351-265001",
+   "title": "台南老街藏數字密碼!「鹽水漫月美」6新作登場 還能到店家採花",
+   "source": "中時新聞網",
+   "published_at": "2026-12-18T12:03:00+08:00",
+   "event_key": "art:18d96b8cb74a6d79dddfb9d180ae5c3b3a241a12b31bb55298636898224ddba4",
+   "primary": true,
+   "summary": "拿手機傳送BB Call數字訊息,再跟著地圖走進老街「採花」!鹽水「漫月美行動」18日登場,今年總經費近400萬元,以「花現,啥代誌?」為題,推出6件新作品、搭配13件常設作品,串連6間店家成為花朵採集點,展至明年3月1日。",
+   "cities": [
+    "台南市"
+   ],
+   "date_only": true
   },
   {
    "url": "https://n.yam.com/Article/20261218971967",
