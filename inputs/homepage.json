@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-21T23:51:44+08:00",
- "generated_at": "2026-12-21T23:51:44+08:00",
+ "fetched_at": "2026-12-22T07:17:10+08:00",
+ "generated_at": "2026-12-22T07:17:09+08:00",
  "window": "7d",
- "event_count": 86,
- "article_count": 142,
+ "event_count": 78,
+ "article_count": 131,
  "items": [
   {
    "url": "https://www.ettoday.net/news/20261221/3292608.htm",
@@ -26,12 +26,44 @@
    "primary": true
   },
   {
+   "url": "https://udn.com/news/story/7241/9953719",
+   "title": "距捷運站僅150公尺 師大商圈25億元公辦都更招商",
+   "source": "udn",
+   "published_at": "2026-12-21T17:54:00+08:00",
+   "event_key": "art:6a1965a5c5394748e733f5c7ff23048dc134ecb805e9293e2a658d9b09a1d5d6",
+   "primary": true
+  },
+  {
    "url": "https://house.udn.com/house/story/123590/9953719",
    "title": "距捷運站僅150公尺師大商圈25億元公辦都更招商| 區域觀測站",
    "source": "udn房地產",
    "published_at": "2026-12-21T17:54:00+08:00",
-   "event_key": "art:94376e396e686096af2c66b57f0d75c4bab199232eb23ef33e48841b36379982",
-   "primary": true
+   "event_key": "art:6a1965a5c5394748e733f5c7ff23048dc134ecb805e9293e2a658d9b09a1d5d6",
+   "primary": false
+  },
+  {
+   "url": "https://www.cardu.com.tw/epoint/detail.php?67361",
+   "title": "看電影、逛百貨走路就到!美麗華商圈的「台北香樹花園酒店」還有露天泳池",
+   "source": "卡優新聞網",
+   "published_at": "2026-12-21T16:55:00+08:00",
+   "event_key": "art:629b25ff3078302784b337f7e80c5f702b032a662dc55d86fcef935d8cae17df",
+   "primary": true,
+   "cities": [
+    "台北市"
+   ]
+  },
+  {
+   "url": "https://sunmedia.tw/news/collaborative/2xuYGIVnGFSDZepyhGJD4jpSKkWrspUb1darEDyg8fkQLimFbFebH07rY",
+   "title": "公園、商圈都在附近,住起來差在哪?高雄文山特區帝匯、麗馳、文山方城市 劉羽菲解析生活動線",
+   "source": "商傳媒",
+   "published_at": "2026-12-21T16:50:00+08:00",
+   "event_key": "art:92cef3e387be5da58e9f2e5b61b5e6937080d5c7168ecce8287251c826b3811d",
+   "primary": true,
+   "summary": "買房時,很多人希望樓下就能買晚餐,走幾步又能到公園散步。但真正住進去之後,方便的不只是附近有什麼,而是從家門口走出去,能不能順手完成每天的生活。 高屏房小飛劉羽菲以高雄市三民區文山特區的「帝匯」、「麗馳」及「文山方城市」為例,從公園、採買及出入動線觀察住宅選擇。三個社區位於文安南街、褒揚東街及文濱路一帶,生活機能相近,",
+   "cities": [
+    "高雄市"
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.pinview.com.tw/News/65779.html",
@@ -76,22 +108,22 @@
    "date_only": true
   },
   {
-   "url": "https://www.taisounds.com/news/content/70/316433",
-   "title": "驚險!台中七期商圈工地「天降鋁片砸車」 都發局開罰1.8萬元| 政治",
+   "url": "https://www.taisounds.com/news/content/71/316433",
+   "title": "驚險!台中七期商圈工地「天降鋁片砸車」 都發局開罰1.8萬元| 政治焦點",
    "source": "太報 TaiSounds",
    "published_at": "2026-12-21T13:27:00+08:00",
-   "event_key": "art:dc9a3bd8b2236a2651c58b57f4afe08ada92a97e2587ec0aa5948cd152de9253",
+   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
    "primary": true,
    "cities": [
     "台中市"
    ]
   },
   {
-   "url": "https://www.taisounds.com/news/content/71/316433",
-   "title": "驚險!台中七期商圈工地「天降鋁片砸車」 都發局開罰1.8萬元| 政治焦點",
+   "url": "https://www.taisounds.com/news/content/70/316433",
+   "title": "驚險!台中七期商圈工地「天降鋁片砸車」 都發局開罰1.8萬元| 政治",
    "source": "太報 TaiSounds",
    "published_at": "2026-12-21T13:27:00+08:00",
-   "event_key": "art:dc9a3bd8b2236a2651c58b57f4afe08ada92a97e2587ec0aa5948cd152de9253",
+   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
    "primary": false,
    "cities": [
     "台中市"
@@ -131,7 +163,7 @@
    "title": "台中七期商圈工地天降鋁片砸車 都發局:開罰1.8萬元",
    "source": "自由時報",
    "published_at": "2026-12-21T12:05:00+08:00",
-   "event_key": "art:dc9a3bd8b2236a2651c58b57f4afe08ada92a97e2587ec0aa5948cd152de9253",
+   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
    "primary": false,
    "cities": [
     "台中市"
@@ -142,7 +174,7 @@
    "title": "台中七期商圈工地天降鋁片砸車 都發局:開罰1.8萬元",
    "source": "5168實價登錄比價王",
    "published_at": "2026-12-21T11:53:00+08:00",
-   "event_key": "art:dc9a3bd8b2236a2651c58b57f4afe08ada92a97e2587ec0aa5948cd152de9253",
+   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
    "primary": false,
    "cities": [
     "台中市"
@@ -166,7 +198,7 @@
    "title": "台中七期商圈工地天降鋁片砸車 都發局:開罰1.8萬元",
    "source": "中央通訊社・地方",
    "published_at": "2026-12-21T11:41:29+08:00",
-   "event_key": "art:dc9a3bd8b2236a2651c58b57f4afe08ada92a97e2587ec0aa5948cd152de9253",
+   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
    "primary": false,
    "cities": [
     "台中市"
@@ -202,42 +234,21 @@
    "title": "公園、商圈都在附近,住起來差在哪?高雄文山特區帝匯、麗馳、文山方城市 劉羽菲解析生活動線",
    "source": "newsdaily",
    "published_at": "2026-12-21T08:49:00+08:00",
-   "event_key": "art:b2b48bf2497d11ae9d529977895935f4caf9d096e07c1c9db9244e40775c52a1",
-   "primary": true,
-   "summary": "公園、商圈都在附近,住起來差在哪?高雄文山特區帝匯、麗馳、文山方城市劉羽菲解析生活動線 【M傳媒/綜合報導】 買房時,很多人希望樓下就能買晚餐,走幾步又能到公園散步。但真正住進去之... 【M傳媒/綜合報導】 買房時,很多人希望樓下就能買晚餐,走幾步又能到公園散步。但真正住進去之後,方便的不只是附近有什麼,而是從家門口",
+   "event_key": "art:92cef3e387be5da58e9f2e5b61b5e6937080d5c7168ecce8287251c826b3811d",
+   "primary": false,
+   "summary": "買房時,很多人希望樓下就能買晚餐,走幾步又能到公園散步。但真正住進去之後,方便的不只是附近有什麼,而是從家門口走出去,能不能順手完成每天的生活。 高屏房小飛劉羽菲以高雄市三民區文山特區的「帝匯」、「麗馳」及「文山方城市」為例,從公園、採買及出入動線觀察住宅選擇。三個社區位於文安南街、褒揚東街及文濱路一帶,生活機能相近,",
    "cities": [
     "高雄市"
    ],
    "date_only": true
-  },
-  {
-   "url": "https://udn.com/news/story/7241/9953719",
-   "title": "距捷運站僅150公尺 師大商圈25億元公辦都更招商",
-   "source": "聯合新聞網",
-   "published_at": "2026-12-21T03:54:00+08:00",
-   "event_key": "art:94376e396e686096af2c66b57f0d75c4bab199232eb23ef33e48841b36379982",
-   "primary": false
   },
   {
    "url": "https://money.udn.com/money/story/5621/9953719",
    "title": "距捷運站僅150公尺 師大商圈25億元公辦都更招商",
    "source": "經濟日報",
    "published_at": "2026-12-21T03:54:00+08:00",
-   "event_key": "art:94376e396e686096af2c66b57f0d75c4bab199232eb23ef33e48841b36379982",
+   "event_key": "art:6a1965a5c5394748e733f5c7ff23048dc134ecb805e9293e2a658d9b09a1d5d6",
    "primary": false
-  },
-  {
-   "url": "https://sunmedia.tw/news/collaborative/2xuYGIVnGFSDZepyhGJD4jpSKkWrspUb1darEDyg8fkQLimFbFebH07rY",
-   "title": "公園、商圈都在附近,住起來差在哪?高雄文山特區帝匯、麗馳、文山方城市 劉羽菲解析生活動線",
-   "source": "商傳媒",
-   "published_at": "2026-12-21T02:51:00+08:00",
-   "event_key": "art:b2b48bf2497d11ae9d529977895935f4caf9d096e07c1c9db9244e40775c52a1",
-   "primary": false,
-   "summary": "公園、商圈都在附近,住起來差在哪?高雄文山特區帝匯、麗馳、文山方城市劉羽菲解析生活動線 【M傳媒/綜合報導】 買房時,很多人希望樓下就能買晚餐,走幾步又能到公園散步。但真正住進去之... 【M傳媒/綜合報導】 買房時,很多人希望樓下就能買晚餐,走幾步又能到公園散步。但真正住進去之後,方便的不只是附近有什麼,而是從家門口",
-   "cities": [
-    "高雄市"
-   ],
-   "date_only": true
   },
   {
    "url": "https://n.yam.com/Article/20261221185075",
@@ -327,6 +338,14 @@
    "date_only": true
   },
   {
+   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1274748?lang=zh-hant&isvideo=true&category=27&shortvideo=0",
+   "title": "陀螺嘉年華冀結合市集帶動北區商圈",
+   "source": "TDM",
+   "published_at": "2026-12-20T00:51:00+08:00",
+   "event_key": "art:d750f6614083bc4587140a40560a8cd3a7b893ff5fccd74aee1dc8ace7c53c99",
+   "primary": true
+  },
+  {
    "url": "https://www.chinatimes.com/newspapers/20261220000473-260107",
    "title": "台灣燈會在苗栗 串聯8大商圈",
    "source": "中時新聞網",
@@ -344,23 +363,23 @@
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "澳門廣播電視股份有限公司",
    "published_at": "2026-12-19T22:55:00+08:00",
-   "event_key": "art:8a6eeb90e56f52cb22f99951aedd5663574c67253a9e5351a79ed754ad24968d",
-   "primary": false
+   "event_key": "archive:e2b2a99a1e4e2f2a",
+   "primary": true
   },
   {
    "url": "https://www.tdm.com.mo/zh-hant/news-detail/1274748?lang=zh-hant&isvideo=true&shortvideo=0",
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "TDM",
    "published_at": "2026-12-19T21:05:00+08:00",
-   "event_key": "art:8a6eeb90e56f52cb22f99951aedd5663574c67253a9e5351a79ed754ad24968d",
-   "primary": true
+   "event_key": "archive:e2b2a99a1e4e2f2a",
+   "primary": false
   },
   {
    "url": "https://www.tdm.com.mo/pt/news-detail/1274748?lang=zh&isvideo=&category=all&shortvideo=0",
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "澳門廣播電視股份有限公司",
    "published_at": "2026-12-19T20:57:00+08:00",
-   "event_key": "art:8a6eeb90e56f52cb22f99951aedd5663574c67253a9e5351a79ed754ad24968d",
+   "event_key": "archive:e2b2a99a1e4e2f2a",
    "primary": false
   },
   {
@@ -389,7 +408,7 @@
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "TDM",
    "published_at": "2026-12-19T16:00:00+08:00",
-   "event_key": "art:8a6eeb90e56f52cb22f99951aedd5663574c67253a9e5351a79ed754ad24968d",
+   "event_key": "archive:e2b2a99a1e4e2f2a",
    "primary": false
   },
   {
@@ -1307,143 +1326,6 @@
    "primary": true,
    "summary": "12月12日,西城区大栅栏街道商圈党群服务中心一层,一场葫芦丝专场音乐会开演--没有舞台,几个小板凳一摆,谁来得早谁坐前面。吹曲子的是住周边胡同的街坊,台下也多是熟脸。一位老人把水杯搁在脚边,听到熟悉的调子,手指在膝盖上轻轻点。散场后没人急着走,几个人围着老师问指法、问下周还来不来。 这天,中心揭牌刚满一年,活动从早排",
    "date_only": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261215301987",
-   "title": "人來食茶首店進駐台北車站商圈 內用免服務費、可坐150分鐘",
-   "source": "蕃新聞",
-   "published_at": "2026-12-15T17:52:00+08:00",
-   "event_key": "archive:417099d7048797dd",
-   "primary": true
-  },
-  {
-   "url": "https://life.tw/article/%E9%A3%AF%E5%BA%97%E5%88%80%E5%B7%A5%E8%B5%B0%E5%85%A5%E5%B7%B7%E5%BC%84%E6%97%A5%E5%B8%B8-%E5%8F%B0%E4%B8%AD%E7%B2%BE%E8%AA%A0%E5%95%86%E5%9C%88%E5%8D%81%E5%B9%B4%E6%97%A5%E6%96%99%E4%BB%A5%E7%94%A2%E5%9C%B0%E6%BC%81%E7%8D%B2%E8%88%87%E5%A4%9A%E5%85%83%E9%A4%90-3265999",
-   "title": "飯店刀工走入巷弄日常 台中精誠商圈十年日料以產地漁獲與多元餐型穩固客群",
-   "source": "LIFE 生活網",
-   "published_at": "2026-12-15T16:56:00+08:00",
-   "event_key": "art:17a45bc3f37cf679ae9843d2acca83f035affdc2bf33e44d08ecc694b26c30a5",
-   "primary": false,
-   "summary": "在競爭激烈的都會餐飲市場中,隱身靜巷的社區型日式料理如何在連鎖品牌與高價無菜單名店之間站穩腳步,已成為不少獨立餐飲業者的經營課題。近年市場觀察顯示,結合飯店級處理工法、產地直送鮮魚,並同步規劃平日定食與高階聚餐選項的複合定價策略,正逐漸成為區域型日料深化熟客黏著度的關鍵。深耕台中西區精誠商圈十年的「倚樂屋手作り壽司」,",
-   "cities": [
-    "台中市"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://www.setn.com/news/1956111",
-   "title": "年貨大街打工竟開出「日薪5000元」?商圈總幹事揭真實行情",
-   "source": "三立新聞",
-   "published_at": "2026-12-15T15:59:00+08:00",
-   "event_key": "art:8186e36855a306ddd1b6680a8bb0ca4fc9038b07be07e27703fdd8c557c267cc",
-   "primary": false,
-   "summary": "農曆春節與寒假將至,網路出現標榜台北迪化街年貨大街日薪高達五千元的徵才廣告,換算時薪約五百元,引發網友熱議。對此,迪化街商圈發展促進會總幹事陳仕哲表示,目前年貨大街臨時工時薪行情約落在二百零五至二百五十元之間,該廣告薪資異常偏高且未標明招募單位,提醒求職學生與民眾提高警覺,應徵前務必確認相關資訊,以免受騙上當。",
-   "date_only": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261215568921",
-   "title": "熱海銀座商店街旁小籠包店延長到晚上10點 12月15日起增30多道晚餐菜單",
-   "source": "蕃新聞",
-   "published_at": "2026-12-15T11:20:00+08:00",
-   "event_key": "archive:b34edce8553a1468",
-   "primary": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261215670843",
-   "title": "飯店刀工走入巷弄日常 台中精誠商圈十年日料以產地漁獲與多元餐型穩固客群",
-   "source": "蕃新聞",
-   "published_at": "2026-12-15T08:00:00+08:00",
-   "event_key": "art:17a45bc3f37cf679ae9843d2acca83f035affdc2bf33e44d08ecc694b26c30a5",
-   "primary": false,
-   "summary": "在競爭激烈的都會餐飲市場中,隱身靜巷的社區型日式料理如何在連鎖品牌與高價無菜單名店之間站穩腳步,已成為不少獨立餐飲業者的經營課題。近年市場觀察顯示,結合飯店級處理工法、產地直送鮮魚,並同步規劃平日定食與高階聚餐選項的複合定價策略,正逐漸成為區域型日料深化熟客黏著度的關鍵。深耕台中西區精誠商圈十年的「倚樂屋手作り壽司」,",
-   "cities": [
-    "台中市"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://www.msn.com/zh-tw/news/other/%E5%B9%B4%E8%B2%A8%E5%A4%A7%E8%A1%97%E6%89%93%E5%B7%A5%E7%AB%9F%E9%96%8B%E5%87%BA-%E6%97%A5%E8%96%AA5000%E5%85%83-%E5%95%86%E5%9C%88%E7%B8%BD%E5%B9%B9%E4%BA%8B%E6%8F%AD%E7%9C%9F%E5%AF%A6%E8%A1%8C%E6%83%85/ar-AA2jzSw7",
-   "title": "年貨大街打工竟開出「日薪5000元」? 商圈總幹事揭真實行情",
-   "source": "三立新聞網",
-   "published_at": "2026-12-15T07:59:00+08:00",
-   "event_key": "art:8186e36855a306ddd1b6680a8bb0ca4fc9038b07be07e27703fdd8c557c267cc",
-   "primary": true,
-   "summary": "農曆春節與寒假將至,網路出現標榜台北迪化街年貨大街日薪高達五千元的徵才廣告,換算時薪約五百元,引發網友熱議。對此,迪化街商圈發展促進會總幹事陳仕哲表示,目前年貨大街臨時工時薪行情約落在二百零五至二百五十元之間,該廣告薪資異常偏高且未標明招募單位,提醒求職學生與民眾提高警覺,應徵前務必確認相關資訊,以免受騙上當。",
-   "date_only": true
-  },
-  {
-   "url": "https://www.mirrormedia.mg/external/setn_1956111",
-   "title": "年貨大街「日薪5千」?商圈總幹事解答了",
-   "source": "鏡週刊",
-   "published_at": "2026-12-15T00:45:00+08:00",
-   "event_key": "art:4801c99eb55b6a3dd71d2ff51d1ca3164a07b0c1c1e0a28d9a0e950a30181c93",
-   "primary": true,
-   "summary": "農曆春節與寒假將至,網路出現標榜台北迪化街年貨大街日薪高達五千元的徵才廣告,換算時薪約五百元,引發網友熱議。對此,迪化街商圈發展促進會總幹事陳仕哲表示,目前年貨大街臨時工時薪行情約落在二百零五至二百五十元之間,該廣告薪資異常偏高且未標明招募單位,提醒求職學生與民眾提高警覺,應徵前務必確認相關資訊,以免受騙上當。",
-   "date_only": true
-  },
-  {
-   "url": "https://www.taiwanhot.net/news/1156997/%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E9%87%91%E9%BB%83%E8%8A%B1%E6%B5%B7%E7%A5%95%E5%A2%83%E7%8F%BE%E8%BA%AB+400%E7%9B%86%E5%A4%9A%E8%8A%B1%E6%80%A7%E5%90%91%E6%97%A5%E8%91%B5%E8%88%87%E9%BB%83%E9%87%91%E8%92%B2%E6%A1%83%E5%90%8C%E6%A1%86%E5%8F%B0%E5%8C%97101",
-   "title": "信義商圈金黃花海祕境現身 400盆多花性向日葵與黃金蒲桃同框台北101",
-   "source": "台灣好新聞",
-   "published_at": "2026-12-15T00:08:00+08:00",
-   "event_key": "archive:306c90439c7ce522",
-   "primary": true
-  },
-  {
-   "url": "https://www.ettoday.net/news/20261215/3284797.htm",
-   "title": "逛街要注意!臺北四大商圈禁菸範圍一次看 指定吸菸區手機就查得到",
-   "source": "ETtoday新聞雲",
-   "published_at": "2026-12-15T00:00:00+08:00",
-   "event_key": "art:23b17d43728fb9dd8eb01cfd5525e8a9779cd592767d4c36b53da5626790e4f0",
-   "primary": true,
-   "summary": "▲臺北市持續推動無菸城市,首推人潮聚集的商圈禁菸,截至115年已有四大禁菸商圈,提醒民眾留意相關規定,吸菸應至指定區域。(圖/臺北市政府提供,下同) 生活中心/綜合報導 假日想逛西門町、到迪化街尋寶、在心中山線形公園周邊散步或是到信義商圈享受午後時光,最怕迎面而來的菸味打壞興致!為了降低民眾在戶外接觸二手菸的機會,臺北",
-   "cities": [
-    "台北市"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://www.chinatimes.com/realtimenews/20261215003838-260421",
-   "title": "屏東百年里港老街好冷清!地方拚活化 爭取串聯單車道",
-   "source": "中時新聞網",
-   "published_at": "2026-12-15T00:00:00+08:00",
-   "event_key": "art:ca1c29dc1bb1b91c4f4e44cb0353b54a644024913de9d0cbf64cdd40208a5350",
-   "primary": true,
-   "summary": "里港舊稱「阿里港」,清代位居下淡水溪水運終點,是屏東平原北端重要貨物集散地,當時雙慈宮周邊商店雲集、相當繁榮,地方甚至為防盜匪而修築城門。後來隨著河道淤積與陸路交通興起,水運功能衰退,市區發展重心向外轉移,老街榮景不再,人潮也隨之散去。",
-   "cities": [
-    "屏東縣"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://www.bnext.com.tw/article/93501/taipei-mrt-circular-line-station-ridership-growth",
-   "title": "雙北商圈版圖大洗牌!忠孝敦化、士林退燒,環狀線逆勢成長,一圖看10大人氣飆升站點",
-   "source": "數位時代",
-   "published_at": "2026-12-15T00:00:00+08:00",
-   "event_key": "art:ddac20d0936033f87604aecea1ca3710392b80a6adfe58c371bc344d4210d7ae",
-   "primary": true,
-   "summary": "捷運環狀線正改變雙北商圈版圖。據統計,今年前十月台北捷運各站進站人次整體年增約1.2%,不過各站人潮消長差異顯著,環狀線為最大亮點,11個站點進站人次年增逾14.2%,躋身北捷年增率前14名;國父紀念館受惠大巨蛋商機,三重、海山、紅樹林等站則有新興住宅聚落支撐,忠孝敦化、士林等傳統商圈人潮下滑,雙北消費及生活圈逐漸朝多",
-   "date_only": true
-  },
-  {
-   "url": "https://sunmedia.tw/news/collaborative/1rlSHClQMXYp0qIzJFhwOKTutueKxLXmMiTDcwAhgfpE0qS04UnJ7VZWMva3SJTbMDGctvGHCdLakT9sC26lpKwIt56hGRjF7Qr7oQ9",
-   "title": "飯店刀工走入巷弄日常 台中精誠商圈十年日料以產地漁獲與多元餐型穩固客群",
-   "source": "商傳媒",
-   "published_at": "2026-12-15T00:00:00+08:00",
-   "event_key": "art:17a45bc3f37cf679ae9843d2acca83f035affdc2bf33e44d08ecc694b26c30a5",
-   "primary": true,
-   "summary": "在競爭激烈的都會餐飲市場中,隱身靜巷的社區型日式料理如何在連鎖品牌與高價無菜單名店之間站穩腳步,已成為不少獨立餐飲業者的經營課題。近年市場觀察顯示,結合飯店級處理工法、產地直送鮮魚,並同步規劃平日定食與高階聚餐選項的複合定價策略,正逐漸成為區域型日料深化熟客黏著度的關鍵。深耕台中西區精誠商圈十年的「倚樂屋手作り壽司」,",
-   "cities": [
-    "台中市"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261215906167",
-   "title": "演唱會票根變優惠券!臺北小巨蛋「食宿PASS」登場 商店街消費滿500元再享限量聯名好禮",
-   "source": "蕃新聞・生活",
-   "published_at": "2026-12-15T00:00:00+08:00",
-   "event_key": "archive:22f65638b425f546",
-   "primary": true
   }
  ]
 }
