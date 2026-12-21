@@ -1,20 +1,71 @@
 {
- "fetched_at": "2026-12-21T16:50:30+08:00",
+ "fetched_at": "2026-12-21T20:50:17+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 106,
-  "kept": 33,
-  "resolved": 33,
-  "items": 32,
+  "raw": 99,
+  "kept": 35,
+  "resolved": 34,
+  "items": 35,
   "resolve_this_run": {
-   "online": 12
-  },
-  "dropped_old": [
-   "獨家／垃圾車尖峰時段衝窄巷 直擊九份老街「人車爭道」（原文日期 2016-03-04）"
-  ]
+   "online": 8,
+   "error": 1,
+   "examples": [
+    "error:429"
+   ]
+  }
  },
  "items": [
+  {
+   "title": "台灣大道商圈添金融新據點　王道銀行台中分行開幕",
+   "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kODhQTTBxNklaekMydndQbVptQWxra3lEb2lhekZXQzFucmdhVE5IUnF5cGVFa1g3Qm1fWVJTRnV6TVBZQjN2MElVekswMTFCN08xMkJBY20zTHd0OHfSAUtBVV95cUxQNlA0MWgtb2JzNk1YQWJnYzVjWl9aWUotWUtwanFWOE1Qb0lPWkRWR2hEV3BVOWljb0IwMlVOb3NTNXF3VHh6cS1yZEk?oc=5",
+   "source": "ETtoday新聞雲",
+   "source_site": "https://www.ettoday.net",
+   "published_at": "2026-12-21T18:22+08:00",
+   "query": "商圈",
+   "url": "https://www.ettoday.net/news/20261221/3292608.htm",
+   "resolved": true
+  },
+  {
+   "title": "《烏龍派出所～阿兩的商店街物語～》原作者秋本治老師親自設計的原創角色登場！",
+   "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWT184VG93WnkzUjEtMmhxZTA1QW02UlRZQlMteHV5MTFTMG9tRTRKbjZCcjNZczVjWWNlZkt4UkxyM0Jkbzd5SVZ5RWs1TktJVnlwWFZBQ3lDbUhGUnc?oc=5",
+   "source": "遊戲基地Gamebase",
+   "source_site": "https://news.gamebase.com.tw",
+   "published_at": "2026-12-21T18:09+08:00",
+   "query": "商店街",
+   "url": "https://news.gamebase.com.tw/news/detail/99442299",
+   "resolved": true
+  },
+  {
+   "title": "距捷運站僅150公尺師大商圈25億元公辦都更招商| 區域觀測站",
+   "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hZ09mc0xfaFlIMUJhWXFyNVY5ZzBOSXVOOE9odlg5bFpkOTdTUU9DT3hQVzJSdHNYbWU2U1BEQy1vSll0d1ZiRi11clAtdjctQTBzcDZZY1paQUVU?oc=5",
+   "source": "udn房地產",
+   "source_site": "https://house.udn.com",
+   "published_at": "2026-12-21T17:54+08:00",
+   "query": "商圈",
+   "url": "https://house.udn.com/house/story/123590/9953719",
+   "resolved": true
+  },
+  {
+   "title": "距捷運站僅150公尺 師大商圈25億元公辦都更招商",
+   "google_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1RVRUtpQ0pfY25XY3E5VjhtREIzMERFeTNtZk5UQlNKVUdkcEVKcURDSVF2S1JhNk9mRGZMVzZuSlRZSXRmaHZYZ1RkcFlFR19oam1JdnNwVElHYzd5LTFTcy1rSjU1c1ZaVkRZSFQwaFlramlMRm9RdDRqbU5QRWt30gFfQVVfeXFMTmRSdG9QQnlwNktsSFBFX0p0RzdCdzY4OXJjRUozXzlQbXA5aXl3RDN6TGpHTGdpQXdCUzdyOXA5TzlfMG1ZV2RFdmU4aVl1UUFiQjJacVZKYWpvd0hyN0U?oc=5",
+   "source": "經濟日報",
+   "source_site": "https://money.udn.com",
+   "published_at": "2026-12-21T17:54+08:00",
+   "query": "商圈",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1RVRUtpQ0pfY25XY3E5VjhtREIzMERFeTNtZk5UQlNKVUdkcEVKcURDSVF2S1JhNk9mRGZMVzZuSlRZSXRmaHZYZ1RkcFlFR19oam1JdnNwVElHYzd5LTFTcy1rSjU1c1ZaVkRZSFQwaFlramlMRm9RdDRqbU5QRWt30gFfQVVfeXFMTmRSdG9QQnlwNktsSFBFX0p0RzdCdzY4OXJjRUozXzlQbXA5aXl3RDN6TGpHTGdpQXdCUzdyOXA5TzlfMG1ZV2RFdmU4aVl1UUFiQjJacVZKYWpvd0hyN0U?oc=5",
+   "resolved": false
+  },
+  {
+   "title": "高雄聖誕生活節黃金週 湧逾16萬人潮 串聯商圈市集帶動歲末商機",
+   "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83ckRIeVBIMHpWdDRJTkRoWlR1WTVvZUZzMjFCUk53aXVSaTVBRm1pU3ZXX3gxeGFyekZZX3lSYlpka0libXFoSEZzOWlLb2RZRWFwOA?oc=5",
+   "source": "臺灣導報",
+   "source_site": "https://taiwanreports.com",
+   "published_at": "2026-12-21T17:22+08:00",
+   "query": "商圈",
+   "url": "https://taiwanreports.com/archives/1034221",
+   "resolved": true
+  },
   {
    "title": "西螺老街近百年「德春齒科」！張麗善、王偉忠都來過，他見1物驚呼「這是刑器」…謝金河：小鎮的底氣",
    "google_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnRJUDRqeUVrZUh1dVRxSmw0ZTk3SXFWa2lVdTJMV3JvSUFjMnoybWJQQnZPMVdsWWYzSmNBSWZSNzNLWF9yY0ZlOEQ4VWxkX2pzaUhWVFcxbnpKNFJ4OWR5LXNzTno3cWpySHRQU1owTkJYUGFtX0lqeXpDSHhoUQ?oc=5",
@@ -37,12 +88,12 @@
   },
   {
    "title": "高雄聖誕生活節首週末湧16萬人潮 商圈市集買氣同步升溫",
-   "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTDhYYUFnOE82V2tCRnlRd0NkUjlId3Q4dlJMRklicXJpRzVLZlVYRHVUemNSRHQxeE5Hb1lCaWw2cVRwakdOMWk5WFZPdXNlVkJWdA?oc=5",
-   "source": "品觀點",
-   "source_site": "https://www.pinview.com.tw",
+   "google_url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQaGJzVFI5aURZT0J6ckZEeWQ2WVVuSTNiUWNSUmtQZmNfSFg0VWtsQm5ybkgxZFE2Zm81OUJ3UlVyZUk1eHYwN2FjZEZzSzR3UnA4ZVJ0MWIydm83V0Q3UE45aE5tQXk0SEJhdmJja1EtbnFvdU05RVJNYUZhLURRRmF6ajV3dks1ZGFuSUIzR09oNW9OcU9CNXB3alhYMy1XLTlaVnRZUXV1bEJid05UYnRYNHpvbV9yZ3A5Q0lQM0VXNF9aaU1jaU5mdndIN0tRUTFVS3FyY0FEUGp3NWMzdF8tMnJGejFXUi1HSkFsVHhJSnBRWDFkWnBvYzdJcGtJVG9lNEpSUDFJU0lfSGNOSGh0cklKY04yQnpPdTlsekFPa3hIOFlqOUVWR3M1Z05tVmZmanpRYnhvWXJsWWV3WkNyUk4xdldzbmNzQkhpYk1WSlhZc1JqQ3dHRzdZY0tFM1ZaY20xODZfS0hZbDBOclROWVAyRGc?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
    "published_at": "2026-12-21T15:49+08:00",
    "query": "商圈",
-   "url": "https://www.pinview.com.tw/News/65779.html",
+   "url": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E8%81%96%E8%AA%95%E7%94%9F%E6%B4%BB%E7%AF%80%E9%A6%96%E9%80%B1%E6%9C%AB%E6%B9%A716%E8%90%AC%E4%BA%BA%E6%BD%AE-%E5%95%86%E5%9C%88%E5%B8%82%E9%9B%86%E8%B2%B7%E6%B0%A3%E5%90%8C%E6%AD%A5%E5%8D%87%E6%BA%AB-074904109.html",
    "resolved": true
   },
   {
@@ -56,13 +107,13 @@
    "resolved": true
   },
   {
-   "title": "湖畔琴聲、老街慢食，跟著自然生態作家劉克襄走進曾文水庫漂流木提琴村",
-   "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pbmFOTHk5X25ieXVLTjRZQjA4OUxJcjVCRlEycDFuYlI0MmZVdGF1ZFNfU0FIcEtNczZMMVd5cm9UQkpkcWZIQVNkdjdRSGM1bVM1Ng?oc=5",
-   "source": "微笑台灣",
-   "source_site": "https://smiletaiwan.cw.com.tw",
-   "published_at": "2026-12-21T15:06+08:00",
-   "query": "老街",
-   "url": "https://smiletaiwan.cw.com.tw/article/9670",
+   "title": "討論牆 | 驚險！台中七期商圈工地「天降鋁片砸車」 都發局開罰1.8萬元",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yYnFKcHhocnJxNVNBZ0Z5MHRGWF9EaXZfelEyZWU1aTNmeTBDOUdRUU9zQklBakFOa1ZXSVhCb3REdnJZMndoSVQzbE5ubXRVdXpGZm5PcVFibjJfZUZmNXpqbU4?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-21T15:19+08:00",
+   "query": "商圈",
+   "url": "https://today.line.me/tw/v3/posts/list/article/0M2OVzD",
    "resolved": true
   },
   {
@@ -86,26 +137,6 @@
    "resolved": true
   },
   {
-   "title": "《烏龍派出所～阿兩的商店街物語～》原作者秋本治老師親自設計的原創角色登場！更多遊戲情報公開！",
-   "google_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmhWYzVSUDZlTUgxanhkSDI0YlpyYktZWERYV1FEQkZSOVBMM2dDaU1FM2N2Xzk5OGFSRWVxNXllcG5PQm9JQVJ3dk5nV2hBdElocWQ5WGdYMWJqekY0N2o3LVlhNFo5Wk9URnpsdlVRT2d2Qm1aMWY5R1BkRVp5TjR1NC1WYW9KLVN6eFdyenkteVpMdHA1NDZBamVNcmM5TGc?oc=5",
-   "source": "Paradaily",
-   "source_site": "https://news.para-daily.com",
-   "published_at": "2026-12-21T13:46+08:00",
-   "query": "商店街",
-   "url": "https://news.para-daily.com/2026/12/21/kochikame-ryo-sans-billion-yen-beat-information-release-1221/",
-   "resolved": true
-  },
-  {
-   "title": "高雄聖誕生活節黃金週首週末湧現逾16萬人潮　串聯商圈市集帶動歲末商機",
-   "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1HTXFsRGJhWWFsODdkWi1YbnRSS01HWlN6V3Rad1VLVVNEUFBqU05UTTlabFJfa0VIS1MtYUI0a2lZTndTR2VzStIBTEFVX3lxTE9YZlg5b0NjWGQzR01MWlRJMmlMc2tHTDJ2X0NXbk1EZHJVTU16RWhYYjZxeTN5d2tSTUYyRzdQR2Q5YkstSUdUV1ZLQWk?oc=5",
-   "source": "三立新聞",
-   "source_site": "https://www.setn.com",
-   "published_at": "2026-12-21T13:30+08:00",
-   "query": "商圈",
-   "url": "https://www.setn.com/news/1959207",
-   "resolved": true
-  },
-  {
    "title": "驚險！台中七期商圈工地「天降鋁片砸車」 都發局開罰1.8萬元| 政治焦點",
    "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HQjhMQldnUDFWcVNELVQzd3YwbTFLZzFYd1NiUmFmazBjWk92UGM0TWprQ09RWjYzeTZHWXI0WG9uYW5NREtGOUZfTjk2V2QzbEwySVp6YWlZYTVO?oc=5",
    "source": "太報 TaiSounds",
@@ -116,6 +147,16 @@
    "resolved": true
   },
   {
+   "title": "驚險！台中七期商圈工地「天降鋁片砸車」 都發局開罰1.8萬元| 政治",
+   "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zd25raFhYaU50MXFsQXFRak0ySXVPQUFJaW9OUC1VZWhhSjFCb3NkTHhuMW9FMUJBcnBkYkFfaVpTQ3hlRC1jc29Say1SR1F2LWhyV2NBUERMYmRf?oc=5",
+   "source": "太報 TaiSounds",
+   "source_site": "https://www.taisounds.com",
+   "published_at": "2026-12-21T13:27+08:00",
+   "query": "商圈",
+   "url": "https://www.taisounds.com/news/content/70/316433",
+   "resolved": true
+  },
+  {
    "title": "淡水國小130歲迎新家 4.8億新校舍融入山海與老街意象",
    "google_url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOMHktOHJBck5oSVlka0FtVjFHTjJzaWV2ZmpUNHBjT19xTUcxZmZPRXVJQU5QT1FFNHI3X1dJQTRKSWVkZm1uWDFzYV9BU3JvclN5MzFiLWgzZ3g3eUdjRElHMDgxa1R4ZTJWelJVU2pCYzhMdU1OdlA3ZklodEFCdkVMZ0NMRnJsV3BNYy1KY0k1bWV3aloyS3pINEhFU01iaTF4VkhVYUt4MENVbWt3bmwybWdUWmZqODBmSmdxVUxmYWVXMzE3NkM3YTVobjFyZGpaREpTSGsta0ZWX2dFR0xIQVRzUkpfZXF3c3Ruakt3cUwwcGlpcEF1OXVrWnVBTFlrRmN0OTVqTkl3LU5PUUdDZ04tWV9WeVB6dEFjYlRURXR5dzBrYjQwRzBEeE9OeW03U0NlbFdxcGIxR29qbWFIZ2dFVmxIcDVJcG83MElvbWszSF9pcg?oc=5",
    "source": "Yahoo新聞",
@@ -123,6 +164,16 @@
    "published_at": "2026-12-21T12:31+08:00",
    "query": "老街",
    "url": "https://tw.news.yahoo.com/%E6%B7%A1%E6%B0%B4%E5%9C%8B%E5%B0%8F130%E6%AD%B2%E8%BF%8E%E6%96%B0%E5%AE%B6-4-8%E5%84%84%E6%96%B0%E6%A0%A1%E8%88%8D%E8%9E%8D%E5%85%A5%E5%B1%B1%E6%B5%B7%E8%88%87%E8%80%81%E8%A1%97%E6%84%8F%E8%B1%A1-034807563.html",
+   "resolved": true
+  },
+  {
+   "title": "高雄聖誕生活節黃金週首周末湧現逾16萬人潮 串聯商圈市集帶動歲末商機",
+   "google_url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNZVBDUVdnR2Q4SlFOX2RiZjU3ajFlSkJWMFJ3RXBWSWVaN3BMWkpkWklQQXpHNEhQWkRnVW1TOVNJS2FrbmNodXR6aVVpUUpFM2FVSl9OUFJrbFlqNzFhY2NrcllFV24tLWNVMk1COWRraG5haU0xeFZuOXZEeC1lVnZPR25JUjE3M0d5TVFkR0JsdlFFUmdFcGZJcG9TZVhYQ0c1U3hhWFNlcmlDQ3dfMkVsT3JqdnViOW9HQlhhdjRUZFRoazhjRlFLU19zS21IN21qcHZYSnBPU2RQbkRmWGVFUkR0Wld3NlVJWmxVa1RfLV9lZWFoNkJfN19PY2xCczNGNk5XSWlncUhKLXZoQ01sazhOUlVmdl9WNjVEUV9TVmRxRHNMeXMwWnZaZ3FGeE1hekVwdFZXSFFCdW1fMXg1aUFIaERianUxam52SXBqZnlSNG40ejZFc1BBZ2dHTWt6NFFZNmdNY01RQWQ2QURhUUtEZk50d3JfVTdtNXhOLUF1OFFyanZoeE43WGx3VF9heVpWeERxNnoxZmVXb09KRndoaHk4a2IxOWFMdWNHSWJJcC0ybzR4NlJTOUFMX0xWM2RoNlVJUnNvWlJ4X24tWQ?oc=5",
+   "source": "Yahoo股市",
+   "source_site": "https://tw.stock.yahoo.com",
+   "published_at": "2026-12-21T12:21+08:00",
+   "query": "商圈",
+   "url": "https://tw.stock.yahoo.com/news/%E9%AB%98%E9%9B%84%E8%81%96%E8%AA%95%E7%94%9F%E6%B4%BB%E7%AF%80%E9%BB%83%E9%87%91%E9%80%B1%E9%A6%96%E5%91%A8%E6%9C%AB%E6%B9%A7%E7%8F%BE%E9%80%BE16%E8%90%AC%E4%BA%BA%E6%BD%AE-%E4%B8%B2%E8%81%AF%E5%95%86%E5%9C%88%E5%B8%82%E9%9B%86%E5%B8%B6%E5%8B%95%E6%AD%B2%E6%9C%AB%E5%95%86%E6%A9%9F-035159440.html",
    "resolved": true
   },
   {
@@ -143,16 +194,6 @@
    "published_at": "2026-12-21T12:05+08:00",
    "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
    "url": "https://life.tw/article/%E5%AE%89%E5%B9%B3%E5%9B%A0%E5%BC%B7%E9%99%A3%E9%A2%A8%E5%81%9C%E8%BE%A62026%E8%87%BA%E5%8D%97%E5%8D%97%E5%B3%B6%E6%96%87%E5%8C%96%E7%AF%80-%E5%85%A8%E9%A1%8D%E9%80%80%E9%82%84%E6%94%A4%E5%95%86%E4%BF%9D%E8%AD%89%E9%87%91%E5%8F%8A-3275475",
-   "resolved": true
-  },
-  {
-   "title": "台中七期商圈工地天降鋁片砸車 都發局：開罰1.8萬元",
-   "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OdGdqRnhGRWlwbjB1SjZ4Qmpoc1EzZzNvZjdlWXJGMHMxNXAwdngtNy1hdFhsZGZFZmxoQWNZX2tHdnp0Vmp2eA?oc=5",
-   "source": "5168實價登錄比價王",
-   "source_site": "https://news.houseprice.tw",
-   "published_at": "2026-12-21T11:53+08:00",
-   "query": "商圈",
-   "url": "https://news.houseprice.tw/13273/",
    "resolved": true
   },
   {
@@ -183,6 +224,16 @@
    "published_at": "2026-12-21T08:46+08:00",
    "query": "商圈",
    "url": "https://reader.turnnewsapp.com/ctl/20261220/b21aa9/q1rmxziwmjyxmjiwx0e5xzq1/share",
+   "resolved": true
+  },
+  {
+   "title": "湖畔琴聲、老街慢食，跟著自然生態作家劉克襄走進曾文水庫漂流木提琴村",
+   "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pbmFOTHk5X25ieXVLTjRZQjA4OUxJcjVCRlEycDFuYlI0MmZVdGF1ZFNfU0FIcEtNczZMMVd5cm9UQkpkcWZIQVNkdjdRSGM1bVM1Ng?oc=5",
+   "source": "微笑台灣",
+   "source_site": "https://smiletaiwan.cw.com.tw",
+   "published_at": "2026-12-21T00:00+08:00",
+   "query": "老街",
+   "url": "https://smiletaiwan.cw.com.tw/article/9670",
    "resolved": true
   },
   {
@@ -307,32 +358,12 @@
   },
   {
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
-   "google_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2taZl9wZjl6bk41SUJ0QmFjTnlDT0RJX084bV9RcWl5VU5UOXROWWJGbHdtRlJvRXBIMldjaXFndHd3OC1lckZpOVJ2TGNLUHVTRHMxUWpQbFVHcUlFWFNzUjhEMUkzMk1MYTY5X0JSM3ZnUmtiQV9EaEMxSWhscEwzZjBMT3lMVjRFU0F5NTVNZjg0MERwLTIzOTBJTzA?oc=5",
-   "source": "澳門廣播電視股份有限公司",
-   "source_site": "https://www2.tdm.com.mo",
-   "published_at": "2026-12-19T22:55+08:00",
+   "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNEtXX3dmMDJUVXZOVmZTNUJabHF6TWg5ZXFRVjJQaFpWZ3hlc0hMMEZwWDIwZjZuTlhkbGdHTTZCX2p1YThvUVRsZ1RmdHlCRzlNVHVnV1ZsWUxua1ZKNnBlTlBOQUI1c18xWDJnNFprU2tHNWhKLWdaMHEtWWI4NmdWMmFkYlc3dFl1ZE5KbWF3c0E?oc=5",
+   "source": "TDM",
+   "source_site": "https://www.tdm.com.mo",
+   "published_at": "2026-12-19T21:05+08:00",
    "query": "商圈",
-   "url": "https://www2.tdm.com.mo/zh-hant/news-detail/1274748?lang=zh&isvideo=true&category=all&shortvideo=0",
-   "resolved": true
-  },
-  {
-   "title": "串聯30大商圈「2026秋收高雄・雄好逛」頒獎表揚星店 共創地方經濟榮景",
-   "google_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nME15WHI1TGxNOUxwUGxGdnJXMGNuaV94bjkxMDFsOTg2MzlpcWM4eHZZZU9tSElzU3cyZE1SRTZtMnZLTC1nRmxuUmh2SmxiVE9J?oc=5",
-   "source": "台灣好報",
-   "source_site": "https://newstaiwan.net",
-   "published_at": "2026-12-19T19:51+08:00",
-   "query": "商圈",
-   "url": "https://newstaiwan.net/2026/12/19/512850/",
-   "resolved": true
-  },
-  {
-   "title": "高雄30個商圈聯手拚經濟！從單打獨鬥走向跨區合作 共創庶民經濟新商機",
-   "google_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zQ09uc2kycXpUaWtyeGp2NzZDbEktUDVBVEFUTzBhalNmcWdpanNlMi1RY3ZBNzN4VDdELW9BNGtta1Rib2o2VUp6RQ?oc=5",
-   "source": "樂聯網",
-   "source_site": "https://leho.com.tw",
-   "published_at": "2026-12-19T18:53+08:00",
-   "query": "商圈",
-   "url": "https://leho.com.tw/archives/457835",
+   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1274748?lang=zh-hant&isvideo=true&shortvideo=0",
    "resolved": true
   }
  ]
