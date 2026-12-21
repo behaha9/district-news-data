@@ -1,18 +1,14 @@
 {
- "fetched_at": "2026-12-21T20:50:17+08:00",
+ "fetched_at": "2026-12-21T23:51:49+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 99,
-  "kept": 35,
+  "raw": 98,
+  "kept": 34,
   "resolved": 34,
-  "items": 35,
+  "items": 34,
   "resolve_this_run": {
-   "online": 8,
-   "error": 1,
-   "examples": [
-    "error:429"
-   ]
+   "online": 3
   }
  },
  "items": [
@@ -37,33 +33,33 @@
    "resolved": true
   },
   {
-   "title": "距捷運站僅150公尺師大商圈25億元公辦都更招商| 區域觀測站",
-   "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hZ09mc0xfaFlIMUJhWXFyNVY5ZzBOSXVOOE9odlg5bFpkOTdTUU9DT3hQVzJSdHNYbWU2U1BEQy1vSll0d1ZiRi11clAtdjctQTBzcDZZY1paQUVU?oc=5",
-   "source": "udn房地產",
-   "source_site": "https://house.udn.com",
-   "published_at": "2026-12-21T17:54+08:00",
-   "query": "商圈",
-   "url": "https://house.udn.com/house/story/123590/9953719",
-   "resolved": true
-  },
-  {
    "title": "距捷運站僅150公尺 師大商圈25億元公辦都更招商",
-   "google_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1RVRUtpQ0pfY25XY3E5VjhtREIzMERFeTNtZk5UQlNKVUdkcEVKcURDSVF2S1JhNk9mRGZMVzZuSlRZSXRmaHZYZ1RkcFlFR19oam1JdnNwVElHYzd5LTFTcy1rSjU1c1ZaVkRZSFQwaFlramlMRm9RdDRqbU5QRWt30gFfQVVfeXFMTmRSdG9QQnlwNktsSFBFX0p0RzdCdzY4OXJjRUozXzlQbXA5aXl3RDN6TGpHTGdpQXdCUzdyOXA5TzlfMG1ZV2RFdmU4aVl1UUFiQjJacVZKYWpvd0hyN0U?oc=5",
-   "source": "經濟日報",
-   "source_site": "https://money.udn.com",
+   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PbFY1bFNZVldzbElSWHJyUEJINmNJZ2RNMDd4S0RQdDVrOTlzVFF3bjhpUWctZkNhNEVhRHVEN2FXeVpoa1dMRF9aOFJQZzFN0gFWQVVfeXFMTk9JWDNkcGdxUURFblRkN3h3WkUyNWFzQ1FuUUF4emROUEluYnBiY2M2bUVhX09rRXBjakZjQWQ2cVNndUJ1QnZOS01PODk2VXl2bFI4RGc?oc=5",
+   "source": "udn",
+   "source_site": "https://udn.com",
    "published_at": "2026-12-21T17:54+08:00",
    "query": "商圈",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPa1RVRUtpQ0pfY25XY3E5VjhtREIzMERFeTNtZk5UQlNKVUdkcEVKcURDSVF2S1JhNk9mRGZMVzZuSlRZSXRmaHZYZ1RkcFlFR19oam1JdnNwVElHYzd5LTFTcy1rSjU1c1ZaVkRZSFQwaFlramlMRm9RdDRqbU5QRWt30gFfQVVfeXFMTmRSdG9QQnlwNktsSFBFX0p0RzdCdzY4OXJjRUozXzlQbXA5aXl3RDN6TGpHTGdpQXdCUzdyOXA5TzlfMG1ZV2RFdmU4aVl1UUFiQjJacVZKYWpvd0hyN0U?oc=5",
-   "resolved": false
+   "url": "https://udn.com/news/story/7241/9953719",
+   "resolved": true
   },
   {
    "title": "高雄聖誕生活節黃金週 湧逾16萬人潮 串聯商圈市集帶動歲末商機",
    "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83ckRIeVBIMHpWdDRJTkRoWlR1WTVvZUZzMjFCUk53aXVSaTVBRm1pU3ZXX3gxeGFyekZZX3lSYlpka0libXFoSEZzOWlLb2RZRWFwOA?oc=5",
    "source": "臺灣導報",
    "source_site": "https://taiwanreports.com",
-   "published_at": "2026-12-21T17:22+08:00",
+   "published_at": "2026-12-21T17:24+08:00",
    "query": "商圈",
    "url": "https://taiwanreports.com/archives/1034221",
+   "resolved": true
+  },
+  {
+   "title": "看電影、逛百貨走路就到！美麗華商圈的「台北香樹花園酒店」還有露天泳池",
+   "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05MDUyYThPNUpkdGVrRlZRSERKSzdaMTRPZDhYdmpLb2NwU3NncHVVSEQxQ0wyeE4zdkNNWHRIWHZ1azRaY09jYVRFTXNiMHZiZXZjNDF4cEFXVENC?oc=5",
+   "source": "卡優新聞網",
+   "source_site": "https://www.cardu.com.tw",
+   "published_at": "2026-12-21T16:55+08:00",
+   "query": "商圈",
+   "url": "https://www.cardu.com.tw/epoint/detail.php?67361",
    "resolved": true
   },
   {
@@ -94,16 +90,6 @@
    "published_at": "2026-12-21T15:49+08:00",
    "query": "商圈",
    "url": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E8%81%96%E8%AA%95%E7%94%9F%E6%B4%BB%E7%AF%80%E9%A6%96%E9%80%B1%E6%9C%AB%E6%B9%A716%E8%90%AC%E4%BA%BA%E6%BD%AE-%E5%95%86%E5%9C%88%E5%B8%82%E9%9B%86%E8%B2%B7%E6%B0%A3%E5%90%8C%E6%AD%A5%E5%8D%87%E6%BA%AB-074904109.html",
-   "resolved": true
-  },
-  {
-   "title": "日本鹿兒島薩摩會議見學｜走進鹿屋的商店街、百人聚落與學校，看地方如何編輯既有價值",
-   "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xNVhxMTAtNHk0czU1U0VUS3cwdnVCZ0xCMlYzSmswb1VjdUdQVjZzQzY5TmZxQUFMYXRsYklVaUNSWEEwTDkyaDBXeTBBM2ZyejFNWA?oc=5",
-   "source": "微笑台灣",
-   "source_site": "https://smiletaiwan.cw.com.tw",
-   "published_at": "2026-12-21T15:31+08:00",
-   "query": "商店街",
-   "url": "https://smiletaiwan.cw.com.tw/article/9705",
    "resolved": true
   },
   {
@@ -144,16 +130,6 @@
    "published_at": "2026-12-21T13:27+08:00",
    "query": "商圈",
    "url": "https://www.taisounds.com/news/content/71/316433",
-   "resolved": true
-  },
-  {
-   "title": "驚險！台中七期商圈工地「天降鋁片砸車」 都發局開罰1.8萬元| 政治",
-   "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zd25raFhYaU50MXFsQXFRak0ySXVPQUFJaW9OUC1VZWhhSjFCb3NkTHhuMW9FMUJBcnBkYkFfaVpTQ3hlRC1jc29Say1SR1F2LWhyV2NBUERMYmRf?oc=5",
-   "source": "太報 TaiSounds",
-   "source_site": "https://www.taisounds.com",
-   "published_at": "2026-12-21T13:27+08:00",
-   "query": "商圈",
-   "url": "https://www.taisounds.com/news/content/70/316433",
    "resolved": true
   },
   {
@@ -234,6 +210,16 @@
    "published_at": "2026-12-21T00:00+08:00",
    "query": "老街",
    "url": "https://smiletaiwan.cw.com.tw/article/9670",
+   "resolved": true
+  },
+  {
+   "title": "日本鹿兒島薩摩會議見學｜走進鹿屋的商店街、百人聚落與學校，看地方如何編輯既有價值",
+   "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xNVhxMTAtNHk0czU1U0VUS3cwdnVCZ0xCMlYzSmswb1VjdUdQVjZzQzY5TmZxQUFMYXRsYklVaUNSWEEwTDkyaDBXeTBBM2ZyejFNWA?oc=5",
+   "source": "微笑台灣",
+   "source_site": "https://smiletaiwan.cw.com.tw",
+   "published_at": "2026-12-21T00:00+08:00",
+   "query": "商店街",
+   "url": "https://smiletaiwan.cw.com.tw/article/9705",
    "resolved": true
   },
   {
@@ -347,6 +333,16 @@
    "resolved": true
   },
   {
+   "title": "陀螺嘉年華冀結合市集帶動北區商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnhlY283MGxqOVZzU21yU0lTQk9rcVlPd3p1U0VZam1nWTR6TkVNNjNSUkdMZ3NmaHpNNVlsODFBaWdVWkgyTVZWWDB2YmI3aDRRVmRJVXhac2d0TFVVajBLalBCeXo3bk5yZlYtWExXaHNobjFkWC1CZEhSMkxFeTFlbU9sLVRsSmlqcnd0ZUMzYkVGUDN0eEdTeG1ITVJPbjhj?oc=5",
+   "source": "TDM",
+   "source_site": "https://www.tdm.com.mo",
+   "published_at": "2026-12-20T00:51+08:00",
+   "query": "商圈",
+   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1274748?lang=zh-hant&isvideo=true&category=27&shortvideo=0",
+   "resolved": true
+  },
+  {
    "title": "深坑多福宴老街共席獲好評 老街店家聯手端出歲末好味道",
    "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50dXZ2QXltZ0VES2o3eGJfbGJwTmxqLXBoTmVYNUFIbWNKNnBmaWwxTUtNWGs3TDdEWk55eTRLcjhfdGZxRERxczFucE4xNU0?oc=5",
    "source": "品傳媒",
@@ -354,16 +350,6 @@
    "published_at": "2026-12-20T00:08+08:00",
    "query": "老街",
    "url": "https://pinnews.com.tw/archives/171253",
-   "resolved": true
-  },
-  {
-   "title": "陀螺嘉年華冀結合市集帶動北區商圈",
-   "google_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNEtXX3dmMDJUVXZOVmZTNUJabHF6TWg5ZXFRVjJQaFpWZ3hlc0hMMEZwWDIwZjZuTlhkbGdHTTZCX2p1YThvUVRsZ1RmdHlCRzlNVHVnV1ZsWUxua1ZKNnBlTlBOQUI1c18xWDJnNFprU2tHNWhKLWdaMHEtWWI4NmdWMmFkYlc3dFl1ZE5KbWF3c0E?oc=5",
-   "source": "TDM",
-   "source_site": "https://www.tdm.com.mo",
-   "published_at": "2026-12-19T21:05+08:00",
-   "query": "商圈",
-   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1274748?lang=zh-hant&isvideo=true&shortvideo=0",
    "resolved": true
   }
  ]

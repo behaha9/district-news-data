@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-21T20:50:13+08:00",
- "generated_at": "2026-12-21T20:50:13+08:00",
+ "fetched_at": "2026-12-21T23:51:44+08:00",
+ "generated_at": "2026-12-21T23:51:44+08:00",
  "window": "7d",
  "event_count": 86,
- "article_count": 138,
+ "article_count": 142,
  "items": [
   {
    "url": "https://www.ettoday.net/news/20261221/3292608.htm",
@@ -18,15 +18,33 @@
    ]
   },
   {
+   "url": "https://news.gamebase.com.tw/news/detail/99442299",
+   "title": "《烏龍派出所~阿兩的商店街物語~》原作者秋本治老師親自設計的原創角色登場!",
+   "source": "遊戲基地Gamebase",
+   "published_at": "2026-12-21T18:09:00+08:00",
+   "event_key": "art:2b66542d4ac0029ed5c536f08db58245e72a6d2143cd635fb64af2dbb051c89d",
+   "primary": true
+  },
+  {
+   "url": "https://house.udn.com/house/story/123590/9953719",
+   "title": "距捷運站僅150公尺師大商圈25億元公辦都更招商| 區域觀測站",
+   "source": "udn房地產",
+   "published_at": "2026-12-21T17:54:00+08:00",
+   "event_key": "art:94376e396e686096af2c66b57f0d75c4bab199232eb23ef33e48841b36379982",
+   "primary": true
+  },
+  {
    "url": "https://www.pinview.com.tw/News/65779.html",
    "title": "高雄聖誕生活節首週末湧16萬人潮 商圈市集買氣同步升溫",
    "source": "品觀點",
    "published_at": "2026-12-21T15:49:00+08:00",
    "event_key": "art:7eb8f0c5a49348c61cd2b6bea146fdcb5de853dadffd17677422b0057970de56",
    "primary": true,
+   "summary": "「2026高雄聖誕生活節」持續發燒,壓軸重頭戲「聖誕黃金週」19、20日在中央公園熱鬧登場,結合高達26公尺的主燈「星光之冠」、定時飄雪秀、特色市集及大型音樂演出,吸引大批民眾共襄盛舉,首週末兩天累計湧入超過16萬人次。活動人潮也進一步外溢至新堀江、玉竹及六合夜市等周邊商圈,帶動餐飲、零售及特色店家消費,展現高雄歲末節",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://gnn.gamer.com.tw/detail.php?sn=317195",
@@ -41,18 +59,31 @@
    "title": "《烏龍派出所~阿兩的商店街物語~》原作者秋本治老師親自設計的原創角色登場!更多遊戲情報公開!",
    "source": "Paradaily",
    "published_at": "2026-12-21T13:46:00+08:00",
-   "event_key": "art:f086ea919f0ec49a22f1da7ac91bcf812bad791726e58bcc4b5bad549fcc6471",
-   "primary": true
+   "event_key": "art:2b66542d4ac0029ed5c536f08db58245e72a6d2143cd635fb64af2dbb051c89d",
+   "primary": false
   },
   {
    "url": "https://www.setn.com/news/1959207",
    "title": "高雄聖誕生活節黃金週首週末湧現逾16萬人潮 串聯商圈市集帶動歲末商機",
    "source": "三立新聞",
    "published_at": "2026-12-21T13:30:00+08:00",
-   "event_key": "art:7f93942c8a9df36dfa9ecf9461a86636e84334e29091672f55c60d36b885f26c",
-   "primary": true,
+   "event_key": "art:7163c675e01c95900632cfb46d3f1d12242112a2f963c38fbc2a629fee531e00",
+   "primary": false,
+   "summary": "來自高雄旗山商圈、傳承三十年手作技藝的市集攤商「迷路。麋鹿糖藝鋪」表示,今年聖誕生活節在音樂舞台與璀璨燈海的雙重加持下,人潮從午後便絡繹不絕;特別是現場推出市集限定的草莓龍鬚糖、招牌花生捲冰淇淋與古早味畫糖體驗,深受親子家庭與年輕族群喜愛,排隊人龍幾乎沒有間斷,整體買氣與備貨量都比平時翻倍成長,也成功讓更多市區民眾與外",
    "cities": [
     "高雄市"
+   ],
+   "date_only": true
+  },
+  {
+   "url": "https://www.taisounds.com/news/content/70/316433",
+   "title": "驚險!台中七期商圈工地「天降鋁片砸車」 都發局開罰1.8萬元| 政治",
+   "source": "太報 TaiSounds",
+   "published_at": "2026-12-21T13:27:00+08:00",
+   "event_key": "art:dc9a3bd8b2236a2651c58b57f4afe08ada92a97e2587ec0aa5948cd152de9253",
+   "primary": true,
+   "cities": [
+    "台中市"
    ]
   },
   {
@@ -60,8 +91,8 @@
    "title": "驚險!台中七期商圈工地「天降鋁片砸車」 都發局開罰1.8萬元| 政治焦點",
    "source": "太報 TaiSounds",
    "published_at": "2026-12-21T13:27:00+08:00",
-   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
-   "primary": true,
+   "event_key": "art:dc9a3bd8b2236a2651c58b57f4afe08ada92a97e2587ec0aa5948cd152de9253",
+   "primary": false,
    "cities": [
     "台中市"
    ]
@@ -83,11 +114,24 @@
    "primary": false
   },
   {
+   "url": "https://allnews.tw/news/98439",
+   "title": "高雄聖誕生活節黃金週首週末湧現逾16萬人潮 串聯商圈市集帶動歲末商機",
+   "source": "allnews",
+   "published_at": "2026-12-21T12:10:00+08:00",
+   "event_key": "art:7163c675e01c95900632cfb46d3f1d12242112a2f963c38fbc2a629fee531e00",
+   "primary": true,
+   "summary": "來自高雄旗山商圈、傳承三十年手作技藝的市集攤商「迷路。麋鹿糖藝鋪」表示,今年聖誕生活節在音樂舞台與璀璨燈海的雙重加持下,人潮從午後便絡繹不絕;特別是現場推出市集限定的草莓龍鬚糖、招牌花生捲冰淇淋與古早味畫糖體驗,深受親子家庭與年輕族群喜愛,排隊人龍幾乎沒有間斷,整體買氣與備貨量都比平時翻倍成長,也成功讓更多市區民眾與外",
+   "cities": [
+    "高雄市"
+   ],
+   "date_only": true
+  },
+  {
    "url": "https://news.ltn.com.tw/news/Taichung/breakingnews/5679150",
    "title": "台中七期商圈工地天降鋁片砸車 都發局:開罰1.8萬元",
    "source": "自由時報",
    "published_at": "2026-12-21T12:05:00+08:00",
-   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
+   "event_key": "art:dc9a3bd8b2236a2651c58b57f4afe08ada92a97e2587ec0aa5948cd152de9253",
    "primary": false,
    "cities": [
     "台中市"
@@ -98,7 +142,7 @@
    "title": "台中七期商圈工地天降鋁片砸車 都發局:開罰1.8萬元",
    "source": "5168實價登錄比價王",
    "published_at": "2026-12-21T11:53:00+08:00",
-   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
+   "event_key": "art:dc9a3bd8b2236a2651c58b57f4afe08ada92a97e2587ec0aa5948cd152de9253",
    "primary": false,
    "cities": [
     "台中市"
@@ -109,18 +153,20 @@
    "title": "高雄聖誕生活節黃金週首周末湧現逾16萬人潮串聯商圈市集帶動歲末商機- 要聞",
    "source": "工商時報",
    "published_at": "2026-12-21T11:46:00+08:00",
-   "event_key": "art:7f93942c8a9df36dfa9ecf9461a86636e84334e29091672f55c60d36b885f26c",
+   "event_key": "art:7163c675e01c95900632cfb46d3f1d12242112a2f963c38fbc2a629fee531e00",
    "primary": false,
+   "summary": "來自高雄旗山商圈、傳承三十年手作技藝的市集攤商「迷路。麋鹿糖藝鋪」表示,今年聖誕生活節在音樂舞台與璀璨燈海的雙重加持下,人潮從午後便絡繹不絕;特別是現場推出市集限定的草莓龍鬚糖、招牌花生捲冰淇淋與古早味畫糖體驗,深受親子家庭與年輕族群喜愛,排隊人龍幾乎沒有間斷,整體買氣與備貨量都比平時翻倍成長,也成功讓更多市區民眾與外",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.cna.com.tw/news/aloc/202612210066.aspx",
    "title": "台中七期商圈工地天降鋁片砸車 都發局:開罰1.8萬元",
    "source": "中央通訊社・地方",
    "published_at": "2026-12-21T11:41:29+08:00",
-   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
+   "event_key": "art:dc9a3bd8b2236a2651c58b57f4afe08ada92a97e2587ec0aa5948cd152de9253",
    "primary": false,
    "cities": [
     "台中市"
@@ -169,30 +215,16 @@
    "title": "距捷運站僅150公尺 師大商圈25億元公辦都更招商",
    "source": "聯合新聞網",
    "published_at": "2026-12-21T03:54:00+08:00",
-   "event_key": "art:6a1965a5c5394748e733f5c7ff23048dc134ecb805e9293e2a658d9b09a1d5d6",
-   "primary": true,
-   "summary": "師大商圈將迎來公辦都更。國家住都中心21日公告「大安龍泉」公辦都更案招商,預估投資金額逾25億元,基地面積約839坪,距離捷運台電大樓站僅150公尺,未來規劃興建住宅、沿街店鋪及區民活動中心,受理投標至明年3月25日止。",
-   "date_only": true
+   "event_key": "art:94376e396e686096af2c66b57f0d75c4bab199232eb23ef33e48841b36379982",
+   "primary": false
   },
   {
    "url": "https://money.udn.com/money/story/5621/9953719",
    "title": "距捷運站僅150公尺 師大商圈25億元公辦都更招商",
    "source": "經濟日報",
    "published_at": "2026-12-21T03:54:00+08:00",
-   "event_key": "art:6a1965a5c5394748e733f5c7ff23048dc134ecb805e9293e2a658d9b09a1d5d6",
-   "primary": false,
-   "summary": "師大商圈將迎來公辦都更。國家住都中心21日公告「大安龍泉」公辦都更案招商,預估投資金額逾25億元,基地面積約839坪,距離捷運台電大樓站僅150公尺,未來規劃興建住宅、沿街店鋪及區民活動中心,受理投標至明年3月25日止。",
-   "date_only": true
-  },
-  {
-   "url": "https://house.udn.com/house/story/123590/9953719",
-   "title": "距捷運站僅150公尺 師大商圈25億元公辦都更招商",
-   "source": "聯合新聞網房地產頻道",
-   "published_at": "2026-12-21T03:54:00+08:00",
-   "event_key": "art:6a1965a5c5394748e733f5c7ff23048dc134ecb805e9293e2a658d9b09a1d5d6",
-   "primary": false,
-   "summary": "師大商圈將迎來公辦都更。國家住都中心21日公告「大安龍泉」公辦都更案招商,預估投資金額逾25億元,基地面積約839坪,距離捷運台電大樓站僅150公尺,未來規劃興建住宅、沿街店鋪及區民活動中心,受理投標至明年3月25日止。",
-   "date_only": true
+   "event_key": "art:94376e396e686096af2c66b57f0d75c4bab199232eb23ef33e48841b36379982",
+   "primary": false
   },
   {
    "url": "https://sunmedia.tw/news/collaborative/2xuYGIVnGFSDZepyhGJD4jpSKkWrspUb1darEDyg8fkQLimFbFebH07rY",
@@ -208,23 +240,25 @@
    "date_only": true
   },
   {
-   "url": "https://n.yam.com/Article/20261221662339",
-   "title": "高雄聖誕生活節黃金週首週末湧現逾16萬人潮 串聯商圈市集帶動歲末商機",
-   "source": "蕃新聞・地方",
-   "published_at": "2026-12-21T00:00:00+08:00",
-   "event_key": "art:7f93942c8a9df36dfa9ecf9461a86636e84334e29091672f55c60d36b885f26c",
-   "primary": false,
-   "cities": [
-    "高雄市"
-   ]
-  },
-  {
    "url": "https://n.yam.com/Article/20261221185075",
    "title": "行憲紀念日連假大溪迎人潮 老街徒步區、交通疏導全上路",
    "source": "蕃新聞・地方",
    "published_at": "2026-12-21T00:00:00+08:00",
    "event_key": "art:c0f55c2fcc7646e11152d509a12c43b04f5dfac08a4843a9e6682f9c9e7efe1b",
    "primary": false
+  },
+  {
+   "url": "https://n.yam.com/Article/20261221662339",
+   "title": "高雄聖誕生活節黃金週首週末湧現逾16萬人潮 串聯商圈市集帶動歲末商機",
+   "source": "蕃新聞・地方",
+   "published_at": "2026-12-21T00:00:00+08:00",
+   "event_key": "art:7163c675e01c95900632cfb46d3f1d12242112a2f963c38fbc2a629fee531e00",
+   "primary": false,
+   "summary": "來自高雄旗山商圈、傳承三十年手作技藝的市集攤商「迷路。麋鹿糖藝鋪」表示,今年聖誕生活節在音樂舞台與璀璨燈海的雙重加持下,人潮從午後便絡繹不絕;特別是現場推出市集限定的草莓龍鬚糖、招牌花生捲冰淇淋與古早味畫糖體驗,深受親子家庭與年輕族群喜愛,排隊人龍幾乎沒有間斷,整體買氣與備貨量都比平時翻倍成長,也成功讓更多市區民眾與外",
+   "cities": [
+    "高雄市"
+   ],
+   "date_only": true
   },
   {
    "url": "https://tw.news.yahoo.com/%E9%80%9B%E5%85%AB%E5%A4%A7%E5%95%86%E5%9C%88%E9%9B%86%E6%8A%BD%E5%A5%BD%E7%A6%AE-%E8%8B%97%E8%BE%A6%E5%90%88%E4%BD%9C%E5%BA%97%E5%AE%B6%E8%AA%AA%E6%98%8E%E6%9C%83-122943845.html",
@@ -310,7 +344,15 @@
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "澳門廣播電視股份有限公司",
    "published_at": "2026-12-19T22:55:00+08:00",
-   "event_key": "art:8854d1d24123403c0d38f124196c078792b7c64e7b709e193f0f10e261e744a5",
+   "event_key": "art:8a6eeb90e56f52cb22f99951aedd5663574c67253a9e5351a79ed754ad24968d",
+   "primary": false
+  },
+  {
+   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1274748?lang=zh-hant&isvideo=true&shortvideo=0",
+   "title": "陀螺嘉年華冀結合市集帶動北區商圈",
+   "source": "TDM",
+   "published_at": "2026-12-19T21:05:00+08:00",
+   "event_key": "art:8a6eeb90e56f52cb22f99951aedd5663574c67253a9e5351a79ed754ad24968d",
    "primary": true
   },
   {
@@ -318,7 +360,7 @@
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "澳門廣播電視股份有限公司",
    "published_at": "2026-12-19T20:57:00+08:00",
-   "event_key": "art:8854d1d24123403c0d38f124196c078792b7c64e7b709e193f0f10e261e744a5",
+   "event_key": "art:8a6eeb90e56f52cb22f99951aedd5663574c67253a9e5351a79ed754ad24968d",
    "primary": false
   },
   {
@@ -326,11 +368,13 @@
    "title": "串聯30大商圈「2026秋收高雄・雄好逛」頒獎表揚星店 共創地方經濟榮景",
    "source": "台灣好報",
    "published_at": "2026-12-19T19:51:00+08:00",
-   "event_key": "art:1fd69bc90911c980327f9f5dfc151d2cef9986bf5a4350ff6d5e14eccfc855a8",
-   "primary": true,
+   "event_key": "art:f957a3c9990f5b8149f3b4bb7a33761eed21a17cb65f31e349a912379a8f0a88",
+   "primary": false,
+   "summary": "Lamborghini 於2026年11月27日在東京羽田機場的活動中,讓 Temerario Spyder 在亞太地區首度亮相。新車首度採用電動收納硬頂,搭載4.0L V8雙渦輪與3具電動馬達,系統最大馬力920匹,最高時速343公里。日本售價與發售時期尚未公布。",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.epochtimes.com.tw/n520985/2026%E6%BC%AB%E6%9C%88%E7%BE%8E%E8%A1%8C%E5%8B%95%E9%96%8B%E5%B9%95-%E8%8A%B1%E7%8F%BE%E9%B9%BD%E6%B0%B4%E6%96%B0%E9%A2%A8%E6%99%AF.html",
@@ -345,7 +389,7 @@
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "TDM",
    "published_at": "2026-12-19T16:00:00+08:00",
-   "event_key": "art:8854d1d24123403c0d38f124196c078792b7c64e7b709e193f0f10e261e744a5",
+   "event_key": "art:8a6eeb90e56f52cb22f99951aedd5663574c67253a9e5351a79ed754ad24968d",
    "primary": false
   },
   {
@@ -411,11 +455,13 @@
    "title": "串聯30大商圈「2026秋收高雄・雄好逛」頒獎表揚星店 共創地方經濟榮景",
    "source": "Yahoo奇摩新聞",
    "published_at": "2026-12-19T11:50:00+08:00",
-   "event_key": "art:1fd69bc90911c980327f9f5dfc151d2cef9986bf5a4350ff6d5e14eccfc855a8",
-   "primary": false,
+   "event_key": "art:f957a3c9990f5b8149f3b4bb7a33761eed21a17cb65f31e349a912379a8f0a88",
+   "primary": true,
+   "summary": "Lamborghini 於2026年11月27日在東京羽田機場的活動中,讓 Temerario Spyder 在亞太地區首度亮相。新車首度採用電動收納硬頂,搭載4.0L V8雙渦輪與3具電動馬達,系統最大馬力920匹,最高時速343公里。日本售價與發售時期尚未公布。",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=962664&sid=222",
