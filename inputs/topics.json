@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T14:52:50+08:00",
+ "updated_at": "2026-12-22T20:50:31+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,51 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "經濟部：沙拉油市場價格趨於平穩學校團膳用油無虞- 其他",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjTWItLTFUN1NwbWxwNEVuNXA3RDI3WEMxVzdQSHJhLTMzOXJOV0VRaU9sZU82NEdCN2pBcjlOR241eUxGRHFHWmQ0QVEybEQtWWl1XzlvWmluWVdmNW5ERlJUeE43MkR3ZEE?oc=5",
+     "source": "旺得富理財網",
+     "published_at": "2026-12-22T20:22+08:00",
+     "url": "https://wantrich.chinatimes.com/news/20261222900469-420501",
+     "resolved": true
+    },
+    {
+     "title": "中聯油脂停工近半年獲准復工 驗證期間油品全數不得供食用",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNbjVyRF94UWFLUjFIaTdYSmdOSjRuZzlJOUtuc0hoV2ZNRWM1VmtENldkcmQyeVN0UEZYZ0lsVHRaNmN3OHpxQ0oxb3NhYzc5NDRWd0R5YjBtczdLbUxwdVF1Tl9UcUZRUDJJc05VTWFJdDdPMXNqY3dIU1ZHdm1OcDctZzRPSlYySFMwaml0RFBwUk52WjRxV051T2N0TFBudFdEX1N4YVFXSWJPUHVBa0J6Sm9NcFNqeVZFTXdHcFRsYWtTX3hyall4bFI4N3pEanpNVGNvdjIyTWo4U3F4TWxoOFlFU2RBYmFjZVBkRmx6YXdYTDd0Y1ItY0s4My1MN2RIN3ZhTmdiRkk4dU5SQ3pmY3VSZm1IbEdfSEpDVGwyZUxURi12QW5ha0pZSzhIUm1JX3hkTnhyd1JkekVhVUF6WGVHTjVfdDV4MDRHSVRjLUp3WnJUSUhNQmRmRENJVGI0clc4TXZJY2NjMUM1N0JBOF9mREpuODgyN1Y5LXZtZGt3T2NaY2taX0g?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-22T18:49+08:00",
+     "url": "https://tw.news.yahoo.com/%E4%B8%AD%E8%81%AF%E6%B2%B9%E8%84%82%E5%81%9C%E5%B7%A5%E8%BF%91%E5%8D%8A%E5%B9%B4%E7%8D%B2%E5%87%86%E5%BE%A9%E5%B7%A5-%E9%A9%97%E8%AD%89%E6%9C%9F%E9%96%93%E6%B2%B9%E5%93%81%E5%85%A8%E6%95%B8%E4%B8%8D%E5%BE%97%E4%BE%9B%E9%A3%9F%E7%94%A8-104900786.html",
+     "resolved": true
+    },
+    {
+     "title": "經部：沙拉油供應逐步回穩　未發現聯合漲價囤貨",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5odEdLR205MUJHZ1VCMXFxV08wMmpUNUFvNVlfMkhwR215alFLS2lPRHREeVE2dzhsbjZkSGhDbDhGVHZybGpmdHFMYUFKS3pLXzhiN2tCZ01TZThuenVV0gFfQVVfeXFMTmh0R0tHbTkxQkdnVUIxcXFXTzAyalQ1QW81WV8ySHBHbXlqUUtLaU9EdER5UTZ3OGxuNmRIaENsOEZUdnJsamZ0cUxhQUpLektfOGI3a0JnTVNlOG56dVU?oc=5",
+     "source": "經濟日報",
+     "published_at": "2026-12-22T18:45+08:00",
+     "url": "https://money.udn.com/money/amp/story/5612/9956121",
+     "resolved": true
+    },
+    {
+     "title": "傳食用油價大漲 經濟部：聯合稽查後無發現聯合漲價、囤貨",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiR3dJLUM4b0NmNUdkQUk1UEQ4RDA0dEc3MVFJc0JqV2hBMDRKaTYwSnpLS25sVlpnWjI1bnJNR01MdFgwVWRFUmxSc2l1M1NVanI3WE4xSGI?oc=5",
+     "source": "Rti 中央廣播電臺",
+     "published_at": "2026-12-22T18:17+08:00",
+     "url": "https://www.rti.org.tw/news?uid=3&pid=1059043",
+     "resolved": true
+    },
+    {
+     "title": "曾爆致癌物超標停工！中聯油脂發重訊「獲准復工」",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04U0pUUTFucExMamlMZ2xPSW1DY1VSUzJfX0dRdkZpZ3ZqMmJlWFpEZGppOUx1RkJkeldQTElxNGtHd3l3Wkl1eW5LQzQwRlpOaW9nTkpn?oc=5",
+     "source": "東森新聞",
+     "published_at": "2026-12-22T17:52+08:00",
+     "url": "https://news.ebc.net.tw/news/society/587001",
+     "resolved": true
+    },
     {
      "title": "討論牆 | 食用油短缺？傳業者、攤商抱怨「沙拉油價大漲」 政府揭真相",
      "kind": "店家相關",
@@ -240,6 +285,15 @@
      "source": "中時新聞網",
      "published_at": "2026-12-16T10:02+08:00",
      "url": "https://www.chinatimes.com/realtimenews/20261216001553-260405",
+     "resolved": true
+    },
+    {
+     "title": "沙拉油一桶漲到1,300元！油荒恐釀餐飲業漲價消基會喊話了- 生活",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnTXJqRXp1RWlJZlhPN0JHWTZ5VDkwMDFpRzlGVlpzdjRFSnZiOER0QXBOZWprNVo2dExIVTJxZFBLS2QxLWlhQWE5Wm42ZG9TY3RoaDJIN3NfZFctRVY0?oc=5",
+     "source": "工商時報",
+     "published_at": "2026-12-16T10:02+08:00",
+     "url": "https://www.ctee.com.tw/news/20261216700901-431401",
      "resolved": true
     },
     {
