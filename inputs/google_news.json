@@ -1,17 +1,70 @@
 {
- "fetched_at": "2026-12-22T07:17:15+08:00",
+ "fetched_at": "2026-12-22T10:45:21+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 101,
-  "kept": 34,
-  "resolved": 34,
-  "items": 34,
+  "raw": 105,
+  "kept": 36,
+  "resolved": 36,
+  "items": 35,
   "resolve_this_run": {
-   "online": 4
-  }
+   "online": 6
+  },
+  "dropped_old": [
+   "高雄三多商圈沒落　店家爆出走潮！他精闢分析主因（原文日期 2018-07-08）"
+  ]
  },
  "items": [
+  {
+   "title": "南台灣晨報》高雄槍擊案偵辦有新進展、台南開放重機停放機車格 今日關注聖誕市集商圈效益",
+   "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1VUwxT2hqNFpxemJGOFUzUWNMOWlKNmQySlpMN0l4NVh3ZG9YOC01N3NCckczajBucGVFdkJBOGV1dnRrTk90VkhDVFBtQTBZbEh4anZ6T0ZGZw?oc=5",
+   "source": "南部最大聲",
+   "source_site": "https://ssno1.net",
+   "published_at": "2026-12-22T09:13+08:00",
+   "query": "商圈",
+   "url": "https://ssno1.net/news_detail.php?NewsID=94436",
+   "resolved": true
+  },
+  {
+   "title": "內灣老街、南寮漁港輸了！新竹最強景點吸308萬人：風景絕美好吃好逛、設施豐富能玩整天| 黃慈語 | 風生活",
+   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ja0RmVzFlUjVHeldUdG9JT0pBRFB6QllKa0VDWnFKbjZYYzFEVXpmOEQ2dm1hZmdpSkhfSkZhdHpONlJGX3dWTDZ5R0ZKVTIx?oc=5",
+   "source": "風傳媒",
+   "source_site": "https://www.storm.mg",
+   "published_at": "2026-12-22T09:02+08:00",
+   "query": "老街",
+   "url": "https://www.storm.mg/lifestyle/11192492",
+   "resolved": true
+  },
+  {
+   "title": "外商圈吹起濃濃科技風！美歐商會改選雙雙由「科技大將」執掌：半導體、西門子成核心力量| 劉煥彥 | 新聞",
+   "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rMUJYMVZqd1YxSEhvRW9DSFBGYlBVUXpfWkRGcGEtY2owQ2tqU1lMOHVHNzJ3U2tKNlZuQTVLeVNmQ3lWZFB3SDdxYThSZw?oc=5",
+   "source": "風傳媒",
+   "source_site": "https://www.storm.mg",
+   "published_at": "2026-12-22T09:00+08:00",
+   "query": "商圈",
+   "url": "https://www.storm.mg/article/11192743",
+   "resolved": true
+  },
+  {
+   "title": "師大商圈正核心　「大安龍泉案」開跑　預估投資逾25億",
+   "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11ZnR2U082REQ2dGVYc2w3eElqa3VKVlg5UEp0X2o5ckpaMEZxVGQ2RnloUEVIYnh1c2lVdk1kblFnSXd4TjlHNkt5QUlHdUh5V2R1MmRUN055TVllWUdGX2lBZVJoZE90UkU40gFwQVVfeXFMT3ZRVTc1d1R6SEZvd3JuLThPMUswWGxDUkd6ajAwdTNHTlFpVThGTy1oUTE2eTNMNUxjQWFrVW1LXzlqQy1RZTBoaWhEcHFXc0xnNlpCbGRDeThEemhGcUhkalJPTUtfQ2dPRkJIT1Q3eQ?oc=5",
+   "source": "好房網News",
+   "source_site": "https://news.housefun.com.tw",
+   "published_at": "2026-12-22T08:25+08:00",
+   "query": "商圈",
+   "url": "https://news.housefun.com.tw/news/article/176068492385.html",
+   "resolved": true
+  },
+  {
+   "title": "昔日「京都人的廚房」轉型為觀光商圈，對當地生活有何影響？",
+   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZDlBLUxmQ01fQVhuVDZsOEZRTlhJVU9ZSWdqYkNEbWhOWC1NbmFmY2szUmVJcTVhMmJucC1oSFRQazFTeXNqTnUwVEhrYndSbnBkTmd2NmQ4TXlxSEtZb0dpcjFYSDBwMnRpN1BGbWsyOXY3MXg4Zk5MQlBLMHBBY0pUR296VC1BMHRDMUl2bjF2TnduQkVSM05hbGo3SXRqQ0N4TktUYUc?oc=5",
+   "source": "Bella.tw儂儂",
+   "source_site": "https://www.bella.tw",
+   "published_at": "2026-12-22T05:20+08:00",
+   "query": "商圈",
+   "url": "https://www.bella.tw/articles/aigc/answer/%E6%98%94%E6%97%A5%E4%BA%AC%E9%83%BD%E4%BA%BA%E7%9A%84-60800369",
+   "resolved": true
+  },
   {
    "title": "水園區新天地完工後，誠品生活將如何重塑公館商圈的文化氣息？",
    "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYjdaVXdfYWVmN19WWFpXeFRkTzdxVUJGaDE5ZVZxLVA5ZjByemZrd1pjaTZBMjA3dnZYZnZIVDRzdmdEdVdXUXdoVWxQb0MxMFZfYmRPYl9CSzEwaVVBYnVodWFNdDFBNHVNaGFMVGJpcERRQUdERmVOYkg3cXd4cm9uSVNsM0E4OEdwZ2dMOHJPQ25fdlpzTHZtWWZkU3ktdXo1andDX3Y?oc=5",
@@ -54,12 +107,12 @@
   },
   {
    "title": "距捷運站僅150公尺 師大商圈25億元公辦都更招商",
-   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PbFY1bFNZVldzbElSWHJyUEJINmNJZ2RNMDd4S0RQdDVrOTlzVFF3bjhpUWctZkNhNEVhRHVEN2FXeVpoa1dMRF9aOFJQZzFN0gFWQVVfeXFMTk9JWDNkcGdxUURFblRkN3h3WkUyNWFzQ1FuUUF4emROUEluYnBiY2M2bUVhX09rRXBjakZjQWQ2cVNndUJ1QnZOS01PODk2VXl2bFI4RGc?oc=5",
-   "source": "udn",
-   "source_site": "https://udn.com",
+   "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KRXNDWDVtTjNVcUdMdjc1Ri15WjI2eGVyTmFVRU1jMWplMFZPdlZ1aThJbnNaSVB3Y1doLVJCWUJRR1dWeWYwalBZXzVTRUx4UFlMM2FoeEEzQdIBX0FVX3lxTE5kUnRvUEJ5cDZLbEhQRV9KdEc3Qnc2ODlyY0VKM185UG1wOWl5d0QzekxqR0xnaUF3QlM3cjlwOU85XzBtWVdkRXZlOGlZdVFBYkIyWnFWSmFqb3dIcjdF?oc=5",
+   "source": "經濟日報",
+   "source_site": "https://money.udn.com",
    "published_at": "2026-12-21T17:54+08:00",
    "query": "商圈",
-   "url": "https://udn.com/news/story/7241/9953719",
+   "url": "https://money.udn.com/money/story/5621/9953719",
    "resolved": true
   },
   {
@@ -80,16 +133,6 @@
    "published_at": "2026-12-21T16:55+08:00",
    "query": "商圈",
    "url": "https://www.cardu.com.tw/epoint/detail.php?67361",
-   "resolved": true
-  },
-  {
-   "title": "討論牆 | 行憲紀念日連假大溪迎人潮 老街徒步區、交通疏導全上路",
-   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FTWJWQUpYbEFlYXZHWUQzTVdNaHpWYmZaSU1PSGNicTh4bnVuMVZIWXJ2c1lVcThuWXozbWNyS1RUOHFoTjZNNDJIQ0k4RGhDZTA0NjNNb2oxbUo1UEhaN3llNjE?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-21T16:44+08:00",
-   "query": "老街",
-   "url": "https://today.line.me/tw/v3/posts/list/article/vXJyVDj",
    "resolved": true
   },
   {
@@ -123,6 +166,16 @@
    "resolved": true
   },
   {
+   "title": "討論牆 | 驚險！台中七期商圈工地「天降鋁片砸車」 都發局開罰1.8萬元",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yYnFKcHhocnJxNVNBZ0Z5MHRGWF9EaXZfelEyZWU1aTNmeTBDOUdRUU9zQklBakFOa1ZXSVhCb3REdnJZMndoSVQzbE5ubXRVdXpGZm5PcVFibjJfZUZmNXpqbU4?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-21T15:19+08:00",
+   "query": "商圈",
+   "url": "https://today.line.me/tw/v3/posts/list/article/0M2OVzD",
+   "resolved": true
+  },
+  {
    "title": "《烏龍派出所～阿兩的商店街物語～》釋出新宣傳影片 加入原作者秋本治親自設計的原創角色",
    "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3WjlCVnZpUEs0aVBleWlkNFRhbGVsX0swenA5MmZxTWF1c2NRbV9MZUE0ekwwTjRJVjUzR0hWb1BIRUFOZFlETjZZQkloT01rS0lQQ0Rxcng?oc=5",
    "source": "GNN 新聞網",
@@ -150,6 +203,16 @@
    "published_at": "2026-12-21T13:27+08:00",
    "query": "商圈",
    "url": "https://www.taisounds.com/news/content/71/316433",
+   "resolved": true
+  },
+  {
+   "title": "驚險！台中七期商圈工地「天降鋁片砸車」 都發局開罰1.8萬元| 政治",
+   "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zd25raFhYaU50MXFsQXFRak0ySXVPQUFJaW9OUC1VZWhhSjFCb3NkTHhuMW9FMUJBcnBkYkFfaVpTQ3hlRC1jc29Say1SR1F2LWhyV2NBUERMYmRf?oc=5",
+   "source": "太報 TaiSounds",
+   "source_site": "https://www.taisounds.com",
+   "published_at": "2026-12-21T13:27+08:00",
+   "query": "商圈",
+   "url": "https://www.taisounds.com/news/content/70/316433",
    "resolved": true
   },
   {
@@ -210,16 +273,6 @@
    "published_at": "2026-12-21T11:36+08:00",
    "query": "商圈",
    "url": "https://www.ctee.com.tw/news/20261221700924-430104",
-   "resolved": true
-  },
-  {
-   "title": "內灣老街、南寮漁港輸了！新竹最強景點吸308萬人：風景絕美好吃好逛、設施豐富能玩整天| 黃慈語 | 風生活",
-   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ja0RmVzFlUjVHeldUdG9JT0pBRFB6QllKa0VDWnFKbjZYYzFEVXpmOEQ2dm1hZmdpSkhfSkZhdHpONlJGX3dWTDZ5R0ZKVTIx?oc=5",
-   "source": "風傳媒",
-   "source_site": "https://www.storm.mg",
-   "published_at": "2026-12-21T10:09+08:00",
-   "query": "老街",
-   "url": "https://www.storm.mg/lifestyle/11192492",
    "resolved": true
   },
   {
@@ -310,46 +363,6 @@
    "published_at": "2026-12-20T12:05+08:00",
    "query": "老街",
    "url": "https://news.ltn.com.tw/news/life/breakingnews/5678346",
-   "resolved": true
-  },
-  {
-   "title": "人潮擠爆！ 蔡英文前進一中商圈「助攻」何欣純",
-   "google_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmcGZIT3drWHJhSUR6d3RFNHVGZzl4MGhrY0x4c21HU2FCcnNlTVRqTFR0Qk9tMGd1d1l0SWt6ODBkaU81dTk1RHFwaE9BMk53eFVWM0wzNURzS04xNE9FYjZIWDJ2NDl2STY4Wmg1a0Q4cnNwM0NfclNKSWU?oc=5",
-   "source": "台視全球資訊網",
-   "source_site": "https://www.ttv.com.tw",
-   "published_at": "2026-12-20T09:19+08:00",
-   "query": "商圈",
-   "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=954045&sid=5&from=707",
-   "resolved": true
-  },
-  {
-   "title": "（有片）花鳥生態長廊點綴深圳商圈六畫師耗時月餘其中三位為聽障人士- 神州",
-   "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRVU5jM1FQa2JRa3QyVU1aRi1hQzJyWi1FakhZUDJFTWtHZUh1TkxVTUxILTd4Qk1UeHRlYjZzM0hZajFuYURyN2VzelVsRFJHUFBfWksyOGc4Y3FBNHBaS0FERWFkNUtYYmZqdzR6dTZUdG1TSGdR?oc=5",
-   "source": "香港文匯報",
-   "source_site": "https://www.wenweipo.com",
-   "published_at": "2026-12-20T09:17+08:00",
-   "query": "商圈",
-   "url": "https://www.wenweipo.com/a/202612/20/AP6b272cc5e4b028ec0198c470.html",
-   "resolved": true
-  },
-  {
-   "title": "TWA00 加權指數- 騎車經過公館商圈發現實體街邊店面的黃金時代已過去- 股市爆料同學會",
-   "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjNFRFakR1eFQ1MlFOb2xpTS1LOTZPSFBjRnA2aWhfeE1rdWxXQzBTT1pIWXVaT09pLTF4X2dvRmNxRV9oSV9VSmMtQ2gwTkg0RzYydXlXY00?oc=5",
-   "source": "CMoney",
-   "source_site": "https://www.cmoney.tw",
-   "published_at": "2026-12-20T08:27+08:00",
-   "query": "商圈",
-   "url": "https://www.cmoney.tw/forum/article/191977438",
-   "resolved": true
-  },
-  {
-   "title": "（一家之言）軟硬兼備助商圈引流消費",
-   "google_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tb2ZqYVpuaURmdm9ELXZQaHV4RGotMUtsN0t0TGJvdG1GZ182elhIaVU1cTRqQlNQZ1pTV2tfb2V5cWtnSWdsODd6ekNkdmhuQm5aRnp4aWFkRUZGSkZMc0U4cERpWHps?oc=5",
-   "source": "澳門日報",
-   "source_site": "https://www.macaodaily.com",
-   "published_at": "2026-12-20T07:23+08:00",
-   "query": "商圈",
-   "url": "https://www.macaodaily.com/content/202612/20/c635006.html",
    "resolved": true
   }
  ]

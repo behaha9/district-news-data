@@ -1,10 +1,24 @@
 {
- "fetched_at": "2026-12-22T07:17:10+08:00",
- "generated_at": "2026-12-22T07:17:09+08:00",
+ "fetched_at": "2026-12-22T10:45:16+08:00",
+ "generated_at": "2026-12-22T10:45:16+08:00",
  "window": "7d",
- "event_count": 78,
- "article_count": 131,
+ "event_count": 79,
+ "article_count": 134,
  "items": [
+  {
+   "url": "https://ssno1.net/news_detail.php?NewsID=94436",
+   "title": "南台灣晨報》高雄槍擊案偵辦有新進展、台南開放重機停放機車格 今日關注聖誕市集商圈效益",
+   "source": "ssno1",
+   "published_at": "2026-12-21T19:12:00+08:00",
+   "event_key": "art:5626458d49a32a09b8aef3cf02f8f2dae3ef7882a81549c909fa35cfb14dd9ff",
+   "primary": true,
+   "summary": "高雄地方角頭林俊竹20日遭槍擊身亡,警方21日尋獲疑似涉案槍枝,已送驗比對。犯案動機及相關人員身分仍待檢警釐清。事件引發地方治安疑慮,網路流傳的各種恩怨說法尚不能視為確定事實。",
+   "cities": [
+    "台南市",
+    "高雄市"
+   ],
+   "date_only": true
+  },
   {
    "url": "https://www.ettoday.net/news/20261221/3292608.htm",
    "title": "台灣大道商圈添金融新據點 王道銀行台中分行開幕",
@@ -157,6 +171,17 @@
     "高雄市"
    ],
    "date_only": true
+  },
+  {
+   "url": "https://news.ltn.com.tw/news/society/breakingnews/5679150",
+   "title": "台中七期商圈工地天降鋁片砸車 都發局:開罰1.8萬元",
+   "source": "自由時報",
+   "published_at": "2026-12-21T12:05:00+08:00",
+   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
+   "primary": false,
+   "cities": [
+    "台中市"
+   ]
   },
   {
    "url": "https://news.ltn.com.tw/news/Taichung/breakingnews/5679150",
@@ -342,7 +367,7 @@
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "TDM",
    "published_at": "2026-12-20T00:51:00+08:00",
-   "event_key": "art:d750f6614083bc4587140a40560a8cd3a7b893ff5fccd74aee1dc8ace7c53c99",
+   "event_key": "archive:dabb80235c7b29b6",
    "primary": true
   },
   {
@@ -680,8 +705,10 @@
    "title": "「板新商圈新地標」板橋最大捷運開發案動工 侯友宜:以軌道經濟帶動商業發展",
    "source": "記者爆料網",
    "published_at": "2026-12-18T13:00:00+08:00",
-   "event_key": "archive:6a28cf7e4bfc7954",
-   "primary": true
+   "event_key": "art:46010952f7c7a595ee0298d71dfcc93c68a655eb6e1248c9979337ca9f733d75",
+   "primary": false,
+   "summary": "新北市長侯友宜表示,新北環狀線板新站捷運開發案,是板橋區規模最大的捷開案,基地面積達1,392坪,預計投資約60.4億,興建地上38層、地下6層的全鋼骨共構大樓,總樓地板面積超過2萬坪。大樓內部規劃1、2層為都會商場,4至8層為辦公空間,同時設置126坪的里民活動中心,提供板橋區里民使用,提升在地公共服務品質,預計20",
+   "date_only": true
   },
   {
    "url": "https://www.myhousing.com.tw/l/l04/321146/",
@@ -761,8 +788,10 @@
    "title": "「板新商圈新地標」板橋最大捷運開發案動工 侯友宜:以軌道經濟帶動商業發展",
    "source": "警政時報",
    "published_at": "2026-12-18T09:19:00+08:00",
-   "event_key": "archive:6a28cf7e4bfc7954",
-   "primary": false
+   "event_key": "art:46010952f7c7a595ee0298d71dfcc93c68a655eb6e1248c9979337ca9f733d75",
+   "primary": false,
+   "summary": "新北市長侯友宜表示,新北環狀線板新站捷運開發案,是板橋區規模最大的捷開案,基地面積達1,392坪,預計投資約60.4億,興建地上38層、地下6層的全鋼骨共構大樓,總樓地板面積超過2萬坪。大樓內部規劃1、2層為都會商場,4至8層為辦公空間,同時設置126坪的里民活動中心,提供板橋區里民使用,提升在地公共服務品質,預計20",
+   "date_only": true
   },
   {
    "url": "https://sunmedia.tw/news/collaborative/2xuYGIVnGFSDZepyhGJD4jpSKkWrspUb1darEDyg8fkQLimFbEYGBu9sD",
@@ -879,6 +908,16 @@
    "districts": [
     "一中街商圈"
    ]
+  },
+  {
+   "url": "https://www.atanews.net/?Wirenews=S20261218000001",
+   "title": "「板新商圈新地標」板橋最大捷運開發案動工 侯友宜:以軌道經濟帶動商業發展",
+   "source": "atanews",
+   "published_at": "2026-12-18T00:00:00+08:00",
+   "event_key": "art:46010952f7c7a595ee0298d71dfcc93c68a655eb6e1248c9979337ca9f733d75",
+   "primary": true,
+   "summary": "新北市長侯友宜表示,新北環狀線板新站捷運開發案,是板橋區規模最大的捷開案,基地面積達1,392坪,預計投資約60.4億,興建地上38層、地下6層的全鋼骨共構大樓,總樓地板面積超過2萬坪。大樓內部規劃1、2層為都會商場,4至8層為辦公空間,同時設置126坪的里民活動中心,提供板橋區里民使用,提升在地公共服務品質,預計20",
+   "date_only": true
   },
   {
    "url": "https://tw.news.yahoo.com/%E4%B8%8D%E8%AE%93%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B0%88%E7%BE%8E%E6%96%BC%E5%89%8D-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%94%9C%E6%9C%83%E5%93%A1%E5%BA%97%E5%AE%B6-%E7%94%A8%E7%94%9C%E9%BB%9E%E6%89%93%E9%80%A0%E5%B0%88%E5%B1%AC%E5%8F%B0%E7%81%A3%E8%81%96%E8%AA%95%E5%91%B3-145040204.html",
