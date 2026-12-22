@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T23:08:35+08:00",
+ "updated_at": "2026-12-23T07:17:25+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,24 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "經濟部查訪41家業者 沙拉油供應回穩，台糖增產18公升桶裝油",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lM1BJQ3dWdzlMRnBENUlPQ3dPdmpwdFFsWldLbFQxclhWSGQ1bkNjT1VMSWVYVWEtWmxQMldUNndTZVpTcWFFbTJOTndPVVFOQTBBdXhnLUhYa3JkUmc?oc=5",
+     "source": "鉅聞天下",
+     "published_at": "2026-12-23T03:00+08:00",
+     "url": "https://www.bigmedia.com.tw/article/1797941868109",
+     "resolved": true
+    },
+    {
+     "title": "荷莫茲海峽危機引爆石腦油荒 日本釋歷史級戰備油加速去石化",
+     "kind": "價格動態",
+     "google_url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxNbm5zUmdxVUVtNGRPVEU0aFpjSEpkaElXa1YzSTZ6NXJKeXlkWTdEb1h3WlpocEVRWGxiOTdXNDNURVlMbExvME9OZkhCR09scmtWSjE2NVY4ZjltVVAtNG51MjVUZTdjQVV6TTZWVjhxY3RxWS1qVVlXT2tBTE1FT24xRU9KbzFPUTktbTI5MEk0eGE3SEZ4blNHWExmT0ZvRDg4MnVqSDd3NVNEdG5nQzVVTWJmY3h6bm1SZkc3VFFqYS1DQmhxUzJrMFdoUU41Yy1xRnl4YXR1MlB1X0c0ZEtxdTdQa2VwQTdOcmkyYS1RWGhvVzF1blV1VzQwdmU3ZF9DX2FMN3VYMGNlRGF2OGs0S1gtclZUVnJ6bGhKTVJTVG9samxCbEtzbEc3VEZ0YmJZX2JyTDQ3YmVBbXJESUdodGxkWjRYd2dNbWNZcWJnUXlxZWxlUmZ1dzdMQWdhV3R1NlNXLXdoT3B2eHlSVW1ZQU5ZWElITmFvY19ZUHZpUU1MOFBGU0s3SFNMdlQxTXVUQlVXMldvSmtTSUd0ZnVRdk1mVk1XbkY1RFp0VWhWelAxaHhpcQ?oc=5",
+     "source": "商傳媒 - SUN MEDIA",
+     "published_at": "2026-12-23T01:05+08:00",
+     "url": "https://sunmedia.tw/news/Industry-information/1797892707-%E8%8D%B7%E8%8E%AB%E8%8C%B2%E6%B5%B7%E5%B3%BD%E5%8D%B1%E6%A9%9F%E5%BC%95%E7%88%86%E7%9F%B3%E8%85%A6%E6%B2%B9%E8%8D%92%E3%80%80%E6%97%A5%E6%9C%AC%E9%87%8B%E6%AD%B7%E5%8F%B2%E7%B4%9A%E6%88%B0%E5%82%99%E6%B2%B9%E5%8A%A0%E9%80%9F%E5%8E%BB%E7%9F%B3%E5%8C%96",
+     "resolved": true
+    },
     {
      "title": "經濟部：沙拉油市場價格趨於平穩學校團膳用油無虞- 其他",
      "kind": "價格動態",
