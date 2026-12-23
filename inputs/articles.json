@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T20:50:18+08:00",
+ "fetched_at": "2026-12-23T22:07:31+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-23T20:50+08:00",
@@ -17094,6 +17094,196 @@
    ],
    "body_chars": 1369,
    "image": "https://money.udn.com/static/img/moneyudn.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-23",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.mobile01.com/topicdetail.php?f=334&t=7325980": {
+   "checked_at": "2026-12-23T22:07+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84-%E4%BE%BF%E5%AE%9C%E6%B5%B7%E9%AE%AE-%E5%95%86%E5%9C%88%E6%81%90%E6%B6%88%E5%A4%B1-5%E5%BA%97%E9%9D%A2%E9%80%A3%E8%B2%BC%E6%8B%9B%E7%A7%9F%E5%91%8A%E7%A4%BA/ar-AA2kcBsx": {
+   "checked_at": "2026-12-23T22:07+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://money.udn.com/money/story/122328/9958716": {
+   "checked_at": "2026-12-23T22:07+08:00",
+   "status": 200,
+   "published_at": "2026-12-23T20:13+08:00",
+   "site_name": "經濟日報",
+   "description": "逢甲回春了！台中指標性觀光商圈逢甲迎接年底聖誕消費旺季，23日至24日一連兩天舉辦「逢甲瘋狂辣翻天」聖誕系列活動，集結在地人氣美食、特色店家、旅宿業者及娛樂消費資源，打造吃喝玩樂的城市嘉年華，透過跨產業聯合行銷，盼為商圈重新聚集人潮、帶動消費。",
+   "cities": {
+    "台中市": 3,
+    "台北市": 1
+   },
+   "districts": [
+    "逢甲商圈（台中市）"
+   ],
+   "body_chars": 1698,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/23/35640039.jpg&M=1&s=Y&x=0&y=0&sw=1138&sh=745&sl=W&fw=1050&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-23",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.setn.com/news/1960646": {
+   "checked_at": "2026-12-23T22:07+08:00",
+   "status": 200,
+   "published_at": "2026-12-24T05:24+08:00",
+   "site_name": "三立新聞網",
+   "description": "高雄五甲媽祖港橋旁知名的平價海鮮市集，近日傳出多達五家店面拉下鐵門招租，昔日熱鬧景象不再。攤販無奈表示，歷時三年半的橋樑拓寬工程嚴重影響生意，完工後周邊又劃設白線無法停車，加上攤商年事已高、年輕人外食習慣改變及電費分攤成本增加，多重打擊下導致海鮮一條街逐漸沒落蕭條。",
+   "cities": {
+    "高雄市": 9,
+    "台中市": 4
+   },
+   "districts": [],
+   "body_chars": 1472,
+   "image": "https://attach.setn.com/newsimages/2026/12/23/5836469-PH.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-24",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E6%95%B8%E4%BD%8D%E8%BD%89%E5%9E%8B-%E7%92%B0%E5%A2%83%E5%8D%87%E7%B4%9A-%E8%A7%80%E5%85%89%E5%B0%8E%E6%B5%81-%E7%B6%93%E9%83%A83%E6%94%AF%E7%AE%AD%E6%B4%BB%E7%B5%A1%E5%95%86%E5%9C%88-130555714.html": {
+   "checked_at": "2026-12-23T22:07+08:00",
+   "status": 200,
+   "published_at": "2026-12-23T21:05+08:00",
+   "site_name": "Yahoo News",
+   "description": "經濟部商業發展署長蘇文玲昨（廿三）日主持記者會，公布一一五年度商圈、市場及夜市輔導成果，透過「數位轉型、體質強化、觀光行銷」三大策略，協助商圈店家及市場攤商提升經營效率、優化消費環境及拓展商機，全年帶動消費人流達一一四七萬人次、創造十五·四四億元營業額，展現商圈市場轉型升級的具體成效。商業署表示，全國目前有三五三處商圈",
+   "cities": {
+    "台北市": 6,
+    "台南市": 5,
+    "新北市": 4,
+    "高雄市": 3,
+    "桃園市": 2
+   },
+   "districts": [
+    "小西商圈（彰化縣）",
+    "新鹽埕商圈（高雄市）",
+    "南方澳商圈（宜蘭縣）"
+   ],
+   "body_chars": 3255,
+   "image": "https://media.zenfs.com/ko/tssdnews.com.tw/29ae05b57a99c90f4779b22b355e19e7.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-23",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84-%E4%BE%BF%E5%AE%9C%E6%B5%B7%E9%AE%AE-%E5%95%86%E5%9C%88%E6%81%90%E6%B6%88%E5%A4%B1-5%E5%BA%97%E9%9D%A2%E9%80%A3%E8%B2%BC%E6%8B%9B%E7%A7%9F%E5%91%8A%E7%A4%BA-132900663.html": {
+   "checked_at": "2026-12-23T22:07+08:00",
+   "status": 200,
+   "published_at": "2026-12-23T21:29+08:00",
+   "site_name": "Yahoo News",
+   "description": "高雄五甲媽祖港橋旁知名的平價海鮮市集，近日傳出多達五家店面拉下鐵門招租，昔日熱鬧景象不再。攤販無奈表示，歷時三年半的橋樑拓寬工程嚴重影響生意，完工後周邊又劃設白線無法停車，加上攤商年事已高、年輕人外食習慣改變及電費分攤成本增加，多重打擊下導致海鮮一條街逐漸沒落蕭條。",
+   "cities": {
+    "高雄市": 14,
+    "台南市": 6,
+    "台北市": 4,
+    "嘉義市": 2,
+    "彰化縣": 1
+   },
+   "districts": [],
+   "body_chars": 3702,
+   "image": "https://media.zenfs.com/ko/setn.com.tw/4535e9e832df13acc6bd3d314acdbbb2.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-23",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.mirrormedia.mg/external/mnews_20261223nm018": {
+   "checked_at": "2026-12-23T22:07+08:00",
+   "status": 200,
+   "published_at": "2026-12-23T17:02+08:00",
+   "site_name": "鏡週刊 Mirror Media",
+   "description": "乾杯集團旗下日式鍋物品牌「黑毛屋」，12月24日進駐新光三越台北南西店，插旗中山商圈。開幕首3天推出免費送文蛤活動，480元起就能品嘗日本和牛鍋，全台門市則推出季節限定「相撲鍋」，以鹽味雞湯為基底，結合火鍋與日式雞湯拉麵一鍋雙享，另有9款限定配料，加購每款只要28元。",
+   "cities": {
+    "台北市": 2,
+    "台中市": 1
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 839,
+   "image": "https://statics.mnews.tw/images/f4384603-0a27-4218-9c44-ad85ed272927.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-23",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.kingtop.com.tw/detail.php?type=lastest&id=57030": {
+   "checked_at": "2026-12-23T22:07+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "https://www.kingtop.com.tw/林鐵阿里山森里號初體驗開箱  全車配置97席、兩個無障礙座位  奮起湖站停留1小時遊客可逛老街",
+   "cities": {
+    "嘉義": 4,
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 1034,
+   "image": "https://www.kingtop.com.tw/uploadfiles/l/20261223210507_33132.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://stock.ltn.com.tw/article/450u7rpethd3": {
+   "checked_at": "2026-12-23T22:07+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "談及今年度商圈、市場及夜市輔導成果，經濟部商業署指出，全年帶動消費人流達1147萬人次、創造15.44億元營業額，展現商圈市場轉型升級的具體成效，明年將延續既有成果，商業署已成功爭取明年加碼25.5億元，提升商圈市集的基礎設施改善、商圈品牌美感整合與環境優化等，預估效益可擴及至少200處商圈市集。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 150,
+   "image": "https://img.ltn.com.tw/Upload/business/page/400S/2026/12/23/5682028_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-23",
+   "date_hint_from": "圖片路徑"
+  },
+  "https://www.mirrormedia.mg/external/setn_1960646": {
+   "checked_at": "2026-12-23T22:07+08:00",
+   "status": 200,
+   "published_at": "2026-12-23T21:24+08:00",
+   "site_name": "鏡週刊 Mirror Media",
+   "description": "高雄五甲媽祖港橋旁知名的平價海鮮市集，近日傳出多達五家店面拉下鐵門招租，昔日熱鬧景象不再。攤販無奈表示，歷時三年半的橋樑拓寬工程嚴重影響生意，完工後周邊又劃設白線無法停車，加上攤商年事已高、年輕人外食習慣改變及電費分攤成本增加，多重打擊下導致海鮮一條街逐漸沒落蕭條。",
+   "cities": {
+    "高雄市": 11,
+    "台北市": 1
+   },
+   "districts": [],
+   "body_chars": 1193,
+   "image": "https://attach.setn.com/newsimages/2026/12/23/5836469-PH.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-23",
+   "date_hint_from": "原文時間"
+  },
+  "https://ec.ltn.com.tw/article/breakingnews/5682028": {
+   "checked_at": "2026-12-23T22:07+08:00",
+   "status": 200,
+   "published_at": "2026-12-23T20:57+08:00",
+   "site_name": "自由時報電子報",
+   "description": "〔記者廖家寧／台北報導〕談及今年度商圈、市場及夜市輔導成果，經濟部商業署指出，全年帶動消費人流達1147萬人次、創造15.44億元營業額，展現商圈市場轉型升級的具體成效，明年將延續既有成果，商業",
+   "cities": {
+    "台北市": 3,
+    "新竹市": 2,
+    "新北市": 1,
+    "台南市": 1,
+    "高雄市": 1
+   },
+   "districts": [
+    "小西商圈（彰化縣）",
+    "新鹽埕商圈（高雄市）",
+    "南方澳商圈（宜蘭縣）"
+   ],
+   "body_chars": 1585,
+   "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/23/5682028_1.jpg",
    "image_checked": true,
    "date_hint": "2026-12-23",
    "date_hint_from": "原文時間"
