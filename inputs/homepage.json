@@ -1,10 +1,21 @@
 {
- "fetched_at": "2026-12-23T09:29:33+08:00",
- "generated_at": "2026-12-23T09:29:32+08:00",
+ "fetched_at": "2026-12-23T12:17:12+08:00",
+ "generated_at": "2026-12-23T12:17:12+08:00",
  "window": "7d",
- "event_count": 83,
- "article_count": 144,
+ "event_count": 85,
+ "article_count": 148,
  "items": [
+  {
+   "url": "https://ssno1.net/news_detail.php?NewsID=94463",
+   "title": "城市治理再創佳績!台南深耕文化傳承、提升救護效能、帶動商圈與建設發展",
+   "source": "南部最大聲",
+   "published_at": "2026-12-23T07:53:00+08:00",
+   "event_key": "art:9d7afd6b70028fe0ea84ba8d01e698aa5b23973f4b0bf2e386dfbc04c23a3841",
+   "primary": true,
+   "cities": [
+    "台南市"
+   ]
+  },
   {
    "url": "https://www2.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-hant&isvideo=&category=all&shortvideo=0",
    "title": "澳廣視新聞|司打口研建地下停車場市民盼增車位帶旺商圈|",
@@ -34,6 +45,16 @@
    "districts": [
     "中山商圈"
    ]
+  },
+  {
+   "url": "https://www.rti.org.tw/news?uid=3&pid=1059165",
+   "title": "經部明年砸逾25億 助至少200處商圈市集更新硬體",
+   "source": "Rti 中央廣播電臺",
+   "published_at": "2026-12-23T00:01:00+08:00",
+   "event_key": "art:acabf98707f262612fb06d14c41d7059c4f8da2b5ab9e2852101d183d50fd782",
+   "primary": true,
+   "summary": "中共近年不斷宣傳地方債務化解取得重大進展,聲稱地方政府隱性債務大幅下降,地方融資平台亦正逐步退出歷史舞台。然而,路人皆見,所謂下降、消失者,並非債務,而是中國地方政府的 ...",
+   "date_only": true
   },
   {
    "url": "https://today.line.me/tw/v3/article/5yO8ep7",
@@ -109,7 +130,15 @@
    "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
    "source": "TDM",
    "published_at": "2026-12-22T16:48:00+08:00",
-   "event_key": "art:cb485127034521dc096ccb683bd50274edc8b55bd2940c838283ff2b06f41736",
+   "event_key": "art:ab2addabf1634a4444119e065c80ac228ab6df6a3d0d805db50d33a7a528df78",
+   "primary": false
+  },
+  {
+   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-&isvideo=false&category=all&shortvideo=0",
+   "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
+   "source": "澳門廣播電視股份有限公司",
+   "published_at": "2026-12-22T16:44:00+08:00",
+   "event_key": "art:ab2addabf1634a4444119e065c80ac228ab6df6a3d0d805db50d33a7a528df78",
    "primary": true
   },
   {
@@ -117,7 +146,7 @@
    "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
    "source": "TDM",
    "published_at": "2026-12-22T16:42:00+08:00",
-   "event_key": "art:cb485127034521dc096ccb683bd50274edc8b55bd2940c838283ff2b06f41736",
+   "event_key": "art:ab2addabf1634a4444119e065c80ac228ab6df6a3d0d805db50d33a7a528df78",
    "primary": false
   },
   {
@@ -125,7 +154,7 @@
    "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
    "source": "TDM",
    "published_at": "2026-12-22T16:38:00+08:00",
-   "event_key": "art:cb485127034521dc096ccb683bd50274edc8b55bd2940c838283ff2b06f41736",
+   "event_key": "art:ab2addabf1634a4444119e065c80ac228ab6df6a3d0d805db50d33a7a528df78",
    "primary": false
   },
   {
@@ -151,12 +180,22 @@
    ]
   },
   {
+   "url": "https://www.msn.cn/zh-cn/money/%E9%80%9A%E7%94%A8/%E4%BD%A0%E5%A5%89%E7%8C%AE%E6%88%91%E5%9B%9E%E9%A6%88-%E5%90%B4%E6%B1%9F%E5%8C%BA%E9%A6%96%E4%B8%AA-%E5%BF%97%E7%BE%8E%E5%95%86%E5%9C%88-%E8%90%BD%E5%9C%B0/ar-AA2k8Dqc",
+   "title": "你奉献我回馈,吴江区首个“志美商圈”落地",
+   "source": "人民网",
+   "published_at": "2026-12-22T15:05:10+08:00",
+   "event_key": "art:98f406d1e8eb6ef1cb55ef98719e9c58d6e784a42f78266c77e9f903fcefbe35",
+   "primary": true,
+   "summary": "本文转自:青浦报通讯员吴江轩日前,吴江区第二批“志美商家”名单公布,首个“志美商圈”同步落地,共有36家门店加入“志美”队伍,志愿者专属优惠进一步扩容,爱心双向传递的氛围愈发浓厚。据了解,第二批共有15家门店获评“志美商家”,涵盖面包店、社区食堂、咖啡店、快餐店等业态。其中,江兴社区新华辰暖心食堂为 ...",
+   "date_only": true
+  },
+  {
    "url": "https://www.msn.cn/zh-cn/news/other/%E4%BD%A0%E5%A5%89%E7%8C%AE%E6%88%91%E5%9B%9E%E9%A6%88-%E5%90%B4%E6%B1%9F%E5%8C%BA%E9%A6%96%E4%B8%AA-%E5%BF%97%E7%BE%8E%E5%95%86%E5%9C%88-%E8%90%BD%E5%9C%B0/ar-AA2k8Dqc",
    "title": "你奉献我回馈,吴江区首个“志美商圈”落地",
    "source": "人民网",
    "published_at": "2026-12-22T15:05:10+08:00",
-   "event_key": "art:be1ad086f3a79d84b8e2388fd3d9724f72038eeb8728d82e56bc039219655b13",
-   "primary": true,
+   "event_key": "art:98f406d1e8eb6ef1cb55ef98719e9c58d6e784a42f78266c77e9f903fcefbe35",
+   "primary": false,
    "summary": "本文转自:青浦报通讯员吴江轩日前,吴江区第二批“志美商家”名单公布,首个“志美商圈”同步落地,共有36家门店加入“志美”队伍,志愿者专属优惠进一步扩容,爱心双向传递的氛围愈发浓厚。据了解,第二批共有15家门店获评“志美商家”,涵盖面包店、社区食堂、咖啡店、快餐店等业态。其中,江兴社区新华辰暖心食堂为 ...",
    "date_only": true
   },
@@ -593,19 +632,6 @@
    "primary": true
   },
   {
-   "url": "https://www.chinatimes.com/newspapers/20261220000473-260107",
-   "title": "台灣燈會在苗栗 串聯8大商圈",
-   "source": "中時新聞網",
-   "published_at": "2026-12-20T00:00:00+08:00",
-   "event_key": "art:aac6e13e3d992f81a8865de6f7126ede5b8cf0f65f49d6329da2d8a8ab47f2d9",
-   "primary": true,
-   "summary": "睽違16年台灣燈會明年將重返苗栗,苗栗縣政府除規畫夜間賞燈,也推出集章遊苗栗活動,串聯全縣八大商圈、約200家合作店家,明年1月16日至3月7日,民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券,另有9款限定 ...",
-   "cities": [
-    "苗栗縣"
-   ],
-   "date_only": true
-  },
-  {
    "url": "https://www2.tdm.com.mo/zh-hant/news-detail/1274748?lang=zh&isvideo=true&category=all&shortvideo=0",
    "title": "陀螺嘉年華冀結合市集帶動北區商圈",
    "source": "澳門廣播電視股份有限公司",
@@ -628,6 +654,19 @@
    "published_at": "2026-12-19T20:57:00+08:00",
    "event_key": "archive:e2b2a99a1e4e2f2a",
    "primary": false
+  },
+  {
+   "url": "https://www.chinatimes.com/newspapers/20261220000473-260107",
+   "title": "台灣燈會在苗栗 串聯8大商圈",
+   "source": "中時新聞網",
+   "published_at": "2026-12-19T20:10:00+08:00",
+   "event_key": "art:aac6e13e3d992f81a8865de6f7126ede5b8cf0f65f49d6329da2d8a8ab47f2d9",
+   "primary": true,
+   "summary": "睽違16年台灣燈會明年將重返苗栗,苗栗縣政府除規畫夜間賞燈,也推出集章遊苗栗活動,串聯全縣八大商圈、約200家合作店家,明年1月16日至3月7日,民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券,另有9款限定 ...",
+   "cities": [
+    "苗栗縣"
+   ],
+   "date_only": true
   },
   {
    "url": "https://newstaiwan.net/2026/12/19/512850/",
@@ -1094,32 +1133,6 @@
    "date_only": true
   },
   {
-   "url": "https://mknews.com.tw/2026/12/1035325/",
-   "title": "板新商圈新地標!板橋最大捷運開發案開工 侯友宜:新北軌道經濟發展 帶動商業動能",
-   "source": "天天上新聞",
-   "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:bece8d6231a0f26de4afadb84c23a51e414fcec9b8381903ff68a0fad1ee9175",
-   "primary": true,
-   "summary": "新北市長侯友宜表示,新北環狀線板新站捷運開發案,是板橋區規模最大的捷開案,基地面積達1,392坪,預計投資約60.4億,興建地上38層、地下6層的全鋼骨共構大樓,總樓地板面積超過2萬坪。大樓內部規劃1、2層為都會商場,4至8層為辦公空間,同時設置126坪的里民活動中心,提供板橋區里民使用,提升在地公共服務品質,預計20",
-   "cities": [
-    "新北市"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://more-news.tw/796071/",
-   "title": "板新商圈新地標!板橋最大捷運開發案開工 侯友宜:新北軌道經濟發展 帶動商業動能",
-   "source": "more-news",
-   "published_at": "2026-12-18T00:00:00+08:00",
-   "event_key": "art:bece8d6231a0f26de4afadb84c23a51e414fcec9b8381903ff68a0fad1ee9175",
-   "primary": false,
-   "summary": "新北市長侯友宜表示,新北環狀線板新站捷運開發案,是板橋區規模最大的捷開案,基地面積達1,392坪,預計投資約60.4億,興建地上38層、地下6層的全鋼骨共構大樓,總樓地板面積超過2萬坪。大樓內部規劃1、2層為都會商場,4至8層為辦公空間,同時設置126坪的里民活動中心,提供板橋區里民使用,提升在地公共服務品質,預計20",
-   "cities": [
-    "新北市"
-   ],
-   "date_only": true
-  },
-  {
    "url": "https://times.586.com.tw/2026/12/1027620/",
    "title": "落實「人本交通」改善中科大、一中商圈 台中市斥資近8,000萬元打造友善步行網",
    "source": "times.586.com.tw",
@@ -1149,6 +1162,26 @@
    "districts": [
     "一中街商圈"
    ],
+   "date_only": true
+  },
+  {
+   "url": "https://more-news.tw/796071/",
+   "title": "板新商圈新地標!板橋最大捷運開發案開工 侯友宜:新北軌道經濟發展 帶動商業動能",
+   "source": "more-news",
+   "published_at": "2026-12-18T00:00:00+08:00",
+   "event_key": "archive:4d5ca70eef82c4c4",
+   "primary": true,
+   "summary": "新北市長侯友宜表示,新北環狀線板新站捷運開發案,是板橋區規模最大的捷開案,基地面積達1,392坪,預計投資約60.4億,興建地上38層、地下6層的全鋼骨共構大樓,總樓地板面積超過2萬坪。大樓內部規劃1、2層為都會商場,4至8層為辦公空間,同時設置126坪的里民活動中心,提供板橋區里民使用,提升在地公共服務品質,預計20",
+   "date_only": true
+  },
+  {
+   "url": "https://mknews.com.tw/2026/12/1035325/",
+   "title": "板新商圈新地標!板橋最大捷運開發案開工 侯友宜:新北軌道經濟發展 帶動商業動能",
+   "source": "天天上新聞",
+   "published_at": "2026-12-18T00:00:00+08:00",
+   "event_key": "archive:4d5ca70eef82c4c4",
+   "primary": false,
+   "summary": "新北市長侯友宜表示,新北環狀線板新站捷運開發案,是板橋區規模最大的捷開案,基地面積達1,392坪,預計投資約60.4億,興建地上38層、地下6層的全鋼骨共構大樓,總樓地板面積超過2萬坪。大樓內部規劃1、2層為都會商場,4至8層為辦公空間,同時設置126坪的里民活動中心,提供板橋區里民使用,提升在地公共服務品質,預計20",
    "date_only": true
   },
   {
@@ -1192,8 +1225,8 @@
    "title": "北市南西商圈男童高樓墜落 無生命跡象送醫搶救",
    "source": "Yahoo新聞",
    "published_at": "2026-12-17T20:37:00+08:00",
-   "event_key": "archive:b02c96552599cd50",
-   "primary": true,
+   "event_key": "art:f4c0c359c45bc59078158394e20075399f0a09099af59bc39d6af1152cbb9dc0",
+   "primary": false,
    "summary": "台北市今(17)日發生一起墜樓意外,晚間7時許南西商圈南京西路與赤峰街口,一名10歲男童被發現倒臥地面多處外傷,消防局獲報立刻派遣人車趕赴現場,救護人員抵達時男子已無呼吸心跳,緊急送往馬偕醫院搶救仍宣告不治,轄區警方封鎖現場進行採證,初步了解男童疑因與家人爭吵從8樓墜落至地面,後續將報請地檢署相驗釐清死因。",
    "date_only": true
   },
@@ -1210,8 +1243,8 @@
    "title": "北市南西商圈男童高樓墜落 無生命跡象送醫不治",
    "source": "中天新聞網",
    "published_at": "2026-12-17T20:35:00+08:00",
-   "event_key": "archive:b02c96552599cd50",
-   "primary": false,
+   "event_key": "art:f4c0c359c45bc59078158394e20075399f0a09099af59bc39d6af1152cbb9dc0",
+   "primary": true,
    "summary": "台北市今(17)日發生一起墜樓意外,晚間7時許南西商圈南京西路與赤峰街口,一名10歲男童被發現倒臥地面多處外傷,消防局獲報立刻派遣人車趕赴現場,救護人員抵達時男子已無呼吸心跳,緊急送往馬偕醫院搶救仍宣告不治,轄區警方封鎖現場進行採證,初步了解男童疑因與家人爭吵從8樓墜落至地面,後續將報請地檢署相驗釐清死因。",
    "date_only": true
   },
@@ -1254,7 +1287,7 @@
    "title": "【台語新聞】變電箱換新衣! 木屐.布袋戲.美食深入斗南商圈",
    "source": "華視新聞網",
    "published_at": "2026-12-17T16:50:00+08:00",
-   "event_key": "art:8136eea267c1db4cef1e7f26cbf410aa114315b803888ba75d21636f1005c904",
+   "event_key": "archive:30b8f9020cd0f184",
    "primary": true,
    "summary": "變電箱大變身!雲林斗南形象商圈,邀請學生將斗南獨有的木屐工藝、布袋戲文化及在地美食元素繪入街頭變電箱。 斗南形象商圈舉辦「變電箱彩繪成果發表會」,以「街角換上新衣斗南亮出光芒」為主題,展示跨界合作的豐碩成果。計畫將斗南具代表性的木屐工藝、布袋戲文化及在地美食等元素,生動繪到街頭變電箱上,讓平凡的公共設施化身為傳遞地方故",
    "date_only": true
