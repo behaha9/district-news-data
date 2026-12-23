@@ -1,7 +1,105 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T07:18:25+08:00",
+ "generated_at": "2026-12-23T12:19:00+08:00",
  "items": [
+  {
+   "id": "20261223-moea-district-results",
+   "title": "經濟部公布商圈市場輔導成果，輔導商家創造15.4億元營收，明年編列逾25億元強化硬體",
+   "summary": "報導指經濟部商業署公布今年商圈市場輔導成果，輔導商家共創造15.4億元營收，明年預計編列約25.5億元用於硬體更新。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-23T12:08:00+08:00",
+   "cities": [],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "NOWnews今日新聞",
+     "url": "https://www.nownews.com/news/6903047",
+     "published_at": "2026-12-23T12:08:00+08:00"
+    },
+    {
+     "outlet": "17news民生好報",
+     "url": "https://17news.net/archives/350465",
+     "published_at": "2026-12-23T11:22:00+08:00"
+    },
+    {
+     "outlet": "中央廣播電臺",
+     "url": "https://www.rti.org.tw/news?uid=3&pid=1059165",
+     "published_at": "2026-12-23T00:00:00+08:00"
+    }
+   ],
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1797998581341-df6d143ffd3e41478fa77db0da2a588f-430x299.webp?unShow=false"
+  },
+  {
+   "id": "20261223-suo-pasta-zhongshan",
+   "title": "現代義大利麵品牌「所SUO」宣布插旗台北中山南西商圈，預計12月31日開幕",
+   "summary": "報導指尊鴻餐飲集團旗下義大利麵品牌「所SUO」將在台北中山南西商圈開設台北首店，預計12月31日開幕。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-23T10:40:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "中山商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "中山商圈為115年補助名單，新店進駐可留意商圈店家組成變化。",
+   "sources": [
+    {
+     "outlet": "ETtoday旅遊雲",
+     "url": "https://travel.ettoday.net/article/3293392.htm",
+     "published_at": "2026-12-23T10:40:00+08:00"
+    }
+   ],
+   "image": "https://cdn2.ettoday.net/images/8566/e8566923.jpg"
+  },
+  {
+   "id": "20261222-tainan-district-awards",
+   "title": "臺南市政府公布市政成果獲肯定，商圈發展項目含海安、國華友愛新、鹽水商圈",
+   "summary": "臺南市政府新聞稿提到文化、救護、商圈發展及公共建設獲獎，商圈部分提及海安商圈、國華友愛新商圈與鹽水商圈。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-23T07:49:00+08:00",
+   "cities": [
+    "台南市"
+   ],
+   "districts": [
+    {
+     "name": "海安商圈",
+     "priority": true
+    },
+    {
+     "name": "國華友愛新商圈",
+     "priority": true
+    },
+    {
+     "name": "鹽水商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "南部最大聲",
+     "url": "https://ssno1.net/news_detail.php?NewsID=94463",
+     "published_at": "2026-12-23T07:49:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261222589505",
+     "published_at": "2026-12-22T18:04:00+08:00"
+    },
+    {
+     "outlet": "臺南市政府",
+     "url": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8852887",
+     "published_at": "2026-12-22T17:11:00+08:00"
+    }
+   ],
+   "admin_note": "海安、國華友愛新、鹽水商圈為115年補助名單，獲獎成果可作為商圈執行成效參考。",
+   "image": "https://ssno1.net/images/newsimg/small/20261223074905.jpg"
+  },
   {
    "id": "20261223-zhongshan-xmas-decor",
    "title": "台北中山商圈換上耶誕布置，新光三越南西店外牆至騎樓廊道節慶氛圍濃厚",
@@ -89,45 +187,6 @@
    "image": "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png"
   },
   {
-   "id": "20261222-tainan-district-awards",
-   "title": "臺南市政府公布市政成果獲肯定，商圈發展項目含海安、國華友愛新、鹽水商圈",
-   "summary": "臺南市政府新聞稿提到文化、救護、商圈發展及公共建設獲獎，商圈部分提及海安商圈、國華友愛新商圈與鹽水商圈。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-12-22T18:04:00+08:00",
-   "cities": [
-    "台南市"
-   ],
-   "districts": [
-    {
-     "name": "海安商圈",
-     "priority": true
-    },
-    {
-     "name": "國華友愛新商圈",
-     "priority": true
-    },
-    {
-     "name": "鹽水商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261222589505",
-     "published_at": "2026-12-22T18:04:00+08:00"
-    },
-    {
-     "outlet": "臺南市政府",
-     "url": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8852887",
-     "published_at": "2026-12-22T17:11:00+08:00"
-    }
-   ],
-   "admin_note": "海安、國華友愛新、鹽水商圈為115年補助名單，獲獎成果可作為商圈執行成效參考。",
-   "image": "https://ni.yam.com/20261222/tainan-8852887-1-d01b0fd4b421d284.webp"
-  },
-  {
    "id": "20261222-fuzhong-aguo-noodle",
    "title": "板橋府中商圈深夜麵線店宣布明年1月底暫停營運",
    "summary": "CTWANT報導，板橋府中商圈知名深夜美食店家表示長期受檢舉與開罰影響、無法恢復內用，決定明年1月30日起暫停營業。",
@@ -173,6 +232,11 @@
      "outlet": "CTWANT",
      "url": "https://www.ctwant.com/article/512476/",
      "published_at": "2026-12-22T06:12:00+08:00"
+    },
+    {
+     "outlet": "YouTube",
+     "url": "https://www.msn.com/zh-tw/news/other/%E6%9D%BF%E6%A9%8B%E5%90%8D%E5%BA%97%E9%98%BF%E5%9C%8B%E9%BA%B5%E7%B7%9A%E9%81%AD%E6%AA%A2%E8%88%89%E9%A0%BB%E9%96%8B%E7%BD%B0%E6%98%8E%E5%B9%B41%E6%9C%88%E5%BA%95%E5%81%9C%E6%A5%AD-newsebc/vi-AA2k8YOM",
+     "published_at": "2026-12-22T00:00:00+08:00"
     }
    ],
    "admin_note": "板橋府中商圈為115年補助名單，店家歇業報導可能涉及商圈營運現況，可留意商圈活力與KPI。",
@@ -212,6 +276,47 @@
    ],
    "admin_note": "西門町商圈、中山商圈為115年補助名單，報導指人潮轉移，可留意商圈人流與活動成效。",
    "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35634466.png&M=1&s=Y&x=0&y=0&sw=1264&sh=843&exp=3600"
+  },
+  {
+   "id": "20261219-east-district-hiphop",
+   "title": "東區商圈發展協會與《大嘻哈時代3》合辦「大嘻哈FUN東區」首映派對",
+   "summary": "報導指東區商圈發展協會與三立合辦「大嘻哈FUN東區」活動，節目導師與主持人到場出席首映派對。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-22T13:41:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "東區商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "東區商圈為115年補助名單，協會合辦活動可作為活動執行佐證參考。",
+   "sources": [
+    {
+     "outlet": "匯流新聞網",
+     "url": "https://cnews.com.tw/%e6%b0%b8%e6%85%b6%e6%88%bf%e5%b1%8b%e3%80%8c%e7%94%a8%e5%98%bb%e5%93%88%e5%94%b1%e8%aa%a0%e5%af%a6%e3%80%8d%e5%97%a8%e7%bf%bb%e6%9d%b1%e5%8d%80%e3%80%80%e9%a6%96%e5%b9%b472%e8%90%ac%e4%bf%9d%e9%9a%9c/",
+     "published_at": "2026-12-22T13:41:00+08:00"
+    },
+    {
+     "outlet": "壹蘋新聞網",
+     "url": "https://news.nextapple.com/entertainment/20261219/B5D9019D31FA394E3F4CC8602EF38420",
+     "published_at": "2026-12-19T15:42:00+08:00"
+    },
+    {
+     "outlet": "ETtoday星光雲",
+     "url": "https://star.ettoday.net/news/3291575",
+     "published_at": "2026-12-19T15:14:00+08:00"
+    },
+    {
+     "outlet": "自由娛樂",
+     "url": "https://ent.ltn.com.tw/news/breakingnews/5677806",
+     "published_at": "2026-12-19T14:41:00+08:00"
+    }
+   ],
+   "image": "https://cnews.com.tw/wp-content/uploads/2026/12/2026-12-22_13-38-26_752606.jpg"
   },
   {
    "id": "20261220-guizu-linkou-changgeng",
@@ -359,6 +464,11 @@
      "published_at": "2026-12-21T13:27:00+08:00"
     },
     {
+     "outlet": "太報",
+     "url": "https://www.taisounds.com/news/content/70/316433",
+     "published_at": "2026-12-21T13:27:00+08:00"
+    },
+    {
      "outlet": "自由時報",
      "url": "https://news.ltn.com.tw/news/Taichung/breakingnews/5679150",
      "published_at": "2026-12-21T12:05:00+08:00"
@@ -401,6 +511,11 @@
     {
      "outlet": "蕃新聞",
      "url": "https://n.yam.com/Article/20261221185075",
+     "published_at": "2026-12-21T12:10:00+08:00"
+    },
+    {
+     "outlet": "LINE TODAY",
+     "url": "https://today.line.me/tw/v3/article/vXJyVDj",
      "published_at": "2026-12-21T12:10:00+08:00"
     }
    ],
@@ -722,7 +837,8 @@
      "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=962664&sid=222",
      "published_at": "2026-12-19T11:21:00+08:00"
     }
-   ]
+   ],
+   "image": "https://www.ttv.com.tw/group/15/images/TOUCHTTV.png"
   },
   {
    "id": "20261219-shenkeng-feast",
@@ -2268,7 +2384,7 @@
      "published_at": "2026-12-07T10:58:00+08:00"
     }
    ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-06/1024/20261206003063.jpg",
+   "image": "https://images.storm.mg/cloud/4a25117b0251c49e04768d1145e41ca591cce862.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2228365%2FdFjbA4dbI16Vxg43ievRFLH0avrEFTsaLm111902.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg",
    "admin_note": "中山商圈為115年補助名單，報導為網友觀感，可留意商圈人潮與環境改善成效。"
   },
   {
@@ -2324,7 +2440,7 @@
      "published_at": "2026-12-11T17:14:00+08:00"
     }
    ],
-   "image": "https://static-cdn.nextapple.tw/prod/2026-12/23A116643CC173C00EA2873F2D76BDEE/778d99663f77cd49becea24437b047fb_1280.jpeg"
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35604254.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=1707&sl=W&fw=1050&exp=3600"
   },
   {
    "id": "20261208-baihe-food-truck-fest",
@@ -2360,7 +2476,7 @@
     }
    ],
    "admin_note": "白河商圈為115年補助名單，活動已公開場次，可留意是否為補助工作項目並作為執行佐證參考。",
-   "image": "https://media.zenfs.com/ko/tssdnews.com.tw/8245202cb785447d3451fe287233d337.jpg"
+   "image": "https://allnewstp.s3.ap-east-2.amazonaws.com/img/news/5QSmabsoQYAGkbIvdQqzTMXqJDokQIhZCWUnEWzH.jpg"
   },
   {
    "id": "20261213-yancheng-carton-street",
@@ -2451,7 +2567,7 @@
      "published_at": "2026-12-11T15:19:00+08:00"
     }
    ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-12/1600/B23A00_P_02_02.jpg"
+   "image": "https://pad.chinatimes.com/action/l/20261212/b23aa9/img/01915_100141004.C11.T26C11100141H.jpg"
   },
   {
    "id": "20261212-sanyi-shengxing-facade",
