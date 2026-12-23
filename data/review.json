@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-23T16:56:40+08:00",
+ "updated_at": "2026-12-23T20:56:46+08:00",
  "reviewed": {
   "http://ah.people.com.cn/BIG5/n2/2026/1216/c374164-41780967.html": {
    "decision": "hidden",
@@ -792,6 +792,11 @@
    "reason": "國外",
    "at": "2026-12-11"
   },
+  "https://www.rti.org.tw/news?uid=3&pid=1059165": {
+   "decision": "kept",
+   "item": "20261223-moea-district-results",
+   "at": "2026-12-23"
+  },
   "https://www.setn.com/news/1951630": {
    "decision": "hidden",
    "reason": "國外",
@@ -902,9 +907,19 @@
    "reason": "國外",
    "at": "2026-12-23"
   },
+  "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-ha&isvideo=false&shortvideo=0": {
+   "decision": "hidden",
+   "reason": "國外",
+   "at": "2026-12-23"
+  },
   "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-hant&isvideo=false&shortvideo=0": {
    "decision": "hidden",
    "reason": "國外",
+   "at": "2026-12-23"
+  },
+  "https://www.travel.taipei/zh-tw/event-calendar/details/68558": {
+   "decision": "hidden",
+   "reason": "舊聞",
    "at": "2026-12-23"
   },
   "https://www.travel.taipei/zh-tw/news/details/68500": {
