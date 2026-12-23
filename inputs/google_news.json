@@ -1,17 +1,30 @@
 {
- "fetched_at": "2026-12-23T07:17:18+08:00",
+ "fetched_at": "2026-12-23T09:29:37+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 109,
-  "kept": 47,
-  "resolved": 47,
-  "items": 47,
+  "raw": 113,
+  "kept": 49,
+  "resolved": 49,
+  "items": 48,
   "resolve_this_run": {
-   "online": 7
-  }
+   "online": 4
+  },
+  "dropped_old": [
+   "【台灣百廟】大溪老街赫赫有名的關帝廟 大溪普濟堂（原文日期 2021-02-05）"
+  ]
  },
  "items": [
+  {
+   "title": "城市治理再創佳績！台南深耕文化傳承、提升救護效能、帶動商圈與建設發展",
+   "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRWnpMalVEX053LUt2WjhMcEhqTnVQQzhMaEZZSGZGSC1OT0hJWEd0cDM4T2FwaU94amwyMDJoazJFMms0RUxYcFowQXZ6VDZoLTJrX3BPbVUtQQ?oc=5",
+   "source": "南部最大聲",
+   "source_site": "https://ssno1.net",
+   "published_at": "2026-12-23T07:53+08:00",
+   "query": "商圈",
+   "url": "https://ssno1.net/news_detail.php?NewsID=94463",
+   "resolved": true
+  },
   {
    "title": "澳廣視新聞｜司打口研建地下停車場市民盼增車位帶旺商圈｜",
    "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORG1OY2NaN0NYZUFETFpFUmRSNENPSGdBNEtycHFEWE5xWmtRV183Vk1PbVV5UkpJcnV6TUYyb0FqRWt2b1J5MWVLTmh6dmk3MWdpbkhSZ2Y5OTkta0VPbVl6Y05qT1IwRURfcW1NVUVJUk9DMWlaSWFFZGRGYWpCU01aeVZsWW9PV0hjaEhEcW8tZW11dGliRC1ZT0pyeFRk?oc=5",
@@ -84,12 +97,12 @@
   },
   {
    "title": "樹林美食烤雞 移師屏東西市場 食典招牌又新又亮",
-   "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fREhnU3dPWGRLWG5RU211aEFqRGxDaDczdDJ4THdDc2JtWkNZbzdSajFCMUZnd1VJTC05YlA0UWx1V09Ob1ZESUJiUVBWQ0E3d0RTTGthX2U5MlBtMWlGZTlLWUdYU1dXWXJfLXp3?oc=5",
-   "source": "阿蓮區崗山社區發展協會",
-   "source_site": "https://g10.village.tw",
-   "published_at": "2026-12-22T21:14+08:00",
+   "google_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10Y2FweDIwRnh0YnR4ckJ0OGtuMHhKVG5XM0JYU0lxYXdpY0h4aTJOR3gxMkRNcy1FbDg1NHNtRW83OWhBZjVvZkxKLTd5VTZiY1RzZTRrUFFrUHRXenRTUmlDelVxWktpVHg1THFlYmMxUQ?oc=5",
+   "source": "民安救護車",
+   "source_site": "https://www.229119.com.tw",
+   "published_at": "2026-12-22T21:03+08:00",
    "query": "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業",
-   "url": "https://g10.village.tw/uninews_view.php?new_sn=153945&lang=TS",
+   "url": "https://www.229119.com.tw/uninews_view.php?new_sn=153945&lang=TS",
    "resolved": true
   },
   {
@@ -144,12 +157,12 @@
   },
   {
    "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
-   "google_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTXNEZEVNYUFUSHRLcUh6QllfdXZGbFJLRUY4YkdjRFNHbGZ0ZTRFaFZhTXQxNWJOWkc2YWJPMEZZQ2NJelJwNGRiYkZWcl9ZWFEwOWg1U25selpOdVY5ZFJUekV5SFYyR0F3eWlzNXZCVDQxOE9fN243SHN0ZVptQjZVMG10NzZPM1JsblM5UDY3WU9Fa2c?oc=5",
-   "source": "TDM",
-   "source_site": "https://www2.tdm.com.mo",
-   "published_at": "2026-12-22T16:48+08:00",
+   "google_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2pzWjhEbWVpUzNZMExibjNBbTFrNHE3dnFzOWwtV3VKQWluRVcwZU02cnVPOGotT2FDYnAwcVhoN2xlMXpPX0dsa2g1MWk4clNKUnVCb3kwNzZiM3BGVlBmMEhhMnNrQ0ZmZkoxak9aUm9ER1lXb3JEbmxHdjVsZjdJYldwVzNEd3pTMTRZZVRFdkFIYXFHZ2d4Qi1XVmJ1?oc=5",
+   "source": "澳門廣播電視股份有限公司",
+   "source_site": "https://www.tdm.com.mo",
+   "published_at": "2026-12-22T16:44+08:00",
    "query": "商圈",
-   "url": "https://www2.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-hant&isvideo=false&shortvideo=0",
+   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-&isvideo=false&category=all&shortvideo=0",
    "resolved": true
   },
   {
@@ -313,13 +326,13 @@
    "resolved": true
   },
   {
-   "title": "高雄聖誕生活節首週末湧16萬人潮 商圈市集買氣同步升溫",
-   "google_url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQaGJzVFI5aURZT0J6ckZEeWQ2WVVuSTNiUWNSUmtQZmNfSFg0VWtsQm5ybkgxZFE2Zm81OUJ3UlVyZUk1eHYwN2FjZEZzSzR3UnA4ZVJ0MWIydm83V0Q3UE45aE5tQXk0SEJhdmJja1EtbnFvdU05RVJNYUZhLURRRmF6ajV3dks1ZGFuSUIzR09oNW9OcU9CNXB3alhYMy1XLTlaVnRZUXV1bEJid05UYnRYNHpvbV9yZ3A5Q0lQM0VXNF9aaU1jaU5mdndIN0tRUTFVS3FyY0FEUGp3NWMzdF8tMnJGejFXUi1HSkFsVHhJSnBRWDFkWnBvYzdJcGtJVG9lNEpSUDFJU0lfSGNOSGh0cklKY04yQnpPdTlsekFPa3hIOFlqOUVWR3M1Z05tVmZmanpRYnhvWXJsWWV3WkNyUk4xdldzbmNzQkhpYk1WSlhZc1JqQ3dHRzdZY0tFM1ZaY20xODZfS0hZbDBOclROWVAyRGc?oc=5",
-   "source": "Yahoo新聞",
-   "source_site": "https://tw.news.yahoo.com",
-   "published_at": "2026-12-21T17:01+08:00",
+   "title": "高雄聖誕生活節黃金週 湧逾16萬人潮 串聯商圈市集帶動歲末商機",
+   "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83ckRIeVBIMHpWdDRJTkRoWlR1WTVvZUZzMjFCUk53aXVSaTVBRm1pU3ZXX3gxeGFyekZZX3lSYlpka0libXFoSEZzOWlLb2RZRWFwOA?oc=5",
+   "source": "臺灣導報",
+   "source_site": "https://taiwanreports.com",
+   "published_at": "2026-12-21T17:24+08:00",
    "query": "商圈",
-   "url": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E8%81%96%E8%AA%95%E7%94%9F%E6%B4%BB%E7%AF%80%E9%A6%96%E9%80%B1%E6%9C%AB%E6%B9%A716%E8%90%AC%E4%BA%BA%E6%BD%AE-%E5%95%86%E5%9C%88%E5%B8%82%E9%9B%86%E8%B2%B7%E6%B0%A3%E5%90%8C%E6%AD%A5%E5%8D%87%E6%BA%AB-074904109.html",
+   "url": "https://taiwanreports.com/archives/1034221",
    "resolved": true
   },
   {
@@ -360,6 +373,16 @@
    "published_at": "2026-12-21T16:15+08:00",
    "query": "商圈",
    "url": "https://www.chinatimes.com/realtimenews/20261221003247-260410",
+   "resolved": true
+  },
+  {
+   "title": "高雄聖誕生活節首週末湧16萬人潮 商圈市集買氣同步升溫",
+   "google_url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQaGJzVFI5aURZT0J6ckZEeWQ2WVVuSTNiUWNSUmtQZmNfSFg0VWtsQm5ybkgxZFE2Zm81OUJ3UlVyZUk1eHYwN2FjZEZzSzR3UnA4ZVJ0MWIydm83V0Q3UE45aE5tQXk0SEJhdmJja1EtbnFvdU05RVJNYUZhLURRRmF6ajV3dks1ZGFuSUIzR09oNW9OcU9CNXB3alhYMy1XLTlaVnRZUXV1bEJid05UYnRYNHpvbV9yZ3A5Q0lQM0VXNF9aaU1jaU5mdndIN0tRUTFVS3FyY0FEUGp3NWMzdF8tMnJGejFXUi1HSkFsVHhJSnBRWDFkWnBvYzdJcGtJVG9lNEpSUDFJU0lfSGNOSGh0cklKY04yQnpPdTlsekFPa3hIOFlqOUVWR3M1Z05tVmZmanpRYnhvWXJsWWV3WkNyUk4xdldzbmNzQkhpYk1WSlhZc1JqQ3dHRzdZY0tFM1ZaY20xODZfS0hZbDBOclROWVAyRGc?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-21T15:49+08:00",
+   "query": "商圈",
+   "url": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E8%81%96%E8%AA%95%E7%94%9F%E6%B4%BB%E7%AF%80%E9%A6%96%E9%80%B1%E6%9C%AB%E6%B9%A716%E8%90%AC%E4%BA%BA%E6%BD%AE-%E5%95%86%E5%9C%88%E5%B8%82%E9%9B%86%E8%B2%B7%E6%B0%A3%E5%90%8C%E6%AD%A5%E5%8D%87%E6%BA%AB-074904109.html",
    "resolved": true
   },
   {
@@ -470,16 +493,6 @@
    "published_at": "2026-12-21T11:36+08:00",
    "query": "商圈",
    "url": "https://www.ctee.com.tw/news/20261221700924-430104",
-   "resolved": true
-  },
-  {
-   "title": "台灣燈會在苗栗 串聯8大商圈",
-   "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSl9TaEFJTE43U3NSYm1xaE5MeDJkTklNU3ByaWFsRHBuUGFzdEhxR0YyQUxxdm5welh0N3NMWmZtSHRybGFMUEttTElRRnF3N2g3SndNZTg3UEhOVHNIVzZRZWdiNXF4eGpaVE91b2NiZXdDOWIzRUhFc1VrT1lfemluNlh3bUFv?oc=5",
-   "source": "中國時報- 翻爆",
-   "source_site": "https://reader.turnnewsapp.com",
-   "published_at": "2026-12-21T08:46+08:00",
-   "query": "商圈",
-   "url": "https://reader.turnnewsapp.com/ctl/20261220/b21aa9/q1rmxziwmjyxmjiwx0e5xzq1/share",
    "resolved": true
   }
  ]
