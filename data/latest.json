@@ -1,14 +1,110 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T12:24:04+08:00",
+ "generated_at": "2026-12-24T16:52:12+08:00",
  "items": [
+  {
+   "id": "20261224-sunmoonlake-xmas-traffic",
+   "title": "日月潭耶誕連假交通管制，環潭2線道禁停、2大商圈禁行車輛",
+   "summary": "報導標題指日月潭耶誕連假實施交管，環潭兩線道禁止停車，兩處商圈禁止車輛進入。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-24T16:23:00+08:00",
+   "cities": [
+    "南投縣"
+   ],
+   "districts": [
+    {
+     "name": "日月潭形象商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Newtalk新聞",
+     "url": "https://newtalk.tw/news/view/2026-12-24/1078611",
+     "published_at": "2026-12-24T16:23:00+08:00"
+    },
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/amp/news/Nantou/breakingnews/5682269",
+     "published_at": "2026-12-24T10:21:00+08:00"
+    }
+   ],
+   "image": "https://s.newtalk.tw/album/news/1079/6b2ccbaa9fc69.jpeg"
+  },
+  {
+   "id": "20261224-graniph-wego",
+   "title": "日本潮流品牌graniph進駐信義ATT 4 FUN，WEGO前進中山站",
+   "summary": "報導指日本生活風格品牌graniph台灣二號店進駐台北信義區ATT 4 FUN，WEGO也將在中山站一帶開店。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-24T15:43:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "中山商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "經濟日報",
+     "url": "https://money.udn.com/money/story/5612/9960497",
+     "published_at": "2026-12-24T15:43:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7270/9960497",
+     "published_at": "2026-12-24T15:27:00+08:00"
+    },
+    {
+     "outlet": "udnSTYLE",
+     "url": "https://style.udn.com/style/story/8067/9960497",
+     "published_at": "2026-12-24T15:27:00+08:00"
+    }
+   ],
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/24/35642944.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1050&exp=3600"
+  },
+  {
+   "id": "20261224-niushe-songshan",
+   "title": "乾杯集團牛舌佑介再增2店，進駐南西與松山商圈",
+   "summary": "報導指乾杯集團旗下仙台牛舌定食店牛舌佑介新增2家門市，位於南西與松山商圈，主打390元起炭燒牛舌定食。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-24T14:58:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "松山商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Yahoo股市",
+     "url": "https://tw.stock.yahoo.com/news/%E4%B9%BE%E6%9D%AF-%E7%89%9B%E8%88%8C%E4%BD%91%E4%BB%8B-%E5%86%8D%E5%A2%9E2%E5%BA%97-%E6%8F%92%E6%97%97%E5%8D%97%E8%A5%BF-%E6%9D%BE%E5%B1%B1%E5%95%86%E5%9C%88-065800942.html",
+     "published_at": "2026-12-24T14:58:00+08:00"
+    },
+    {
+     "outlet": "玩咖Playing",
+     "url": "https://playing.ltn.com.tw/article/32794",
+     "published_at": "2026-12-24T13:25:00+08:00"
+    }
+   ],
+   "admin_note": "松山商圈為115年補助名單，新店進駐可作為商圈消費動能參考。",
+   "image": "https://media.zenfs.com/zh-tw/moneydj.tw/d5d53c9644d6b11cf23184b89f57040b.png"
+  },
   {
    "id": "20261224-tainan-excellent-district",
    "title": "臺南4處商圈獲2026全國卓越商圈獎，海安、鹽水獲特色獎項",
    "summary": "臺南市政府表示，海安觀光商圈獲友善環境獎、鹽水商圈獲魅力特色獎，赤嵌朋派與國華友愛新商圈獲選優選商圈。",
    "category": "營運與政策",
    "alert": null,
-   "published_at": "2026-12-24T11:18:00+08:00",
+   "published_at": "2026-12-24T11:40:00+08:00",
    "cities": [
     "台南市"
    ],
@@ -31,6 +127,11 @@
     }
    ],
    "sources": [
+    {
+     "outlet": "台灣好新聞",
+     "url": "https://www.taiwanhot.net/news/1158081/%E5%BE%9E%E5%BA%9C%E5%9F%8E%E8%A1%97%E5%8D%80%E5%88%B0%E7%99%BE%E5%B9%B4%E5%8F%A4%E9%8E%AE+%E8%87%BA%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E",
+     "published_at": "2026-12-24T11:40:00+08:00"
+    },
     {
      "outlet": "蕃新聞",
      "url": "https://n.yam.com/Article/20261224786906",
@@ -83,6 +184,11 @@
      "published_at": "2026-12-24T11:09:00+08:00"
     },
     {
+     "outlet": "富聯網",
+     "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6400984001&PU=0010",
+     "published_at": "2026-12-24T11:01:00+08:00"
+    },
+    {
      "outlet": "經濟日報",
      "url": "https://money.udn.com/money/story/7843/9957864",
      "published_at": "2026-12-23T16:04:00+08:00"
@@ -93,32 +199,7 @@
      "published_at": "2026-12-23T09:02:00+08:00"
     }
    ],
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/23/35638663.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&sl=W&fw=1050&exp=3600"
-  },
-  {
-   "id": "20261224-sunmoonlake-xmas-traffic",
-   "title": "日月潭耶誕連假交通管制，環潭2線道禁停、2大商圈禁行車輛",
-   "summary": "報導標題指日月潭耶誕連假實施交管，環潭兩線道禁止停車，兩處商圈禁止車輛進入。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-24T10:21:00+08:00",
-   "cities": [
-    "南投縣"
-   ],
-   "districts": [
-    {
-     "name": "日月潭形象商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/amp/news/Nantou/breakingnews/5682269",
-     "published_at": "2026-12-24T10:21:00+08:00"
-    }
-   ],
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/24/5682269_1_1.jpg"
+   "image": "https://ww2.money-link.com.tw/images/news/4/2.jpg"
   },
   {
    "id": "20261223-kaohsiung-seafood-district",
@@ -402,7 +483,8 @@
      "url": "https://www.cardu.com.tw/mpay/detail.php?67403",
      "published_at": "2026-12-23T15:28:00+08:00"
     }
-   ]
+   ],
+   "image": "https://imgcloud.cardu.com.tw/201910/20261222/Cardu_6b2a90e02f0de.jpg"
   },
   {
    "id": "20261222-tainan-district-awards",
@@ -588,6 +670,26 @@
     }
    ],
    "image": "https://s.yimg.com/cv/apiv2/twnews/article-bts/super-app.png"
+  },
+  {
+   "id": "20261222-chiayi-shopping-festival",
+   "title": "嘉義縣商圈聯合購物節創8億元消費，串聯19商圈",
+   "summary": "報導指115年嘉義縣商圈聯合購物節舉行大獎領獎記者會，串聯19處商圈，消費金額達8億元。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-22T18:19:00+08:00",
+   "cities": [
+    "嘉義縣"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "新頭條",
+     "url": "https://www.thehubnews.net/archives/698340",
+     "published_at": "2026-12-22T18:19:00+08:00"
+    }
+   ],
+   "image": "https://www.thehubnews.net/wp-content/uploads/2026/12/de9f5cf38250cbef8b122e93b56c926b.jpg"
   },
   {
    "id": "20261222-fuzhong-aguo-noodle",
@@ -1458,6 +1560,11 @@
      "outlet": "墨新聞",
      "url": "https://more-news.tw/796071/",
      "published_at": "2026-12-18T08:00:00+08:00"
+    },
+    {
+     "outlet": "Yahoo奇摩新聞",
+     "url": "https://tw.news.yahoo.com/%E6%9D%BF%E6%96%B0%E5%95%86%E5%9C%88%E6%96%B0%E5%9C%B0%E6%A8%99-%E6%9D%BF%E6%A9%8B%E6%9C%80%E5%A4%A7%E6%8D%B7%E9%81%8B%E9%96%8B%E7%99%BC%E6%A1%88%E9%96%8B%E5%B7%A5-%E4%BE%AF%E5%8F%8B%E5%AE%9C-%E6%96%B0%E5%8C%97%E8%BB%8C%E9%81%93%E7%B6%93%E6%BF%9F%E7%99%BC%E5%B1%95-%E5%B8%B6%E5%8B%95%E5%95%86%E6%A5%AD%E5%8B%95%E8%83%BD-010001256.html",
+     "published_at": "2026-12-18T00:59:00+08:00"
     },
     {
      "outlet": "警政時報",
@@ -3556,52 +3663,6 @@
     }
    ],
    "image": "https://ia.marieclaire.com.tw/assets/mc/202612/6B1A78B4994421796896948.jpeg"
-  },
-  {
-   "id": "20261210-eastdistrict-cafe-close",
-   "title": "東區老店咖啡弄敦化店歇業，報導指東區商圈空置店面增加",
-   "summary": "開業約17年的咖啡弄敦化店告別台北東區，引發網友討論東區名店撤出、空置店面增加的現況。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-10T15:30:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "東區商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "東區商圈為115年補助名單，報導指店家撤出、空置店面增加，可留意商圈營運狀況。",
-   "sources": [
-    {
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/lifestyle/11187791",
-     "published_at": "2026-12-10T15:30:00+08:00"
-    }
-   ],
-   "image": "https://images.storm.mg/cloud/14acc124d23fd352096390947b4b6cd46293aa4e.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F247480%2F20170404-031147_U6571_M264942_a5f0.JPG&g=sm&h=900&resize=fill&w=1600&format=jpg"
-  },
-  {
-   "id": "20261210-fenqihu-oldstreet-crowd",
-   "title": "奮起湖老街平日人潮多，網友排隊約100分鐘買檜木甜甜圈",
-   "summary": "報導指嘉義阿里山奮起湖老街平日也有大量遊客，有網友排隊約100分鐘才買到知名檜木甜甜圈。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-10T14:14:00+08:00",
-   "cities": [
-    "嘉義縣"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/realtimenews/20261210003079-260405",
-     "published_at": "2026-12-10T14:14:00+08:00"
-    }
-   ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-10/1600/20261210003090_20261210140711.jpg"
   }
  ],
  "discussions": []
