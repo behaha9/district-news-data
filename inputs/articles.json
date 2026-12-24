@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T20:50:32+08:00",
+ "fetched_at": "2026-12-24T22:58:07+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-24T20:50+08:00",
@@ -14879,7 +14879,7 @@
    "date_hint_from": null
   },
   "https://pronews.tw/2026/12/24/346105/": {
-   "checked_at": "2026-12-24T12:17+08:00",
+   "checked_at": "2026-12-24T22:58+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -16860,14 +16860,40 @@
    "date_hint_from": "原文時間"
   },
   "https://udn.com/news/story/7266/9929876": {
-   "checked_at": "2026-12-24T16:50+08:00",
-   "status": "error",
-   "error": "The read operation timed out"
+   "checked_at": "2026-12-24T22:58+08:00",
+   "status": 200,
+   "published_at": "2026-12-09T15:52+08:00",
+   "site_name": "聯合新聞網",
+   "description": "因應近期攤商及餐飲業者反映食用油品價格持續上漲一事，法務部為防堵不肖廠商趁機囤積食用油品、製品或哄抬價格，由常務次長馮成召集跨部會「物價聯合稽查小組」會議研商後，今執行聯合稽查行動，穩定食用油品市場供需。",
+   "cities": {
+    "台中市": 4,
+    "桃園市": 2,
+    "台北市": 1,
+    "高雄市": 1,
+    "基隆市": 1
+   },
+   "districts": [],
+   "body_chars": 2266,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35596318.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-09",
+   "date_hint_from": "原文時間"
   },
   "https://www.taichung.gov.tw/3409455/post": {
-   "checked_at": "2026-12-24T16:50+08:00",
-   "status": "error",
-   "error": "The read operation timed out"
+   "checked_at": "2026-12-24T22:58+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "臺中市政府全球資訊網",
+   "description": "中市府解沙拉油缺口！協調擴產、促進口、加強稽查　嚴格把關合格油品重新上架",
+   "cities": {
+    "台中市": 3
+   },
+   "districts": [],
+   "body_chars": 1207,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
   },
   "https://www.taisounds.com/news/content/70/316433": {
    "checked_at": "2026-12-24T20:50+08:00",
@@ -17896,6 +17922,161 @@
    "checked_at": "2026-12-24T20:50+08:00",
    "status": "error",
    "error": "The read operation timed out"
+  },
+  "https://www.chinatimes.com/realtimenews/20261224004070-260410": {
+   "checked_at": "2026-12-24T22:58+08:00",
+   "status": 200,
+   "published_at": "2026-12-24T17:00+08:00",
+   "site_name": "中時新聞網",
+   "description": "連鎖餐飲集團乾杯(1269)旗下仙台牛舌定食品牌「牛舌佑介」於2025年底開出統一時代百貨首店後市場反應良好，集團正式啟動展店計畫，今（24）日進駐新光三越台北南西店，2027年1月8日再拓展松山CITYLINK店，將全台據點",
+   "cities": {
+    "台北市": 4
+   },
+   "districts": [
+    "赤峰街商圈（台北市）",
+    "松山商圈（台北市）"
+   ],
+   "body_chars": 791,
+   "image": null,
+   "image_checked": true,
+   "date_hint": "2026-12-24",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E5%BE%9E%E5%8C%97%E5%8F%B0%E4%B8%AD%E5%95%86%E5%9C%88%E5%88%B0%E5%8F%B0%E5%8C%97%E7%A7%91%E6%8A%80%E9%87%8D%E9%8E%AE-%E5%8F%B0%E7%81%A3%E9%A6%AC%E8%87%AA%E9%81%94%E6%B7%B1%E5%8C%96%E9%83%BD%E6%9C%83-145323636.html": {
+   "checked_at": "2026-12-24T22:58+08:00",
+   "status": 200,
+   "published_at": "2026-12-24T22:53+08:00",
+   "site_name": "Yahoo News",
+   "description": "【記者卓羽榛臺北報導】全台首座導入新世代據點設計語彙 MAZDA 內湖展示暨服務中心正式啟用以深獲市場肯定的 ALL-NEW MAZDA CX-5 領銜，台灣馬自達於 2026 年同步精進旗下主力車...",
+   "cities": {
+    "台北市": 7,
+    "台南市": 5,
+    "新北市": 3,
+    "台中市": 3,
+    "嘉義市": 3
+   },
+   "districts": [],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/zh-tw/idn.com.tw/a99be678359ed4882e5707b4e3f8bc90.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-24",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cdns.com.tw/articles/1510586": {
+   "checked_at": "2026-12-24T22:58+08:00",
+   "status": 200,
+   "published_at": "2026-12-24T17:30+08:00",
+   "site_name": "中華新聞雲 / China Daily News",
+   "description": "記者蔡琇惠／新北報導 行憲紀念日及明年元旦連續假期，新北市路邊停車格平日收費路段暫停收費，觀光及商圈區域假日收費停車格，維持收費，以提升停車格周轉率。 交通局停車營運科科長王昶閔表示，一一五年十二月二十五日(五)至二十七日(日)是行憲紀念日連續假期，緊接著一一六年一月一日（五）至一月三日(日)是元旦連續假期，全市路邊停",
+   "cities": {
+    "新北市": 8
+   },
+   "districts": [],
+   "body_chars": 527,
+   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2024/11/23011305/%E4%B8%AD%E8%8F%AF%E6%96%B0%E8%81%9E%E9%9B%B2%E5%88%8A%E9%A0%AD-600x264-1.png",
+   "image_checked": true,
+   "date_hint": "2026-12-24",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.pts.org.tw/article/841518": {
+   "checked_at": "2026-12-24T22:58+08:00",
+   "status": 200,
+   "published_at": "2026-12-24T20:40+08:00",
+   "site_name": "公視新聞 PNN",
+   "description": "美國民眾在風雪中迎接平安夜，只是接連來襲的冬季風暴打亂許多人的返鄉過節行程。全美超過9000架次航班取消或延誤，中西部大雪造成多條公路封閉，光是明尼蘇達州就發生近200起車禍。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 803,
+   "image": "https://news-data.pts.org.tw/media/305954/conversions/L42DF7VjgOuNkjJmk2ftzkTfWZ8QtQiNYy4ZyChT-og_jpg.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-24",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/society/breakingnews/5682654": {
+   "checked_at": "2026-12-24T22:58+08:00",
+   "status": 200,
+   "published_at": "2026-12-24T14:37+08:00",
+   "site_name": "自由時報電子報",
+   "description": "台61線彰化芳苑路段今（24）日清晨發生一起翻覆事故。警方初步調查，一個輪胎掉落於車道上，導致後方轎車及大貨車閃避不及先後撞擊，大貨車因此翻覆，後方聯結車再撞上翻覆的大貨車，造成3車受損、2名駕駛受傷送醫，所幸意識均清楚，經檢測各車駕駛皆無酒精反應。警方調查，車禍發生於南下路段197.4公里處，現場出現掉落輪胎，轎車駕",
+   "cities": {
+    "彰化縣": 2
+   },
+   "districts": [],
+   "body_chars": 643,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/24/5682654_1_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-24",
+   "date_hint_from": "原文時間"
+  },
+  "https://ent.ltn.com.tw/news/breakingnews/5683194": {
+   "checked_at": "2026-12-24T22:58+08:00",
+   "status": 200,
+   "published_at": "2026-12-24T22:07+08:00",
+   "site_name": "自由時報電子報",
+   "description": "Little Glee Monster期待與歌迷見面。（寬宏藝術提供）〔記者廖俐惠／台北報導〕日本人氣美聲女團Little Glee Monster原本將在今年夏天來台開唱，卻因為颱風攪局，經過努力協調之後，演出延期至2027年3月13日於Legacy Taipei舉行。Little Glee Mo",
+   "cities": {
+    "台北市": 2
+   },
+   "districts": [],
+   "body_chars": 644,
+   "image": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/24/5683194_2.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-24",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/life/breakingnews/5682670": {
+   "checked_at": "2026-12-24T22:58+08:00",
+   "status": 200,
+   "published_at": "2026-12-24T14:36+08:00",
+   "site_name": "自由時報電子報",
+   "description": "台中市1名69歲女子是慢性B肝帶原者，自覺健康未定期追蹤，某天突然急性發作送醫，台中榮總今天表示，由於患者肝功能嚴重受損，幸運獲大愛捐肝，完成移植手術後已康復。台中榮總說明，患者今年初元宵賞花燈返家後身體不適、頻跑廁所，至診所治療泌尿道感染未果，再抽血檢查驚見肝臟發炎指數及膽紅素均明顯升高，緊急轉往中榮，經檢查發現已是",
+   "cities": {
+    "台中市": 6
+   },
+   "districts": [],
+   "body_chars": 1049,
+   "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+   "image_checked": true,
+   "date_hint": "2026-12-24",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.nownews.com/news/6903472": {
+   "checked_at": "2026-12-24T22:58+08:00",
+   "status": 200,
+   "published_at": "2026-12-24T17:50+08:00",
+   "site_name": "NOWnews今日新聞",
+   "description": "高雄市地政局今（24）日公布，116年公告土地現值平均調幅為0.79％，整體呈現小幅上漲。其中，最高地價區段仍由高雄大遠百蟬聯，已連續14年坐穩高雄地王，每平方公尺公...",
+   "cities": {
+    "高雄市": 5,
+    "彰化縣": 1
+   },
+   "districts": [],
+   "body_chars": 678,
+   "image": "https://media.nownews.com/nn_media/thumbnail/2018/12/1545125398-c2c15e500706f5ee5cf28eb2827de7ee-1200x900.jpg?unShow=true",
+   "image_checked": true,
+   "date_hint": "2026-12-24",
+   "date_hint_from": "原文時間"
+  },
+  "https://g9.village.tw/uninews_view.php?new_sn=153945&lang=TS": {
+   "checked_at": "2026-12-24T22:58+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "玉庫社區發展協會",
+   "cities": {
+    "屏東縣": 5
+   },
+   "districts": [],
+   "body_chars": 1082,
+   "image": "https://uploads.posu.tw/20/2048/1797943376_2.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.7car.tw/articles/read/118874": {
+   "checked_at": "2026-12-24T22:58+08:00",
+   "status": "error",
+   "error": "<urlopen error timed out>"
   }
  }
 }
