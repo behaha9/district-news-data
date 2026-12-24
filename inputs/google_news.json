@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-24T16:50:27+08:00",
+ "fetched_at": "2026-12-24T20:50:21+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 181,
-  "kept": 85,
-  "resolved": 85,
-  "items": 83,
+  "raw": 198,
+  "kept": 90,
+  "resolved": 90,
+  "items": 88,
   "resolve_this_run": {
-   "online": 17
+   "online": 12
   },
   "dropped_old": [
    "台北商圈空置率走低！劉佩真：遠東Garden City將考驗東區消費力（原文日期 2026-10-14）",
@@ -17,13 +17,103 @@
  },
  "items": [
   {
+   "title": "從北台中商圈到台北科技重鎮 台灣馬自達深化都會",
+   "google_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRkNKaW1iN0tuTzhvTGVpMEtBd2hhd0plRUhHc05Eb1Izanc3U1hsRGFoZEpaWng0N2lkZXkySW82VnFqY09xUEdwcGUxejBtMWE2MkZKQ3lfTkltekZYaWtsU00xQ0lIWVBKVGMtLWV1WE9FaWhOa3hsN3ZVNXh1NUFteUg5UQ?oc=5",
+   "source": "PChome Online 新聞",
+   "source_site": "https://news.pchome.com.tw",
+   "published_at": "2026-12-24T20:15+08:00",
+   "query": "商圈",
+   "url": "https://news.pchome.com.tw/finance/idn/20261224/index-79812400375451224003.html",
+   "resolved": true
+  },
+  {
+   "title": "台南安平「多蚵仔料理」 靠海優勢養出老街特色- 地方",
+   "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtQjN3M1VMbVc5VEZUbENpZ2JFQzc4TTdaLXBaRVNiemJQb2lNdWUwWnd5VWJ4amRENUppNnJTRUg3RGtNUzg4UGtCNXNlYXlSOHhZbkZnVnZfQzdsM1pPNjlyTGFKdjJ3SUpmdTlR?oc=5",
+   "source": "華視新聞網",
+   "source_site": "https://news.cts.com.tw",
+   "published_at": "2026-12-24T19:05+08:00",
+   "query": "老街",
+   "url": "https://news.cts.com.tw/cts/local/202612/202612243115643.html",
+   "resolved": true
+  },
+  {
+   "title": "把國際畫廊帶進西螺老街，謝金河女兒謝盈盈將接雲林文觀處長",
+   "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LM1hic0VLUlhqRF9fNW1HQldYUnRiSjItZzI2QjdxWVJEaWs3T25STnc0TTVKdlc0NXFpOUVza3VnRWktM1RyaHFkcE95Zw?oc=5",
+   "source": "遠見雜誌",
+   "source_site": "https://www.gvm.com.tw",
+   "published_at": "2026-12-24T18:31+08:00",
+   "query": "老街",
+   "url": "https://www.gvm.com.tw/article/135277",
+   "resolved": true
+  },
+  {
+   "title": "南市四處商圈榮獲經濟部全國卓越商圈獎 展現商圈豐富樣貌與城市商業魅力",
+   "google_url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxPQS1zc1ZPdkgtM2dGSmNSUERlOWliN2ExaGlsZndEbzNJc1ljTEVYa2VHZmhETDBieGotS3MzNUtxUmVMMG1DOVFhRFY3TFNXZ0Iwd0p4b2c5NkJwNUFmZEtFMS1laVBvNTdvN0lmZFBWM2dLellfLUZfNmhWSVlnZm9mY2F5ZkQxYWJJcWpJOXR3UGNCUDVMWDNQSjdvRWRKTWFuR0FGMW5nUE1KeVdMQ3drdVJDcnpEalZDRGJSMzRfbWdvSXVxa3NNbnNVcWhiNE02T2dLbC1xQ29QTF90UVMzN0x4dTRjajBUbDQxX19KbzhlWGxvODJzZXJZZ2Qtb0RxMTF5ODQ2SlZ4ZW05aHc3NFgtNUVoeGdBSTVTLW1ObkhLYjA0QVlRV1RFcXZLckpCM3kxdXZPZkVkeVJrRFluU3pPYU9uUFgzb3o2a0hRZmp1X0RJeEZSLUxGTzJCYjBmcnl0Y1NnRmtWZWtuVWF0SzdUOG9IUUVoU05OQzFOelRMbjlkX1ppcFREazdackFPcG5vREZDNFAxSGphRHdtejN3MXZHUFBlT2o2ZEVSVFdzMnJYM185eTRRSkxIV19FV0EwUGs0eUlnMkxaOW0wQlRYdjRoQWtRSURHQlY?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-24T18:20+08:00",
+   "query": "商圈",
+   "url": "https://tw.news.yahoo.com/%E5%8D%97%E5%B8%82%E5%9B%9B%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E7%B6%93%E6%BF%9F%E9%83%A8%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E-%E5%B1%95%E7%8F%BE%E5%95%86%E5%9C%88%E8%B1%90%E5%AF%8C%E6%A8%A3%E8%B2%8C%E8%88%87%E5%9F%8E%E5%B8%82%E5%95%86%E6%A5%AD%E9%AD%85%E5%8A%9B-102015948.html",
+   "resolved": true
+  },
+  {
+   "title": "首店月銷近萬份！人氣仙台牛舌定食「牛舌佑介」連開2店 插旗南 西、松山商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kVWdHT1NuTEw3WUhUVU1QSWRRSW53UENwOFNXajZCOXVjenZld05JcTJTZDFINC1TYkE2ZWNENW9OWGdNa1lfNzVUajJ1NmJsSks1aHhTcVNvenZOQUdJMA?oc=5",
+   "source": "民視新聞網",
+   "source_site": "https://www.ftvnews.com.tw",
+   "published_at": "2026-12-24T17:54+08:00",
+   "query": "商圈",
+   "url": "https://www.ftvnews.com.tw/news/detail/2026C24W0552",
+   "resolved": true
+  },
+  {
+   "title": "高雄大遠百蟬聯地王14年！巨蛋商圈緊追在後",
+   "google_url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQXzZvQ2hLcHBpVnBoNExDV1I2U2YtZWExSUh3LW5tM0NQZk1XdnM0enNNNGZxVE9kdHRTMnBhNHBhNURybUZhVllPYkFWOUtCcU5PNEViVmZLbHlYODFFaVl2ZFZmTUhyclZnbF9lRktVaEwyQkRSUTFIQVEtSGpGYkxESnBHQ05VTzc4WFFQV0xuaW9DajRtUjFDcTU5SFp2MWNqZmZCRThERTl4Z0F0WkZGc3NxZzVaTkNiV3lLTE85eVdUWC1pdzVyUDhndWJyeUt1UTdPOUlSWGUzSkpqaGd5VWlqUmJrUjY4YWY2ck9GNkk0M3VNN181SEQtUWJrcDFDT2FsckI0RHFYYUlWOFhid0NDU2c3cURLU2lWRmZXUTFUb3ZKZXJWV1dFbVk?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-24T17:50+08:00",
+   "query": "商圈",
+   "url": "https://tw.news.yahoo.com/%E9%AB%98%E9%9B%84%E5%A4%A7%E9%81%A0%E7%99%BE%E8%9F%AC%E8%81%AF%E5%9C%B0%E7%8E%8B14%E5%B9%B4-%E5%B7%A8%E8%9B%8B%E5%95%86%E5%9C%88%E7%B7%8A%E8%BF%BD%E5%9C%A8%E5%BE%8C-095022772.html",
+   "resolved": true
+  },
+  {
+   "title": "走河岸不走老街！「淡海輕軌二期」進入評選　新北拚開工後4年內完工",
+   "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tSThYeHJYWDRPQi1DMl9KcFVhQnlBaHVEMHhDLUNIemFETW5KcW01eEFwUHJmTTA1LVZRTmMxb05xR1JaX3h0SdIBTEFVX3lxTE1zOHdLajFnMnVfUVlJZGFwMV80OVRFSTY5NDNwSHJxOHd4NDBZNll2US1obWVuM3htUUg1d3Z3UkI0b3RpV0VaWGoxOXg?oc=5",
+   "source": "三立新聞",
+   "source_site": "https://www.setn.com",
+   "published_at": "2026-12-24T17:18+08:00",
+   "query": "老街",
+   "url": "https://www.setn.com/news/1961125",
+   "resolved": true
+  },
+  {
+   "title": "地價差縮至每坪8.2萬！高雄大遠百穩坐地王 巨蛋商圈博愛二路緊追在後",
+   "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd1Rla3hzQy0ycXVndFJEaGxCalhUbVVzMVdQWXFvcExxbmc4b1Z5MS1vclBVWGw0eVJwNDlOSmNQVWFuWjNIVzEyQUdySWlyRkx6T09yLXpuOTBEeW1TVUVleW41YjhKckloSDZTSnJHT25nZjFoazIxRFVidzFBSE9nUnZTWEp1YlBYUXBXbXJnRWtRZzREaU1R?oc=5",
+   "source": "富比士地產王",
+   "source_site": "https://www.fbs168.com",
+   "published_at": "2026-12-24T17:04+08:00",
+   "query": "商圈",
+   "url": "https://www.fbs168.com/news/11502-kaohsiung-far-eastern-department-store-retains-land-value-ti",
+   "resolved": true
+  },
+  {
    "title": "【中捷藍線139億首標決標！市政府站將成台中「忠孝復興」 分享】\n\n台中捷運藍線再傳進展！\n地下段首件工程以約139億元決標，\n全長24.78公里、規劃20座車站，\n力拚2034年通車。\n\n其中，市政府站將串聯藍綠雙捷，\n加上地下商店街規劃，\n可望帶動七期商圈與周邊商辦發展。\n\n隨著雙捷交會效應逐漸受到關注，\n市中心成熟機能與交通優勢更顯重要，\n位於西屯區的預售案「育堂序麗」，\n累計實價登錄已突破63筆，\n也成為市場觀察雙捷生活圈的指標個案。\n\n建築代銷：海悅機構-海悅地產開發股份有限公司\n\n#台中捷運 #捷運藍線 #市政府站 #雙捷交會 #七期商圈 #西屯區 #育堂序麗 #台中房市 #軌道經濟",
-   "google_url": "https://news.google.com/rss/articles/CBMiyAZBVV95cUxNOXJkNnFxOFRyOWtFVUpWU1pFVDN3anN5T3BEQkFLblh3Mk9JTExCYndfWTh4eXFwc1pIOEFlZWtTNUM2OEg3UHo0N01JNFNkTU1lRkFFdTM5ZUZvRnVlN2hoOFdqRl9DYnRlejUyc1BTUjJ4enZfTmEyVlZxZGloc3prRUVXTDI0Y2RLSlhlV1ExSFhxVVhLdldWcF9mLTB1MEFzRm90bUg2NVRaYlVjbzQ4dVQ5Nm5mcVRQSGdIcUpheFpJbVhNSEtsZHZNanNYd09DMWZSRksxNmF6bERYMFp4SDdxa2d2S2xTdnRtNWFQTmVKSXVNbm8zZkI5YmZWWjRDZDV6dzd1QXNzd1JHQmFfMWVOTEptZ2hER0Fhbk5HX0NPbnNEV196MndHWEhsT2hUQzcxQmh0S0dSdmFMWHo5LVpBZk1PMFU2a0hUZy1SbUlWRlRIeDV2NnVwZTZxWWFwckUzT0U0eHc3enlZVHlabXdPX0hFUmJ4c1FvWmYtNHhObEV0YUs5cEtEdWNGNHhIZG1nUWI0eF80MDVFQ3pCTUZvV0xCTm54a1JJLTl2aHJCX04tdEJ0cTJaeGxkS2QwY1dJSWpxeG1PVWIza1J0QVlFYWxvSndVUW1BU0w5R3ZHeHNNSVdRUHUzd1FaZlhWYndzYlR2TFJING1vSHgycktuYWN2OUJMMTB5ZDdfUy1Ob2lwNkRCSHJVVXpzY0cxT29ySFZOWTlOd1F4NTNQZUxvTk1nMEpoYUtHUGlMRkVtaS1XTmdaUEdjczNXZFhMYU5nMHhXQWxhWWVScTJYeHZRMjNmdlVsdjZmNjRoRDFPZi0wakZrRWtmcmFmZ0RMT0hOWVJZV3NpVlI5dkpqWC14Um9ORGxHY3JwaTJieHJkX2ZVN3dZSXB4OTFSRkpiNi1mMXVMM3BDb1d5TUtEWWVlSkhTaFJ4QUYyc2o5aVBYOUEwQkJReW1qSDc5MUlhYjhoY2VmOWx3Q25pejZVWjU0UEk5NXJ6Vkh0VFlkM0VvcHVkWTNCRFVYNjJNcDIwYlo5T0lUZzBPT25Gakk5MUg0amZJS1Ffc2lHb2FVUFphQjdJeWVlZGVnU3JFWVlwM0NKUm8?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMi8wZBVV95cUxNOW43U0lqWEtScHFLR0xGMUdkaEVFTGNydDh1WGE4NUE2SlNpSmdOUTE2Sk1DSDBEZzI3cXJTdzREWWk3MEx1aXQ2dDZDbHNoWldvRUdhdE91WGRpTTVqdk9uYUt6Z3g4SXlaZ0FZZ1BDTHA1SWJIZVBhdG5VYWFWSzYxZEppak9EbXVGelo1MThfVVdqOThqcVIyaWdIUlpldFFUb2pIQXhlTHJtWGJLSjB5R1d0dnJEaXJvSER3ZzJRUlRDdWY3el9Pc2piQlZQRGtPVTFJTHZSSWlJVWRSdVJvZ3lNNmpnS2JJU1QwMFhYUU81OUNyc1RCalJrZ2FJblhWVUQ4aENhWFdidjVHN3BBXzFkMFRabzg1MjlQbTJwRXFWTHN6SDg3czQ4Y3lKdzNDSWNjUWoyRUtYX01GWl8yQ0NtNE80S1l0YXdIZTJJQWtwYzZTNi1LNEpJWDBLTkVzb2NTRVZBaThTNkhveVY4WWJnRG40bFBEZ3g0MW05ek5IWGdwOW5RRF9uZTRvdjNQTXhXcWVQRWRKdGdKcDUxQ3JMRlVrR0djYWFWZDBpVkRSMkdydnpXbno3WGFLcFo2TlQ1TENPOEl4aFhZRF9wVW9fdk9zRUZUak5fVmxrdVdXRGJ2SkdPODYybEpabmNrcWRRY3BkUnZWald2LWFjODFaY2JUYlByTnBZV0pOOXpNUnFKam90QTBlMlJsYUh0Qm9VRGRYUmdrZWZVSmpPeTZMOGpibzBlWE5yWHl2OF95djh3bUltM0lsT1VobGFvSlpuZDI5eGRzcWFPVnJBb1BoLWNMblRCMFNxa1B5eFhhWWRWSVZFWGFoeFNFUW81bGU1V1FFcllTZGdpMnV6UnJyUmgwUjk0aGRnNEdRcUFyd3JtbE1fcGR6N1R1cjNLdHF6RE1fZkhPbTZjMUI4ZzJSLXFtQmtxV3pfZnM3RDNacHFXbU02VldNdVNxYXBoRmFUeXBKSlhBdkYzV2E4ZzR6bENjaC1GdmN5OXo5NFAzMWczRXlZQm9rdlFuNDA1c2FRX0xVX2NHWUo1ZzViYk5nVzkxN1UyNlI4aU5SZTBWUVdwUFBPUWxDVGxTTmNxZTItZWFQWkhyMHBNc1duY0JtQ191RWdZd2pvTnVVRXJ0OGc3Z0Y4YU1Cd0NxWGZ3?oc=5",
    "source": "Facebook",
    "source_site": "https://www.facebook.com",
    "published_at": "2026-12-24T16:45+08:00",
    "query": "商圈",
-   "url": "https://www.facebook.com/ETtoday/posts/%E4%B8%AD%E6%8D%B7%E8%97%8D%E7%B7%9A139%E5%84%84%E9%A6%96%E6%A8%99%E6%B1%BA%E6%A8%99%E5%B8%82%E6%94%BF%E5%BA%9C%E7%AB%99%E5%B0%87%E6%88%90%E5%8F%B0%E4%B8%AD%E5%BF%A0%E5%AD%9D%E5%BE%A9%E8%88%88-%E5%88%86%E4%BA%AB-%E5%8F%B0%E4%B8%AD%E6%8D%B7%E9%81%8B%E8%97%8D%E7%B7%9A%E5%86%8D%E5%82%B3%E9%80%B2%E5%B1%95-%E5%9C%B0%E4%B8%8B%E6%AE%B5%E9%A6%96%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%BB%A5%E7%B4%84139%E5%84%84%E5%85%83%E6%B1%BA%E6%A8%99-%E5%85%A8%E9%95%B72478%E5%85%AC%E9%87%8C%E8%A6%8F%E5%8A%8320%E5%BA%A7%E8%BB%8A%E7%AB%99-%E5%8A%9B%E6%8B%9A2034%E5%B9%B4%E9%80%9A/1684717573687321/",
+   "url": "https://www.facebook.com/ETtoday/posts/%E4%B8%AD%E6%8D%B7%E8%97%8D%E7%B7%9A139%E5%84%84%E9%A6%96%E6%A8%99%E6%B1%BA%E6%A8%99%E5%B8%82%E6%94%BF%E5%BA%9C%E7%AB%99%E5%B0%87%E6%88%90%E5%8F%B0%E4%B8%AD%E5%BF%A0%E5%AD%9D%E5%BE%A9%E8%88%88-%E5%88%86%E4%BA%AB%E5%8F%B0%E4%B8%AD%E6%8D%B7%E9%81%8B%E8%97%8D%E7%B7%9A%E5%86%8D%E5%82%B3%E9%80%B2%E5%B1%95%E5%9C%B0%E4%B8%8B%E6%AE%B5%E9%A6%96%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%BB%A5%E7%B4%84139%E5%84%84%E5%85%83%E6%B1%BA%E6%A8%99%E5%85%A8%E9%95%B72478%E5%85%AC%E9%87%8C%E8%A6%8F%E5%8A%8320%E5%BA%A7%E8%BB%8A%E7%AB%99%E5%8A%9B%E6%8B%9A2034%E5%B9%B4%E9%80%9A%E8%BB%8A%E5%85%B6%E4%B8%AD%E5%B8%82/1684717573687321/",
+   "resolved": true
+  },
+  {
+   "title": "高雄地王14年不換人！大遠百每坪195萬奪冠巨蛋商圈居次- 生活",
+   "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81VXhhVnBoY1BYVHJhYTVsVUszMjlhWEJ3THZrQ0JnUHpIVFdLUHFzUVhlNWowZUxfLXAwSXZOMEl2b2djLXMtdURaeDFZeDNNMkFTVWhEeXdkelcxd2lZ?oc=5",
+   "source": "工商時報",
+   "source_site": "https://www.ctee.com.tw",
+   "published_at": "2026-12-24T16:45+08:00",
+   "query": "商圈",
+   "url": "https://www.ctee.com.tw/news/20261224701964-431401",
    "resolved": true
   },
   {
@@ -38,12 +128,12 @@
   },
   {
    "title": "日月潭連假交管！環潭公路2線道禁停 2大商圈改行人徒步區",
-   "google_url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQMHRmcWx1b1ZXQ0JQYjdvT2tib1MtOTdjcmlVMW1rYjlLbk1CTFNzSm5ncnplNWFDSU9DeUNkWDMxVXdITWFvTnVPbnFURGYtdnB3VGMxVnJxd0o1SFIxZGxienJkd3ZabE5wTEQ2UnVYblpwdXJXbmNoZ1Y5bHR2QndhcTRxX1hYanJDemdqWnQzcXZZUjAwTnprSEZ4aTRJVTRDejdvQmJKc1hUc1NDOGJDZHAxdUpaNGtCRnltUEc1T01TYlJreW8tM2hJYlplbTVyM3RPYjQ0MFMwX0x3cHpmbHhHb0VWS2xOTWRSMmktRXdkQldYSE9HZXgzS0NFbEhYVnpmLUxSNWY0dTNrNFptbWxTWTlGZlpKR1RfZGgtblhMdTY0TzFTclRtS3VoT21HaHA0LVRSbFh4V1NDWnU3UTV5dTJiU0tXM2laQ0NiZ19QbURFVk1lVkJQUndZbkhPbVhQQkVlYWhYMVVsQXluWTdyR3E0?oc=5",
-   "source": "Yahoo新聞",
-   "source_site": "https://tw.news.yahoo.com",
+   "google_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PTHpNTk52Z19YSFk2QXFaaVAwQ0kwRmtJMXJvZ2NRUHQ3OWhVc2pQZk1qLS1HdEVLd3RNRjV6aE02dFJRczdOc1o0aElacDllRHF6NWl0a1pETGc?oc=5",
+   "source": "Newtalk新聞",
+   "source_site": "https://newtalk.tw",
    "published_at": "2026-12-24T16:23+08:00",
    "query": "商圈",
-   "url": "https://tw.news.yahoo.com/%E6%97%A5%E6%9C%88%E6%BD%AD%E9%80%A3%E5%81%87%E4%BA%A4%E7%AE%A1-%E7%92%B0%E6%BD%AD%E5%85%AC%E8%B7%AF2%E7%B7%9A%E9%81%93%E7%A6%81%E5%81%9C-2%E5%A4%A7%E5%95%86%E5%9C%88%E6%94%B9%E8%A1%8C%E4%BA%BA%E5%BE%92%E6%AD%A5%E5%8D%80-082306727.html",
+   "url": "https://newtalk.tw/news/view/2026-12-24/1078611",
    "resolved": true
   },
   {
@@ -268,12 +358,12 @@
   },
   {
    "title": "實現「出關即入商圈」 譚鎮國：帶旺口岸經濟",
-   "google_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOS0ItTFpuT1IwVkZpMWdzREFDeWlyMHhqU1JINFlweUdyZTNtOENFTzJvSkd5S20zYWtKOGNzcDJoRXhJVWF4UGNOMXoxUDhNcmVnd2lOejlWSnZ4bnVBd3YxMktMOHU5Z2xFV0xIMEVEMUNFdjdVT2hRWnBhdXFLTkh6WktBeU0yRHkxR29TLWgyc2NPbkRYQlJpU0QtRV9uSDRUdW5Kal8xYXBMSUtJSkp0YTlqRnZIMUt4UW1JbU8zYUQzczRMR01fRHRramcyNWJvUW0tb1VIcXFXaFduLVJJbGpIa1Y4a0F3V0FMcUp2a3RNajVQQmNXSTRLSjJxWTFtR295cnQ1d2s2NlhVRk9tcGEtNlNOb3RMMFZ4aUhYWmUyTS0zMkZhbUw?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQeVAyZGVPZXVGVkJDQkFodWdHc3RoUDN6bkpnRkVWU3NSWHFLMlZTYzNVVzhXdG13QzJrbDdqSk1WYjE3YjRTRW43eXFXaTQ1THJuSGhDeFBhU3pKSnFiUmptVUNTdUVSMzZ4SDlNOXE1bVE1eEZtcUluNEoyejQ4VzdYV01kR2lCMmpFOFZyeTc2R2dvUzEtOWhiYVBEb0w0aVp6WEJsOTFSQm1GaGpiTnA5cmR5b180OWZFMEJwVGdNWTdPODExN1puaWNmQTdoaUVNNkdlV3lQSDVmcXNBaXRPU0phMHpvSHExV19YeGc4b1BqUktnNGs5NG1VdGYycy1zVTFrcXV4dGlITFpWTmNHZkdZdmxidjd4R3FiUlIwSkFaSGlleE5iRHBwbFFnR2ZGTVVINzMyU3FQcHhIeFpQdTc?oc=5",
    "source": "星島頭條",
    "source_site": "https://www.stheadline.com",
    "published_at": "2026-12-24T03:00+08:00",
    "query": "商圈",
-   "url": "https://www.stheadline.com/daily-hongkong/3651355/%E5%AF%A6%E7%8F%BE%E5%87%BA%E9%97%9C%E5%8D%B3%E5%85%A5%E5%95%86%E5%9C%88-%E8%AD%9A%E9%8E%AE%E5%9C%8B%E5%B8%B6%E6%97%BA%E5%8F%A3%E5%B2%B8%E7%B6%93%E6%BF%9F",
+   "url": "https://www.stheadline.com/daily-hongkong/3651355/%E5%AF%A6%E7%8F%BE%E3%80%8C%E5%87%BA%E9%97%9C%E5%8D%B3%E5%85%A5%E5%95%86%E5%9C%88%E3%80%8D-%E8%AD%9A%E9%8E%AE%E5%9C%8B%E5%B8%B6%E6%97%BA%E5%8F%A3%E5%B2%B8%E7%B6%93%E6%BF%9F",
    "resolved": true
   },
   {
@@ -394,6 +484,16 @@
    "published_at": "2026-12-23T20:17+08:00",
    "query": "商圈",
    "url": "https://www.taiwannews.com.tw/zh/news/6492346",
+   "resolved": true
+  },
+  {
+   "title": "迎接年底聖誕消費旺季！逢甲商圈「瘋狂辣翻天」聖誕系列活動熱鬧登場| 產業綜合| 產經",
+   "google_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hNy1YUl9jUnpOMWI2Zlc2RFpYZml6VHZiUW9OMC1ONmJKQUU3cEVzVjZEQng1bzFXcFJDb3lGZDZQSDd3TmFBaVZPX0dFU0M4d0tMdnVES19HVWwwemptZjM3V2dZVVdCRjkzTWJ1c3Z2dDA?oc=5",
+   "source": "UDN",
+   "source_site": "https://udn.com",
+   "published_at": "2026-12-23T20:13+08:00",
+   "query": "商圈",
+   "url": "https://udn.com/news/story/7241/9958716?from=udn-catelistnews_ch2",
    "resolved": true
   },
   {
@@ -757,6 +857,16 @@
    "resolved": true
   },
   {
+   "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPREltRmMyelNhMGF3bkFtalRXd3JIM2hKNFdLdEJTU1Buc0sxSnFqeXR2bnh4RXV4MU9Nc3VaMDNtN3hCQzJUSnNfcnFLQW0zTVhjNUJob0dPVDFQd0lEN0c3SVVHd0NFV0hMTGRSV0F3cU1VTmJjcEtFSzVYSVU0eGJJaE1ReXRxeUZmUkVFS2ZHdw?oc=5",
+   "source": "TDM",
+   "source_site": "https://www.tdm.com.mo",
+   "published_at": "2026-12-22T23:21+08:00",
+   "query": "商圈",
+   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-ha&isvideo=false&shortvideo=0",
+   "resolved": true
+  },
+  {
    "title": "AI科技玩轉土庫老街土庫萬事屋實境解謎包正式亮相鎮長親自闖關體驗",
    "google_url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQdzJrWjVBbllJQmxLbDZvU3lHajd4UElueGFreUltS1U5OEZjZ010SmZseTNPRnN5Z2pHMV9Ha19jbnN1Zk5pdkI1eVA0WkZpZWtDMkdzeHhtZi0xaVVuRHFrcVllM1N3ZllBRlZ1WHFsWW1FREFzZnZ3N1F6XzlrZ2pjbXk3QU53cXIwTUhWVDM2Qkg0SlVEUzdKSm9fX0hWUTI0M3ZDUW9QU1Z5VlNMMTFzVHZYTEhVeER5U3ZyWW9tQVNEeHFVMlZGNWRUeVZLdkZHVnprbExhQzdfVzB6aEtJTk0wUUZ3OEp5R2pMNDlsUDMzT3FnLURrdlgybWo1eTZJdU1tUjlSYXg0VWI5eE5IUFJ2cVZsd2FZOVhNZDN0Qi1FOEVQVUhCakhOX0NtVWtHUWZtNUlva2V2c2JVeGQwby0?oc=5",
    "source": "大宇宙新聞民時新聞|",
@@ -784,66 +894,6 @@
    "published_at": "2026-12-22T21:03+08:00",
    "query": "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業",
    "url": "https://www.229119.com.tw/uninews_view.php?new_sn=153945&lang=TS",
-   "resolved": true
-  },
-  {
-   "title": "龍山寺商圈！消防水箱車加滿油返隊 過彎突翻車",
-   "google_url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPM3ZNS3BJeUJwenNSYlN3UTJFaW9wV2hkU1ctWnJBS0EyYmNnUmZHZDZGcURLZUZKRnJnZDFBNTkta1V2QnV5eGdSTmNZQlNwUjdmOS01MUtCOEk0UFpHRENkLS16MkY1Q3NpdHVyUG9rRDVtQUsxc0tQVjNPeGVkZEVxVnY3SVVGYm52UVFtYWNSTlFXQ0lDR0Nma1M2eDZURWtsNGllck10V0hOVGtJdzdqQml2WkN3U0tPRzZnUm5Wd2lWWG5ZbGtHaU9tOEFWVXQtbVc1SFNUN0hjWThrNjRJVXdZMTI2ZDlqa3lVVWtkbmhRTWl3UDhQTW8xNUdveDBFRHM0VnpOalNRVEYzLWt1TjFjWXl0OW1nRXVBQUJrVmxvMXRMdXJ1OFVwalNTd2tRczQ3cFEtR1hmc0k5d3V5dVJpdw?oc=5",
-   "source": "Yahoo新聞",
-   "source_site": "https://tw.news.yahoo.com",
-   "published_at": "2026-12-22T20:40+08:00",
-   "query": "商圈",
-   "url": "https://tw.news.yahoo.com/%E9%BE%8D%E5%B1%B1%E5%AF%BA%E5%95%86%E5%9C%88-%E6%B6%88%E9%98%B2%E6%B0%B4%E7%AE%B1%E8%BB%8A%E5%8A%A0%E6%BB%BF%E6%B2%B9%E8%BF%94%E9%9A%8A-%E9%81%8E%E5%BD%8E%E7%AA%81%E7%BF%BB%E8%BB%8A-124000566.html",
-   "resolved": true
-  },
-  {
-   "title": "嘉縣購物節大獎得主齊聚領獎 8億元消費成果見證商圈活力",
-   "google_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oazU5QmhvZGQ1Ql9OeUt2Y1VLVWdFRE11VDU3dHhxemJqVVJNMmZPWm1LWmxwbGVXaVI2a3dYWHJ2ZnpQbUdGY0xxaHNxdkVYcHBN?oc=5",
-   "source": "台灣好報",
-   "source_site": "https://newstaiwan.net",
-   "published_at": "2026-12-22T20:07+08:00",
-   "query": "商圈",
-   "url": "https://newstaiwan.net/2026/12/22/513648/",
-   "resolved": true
-  },
-  {
-   "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
-   "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM281Y0JNdVlCcnBSSDdpbjlwWDZNaHRadTNLTTJnaWF3dG9FRVkwUk5EcndxQXRWbEJNSGZnUm1pNUtNUWdjQjhMZUx4Nmg0MnVJb0loQUNVOFlhUkZPd0labzdkR18waTdVeDVpQ3NHdlN6akJMS1RNVnY0LU1ndTVZT0lxS1Jm?oc=5",
-   "source": "TDM",
-   "source_site": "https://www.tdm.com.mo",
-   "published_at": "2026-12-22T18:42+08:00",
-   "query": "商圈",
-   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-&isvideo=&shortvideo=0",
-   "resolved": true
-  },
-  {
-   "title": "嘉義購物節創8億元消費佳績 串聯19商圈展現地方活力",
-   "google_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYWxZVTFGeWJaajFZUlB4WDhWclZrVGxOVDJpMGlydmFEQ1lkb2pudWdrN2ZVbW0tR0hTaXdaQUJyRlBzc1hKbkRlbkZxN1pUYlJRLWpUNjFqT0R3WE1lOWhLYTVndHlsWEdkeExzMlJoSUdRTl9Nc3NxbHlsLTJVdVF5czdsZDZrQ3BGNHJB?oc=5",
-   "source": "PChome Online 新聞",
-   "source_site": "https://news.pchome.com.tw",
-   "published_at": "2026-12-22T18:19+08:00",
-   "query": "商圈",
-   "url": "https://news.pchome.com.tw/travel/thehubnews/20261222/index-79793475742665306009.html",
-   "resolved": true
-  },
-  {
-   "title": "台南市政府市政成果再獲肯定 文化、救護、商圈及公共建設屢獲殊榮",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qRGZJNmxjRm0xYzc3OEdOVEloeEoyOWxobWxhd0dyX0NSa3AwNUtYREdIM1hvVFlyRGdnTG90ZzZtdll3andMQzYxUnV1dFVINVE?oc=5",
-   "source": "蕃新聞",
-   "source_site": "https://n.yam.com",
-   "published_at": "2026-12-22T18:04+08:00",
-   "query": "商圈",
-   "url": "https://n.yam.com/Article/20261222589505",
-   "resolved": true
-  },
-  {
-   "title": "機能成熟 環境清幽 信義房屋推大業商圈學區宅",
-   "google_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT0pMYnNBQVBONUZEVHcyNFhoanRuYWpKVGhxM3kzaGlsaVNCMC16eTE3OGp1SWh1UjJESEVNRnMxQ21xcEdJc0tJSi1hQ1pBN29pYi02RzlBTUxTSmdZVzZwdjRrOEhHTlo3cHFkbEYtcndna3FvRzN6LWZhQ3UxdEN4TC0?oc=5",
-   "source": "PChome Online 新聞",
-   "source_site": "https://news.pchome.com.tw",
-   "published_at": "2026-12-22T17:10+08:00",
-   "query": "商圈",
-   "url": "https://news.pchome.com.tw/living/cna/20261222/index-17979306562328518009.html",
    "resolved": true
   }
  ]
