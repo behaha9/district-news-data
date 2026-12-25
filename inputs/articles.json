@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T07:17:26+08:00",
+ "fetched_at": "2026-12-25T09:29:03+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-25T07:17+08:00",
@@ -17969,6 +17969,38 @@
    "checked_at": "2026-12-25T07:17+08:00",
    "status": "error",
    "error": "The read operation timed out"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/WBOr58J": {
+   "checked_at": "2026-12-25T09:29+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 高雄連假交通攻略！壽山動物園、旗山老街、美濃替代道路一次掌握",
+   "cities": {
+    "高雄市": 3
+   },
+   "districts": [],
+   "body_chars": 124,
+   "image": "https://today-obs.line-scdn.net/0halxNxqjNPkNFNyMIwapBFH1hMjJ2USRKZwJ1IjdgaHE6Gy5BLFltIGU_NG9hUH8UZQFzJDBlN3o7UypFfA/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://cj.sina.com.cn/articles/view/9060987329/21c13b1c107201oqhs": {
+   "checked_at": "2026-12-25T09:29+08:00",
+   "status": 200,
+   "published_at": "2026-12-21T21:41+08:00",
+   "site_name": "新浪财经",
+   "description": "把内地首间全球旗舰店选在上海，对周大福来说其实是水到渠成的选择，背后既有长期市场积累的底气，也有对城市消费氛围的判断。上海本身就是品牌在内地的核心市场之一，淮海中路商圈聚集了大量国际奢侈品牌，商圈配套和客群特点都契合全球旗舰店的定位。",
+   "cities": {},
+   "districts": [
+    "中路商圈（桃園市）"
+   ],
+   "body_chars": 895,
+   "image": "https://n.sinaimg.cn/finance/pc/cj/kandian/img/article_pic05.png",
+   "image_checked": true,
+   "date_hint": "2026-12-21",
+   "date_hint_from": "原文時間"
   }
  }
 }
