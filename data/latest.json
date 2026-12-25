@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T07:18:58+08:00",
+ "generated_at": "2026-12-25T12:18:25+08:00",
  "items": [
   {
    "id": "20261225-zhongshan-xmas-carnival",
@@ -121,6 +121,11 @@
     {
      "outlet": "民視新聞網",
      "url": "https://www.ftvnews.com.tw/news/detail/2026C24W0552",
+     "published_at": "2026-12-24T17:54:00+08:00"
+    },
+    {
+     "outlet": "民視財經網",
+     "url": "https://finance.ftvnews.com.tw/news/detail/2026C24W0552",
      "published_at": "2026-12-24T17:54:00+08:00"
     },
     {
@@ -2794,7 +2799,7 @@
      "published_at": "2026-12-15T16:31:00+08:00"
     }
    ],
-   "image": "https://media.zenfs.com/zh-tw/cna.com.tw/29f6015e124a52865a2dc17e8bcd92d9.jpg_up.jpg"
+   "image": "https://today-obs.line-scdn.net/0htrg2UXzhK11aSzYaqXxUCmIdJyxpLTFUeCxiaXdCfW90Z2Veb3p4Pn0ZfHF_cmsNenpjbn8fIW0nLmReMQ/w1200"
   },
   {
    "id": "20261215-renlai-taipei-station",
@@ -3614,71 +3619,6 @@
     }
    ],
    "image": "https://static.kmedia.com.tw/prd/2026/1211/78ACCA337F4AE4C1EDE41DA6115B336A/de6c8419c4da912d0ae78207fc7cb6b6.jpg"
-  },
-  {
-   "id": "20261205-taichung-xmas-food-map",
-   "title": "台中耶誕嘉年華12/14登場，推美食地圖串聯逛商圈賞燈",
-   "summary": "2026台中耶誕嘉年華12月14日至明年1月3日舉行，串聯舊台中火車站、綠川與柳川展區並推出耶誕美食地圖。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-11T08:28:00+08:00",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/Taichung/breakingnews/5669607",
-     "published_at": "2026-12-11T08:28:00+08:00"
-    },
-    {
-     "outlet": "TVBS新聞網",
-     "url": "https://news.tvbs.com.tw/life/4063558",
-     "published_at": "2026-12-10T16:53:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261210291374",
-     "published_at": "2026-12-10T14:28:00+08:00"
-    },
-    {
-     "outlet": "全球中央",
-     "url": "https://newsworld.com.tw/article/20261210n007/",
-     "published_at": "2026-12-10T14:01:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261209795761",
-     "published_at": "2026-12-09T21:06:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/news/aloc/202612090261.aspx",
-     "published_at": "2026-12-09T17:52:00+08:00"
-    },
-    {
-     "outlet": "墨新聞",
-     "url": "https://more-news.tw/788832/",
-     "published_at": "2026-12-09T17:15:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261205716062",
-     "published_at": "2026-12-05T15:56:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E8%80%B6%E8%AA%95%E5%98%89%E5%B9%B4%E8%8F%AF%E7%B5%90%E5%90%88%E7%BE%8E%E9%A3%9F%E5%9C%B0%E5%9C%96-%E7%99%BD%E5%A4%A9%E9%80%9B%E5%95%86%E5%9C%88%E5%A4%9C%E6%99%9A%E8%B3%9E%E7%87%88%E8%B6%A3-072546387.html",
-     "published_at": "2026-12-05T15:25:00+08:00"
-    },
-    {
-     "outlet": "互傳媒",
-     "url": "https://hoomedia.com.tw/2026/12/05/185093/",
-     "published_at": "2026-12-05T15:25:00+08:00"
-    }
-   ],
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/11/5669607_1_1.jpg"
   }
  ],
  "discussions": []
