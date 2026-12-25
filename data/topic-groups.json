@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "_說明": "關注議題「同一件事合併」對照表。網站以原文網址（inputs/topics.json 的 url）比對：同組多篇合成一則，代表原文的標題、日期、分類、照片為主；exclude 不顯示；不在表內的新文章各自成一則並標「新進」。由每次整理新聞時依 CURATION.md「四之一」維護，修改後須執行 python3 scripts/topic_groups.py 驗證。",
-  "updated_at": "2026-12-25T12:30:00+08:00",
+  "updated_at": "2026-12-25T21:00:00+08:00",
   "topics": {
     "cooking-oil": {
       "groups": [
@@ -1398,6 +1398,10 @@
         {
           "url": "https://sunmedia.tw/news/Industry-information/1797892707-%E8%8D%B7%E8%8E%AB%E8%8C%B2%E6%B5%B7%E5%B3%BD%E5%8D%B1%E6%A9%9F%E5%BC%95%E7%88%86%E7%9F%B3%E8%85%A6%E6%B2%B9%E8%8D%92%E3%80%80%E6%97%A5%E6%9C%AC%E9%87%8B%E6%AD%B7%E5%8F%B2%E7%B4%9A%E6%88%B0%E5%82%99%E6%B2%B9%E5%8A%A0%E9%80%9F%E5%8E%BB%E7%9F%B3%E5%8C%96",
           "reason": "國外（日本石腦油）與食用油議題無關"
+        },
+        {
+          "url": "https://today.line.me/tw/v3/posts/list/article/j79WKWa",
+          "reason": "石腦油荒與日本戰備油，與食用油無關"
         }
       ]
     }

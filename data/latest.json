@@ -1,32 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T16:56:25+08:00",
+ "generated_at": "2026-12-25T20:51:54+08:00",
  "items": [
   {
-   "id": "20261225-zhongshan-xmas-carnival",
-   "title": "中山商圈發展協會辦「台北風情聖誕嘉年華」，於圓山花博入口廣場登場",
-   "summary": "報導指活動由中山商圈發展協會主辦、臺北市商業處協辦，於圓山花博入口廣場舉行，以聖誕甜點與市集為主軸。",
+   "id": "20261225-fengjia-panda-dance",
+   "title": "逢甲商圈平安夜慶祝活動，店家派員穿充氣熊貓裝熱舞",
+   "summary": "平安夜台中逢甲商圈舉辦慶祝活動，店家派人穿充氣熊貓裝上台熱舞，表演中途熊貓裝漏氣扁塌，引來笑聲。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-25T03:00:00+08:00",
+   "published_at": "2026-12-25T20:12:00+08:00",
    "cities": [
-    "台北市"
+    "台中市"
    ],
    "districts": [
     {
-     "name": "中山商圈",
+     "name": "逢甲商圈",
      "priority": true
     }
    ],
+   "admin_note": "逢甲商圈為115年補助名單，平安夜商圈活動已公開舉辦，可作為執行佐證參考。",
    "sources": [
     {
-     "outlet": "工商時報",
-     "url": "https://www.ctee.com.tw/news/20261225700189-439901",
-     "published_at": "2026-12-25T03:00:00+08:00"
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E9%80%A2%E7%94%B2%E5%95%86%E5%9C%88%E7%86%B1%E8%88%9E%E7%86%8A%E8%B2%93%E7%AA%81-%E6%BC%8F%E6%B0%A3%E6%B6%88%E9%A2%A8-%E7%AC%91%E7%BF%BB%E5%85%A8%E5%A0%B4-%E8%88%9E%E8%80%85%E9%83%BD%E6%98%AF%E5%BA%97%E5%AE%B6%E5%AD%A9%E5%AD%90-121203497.html",
+     "published_at": "2026-12-25T20:12:00+08:00"
     }
    ],
-   "admin_note": "中山商圈為115年補助名單，活動已辦理並有媒體報導，可作為執行佐證參考。",
-   "image": "https://images.ctee.com.tw/newsphoto/2026-12-25/1024/A25AB1_PictureItem_Clipping_04_4.jpg"
+   "image": "https://media.zenfs.com/ko/news_ttv_com_tw_433/5afd81f37f5f45ee7df24974bb6bad3c.jpg_up.jpg"
   },
   {
    "id": "20261224-tainan-excellent-district",
@@ -34,7 +34,7 @@
    "summary": "臺南市政府表示，海安觀光商圈獲友善環境獎、鹽水商圈獲魅力特色獎，赤嵌朋派與國華友愛新商圈獲選優選商圈。",
    "category": "營運與政策",
    "alert": null,
-   "published_at": "2026-12-24T18:20:00+08:00",
+   "published_at": "2026-12-25T19:07:00+08:00",
    "cities": [
     "台南市"
    ],
@@ -57,6 +57,16 @@
     }
    ],
    "sources": [
+    {
+     "outlet": "Yahoo奇摩新聞",
+     "url": "https://tw.news.yahoo.com/4%E8%99%95%E7%89%B9%E8%89%B2%E5%95%86%E5%9C%88-%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E7%8D%8E-110742273.html",
+     "published_at": "2026-12-25T19:07:00+08:00"
+    },
+    {
+     "outlet": "中華新聞雲",
+     "url": "https://www.cdns.com.tw/articles/1511067",
+     "published_at": "2026-12-25T19:07:00+08:00"
+    },
     {
      "outlet": "Yahoo奇摩新聞",
      "url": "https://tw.news.yahoo.com/%E5%8D%97%E5%B8%82%E5%9B%9B%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E7%B6%93%E6%BF%9F%E9%83%A8%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E-%E5%B1%95%E7%8F%BE%E5%95%86%E5%9C%88%E8%B1%90%E5%AF%8C%E6%A8%A3%E8%B2%8C%E8%88%87%E5%9F%8E%E5%B8%82%E5%95%86%E6%A5%AD%E9%AD%85%E5%8A%9B-102015948.html",
@@ -99,7 +109,52 @@
     }
    ],
    "admin_note": "海安、鹽水、國華友愛新商圈為115年補助名單，獲全國卓越商圈獎，可作為成果亮點參考。",
-   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/24131821/tainan-cover-261224051819864.jpeg"
+   "image": "https://media.zenfs.com/ko/cdns.com.tw/334d0cefc3435d8f3e1938a1f5790ac6.jpg_up.jpg"
+  },
+  {
+   "id": "20261225-zhongli-holiday-traffic",
+   "title": "行憲紀念日連假中壢購物商圈車流湧現，警方加派人力並調控號誌",
+   "summary": "連假且天候不佳，中壢大型購物商圈周邊道路出現回堵，中壢警分局從中午起加派警力並調控號誌疏導。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-25T17:51:00+08:00",
+   "cities": [
+    "桃園市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7324/9962501",
+     "published_at": "2026-12-25T17:51:00+08:00"
+    }
+   ]
+  },
+  {
+   "id": "20261225-zhongshan-xmas-carnival",
+   "title": "中山商圈發展協會辦「台北風情聖誕嘉年華」，於圓山花博入口廣場登場",
+   "summary": "報導指活動由中山商圈發展協會主辦、臺北市商業處協辦，於圓山花博入口廣場舉行，以聖誕甜點與市集為主軸。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-25T03:00:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "中山商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "工商時報",
+     "url": "https://www.ctee.com.tw/news/20261225700189-439901",
+     "published_at": "2026-12-25T03:00:00+08:00"
+    }
+   ],
+   "admin_note": "中山商圈為115年補助名單，活動已辦理並有媒體報導，可作為執行佐證參考。",
+   "image": "https://images.ctee.com.tw/newsphoto/2026-12-25/1024/A25AB1_PictureItem_Clipping_04_4.jpg"
   },
   {
    "id": "20261224-niushe-songshan",
