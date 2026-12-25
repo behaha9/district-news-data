@@ -1,20 +1,57 @@
 {
- "fetched_at": "2026-12-25T22:56:49+08:00",
+ "fetched_at": "2026-12-26T07:17:13+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 157,
-  "kept": 59,
-  "resolved": 59,
-  "items": 58,
+  "raw": 160,
+  "kept": 60,
+  "resolved": 60,
+  "items": 60,
   "resolve_this_run": {
-   "online": 3
-  },
-  "dropped_old": [
-   "台北商圈空置率走低！劉佩真：遠東Garden City將考驗東區消費力（原文日期 2026-10-14）"
-  ]
+   "online": 9
+  }
  },
  "items": [
+  {
+   "title": "踩踏陰影 陸多地取消耶誕跨年活動",
+   "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUjA2blVXV205eTZhVGhHZ1Bnb0poZDRMSm5wN01La2JoMnRrWGNJSnFuM2hBTHNJbFR6dHVFMFlWUC12aDF1cmhHTEVRNWFWSTZyNkQ5dzFXR3RvUjQzMlNweTJMdzRXYVp4Y2hRM2x1cnVnQVJFaTlWSGoxNzhBc0E3cWpUYWZC?oc=5",
+   "source": "中國時報- 翻爆",
+   "source_site": "https://reader.turnnewsapp.com",
+   "published_at": "2026-12-26T05:34+08:00",
+   "query": "商圈",
+   "url": "https://reader.turnnewsapp.com/cn/20261226/B12AAA1/Q05fMjAyNjEyMjZfQUExXzE1/share",
+   "resolved": true
+  },
+  {
+   "title": "【台北】 大巨蛋救回人流 東區商圈轉型加速都更改建 新案站穩200萬",
+   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pcUxHOWVFdjNVcldrejZZQzlCN3RRejFQMVFCS0ZlZVREdmR5VzhDa1hyX1R0SDA5RkJ5ZElScWtoWmdxZ0s2eFBaSFEwRGRH?oc=5",
+   "source": "自由時報",
+   "source_site": "https://estate.ltn.com.tw",
+   "published_at": "2026-12-26T04:30+08:00",
+   "query": "商圈",
+   "url": "https://estate.ltn.com.tw/article/29785",
+   "resolved": true
+  },
+  {
+   "title": "羅湖新躍進②/日均客流逾4萬人次 推動通關流量變消費留量 羅湖口岸連廊開通 8分鐘進核心商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GQkR3bXE3c1ZDa1Ryb1E4NEd0V3RWU3VyUm8wNlZzT0xGYVJOa1RGczVIR1MwQTlyTVdLUWFJaGlWUWJ1THZUbXU2LVZid3JGaVNtaUc0dXl0ZE92Zm5jQ3RtaGlaejBMWV9QVGZnQ1JFTXp1?oc=5",
+   "source": "大公文匯網",
+   "source_site": "https://epaper.tkww.hk",
+   "published_at": "2026-12-26T04:14+08:00",
+   "query": "商圈",
+   "url": "https://epaper.tkww.hk/a/202612/26/AP6b2ecea1e4b0c7e15e21a677.html",
+   "resolved": true
+  },
+  {
+   "title": "踩踏陰影陸多地取消耶誕跨年活動- 兩岸新聞- 旺報",
+   "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zRFRTYWlDLU42ci0tWDNHWmUzVnFYVzk4WWI0cXdoemRQczhtcldUd29aUjVaampiWVlCWVN6Z1pZbHRpaWRrNDNFYjNjUnhtUUdlMmR3cTlvRlhGOGttRXZtU1c3MXUxckcw?oc=5",
+   "source": "中時新聞網",
+   "source_site": "https://www.chinatimes.com",
+   "published_at": "2026-12-26T04:10+08:00",
+   "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
+   "url": "https://www.chinatimes.com/newspapers/20261226000578-260303",
+   "resolved": true
+  },
   {
    "title": "日本平安夜不平靜 商店街耶誕樹遭破壞 野鹿闖餐廳",
    "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1OURnT3ZMM0lQcElaZ0JXaEh5VFJxYkNteFl1QW1BaEdneDJ0czFJS3lQZXR6b2NudGdtcVVUVG1BWTljTExJU1VsTlZGb1N1YjRNODkwLXZKQ3lvQnZXVQ?oc=5",
@@ -36,16 +73,6 @@
    "resolved": true
   },
   {
-   "title": "逢甲商圈熱舞熊貓突「漏氣消風」笑翻全場 舞者都是店家孩子",
-   "google_url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxOR3VsdlpSY1U1VjJab2xENTliUWZZVmZTcjIzTjNCdkg3N0pja29lZmkwSUNEMmk3SjZ5bDZhTk85ckNQc0VhV0s3RC0zc3RTWmZqV2lCQ01wNjZETE8xb0J0emg5R2wwOXpIeUtPOTBCdXBxU0ZyaVExSUhWTmlMck9teXc0Q2d5VjgtQVpoMmZXN2lZa291eFNsbENZSkJuVWJIMHVYLWhCckVtYWFRdWk3Rk1SOENJVUFsWjJDZjYxX0hnbXNQZkJHSkI5UHN0U1BUbkJzVUNVaHRoUi1XT1ljdmd1WTJocG9rNW42Z2RqcW9hTEwyR2lOU3NrVDJselJ2VzNiTy1ELTFPYkN4SUhsTnlzWHlBRW9ZVkxrcWZsZVBNTzN4T3ZXN0I5MDF2a0JkRWNNSUVURTVHSW1JZTlEWE9PWlhtbG15cHZFZWY1UmpOSy1nWTFjWm9NMzNoUnZkOC1fY2JiYlVuWllKRjdfRHgyWW1fZFdsX0ZoQksxUG8?oc=5",
-   "source": "Yahoo新聞",
-   "source_site": "https://tw.news.yahoo.com",
-   "published_at": "2026-12-25T20:12+08:00",
-   "query": "商圈",
-   "url": "https://tw.news.yahoo.com/%E9%80%A2%E7%94%B2%E5%95%86%E5%9C%88%E7%86%B1%E8%88%9E%E7%86%8A%E8%B2%93%E7%AA%81-%E6%BC%8F%E6%B0%A3%E6%B6%88%E9%A2%A8-%E7%AC%91%E7%BF%BB%E5%85%A8%E5%A0%B4-%E8%88%9E%E8%80%85%E9%83%BD%E6%98%AF%E5%BA%97%E5%AE%B6%E5%AD%A9%E5%AD%90-121203497.html",
-   "resolved": true
-  },
-  {
    "title": "4處特色商圈 榮獲全國卓越獎",
    "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lck05elpRbUhnbEY1QU5aVTd6WHpXWUNXWmRPRTR0YlJDYlAzdkdrYlp0N0lCSEJZZHF6OVZvR1dIZnRWTDc2RmZidDVWVW43MWc?oc=5",
    "source": "中華新聞雲／中華日報",
@@ -56,6 +83,36 @@
    "resolved": true
   },
   {
+   "title": "8436 大江 - 中壢商圈連假午後車流湧現警加派人力並調控號誌疏導- 股市爆料同學會",
+   "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKZDgzOTJtaFpjSUM5c05ROHEwWU9UQmx2ZFhXN2tPYWZoRElFcUd2a29uZ3pFc0xpZXZ0WWI3N2pWRk9lNE5fcnF4QkdaR2ZodXJNV0lnLXY?oc=5",
+   "source": "CMoney",
+   "source_site": "https://www.cmoney.tw",
+   "published_at": "2026-12-25T18:06+08:00",
+   "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
+   "url": "https://www.cmoney.tw/forum/article/192492106",
+   "resolved": true
+  },
+  {
+   "title": "逢甲商圈熱舞熊貓突「漏氣消風」笑翻全場 舞者都是店家孩子",
+   "google_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5uSWxZc0QwRWhlcEVBMENnaUt6X1lrS0FnS0tSVGVpMkZvTGxLVWQ3aVk1THl3LXI1TGZqS2lJMkwwNW5ES3pETVRqQjdBdWdqUUdBR1FwMA?oc=5",
+   "source": "台視新聞網",
+   "source_site": "https://news.ttv.com.tw",
+   "published_at": "2026-12-25T18:05+08:00",
+   "query": "商圈",
+   "url": "https://news.ttv.com.tw/news/11512250029600L",
+   "resolved": true
+  },
+  {
+   "title": "中國多地宣布不辦跨年活動！ 廣州、西安、泉州與開封商圈景區同步管控",
+   "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WSHNqSUlfdk44WE5KUmlqZnFKU3lQdGpON0xJTndWNkR0WWdYakZvejF6dHg2UmVDV09HZG44UGlHbmZ0VlducmF2NGk0aXk2WlQyc3lBVkxmWTFtMTZqOU95OTFVaGhBMlFHQ2RSQnowZHFHSDZB?oc=5",
+   "source": "VOCO News",
+   "source_site": "https://news.vocofm.com",
+   "published_at": "2026-12-25T17:14+08:00",
+   "query": "商圈",
+   "url": "https://news.vocofm.com/%E4%B8%AD%E5%9C%8B%E6%96%B0%E8%81%9E/225632/",
+   "resolved": true
+  },
+  {
    "title": "中壢商圈連假午後車流湧現 警加派人力並調控號誌疏導",
    "google_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sSC15OGZxWnREV0RGZFc0OWpmaHFvSHBOM0hQcUpXU09OWE14bkZXUG5kcVpOMVBEUnA3bWh2NzJkNkZ4ZXhOUWRWRDQ?oc=5",
    "source": "桃園電子報",
@@ -63,16 +120,6 @@
    "published_at": "2026-12-25T16:56+08:00",
    "query": "商圈",
    "url": "https://tyenews.com/2026/12/1444831/",
-   "resolved": true
-  },
-  {
-   "title": "討論牆 | 馬來西亞吉隆坡武吉免登商圈洋溢耶誕氣氛(圖)",
-   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiV2xhSElxcTdvTzRwQWM0aXB2UzlndVBSTTR5VkNwcUJZNzNpV0xXSHI3T1VuRzZVczBrVlJWNUFUS2FNZ2lkXzJGM05QRWZwMDJaaW9mRnplUWduVk5rVFJWelY?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-25T16:17+08:00",
-   "query": "商圈",
-   "url": "https://today.line.me/tw/v3/posts/list/article/nXzmNKM",
    "resolved": true
   },
   {
@@ -106,6 +153,16 @@
    "resolved": true
   },
   {
+   "title": "馬來西亞吉隆坡武吉免登商圈洋溢耶誕氣氛 (圖)",
+   "google_url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNX3RwazA2UVlrcFBZYUh0M2lDdllmQU1MR3IwMnhyMVloaWZJRzBVbU1rdmxDQXdxanVIcnpKdnlqUGJpSm9oTDVGT1VxTV9BMmV2XzNzTktRSGRrTDNaVGFyRmJaMjB5THNkOUtwU2tKNzlpWndMU25kUUNDWWVFbXBILXlOdE15REZPbHh2UzJ6Z2dkdVAzQ21wVlU0QVE3QXRxTmZWMlhkUWEyTml6TEV0LWJ2WENSZV9tT3hUYUFzaEI2STQwQjdtOS1fU3BoRjk2TWdNM19NaU5HakdpNzR3VXFPd0FZMHpHY21iZHBldVlVQUNVRFlDeXpsc1EtWXd1VW0xdWdyNDV0NzBxMF9LVFVBWExBX3d1T3FCanJTaG9EVHFsRVVLeXRsRFRYWTdUd2RJZlZ3TlBONEYzNzRHd0Q?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-25T12:50+08:00",
+   "query": "商圈",
+   "url": "https://tw.news.yahoo.com/%E9%A6%AC%E4%BE%86%E8%A5%BF%E4%BA%9E%E5%90%89%E9%9A%86%E5%9D%A1%E6%AD%A6%E5%90%89%E5%85%8D%E7%99%BB%E5%95%86%E5%9C%88%E6%B4%8B%E6%BA%A2%E8%80%B6%E8%AA%95%E6%B0%A3%E6%B0%9B-%E5%9C%96-043756020.html",
+   "resolved": true
+  },
+  {
    "title": "青森十和田老街空店變觀光據點 1月10日試營運，晴天有大宮Ellie彩虹光灑進店裡",
    "google_url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNVjdsa094cDlrbThLR0R2djdCMEJsQ09LU09lOHBFUlhzYkpWMUpUTENHbHo5Wk5OeFFaTl9OTXFsUmYxdkxoMUJkcUZMd2pDYVVrX3JmZ2F2YzZtdXVxbFo0aFV0VlM2U3pzNVZyejF5MTQza0NxXzlPbFZISHJLUnVLUmtkMFVpSE43ZTVkN2NmbW9rOGFDNC0tb0JYYzNNOGJNVnVNSFlHei1EVUN6eDNjMU9wbzFuX2RrUXkwY1k0c0s5VEk5Nl9ZelVua09sSUp4ZnVjdG1NTy1YUGtJVzI3NngxQmZ0SjBwUFRFcURZXzNwNkhkejlvNWhyenJkc052Z3d2R2pMdGFFejN2ZW9lWmNTMWY2Qnc2bGJBTldXdzk5SGhGZjFoLTJZWTk2QlZLRlhPQld2VURiQU4yVEp4cDZybTN1YXE5WEJSMUNuYW5kWmJYZk55cVF3eWs?oc=5",
    "source": "報新聞 Mega News",
@@ -116,13 +173,23 @@
    "resolved": true
   },
   {
+   "title": "名古屋住宿選車站、榮商圈還是伏見？白川鄉與吉卜力比法｜StepByTrip 一步一旅",
+   "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CbzM5UjhRblJOZTZQNUpLc2dudXA5Q2VBQ05uZTlycHpma3BOSkFXc3FLeWVYd2RQVG53VW5lYWdTRGRsZW1GZEZaMG1lTEdrczlIdi1EN1pSNC1kT0E?oc=5",
+   "source": "vocus.cc",
+   "source_site": "https://vocus.cc",
+   "published_at": "2026-12-25T11:31+08:00",
+   "query": "商圈",
+   "url": "https://vocus.cc/article/6b239114fd89780001f78b0f",
+   "resolved": true
+  },
+  {
    "title": "平安夜多地聖誕樹突遭拆除 上海、南京商場取消飄雪活動 市民撲空嘆節日氣氛大減",
-   "google_url": "https://news.google.com/rss/articles/CBMikgZBVV95cUxPUUlTeHBxaVFxZHVKQklHbWtha0ZWbGo0S2ZpSXhMZFR5SmhnbjIyaEdURW94cU00V2NXOU5PSk1jU2ZIVHI4T1BzUEQ4TFRkWmFuVzRNd015aWZBQUFQZjFEcE9WYzhhbTNDN09MZlF4bEMxWVFBenk2Zzd4V2VfbmJtZjZjWXV0THVfQlQxWTY5RVV2U0hDVjQzVDVxSlFuNWNuNDZPRVBWMFQtOU9yTW1DMmFXSVNFajhxaWFER3JyTjA2eFVFZTBkU2p1ZHlNOFotMjJyRTNuT2cyWTBfSjl3TUFQWVA1ZURUNXBPQk4wZ1ozbXVfa0JCLVpVaHVTbFotb20wWjgzbWRDSHUzQ0xxRFdlYk1icG1vdmZCVE1vV0ZyeTlZT0QxOU14a1J0TWhXUG1GNXpYNVdxOUdiR3ZqcjZpOXFiRmZnY1ByVndibGRnUzlxUUs0UG9WUkd1c1o3aS1uOUY2cXN1ZW1uOGh2SjhES3FNbktvd2FIYUNpRDIyTzltTnREYWxOdDN0N1FaREw0Qkpzbi1VR1VsMGZGMW4yM0doNnpnekx5Q0FFTmo1Uzh3YjFqN1FqQmtONVhMUHVVX05qUmQ0MlRHNmltMmlsRDFWQjRSYTJHMzFjSE1KMURUb2kwU3pyY3ZXN2VCdi0zcllTTHpPN0NIbk0wdTF3amlPUzNab2F5LXgtOTZxQW93MkIzRGFpZm9qdDY0OTlXLUdUMlZnQy1vaVNXZVgzMWhUWkZIZFhnMVlVZmVJNEVYajQ2TXRhSGh0RkxocFhjUDBZUnhFNU04cEFmRE9ZZnZBRmNIeGd0LTlTVVlwU2FIY3d0SFBlZzN6Y3lXQ2hSbld2YW1Db1V5bGFaT1R2SFhJN3NrNjdQS0ZWMWFQT2lLaVIwZzJaMzB3TDBTajFKYUIwUXJMakhKbEVRWC1oT2ZQWU1YNmtoam5vWU5QMUZSWGZWd09SUF9EUmpJdG1kZnVCaXB0WlE4RVNsZ2xXQjdrZGJDTW44MDJ3cEY0MEJkRVRiUzBkdXpRelE?oc=5",
+   "google_url": "https://news.google.com/rss/articles/CBMipARBVV95cUxNS2NoSTgycG5kd2pVUnd4UjA1SjhxMWJVYTZPZW9OeXlKaDRLQ2FRQ3Y3Unh0Um5vUEYyX2NNY1JDaUFYaWtzeXkwNFkzQUFiU0lLVjJKQi1lUHhXWU1mdG5lUjJuRDhSek53RlFjd1Roc2czcFAzdGNjN3poV1l0bXJfQVJPRnh4RWVkdWNrUFNMRmRyVzE3dFNlU29Tc3A3N3JpQk00aUJmYklxeUdRX0xySWxVclI3MXBLa2FkZFRHSTRqb0EtNFMxYVJsQVNjT0JvbmlXMjBnaHJmNkJzd1hFZFpVUGkyUlZLV2FlQ05fUmRIWkdqXzZyQ1kxNDB5b3VXSTRtRGVYekFsZTQydW5aVndHZW9kYUtCTFBUN2R4T051bGM2Yzg3aGxSekZOYW55SHJSXzVUb2dSVE5wNUxDbTlNRDVUWkx3X3hmQjVVSEpvYTVtcHhhN1RwOTRFNmFWR0tYNHdfajVRU3haTWJaV2xnLURzd281akN3REE4cllFdkJWWmRiOXVacm00TGNQczhiWmRNWjdCbmg3V0V3WWU1SlNMMnYyYWhXY1hob2h1WTItcHdzemItbkpHb1Z2c0pZdzZrUEZKSG5LTUNQNG56ck9ZSkZNTS16NFlCNC1TNUg4SXZLc3hCSml2STYwVzJPMWhmNDRzOUloSlhKNVcwNERmQTlXOFlVZ0wwV2tVeUhianlFUHFDSnpsdUM1Yw?oc=5",
    "source": "堅料網",
    "source_site": "https://www.kinliu.hk",
    "published_at": "2026-12-25T10:28+08:00",
    "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
-   "url": "https://www.kinliu.hk/news/buzz/%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%A4%9A%E5%9C%B0%E8%81%96%E8%AA%95%E6%A8%B9%E7%AA%81%E9%81%AD%E6%8B%86%E9%99%A4-%E4%B8%8A%E6%B5%B7%E3%80%81%E5%8D%97%E4%BA%AC%E5%95%86%E5%A0%B4%E5%8F%96%E6%B6%88%E9%A3%84%E9%9B%AA%E6%B4%BB%E5%8B%95-%E5%B8%82%E6%B0%91%E6%92%B2%E7%A9%BA%E5%98%86%E7%AF%80%E6%97%A5%E6%B0%A3%E6%B0%9B%E5%A4%A7%E6%B8%9B/559411.html?id=82&from=channel&bc1=%E5%9C%8B%E9%9A%9B&bc1to=%2Fchannel%2FInternational%3Fid%3D43&bc2=%E5%9C%8B%E9%9A%9B%E7%81%A3%E5%8D%80%E7%A0%94%E8%A8%8E%E4%B8%AD%E5%BF%83&bc2to=%2Fchannel%2Findex%3Fid%3D146",
+   "url": "https://www.kinliu.hk/news/%E7%86%B1%E8%A9%B1/%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%A4%9A%E5%9C%B0%E8%81%96%E8%AA%95%E6%A8%B9%E7%AA%81%E9%81%AD%E6%8B%86%E9%99%A4-%E4%B8%8A%E6%B5%B7%E3%80%81%E5%8D%97%E4%BA%AC%E5%95%86%E5%A0%B4%E5%8F%96%E6%B6%88%E9%A3%84%E9%9B%AA%E6%B4%BB%E5%8B%95-%E5%B8%82%E6%B0%91%E6%92%B2%E7%A9%BA%E5%98%86%E7%AF%80%E6%97%A5%E6%B0%A3%E6%B0%9B%E5%A4%A7%E6%B8%9B/559411.html?id=82",
    "resolved": true
   },
   {
@@ -133,6 +200,16 @@
    "published_at": "2026-12-25T09:02+08:00",
    "query": "老街",
    "url": "https://www.gvm.com.tw/article/135277",
+   "resolved": true
+  },
+  {
+   "title": "內灣老街、南寮漁港輸了！新竹最強景點吸308萬人：風景絕美好吃好逛、設施豐富能玩整天| 黃慈語 | 風生活",
+   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ja0RmVzFlUjVHeldUdG9JT0pBRFB6QllKa0VDWnFKbjZYYzFEVXpmOEQ2dm1hZmdpSkhfSkZhdHpONlJGX3dWTDZ5R0ZKVTIx?oc=5",
+   "source": "風傳媒",
+   "source_site": "https://www.storm.mg",
+   "published_at": "2026-12-25T08:50+08:00",
+   "query": "老街",
+   "url": "https://www.storm.mg/lifestyle/11192492",
    "resolved": true
   },
   {
@@ -261,7 +338,7 @@
    "source": "Facebook",
    "source_site": "https://www.facebook.com",
    "published_at": "2026-12-24T16:45+08:00",
-   "query": "商圈",
+   "query": "商店街",
    "url": "https://www.facebook.com/ETtoday/posts/%E4%B8%AD%E6%8D%B7%E8%97%8D%E7%B7%9A139%E5%84%84%E9%A6%96%E6%A8%99%E6%B1%BA%E6%A8%99%E5%B8%82%E6%94%BF%E5%BA%9C%E7%AB%99%E5%B0%87%E6%88%90%E5%8F%B0%E4%B8%AD%E5%BF%A0%E5%AD%9D%E5%BE%A9%E8%88%88-%E5%88%86%E4%BA%AB-%E5%8F%B0%E4%B8%AD%E6%8D%B7%E9%81%8B%E8%97%8D%E7%B7%9A%E5%86%8D%E5%82%B3%E9%80%B2%E5%B1%95-%E5%9C%B0%E4%B8%8B%E6%AE%B5%E9%A6%96%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%BB%A5%E7%B4%84139%E5%84%84%E5%85%83%E6%B1%BA%E6%A8%99-%E5%85%A8%E9%95%B72478%E5%85%AC%E9%87%8C%E8%A6%8F%E5%8A%8320%E5%BA%A7%E8%BB%8A%E7%AB%99-%E5%8A%9B%E6%8B%9A2034%E5%B9%B4%E9%80%9A/1684717573687321/",
    "resolved": true
   },
@@ -396,6 +473,16 @@
    "resolved": true
   },
   {
+   "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS2dFTW1lMVZHeTBkVTUwUWlpSkY3dzljemVHbWFaZmdBQ1BQcmVxUHM2R2FLQ3NmQ2hqREhrQm9wdnNhNVA5RlA3ZnBSbVJzN3BFcVAyV0hoaV9QbGVteC1xOTI5V1lVU3NmTEN5bGxuX3MyYXN5VkdsMHF1QWZvd3BFMVVUenVNcHczbXNBaVdTTG9LVUQ0S0pn?oc=5",
+   "source": "TDM",
+   "source_site": "https://www.tdm.com.mo",
+   "published_at": "2026-12-24T11:59+08:00",
+   "query": "商圈",
+   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-&isvideo=&category=all&shortvideo=0",
+   "resolved": true
+  },
+  {
    "title": "從府城街區到百年古鎮 臺南4處商圈榮獲全國卓越商圈獎",
    "google_url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPR3FIUFIxc2FIZ2FSalJCTVRod2dkT3hodG5ROEVfdkVUS193WFQ4eDFMVXRwTk0yU2xURi14RGNFWVFTMUVPXzEtN0JwTlBrTFVqbzZQY2FMQnhmNDFkTTVRUk11bGpYck1RUndqNFE5eXhTWUlfMDNmSnA3WExYeG5FLXhoS2pNS0VFSTdlbjN3djJrY3lXNlQ5VVR5R0picTJON0FHRXRvY0lfczNvU09McTBSLTJpNU5qM252bE4yLXZQRE1Ybi1CR2QtTFBtaGxXY1Z2VGdPVVp4dUJsMVVYTkpXSG1FRUlEa3h3NnhDcGprbVIwbmxTXzRRaE8zM2JpYS1KSTFWZjJYUS1SWWYyeUV3MUJBRThwN0lMR1hpa0xXYXBnOUFmWlNlZlNKX2JZbHZ2WWFkLVVleUpFM0JqYUlMVHJnRHFxV21ld2dSNk5YcVpVaGt0a1ljWGZudEo4WnRoeU9fYzVGVkxXazVYTQ?oc=5",
    "source": "台灣好新聞",
@@ -516,16 +603,6 @@
    "resolved": true
   },
   {
-   "title": "內灣老街、南寮漁港輸了！新竹最強景點吸308萬人：風景絕美好吃好逛、設施豐富能玩整天| 黃慈語 | 風生活",
-   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ja0RmVzFlUjVHeldUdG9JT0pBRFB6QllKa0VDWnFKbjZYYzFEVXpmOEQ2dm1hZmdpSkhfSkZhdHpONlJGX3dWTDZ5R0ZKVTIx?oc=5",
-   "source": "風傳媒",
-   "source_site": "https://www.storm.mg",
-   "published_at": "2026-12-24T08:48+08:00",
-   "query": "老街",
-   "url": "https://www.storm.mg/lifestyle/11192492",
-   "resolved": true
-  },
-  {
    "title": "115年商圈市場轉型創造15.44億元商機 吸引1,147萬人次消費",
    "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JM1YwakU0ckhObEJwVnF3Z2FRcm5adld1U2phX1BrZll5X1JNZ1ZtMlhXTzdQUWx0bGZNeFRGeUV6RlAtU2Vla283QzNfU1p2S1E?oc=5",
    "source": "蕃新聞",
@@ -533,66 +610,6 @@
    "published_at": "2026-12-24T08:00+08:00",
    "query": "商圈",
    "url": "https://n.yam.com/Article/20261224809321",
-   "resolved": true
-  },
-  {
-   "title": "實現「出關即入商圈」 譚鎮國：帶旺口岸經濟",
-   "google_url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQeVAyZGVPZXVGVkJDQkFodWdHc3RoUDN6bkpnRkVWU3NSWHFLMlZTYzNVVzhXdG13QzJrbDdqSk1WYjE3YjRTRW43eXFXaTQ1THJuSGhDeFBhU3pKSnFiUmptVUNTdUVSMzZ4SDlNOXE1bVE1eEZtcUluNEoyejQ4VzdYV01kR2lCMmpFOFZyeTc2R2dvUzEtOWhiYVBEb0w0aVp6WEJsOTFSQm1GaGpiTnA5cmR5b180OWZFMEJwVGdNWTdPODExN1puaWNmQTdoaUVNNkdlV3lQSDVmcXNBaXRPU0phMHpvSHExV19YeGc4b1BqUktnNGs5NG1VdGYycy1zVTFrcXV4dGlITFpWTmNHZkdZdmxidjd4R3FiUlIwSkFaSGlleE5iRHBwbFFnR2ZGTVVINzMyU3FQcHhIeFpQdTc?oc=5",
-   "source": "星島頭條",
-   "source_site": "https://www.stheadline.com",
-   "published_at": "2026-12-24T03:00+08:00",
-   "query": "商圈",
-   "url": "https://www.stheadline.com/daily-hongkong/3651355/%E5%AF%A6%E7%8F%BE%E3%80%8C%E5%87%BA%E9%97%9C%E5%8D%B3%E5%85%A5%E5%95%86%E5%9C%88%E3%80%8D-%E8%AD%9A%E9%8E%AE%E5%9C%8B%E5%B8%B6%E6%97%BA%E5%8F%A3%E5%B2%B8%E7%B6%93%E6%BF%9F",
-   "resolved": true
-  },
-  {
-   "title": "林鐵阿里山森里號初體驗開箱 全車配置97席、兩個無障礙座位 奮起湖站停留1小時遊客可逛老街",
-   "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1NjNXUnVQSzgzcWZIX3hPZjV2Vk1sM1pnYjdKTXZRYVRWbng1aENkRVJaYzdkcE03ZjNLc0oyTHZTQnZyckl3endPTnp6UXhLMGlqZmE2cUEzbnRwbTRhSFZoTVVSel9tSHBZ?oc=5",
-   "source": "台灣華報",
-   "source_site": "https://www.kingtop.com.tw",
-   "published_at": "2026-12-24T02:55+08:00",
-   "query": "老街",
-   "url": "https://www.kingtop.com.tw/detail.php?type=gallery&id=57030",
-   "resolved": true
-  },
-  {
-   "title": "黑毛屋南西店 12/24 進駐中山商圈！480 元起開吃日本和牛鍋，開幕首 3 日免費送文蛤、冬季限定相撲鍋超暖胃",
-   "google_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16VXRwQ194QWVHVTZIMlVnNFluYWdVdmpaeXhhaWVsR1A4RWNQSDlzWDV0NUNac1djVGVhYm05dnh2QTR3dnNxVnNzUQ?oc=5",
-   "source": "Niusnews妞新聞",
-   "source_site": "https://www.niusnews.com",
-   "published_at": "2026-12-24T02:20+08:00",
-   "query": "商圈",
-   "url": "https://www.niusnews.com/=P27e65qj5",
-   "resolved": true
-  },
-  {
-   "title": "討論牆 | 獨家／高雄「便宜海鮮」商圈恐消失 5店面連貼招租告示",
-   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42RUItTEdHUmRNRkRyM3RKQUc5WnN3WnVWZ2xGSUR3bU9JN1RXR0M2WUFpenpvdkNMek0yMGlaQk1Tai1PcXl5T21MekdOOGtwcmU0NE5qM3ZTWkVZc2ZPWWFQVUM?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-24T00:42+08:00",
-   "query": "商圈",
-   "url": "https://today.line.me/tw/v3/posts/list/article/Yar9Q1j",
-   "resolved": true
-  },
-  {
-   "title": "深圳龍崗隱世「歐洲小鎮」一日遊！近新商圈羅山谷/遠眺歐式湖畔建築群",
-   "google_url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxQYlpCaVdGMi1nUlpEX0ZaYUJxSmpicEtLQmd4UzBrekFJeEJPdnpYeXNsczdLblBWdk42bzBqUUhpTjhrOFRuNEZuam1QVlctT2xCN1RpY0ZweURMQXpUUGZianloNnNXTVdXSTV5TzdVV0xMb2djNlJKTGJUVkZlZnNxS2dpbTFPR2RsSUN2M1ZoQ2NqZXc4OVd6SFRUbXYzb2pVX1R3UVExTE9KV0ZoeTB6ZzhVX1B0MnFXRy1UZDFhblhvaTEyWm13MjhMWnEwbDdPa1laNmFjbzhfVVV3QTQzei1xYWhsUGM1S0ZXRG01bUVTX0VFbjdNQ3VHWUhPbVJ5REdHNjhTc0ZTMmduTDZxVTZqMW1GcDBxT0JYVUgzYU9zWkJaOFJ0QWd5SjJONDdYSGdVaWRjUy1xNWs2N0Q0T1ZEZkpQRlNiSFVaSHJHWXhmVGNBdDFTZlNRaXA0c1Fway1Nd1ZraFZuWUpOcmdfTEN1ckhTblNsbXpGZXJRSGJwcjc1WnR1LTNsRGR2REt1dEFkRFFiYzJLTlZJVXFXQnN6dFBqU3daeVdXMHdLSldyVEdMbw?oc=5",
-   "source": "U Travel",
-   "source_site": "https://utravel.com.hk",
-   "published_at": "2026-12-24T00:00+08:00",
-   "query": "商圈",
-   "url": "https://utravel.com.hk/news/detail/20125752/%E6%B7%B1%E5%9C%B3%E9%BE%8D%E5%B4%97%E9%9A%B1%E4%B8%96-%E6%AD%90%E6%B4%B2%E5%B0%8F%E9%8E%AE-%E4%B8%80%E6%97%A5%E9%81%8A-%E8%BF%91%E6%96%B0%E5%95%86%E5%9C%88%E7%BE%85%E5%B1%B1%E8%B0%B7-%E9%81%A0%E7%9C%BA%E6%AD%90%E5%BC%8F%E6%B9%96%E7%95%94%E5%BB%BA%E7%AF%89%E7%BE%A4",
-   "resolved": true
-  },
-  {
-   "title": "獨家／高雄「便宜海鮮」商圈恐消失 5店面連貼招租告示 | 三立新聞網",
-   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tSlpwLU9SWi0wQzY3U1hVY1NfODFNQktsZmNneDhkTDRlVE5WNDZ3NElQZFc5eTVPRk9xZmtpVWxORG55cERqeTdqaUk1Uk4tTi10Nmh3?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-23T23:08+08:00",
-   "query": "商圈",
-   "url": "https://today.line.me/tw/v3/article/Yar9Q1j",
    "resolved": true
   }
  ]
