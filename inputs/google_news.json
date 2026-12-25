@@ -1,17 +1,50 @@
 {
- "fetched_at": "2026-12-25T12:17:13+08:00",
+ "fetched_at": "2026-12-25T14:34:33+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 188,
-  "kept": 79,
-  "resolved": 79,
-  "items": 79,
+  "raw": 179,
+  "kept": 76,
+  "resolved": 76,
+  "items": 75,
   "resolve_this_run": {
-   "online": 8
-  }
+   "online": 5
+  },
+  "dropped_old": [
+   "台北商圈空置率走低！劉佩真：遠東Garden City將考驗東區消費力（原文日期 2026-10-14）"
+  ]
  },
  "items": [
+  {
+   "title": "內地聖誕樹拆除 2026｜深圳、上海 K11 取消活動原因",
+   "google_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdi1YUnJNTGFtZEZwdVR4bFI5ZjhOR3d4X0ZqaWloZGtTa3pIV0J0VU96dDFVLXFkUWtjUTdtRGhnTFltRVhGd3Z5U01jWXpXMDZBSnpCT1VyUHFaZnVjb1FHWDBxSzJtMExRMW5ubEtfM3JQM0JFZjI1VGZnbWN3T2Znamw5alVNaV84dQ?oc=5",
+   "source": "KONGGOK",
+   "source_site": "https://konggokhk.com",
+   "published_at": "2026-12-25T14:10+08:00",
+   "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
+   "url": "https://konggokhk.com/mainland-china-christmas-trees-removed-shenzhen-shanghai-2026/",
+   "resolved": true
+  },
+  {
+   "title": "內地多地取消跨年倒數活動 商場聖誕裝飾提前拆除",
+   "google_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcFRWWFBFRkNHSTVvdTlHNk1rQ01WT0lDVTFYRUVNNFdlN2w0ejJ1TGdBQnRHa0VKMEQzVXU4R3dOanB0YkFnUVhSYU5SWEQ2dEZRYTNKenk2dnZmS0pDM1ZXVTB5Rzd5a1UtMFFkR2VQUGJxR1pkSjhMWEIzeG9Jc25CaFI0VEJHSWMyUkxtUUc4Sjk4Wk1sdy1FSG1zZG83M2RoV1Q4bEdUdw?oc=5",
+   "source": "Singtaousa",
+   "source_site": "https://www.singtaousa.com",
+   "published_at": "2026-12-25T13:52+08:00",
+   "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
+   "url": "https://www.singtaousa.com/2026/12/24/news/china/new-year-eve-countdown-cancelled-christmas-trees-removed/",
+   "resolved": true
+  },
+  {
+   "title": "內地多地聖誕前突拆聖誕樹及取消慶祝活動原因超荒謬 打卡撲空超失望",
+   "google_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOZHJ3TnlRdmcxSjNiTFBKUjFzVG80OEpPZmxQbkxOQVBadnpXNlBfTG9kU010WHNtUGMwWURrRGRtVEU3dmVMX1hjcTdJd19OdmJhWlNjSFU0RHR3ZWh3cW1IdS1nQXo0UW1xTEpXamx0Rmg0RWVtZ0FYbUNaY1UxR1ZnRlZGSDZpOC1teGM5UVdKdXQzekZOYzZlaTBQR0FWSkJ1dEpDcmxkYzF2ZWpFSVFVaThCbjRnWnlOaGVPdFAtSGFCdndzay1mOGNEWVpGRFRLLXhiUjdGM1NlbzJLWDN5eV9fcEdqRml5dnNjVkJCNHQzVXNCR1RlVnhfT3pnTEd3Uk9XNThSUzRrVktCUTQtMHl0ci1KVHhpX0xWaXprVTdMLUhxbjdSWU9ENXdRRF9kRS1QQWo?oc=5",
+   "source": "Sundaykiss",
+   "source_site": "https://www.sundaykiss.com",
+   "published_at": "2026-12-25T13:33+08:00",
+   "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
+   "url": "https://www.sundaykiss.com/%E7%86%B1%E8%A9%B1/%E8%81%96%E8%AA%95%E6%A8%B9-%E6%8B%86%E8%81%96%E8%AA%95%E6%A8%B9-%E5%85%A7%E5%9C%B0-%E8%B7%A8%E5%B9%B4-%E5%80%92%E6%95%B8-%E8%81%96%E8%AA%95%E8%A3%9D%E7%BD%AE-2469577/",
+   "resolved": true
+  },
   {
    "title": "青森十和田老街空店變觀光據點 1月10日試營運，晴天有大宮Ellie彩虹光灑進店裡",
    "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FeHhNbmpUMEJyMlhQT3ZPbllPb1MzdWpDX1NfVGhPclR6UElXamstajFHRUluTTJnQ1NLNlB5X2JGY1lHNDhQRi1IM3ZIc3lQUXc?oc=5",
@@ -63,6 +96,16 @@
    "resolved": true
   },
   {
+   "title": "討論牆 | 高雄連假交通攻略！壽山動物園、旗山老街、美濃替代道路一次掌握",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9raC1KaVFRTWhmcXcxQU1Oa1lzbmVLbm5jTzZkTHNMX055cWh6OTZONUpGMDlhTll1bmU2Z3lmZnRpWW9xZ0JEZkxyUnQ5VnBjcV85T0h3X0NxbG9pcGlNNm1hN1o?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-25T01:21+08:00",
+   "query": "老街",
+   "url": "https://today.line.me/tw/v3/posts/list/article/WBOr58J",
+   "resolved": true
+  },
+  {
    "title": "從北台中商圈到台北科技重鎮 台灣馬自達深化都會",
    "google_url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPMmNQQ3hUYVdZZ0Y3ZlRIRnlZLVhabDhucUtHVHFxRmFqRnZLUEd1U3pWaEljMHN2U0FsZU8ySjVubE5aMzV6akx1SlIzd1JpQkdfNW5paG1OYi1POXh4LUFDN29YSjF1REh2QmV6ZnpIemNVZUQ4S1JXYmFael9vdEIyM3FXdkczTkRFaTgyRjZPdW1wNnRTeFVpZWMwVEREOEV3WFFKV2FiX0RrR3dFd0hyRTM0WEFjNi1IdkJVZVpDeVY1Rlp6QUhfSEJSMk9JMTVqSWdQSEl2Z1NQYWxxQk83TUJnVnl1ZGhfdnRWVmhWR0ZPZFJWVjJfOU55b29uczRRZm1NZ204aG1DdWkzMDQxM1hJcXpScXdJcE1DV1pOS3FEZW9BNUZSLV9vZXNzeVVyeDkwdzQxX0pINWdISlQzaWlMaENqQWxacDJjQUxTNEZ1a210WUExamc?oc=5",
    "source": "Yahoo新聞",
@@ -70,6 +113,16 @@
    "published_at": "2026-12-24T22:53+08:00",
    "query": "商圈",
    "url": "https://tw.news.yahoo.com/%E5%BE%9E%E5%8C%97%E5%8F%B0%E4%B8%AD%E5%95%86%E5%9C%88%E5%88%B0%E5%8F%B0%E5%8C%97%E7%A7%91%E6%8A%80%E9%87%8D%E9%8E%AE-%E5%8F%B0%E7%81%A3%E9%A6%AC%E8%87%AA%E9%81%94%E6%B7%B1%E5%8C%96%E9%83%BD%E6%9C%83-145323636.html",
+   "resolved": true
+  },
+  {
+   "title": "討論牆 | 台南安平「多蚵仔料理」 靠海優勢養出老街特色",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43RU1ILVJRZ0NKTWo5MmUzbmtGZ0EtX3BMMlNOc3c2NEFJX2VSX01yQmJyZEJxWVNJb25ORUhkU3NhclRiUU9jLXRGa05TNG9fNnBFSFB0ZmFnVmt0LUtDMjhEWmU?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-24T21:11+08:00",
+   "query": "老街",
+   "url": "https://today.line.me/tw/v3/posts/list/article/Vx6mz71",
    "resolved": true
   },
   {
@@ -133,16 +186,6 @@
    "resolved": true
   },
   {
-   "title": "【中捷藍線139億首標決標！市政府站將成台中「忠孝復興」 分享】\n\n台中捷運藍線再傳進展！\n地下段首件工程以約139億元決標，\n全長24.78公里、規劃20座車站，\n力拚2034年通車。\n\n其中，市政府站將串聯藍綠雙捷，\n加上地下商店街規劃，\n可望帶動七期商圈與周邊商辦發展。\n\n隨著雙捷交會效應逐漸受到關注，\n市中心成熟機能與交通優勢更顯重要，\n位於西屯區的預售案「育堂序麗」，\n累計實價登錄已突破63筆，\n也成為市場觀察雙捷生活圈的指標個案。\n\n建築代銷：海悅機構-海悅地產開發股份有限公司\n\n#台中捷運 #捷運藍線 #市政府站 #雙捷交會 #七期商圈 #西屯區 #育堂序麗 #台中房市 #軌道經濟",
-   "google_url": "https://news.google.com/rss/articles/CBMiyAZBVV95cUxNOXJkNnFxOFRyOWtFVUpWU1pFVDN3anN5T3BEQkFLblh3Mk9JTExCYndfWTh4eXFwc1pIOEFlZWtTNUM2OEg3UHo0N01JNFNkTU1lRkFFdTM5ZUZvRnVlN2hoOFdqRl9DYnRlejUyc1BTUjJ4enZfTmEyVlZxZGloc3prRUVXTDI0Y2RLSlhlV1ExSFhxVVhLdldWcF9mLTB1MEFzRm90bUg2NVRaYlVjbzQ4dVQ5Nm5mcVRQSGdIcUpheFpJbVhNSEtsZHZNanNYd09DMWZSRksxNmF6bERYMFp4SDdxa2d2S2xTdnRtNWFQTmVKSXVNbm8zZkI5YmZWWjRDZDV6dzd1QXNzd1JHQmFfMWVOTEptZ2hER0Fhbk5HX0NPbnNEV196MndHWEhsT2hUQzcxQmh0S0dSdmFMWHo5LVpBZk1PMFU2a0hUZy1SbUlWRlRIeDV2NnVwZTZxWWFwckUzT0U0eHc3enlZVHlabXdPX0hFUmJ4c1FvWmYtNHhObEV0YUs5cEtEdWNGNHhIZG1nUWI0eF80MDVFQ3pCTUZvV0xCTm54a1JJLTl2aHJCX04tdEJ0cTJaeGxkS2QwY1dJSWpxeG1PVWIza1J0QVlFYWxvSndVUW1BU0w5R3ZHeHNNSVdRUHUzd1FaZlhWYndzYlR2TFJING1vSHgycktuYWN2OUJMMTB5ZDdfUy1Ob2lwNkRCSHJVVXpzY0cxT29ySFZOWTlOd1F4NTNQZUxvTk1nMEpoYUtHUGlMRkVtaS1XTmdaUEdjczNXZFhMYU5nMHhXQWxhWWVScTJYeHZRMjNmdlVsdjZmNjRoRDFPZi0wakZrRWtmcmFmZ0RMT0hOWVJZV3NpVlI5dkpqWC14Um9ORGxHY3JwaTJieHJkX2ZVN3dZSXB4OTFSRkpiNi1mMXVMM3BDb1d5TUtEWWVlSkhTaFJ4QUYyc2o5aVBYOUEwQkJReW1qSDc5MUlhYjhoY2VmOWx3Q25pejZVWjU0UEk5NXJ6Vkh0VFlkM0VvcHVkWTNCRFVYNjJNcDIwYlo5T0lUZzBPT25Gakk5MUg0amZJS1Ffc2lHb2FVUFphQjdJeWVlZGVnU3JFWVlwM0NKUm8?oc=5",
-   "source": "Facebook",
-   "source_site": "https://www.facebook.com",
-   "published_at": "2026-12-24T16:45+08:00",
-   "query": "商圈",
-   "url": "https://www.facebook.com/ETtoday/posts/%E4%B8%AD%E6%8D%B7%E8%97%8D%E7%B7%9A139%E5%84%84%E9%A6%96%E6%A8%99%E6%B1%BA%E6%A8%99%E5%B8%82%E6%94%BF%E5%BA%9C%E7%AB%99%E5%B0%87%E6%88%90%E5%8F%B0%E4%B8%AD%E5%BF%A0%E5%AD%9D%E5%BE%A9%E8%88%88-%E5%88%86%E4%BA%AB-%E5%8F%B0%E4%B8%AD%E6%8D%B7%E9%81%8B%E8%97%8D%E7%B7%9A%E5%86%8D%E5%82%B3%E9%80%B2%E5%B1%95-%E5%9C%B0%E4%B8%8B%E6%AE%B5%E9%A6%96%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%BB%A5%E7%B4%84139%E5%84%84%E5%85%83%E6%B1%BA%E6%A8%99-%E5%85%A8%E9%95%B72478%E5%85%AC%E9%87%8C%E8%A6%8F%E5%8A%8320%E5%BA%A7%E8%BB%8A%E7%AB%99-%E5%8A%9B%E6%8B%9A2034%E5%B9%B4%E9%80%9A/1684717573687321/",
-   "resolved": true
-  },
-  {
    "title": "高雄地王14年不換人！大遠百每坪195萬奪冠巨蛋商圈居次- 生活",
    "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81VXhhVnBoY1BYVHJhYTVsVUszMjlhWEJ3THZrQ0JnUHpIVFdLUHFzUVhlNWowZUxfLXAwSXZOMEl2b2djLXMtdURaeDFZeDNNMkFTVWhEeXdkelcxd2lZ?oc=5",
    "source": "工商時報",
@@ -150,6 +193,16 @@
    "published_at": "2026-12-24T16:45+08:00",
    "query": "商圈",
    "url": "https://www.ctee.com.tw/news/20261224701964-431401",
+   "resolved": true
+  },
+  {
+   "title": "【中捷藍線139億首標決標！市政府站將成台中「忠孝復興」 分享】\n\n台中捷運藍線再傳進展！\n地下段首件工程以約139億元決標，\n全長24.78公里、規劃20座車站，\n力拚2034年通車。\n\n其中，市政府站將串聯藍綠雙捷，\n加上地下商店街規劃，\n可望帶動七期商圈與周邊商辦發展。\n\n隨著雙捷交會效應逐漸受到關注，\n市中心成熟機能與交通優勢更顯重要，\n位於西屯區的預售案「育堂序麗」，\n累計實價登錄已突破63筆，\n也成為市場觀察雙捷生活圈的指標個案。\n\n建築代銷：海悅機構-海悅地產開發股份有限公司\n\n#台中捷運 #捷運藍線 #市政府站 #雙捷交會 #七期商圈 #西屯區 #育堂序麗 #台中房市 #軌道經濟",
+   "google_url": "https://news.google.com/rss/articles/CBMiyAZBVV95cUxNOXJkNnFxOFRyOWtFVUpWU1pFVDN3anN5T3BEQkFLblh3Mk9JTExCYndfWTh4eXFwc1pIOEFlZWtTNUM2OEg3UHo0N01JNFNkTU1lRkFFdTM5ZUZvRnVlN2hoOFdqRl9DYnRlejUyc1BTUjJ4enZfTmEyVlZxZGloc3prRUVXTDI0Y2RLSlhlV1ExSFhxVVhLdldWcF9mLTB1MEFzRm90bUg2NVRaYlVjbzQ4dVQ5Nm5mcVRQSGdIcUpheFpJbVhNSEtsZHZNanNYd09DMWZSRksxNmF6bERYMFp4SDdxa2d2S2xTdnRtNWFQTmVKSXVNbm8zZkI5YmZWWjRDZDV6dzd1QXNzd1JHQmFfMWVOTEptZ2hER0Fhbk5HX0NPbnNEV196MndHWEhsT2hUQzcxQmh0S0dSdmFMWHo5LVpBZk1PMFU2a0hUZy1SbUlWRlRIeDV2NnVwZTZxWWFwckUzT0U0eHc3enlZVHlabXdPX0hFUmJ4c1FvWmYtNHhObEV0YUs5cEtEdWNGNHhIZG1nUWI0eF80MDVFQ3pCTUZvV0xCTm54a1JJLTl2aHJCX04tdEJ0cTJaeGxkS2QwY1dJSWpxeG1PVWIza1J0QVlFYWxvSndVUW1BU0w5R3ZHeHNNSVdRUHUzd1FaZlhWYndzYlR2TFJING1vSHgycktuYWN2OUJMMTB5ZDdfUy1Ob2lwNkRCSHJVVXpzY0cxT29ySFZOWTlOd1F4NTNQZUxvTk1nMEpoYUtHUGlMRkVtaS1XTmdaUEdjczNXZFhMYU5nMHhXQWxhWWVScTJYeHZRMjNmdlVsdjZmNjRoRDFPZi0wakZrRWtmcmFmZ0RMT0hOWVJZV3NpVlI5dkpqWC14Um9ORGxHY3JwaTJieHJkX2ZVN3dZSXB4OTFSRkpiNi1mMXVMM3BDb1d5TUtEWWVlSkhTaFJ4QUYyc2o5aVBYOUEwQkJReW1qSDc5MUlhYjhoY2VmOWx3Q25pejZVWjU0UEk5NXJ6Vkh0VFlkM0VvcHVkWTNCRFVYNjJNcDIwYlo5T0lUZzBPT25Gakk5MUg0amZJS1Ffc2lHb2FVUFphQjdJeWVlZGVnU3JFWVlwM0NKUm8?oc=5",
+   "source": "Facebook",
+   "source_site": "https://www.facebook.com",
+   "published_at": "2026-12-24T16:45+08:00",
+   "query": "商圈",
+   "url": "https://www.facebook.com/ETtoday/posts/%E4%B8%AD%E6%8D%B7%E8%97%8D%E7%B7%9A139%E5%84%84%E9%A6%96%E6%A8%99%E6%B1%BA%E6%A8%99%E5%B8%82%E6%94%BF%E5%BA%9C%E7%AB%99%E5%B0%87%E6%88%90%E5%8F%B0%E4%B8%AD%E5%BF%A0%E5%AD%9D%E5%BE%A9%E8%88%88-%E5%88%86%E4%BA%AB-%E5%8F%B0%E4%B8%AD%E6%8D%B7%E9%81%8B%E8%97%8D%E7%B7%9A%E5%86%8D%E5%82%B3%E9%80%B2%E5%B1%95-%E5%9C%B0%E4%B8%8B%E6%AE%B5%E9%A6%96%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%BB%A5%E7%B4%84139%E5%84%84%E5%85%83%E6%B1%BA%E6%A8%99-%E5%85%A8%E9%95%B72478%E5%85%AC%E9%87%8C%E8%A6%8F%E5%8A%8320%E5%BA%A7%E8%BB%8A%E7%AB%99-%E5%8A%9B%E6%8B%9A2034%E5%B9%B4%E9%80%9A/1684717573687321/",
    "resolved": true
   },
   {
@@ -528,7 +581,7 @@
    "source": "工商時報",
    "source_site": "https://www.ctee.com.tw",
    "published_at": "2026-12-23T20:28+08:00",
-   "query": "商店街",
+   "query": "商圈",
    "url": "https://www.ctee.com.tw/news/20261223702059-431401",
    "resolved": true
   },
@@ -553,19 +606,19 @@
    "resolved": true
   },
   {
-   "title": "逢甲回春了！商圈人潮復甦 聖誕「瘋狂辣翻天」近百萬好禮大方送",
-   "google_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNTdTbEdBbUd5YW1lbGZNOS1wSGxqam1kVnRfbXk3TV9aYkhPRXd4WjcxdXd1NWhINE8xM2puT1owaVlORi1XTmw3U1lNZlY0bGRNR2NvR0VIQkdyaWd3OXl0czlWQ3NLaElGVnBSWkhPWm94N1VGU2k5eEVodXI0UGZIUEpXUkd3NGtQc1JDdDFrRnlkSllMaQ?oc=5",
-   "source": "富比士地產王",
-   "source_site": "https://www.fbs168.com",
-   "published_at": "2026-12-23T18:07+08:00",
+   "title": "強化商圈市場硬體 經濟部：明年加碼25.5億 | NOWNEWS今日新聞",
+   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVNjRCTnc2al9xekJDV2RqTDUzNXp2T2tnb2ItS1ZLd3ZsZXY2YXlIaVF0Qm1haHdhSURDb2dOSTdfOFRORGRaOWJ3cnhGYkpzOHZnSnd3?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-23T19:04+08:00",
    "query": "商圈",
-   "url": "https://www.fbs168.com/news/11498-fengjia-night-market-revival-christmas-giveaway-boosts-foot",
+   "url": "https://today.line.me/tw/v3/article/0M2e1eP",
    "resolved": true
   },
   {
    "title": "25.5億元之後：市場與商圈升級，別只留下新招牌 ／ More Than New Signs",
    "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yd1ZBNGNKXzlmc0hGZ2htOTgwdkpoWi1xUU9JbEh3aXRlRjVLRGZ2WTFEQ2t2Y1E5Yllkbnp4S3VGc1FpY3pnQ2RJczdYamoycDFWTU5SZUFxQjA4S0HSAWNBVV95cUxQSG1aM0gyUWxWaXNINlJqdUtONzhpMTdHZmx4LUY0ejJxdGI1TzlQUXl4YnRiX0VJMEFDRExGU3dNbHI0SFhWUnhhWkZpenBsU2gtMHA3X1ZZUElKOUNQYVc1aDg?oc=5",
-   "source": "vocus",
+   "source": "vocus.cc",
    "source_site": "https://vocus.cc",
    "published_at": "2026-12-23T18:07+08:00",
    "query": "商圈",
@@ -673,6 +726,16 @@
    "resolved": true
   },
   {
+   "title": "嘉義縣購物節大獎得主齊聚領獎 8億元消費成果見證商圈活力",
+   "google_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWbnVGMFhsVmlBQ3RUZXRCVU9vVDVxODFrd1BXZm91aHFJMVY2eGJjdmNLZlFEalNCQVF2RHNvNHJPWXNIRmZPUGp6RllsYzJWRXN1WTBmYTY3ekdhZzM4Mm5wN3FRYUNCaDhOaVl0OUxfekk?oc=5",
+   "source": "環球日報社",
+   "source_site": "https://www.worldnews-tw.com",
+   "published_at": "2026-12-23T15:44+08:00",
+   "query": "商圈",
+   "url": "https://www.worldnews-tw.com/page/news/show.aspx?num=56166&kind=8",
+   "resolved": true
+  },
+  {
    "title": "台北街頭越來越冷清？他見昔日熱鬧商圈沒落、店面掛招租 網：走錯地方了",
    "google_url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPZzZNUlZGbmd1NHdUWkM1aXFDanBDNVpnR1VoVFRxSUJxVS1pRi1zUTI0UGF5SnRKUGVsNHBEMnNaRExOaFFRNkZVQ3VIRXVRZ2x3aFZYWFI1MEx2UGN2NFpnUThHaDdhQUNEeVVTcHBOMDdyZlVvNTl2eFAxWEk3djNGaWhPVHk5cElWSEh4Z3VPamJ2azFIdzhZUkoxRXVGTjBsdEFDZjZKYU5TQkhaV0Y3Skh5a3pXbFJBbWotRWVTakxYRGhGUFBoNnNPMGpVNjlSMlQ4dzE1R0VUZ1FPQnNRdU5IdkRoNVEtd3dzQVZ2S1pEOVZ1N1JzbUN3TGNHRURYcTJSMUlwaWJ3cDBZNktMYUZZai1ETlNCOGZQcGlPdngyUXpPQ3hOTG80aFZVSF96ZUo1endwbkEwaDVPeU5WblUyTzF3bHFuRFhfOHBHUHdFSUkzZFFSdm5NSHN5eExuZ0ZfV2dvcjVBQXAtWEFLOEFIM2h5VGZWQnZKY0g3QUVDMFFQS0FLZG5SckFSeUpDbGJjYVhDQy1PVW1sXzg3Z0xSRzBVUTBzMjVQR0gxZlh5cFJTNTI3dmR0N1VR?oc=5",
    "source": "Yahoo新聞",
@@ -700,106 +763,6 @@
    "published_at": "2026-12-23T15:10+08:00",
    "query": "商圈",
    "url": "https://www.moea.gov.tw/MNS/populace/news/News.aspx?kind=1&menu_id=40&news_id=124937",
-   "resolved": true
-  },
-  {
-   "title": "羅湖口岸斥資1.8億大升級！2027年1月將動工 新連廊開通直達商圈",
-   "google_url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQeVg3alFicWh0YldNcEVhSm5ETzlpbnNWaUZteTlNV0FKcXpTRUNfUzZGUXM2M0xLZUMza2dvdTVXT3h4VWlwWWx5S3Z5SjU4aDhJMXlpMERpdGxyRnZxMkwtTUNWR1VaMThNNXNZeHR6TUl2NENBcFRpb1RjS29IN1B4c3ZWZmNRSFRnQVp6bWVhUl9nQVc0bzV5XzhTLWRjYU1VSFRwSTlteG54UTZ2aVhxeHZ0ejN1T2dOVkN0MTFEY3NiOVFlbUlaeE1YOV81RUd1czNLUzZPMWNtX0lhR25nTG9TZ2RJenhNUk8zYXBhR2xweVZOSUdpb1lMU25sVzdfVWJFc2VneUVVTUEtLUVqZkVhX3VnWTA4YWVWVFdVUmQ5c3dWYzY4Q1Z1Tmh5c2JqUzROLWdqSnNTYjA1TzFpMjExUUt0M3NpQjU5M00tN2xnRmh5a0ZybkFEdUVtOWtQN0VCZWh1WVNOd1pzSXZ6Q1lkYTdLaU94T2NFV29nQzhHYWtLZU9IQQ?oc=5",
-   "source": "香港01",
-   "source_site": "https://www.hk01.com",
-   "published_at": "2026-12-23T14:26+08:00",
-   "query": "商圈",
-   "url": "https://www.hk01.com/%E6%97%85%E9%81%8A/60424995/%E7%BE%85%E6%B9%96%E5%8F%A3%E5%B2%B8%E6%96%A5%E8%B3%871-8%E5%84%84%E5%A4%A7%E5%8D%87%E7%B4%9A-2027%E5%B9%B41%E6%9C%88%E5%B0%87%E5%8B%95%E5%B7%A5-%E6%96%B0%E9%80%A3%E5%BB%8A%E9%96%8B%E9%80%9A%E7%9B%B4%E9%81%94%E5%95%86%E5%9C%88",
-   "resolved": true
-  },
-  {
-   "title": "台南市政屢獲殊榮 文化、救護、商圈、建設皆獲獎",
-   "google_url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPdWF2UmpEVWNhdFdWODA4N3o0eDdHTW9BRkxEOGNKLTFFSURJVXdqUUtMWFBJMUxFN2xRa0pOcXRiaFhPRnFEXzlKdkQzeDJtREdrOUc1eGx0MTVVVDdwb2ExQXl4a1NJc05GWU9fY2FQZzRrbkYydzM2MDQwSl9weFZlcXdnb2FBZG9YdTdUTFhiOERwSEJEN01ZTllycERoaFozdUpkX3oxbWwyOVdsdnF3ZHhPNjBwdEhrZHhZUVBhcWdOdkhUMHRJcmlKYXduNU5RQm40TFF0RnBIMEFUMG5QTVlJVDl3cGFlYjZERjJNaDFPekE2Z013QTZOYkdUd19BMkxkdmlPcFkxUFJYM0w1ZE5obG9WNzJndGx5LTFtZHN3T2VfZEh2WjFKUWw4Qk12RTVOYUZxX0JhYzJIakJoaGxiQzBMUTZVUVVBNXF1WjdIY3ZrN0ZtVXpKaFpLbXk1X1V3RQ?oc=5",
-   "source": "報新聞 Mega News",
-   "source_site": "https://www.contentplatform.info",
-   "published_at": "2026-12-23T14:12+08:00",
-   "query": "商圈",
-   "url": "https://www.contentplatform.info/articles/634821/%E5%8F%B0%E5%8D%97%E5%B8%82%E6%94%BF%E5%B1%A2%E7%8D%B2%E6%AE%8A%E6%A6%AE%E3%80%80%E6%96%87%E5%8C%96%E3%80%81%E6%95%91%E8%AD%B7%E3%80%81%E5%95%86%E5%9C%88%E3%80%81%E5%BB%BA%E8%A8%AD%E7%9A%86%E7%8D%B2/",
-   "resolved": true
-  },
-  {
-   "title": "經濟部助攻商圈轉型 明年加碼逾25億元助200處商圈更新 | 太報",
-   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDNkFyN0x3U01JQlg3TTd0bkVLNWl1VTlqajByd2J5Y1JnY0xZR2hmUWZiNTkzRzRrd2FKTUJwR1pwOEhTR2E4dHR6MDdJUTg2STc4dS1n?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-23T13:57+08:00",
-   "query": "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業",
-   "url": "https://today.line.me/tw/v3/article/PGY2m6V",
-   "resolved": true
-  },
-  {
-   "title": "討論牆 | 強化商圈市場硬體 經濟部：明年加碼25.5億",
-   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00TTh1aUZUMHZfN25uREdGV2dvUXQtZzZmLWVodE43Q1FTV2FvMzVCYUFTMGVJU1g5R2NuTXlveWlIRjZlZ191THJMSUVNdXRtcmVHVUtnUGJiOTA2U3JwRjA3Zmk?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-23T13:39+08:00",
-   "query": "商圈",
-   "url": "https://today.line.me/tw/v3/posts/list/article/0M2e1eP",
-   "resolved": true
-  },
-  {
-   "title": "台灣知名商圈沒落！遊客嘆「人潮冷清沒人逛、店面招租變空城」：20年前榮景回不去| 王浩三| 風生活",
-   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBydURkek5VMXhQMHNNWjBRUzJEejI4N0k5eGh1c25LcWdDTWRZZTVsU1ZmVkRKUDJ2RUdzNGQzLWpoTklIejhMdkRtd3JLRHNh?oc=5",
-   "source": "風傳媒",
-   "source_site": "https://www.storm.mg",
-   "published_at": "2026-12-23T13:34+08:00",
-   "query": "商圈",
-   "url": "https://www.storm.mg/lifestyle/11193483",
-   "resolved": true
-  },
-  {
-   "title": "經濟部助攻商圈轉型明年加碼逾25億元助200處商圈更新| 財經焦點",
-   "google_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuSDZlZGdnX1Y0Y2U0TWxQYlhsdm5xbXY2d2ZOb09SMXBXTkdxSDhqTHpxZ2tFUy1GU3l2M3Y2T0JDeGNwWVRZTDU4N29NaVNUaXBjam5UY0ZLMEZP?oc=5",
-   "source": "太報 TaiSounds",
-   "source_site": "https://www.taisounds.com",
-   "published_at": "2026-12-23T13:02+08:00",
-   "query": "商圈",
-   "url": "https://www.taisounds.com/news/content/76/316841",
-   "resolved": true
-  },
-  {
-   "title": "強化商圈市場硬體 經濟部：明年加碼25.5億 | NOWNEWS今日新聞",
-   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVNjRCTnc2al9xekJDV2RqTDUzNXp2T2tnb2ItS1ZLd3ZsZXY2YXlIaVF0Qm1haHdhSURDb2dOSTdfOFRORGRaOWJ3cnhGYkpzOHZnSnd3?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-23T12:52+08:00",
-   "query": "商圈",
-   "url": "https://today.line.me/tw/v3/article/0M2e1eP",
-   "resolved": true
-  },
-  {
-   "title": "數位轉型與環境升級並進 經濟部助攻商圈市場全年創15.44億元商機",
-   "google_url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE1lLUM0dU1acW4teE52dElrZk5UZTY3M2pUSlNwVl83b29WMVNlZTNVX1ZRWGJKVTh0ZUE?oc=5",
-   "source": "ENN台灣電報",
-   "source_site": "https://enn.tw",
-   "published_at": "2026-12-23T12:48+08:00",
-   "query": "商圈",
-   "url": "https://enn.tw/827708/",
-   "resolved": true
-  },
-  {
-   "title": "經部明年加碼25.5億　助攻全台逾200處市場商圈硬體升級",
-   "google_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYXBVSktael9IbHRnZDJMSWhNaE51cWpuMU9PbWdnXzRMcjF5VE5jejRHOFRFZG9wam1MMGhUdXM1d1R1NkQxWE5RQVpIMUpUTkg1R2NFbGZXZ0hKTjZMWnMwd3pNbXhUbWVjV2NEaGpmMzhRSlhOOUlJdlRzcDRNQtIBX0FVX3lxTE4wT1J3aG96Zlkyd2EwTHZtU25Ybko3TE1ybFJQSDh4dGM1RExCLW9CMUlSMzZxOUVYczY0Nm56M1pSX2tRTnZpSG9VcUY4T210Y3o5eUlEWUVNblEzQ1M0?oc=5",
-   "source": "經濟日報",
-   "source_site": "https://money.udn.com",
-   "published_at": "2026-12-23T12:45+08:00",
-   "query": "商圈",
-   "url": "https://money.udn.com/money/story/7307/9957594?from=edn_related_storybottom",
-   "resolved": true
-  },
-  {
-   "title": "經部明年砸逾25億 助至少200處商圈市集更新硬體",
-   "google_url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQT0pjdDMxXzVERTBHQkVTMzJzNktHWlJBMThVWVpRdUlkVmlWYkwwY3cwQ3dpc19kOVhzTVoxZllaT3JCaUd6VG1lcjFxS3hNbllnOEwwTXdoeVBNZEplWjIyRGlKTEViU0FNMmZwYWpxRDdtZkJXREF4MVRrTXB0eHF1dndfYng3aFZRWUFoTDlYeGtPeWh6MVdTVjloLWxvZ3BqTU9oZFlZRWxVUWQ1b3dmSjJJV3gxeGl4VGgtdmFUeFZpNDJSSzZVXzdfdkxuRjVvNmZZdXoxM1V2akVWdVJJYlNQcGVKNUhOTlFQMDJ5SDl0cHpfaW1kZWJENUliMDViMVJqMmR2cUt3alpFWnhDczZRVXkxcDhxYXcybWpGNi0xN0N3aFppYTNiaE5JN2JzSmMzVGllczZZQlAw?oc=5",
-   "source": "Yahoo新聞",
-   "source_site": "https://tw.news.yahoo.com",
-   "published_at": "2026-12-23T12:29+08:00",
-   "query": "商圈",
-   "url": "https://tw.news.yahoo.com/%E7%B6%93%E9%83%A8%E6%98%8E%E5%B9%B4%E7%A0%B8%E9%80%BE25%E5%84%84-%E5%8A%A9%E8%87%B3%E5%B0%91200%E8%99%95%E5%95%86%E5%9C%88%E5%B8%82%E9%9B%86%E6%9B%B4%E6%96%B0%E7%A1%AC%E9%AB%94-035345604.html",
    "resolved": true
   }
  ]
