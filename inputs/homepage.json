@@ -1,10 +1,25 @@
 {
- "fetched_at": "2026-12-26T12:17:15+08:00",
- "generated_at": "2026-12-26T12:17:15+08:00",
+ "fetched_at": "2026-12-26T14:19:05+08:00",
+ "generated_at": "2026-12-26T14:19:05+08:00",
  "window": "7d",
- "event_count": 87,
- "article_count": 143,
+ "event_count": 88,
+ "article_count": 145,
  "items": [
+  {
+   "url": "https://news.ltn.com.tw/news/society/breakingnews/5684315",
+   "title": "平安夜逢甲商圈撞倒3機車落跑 21歲賓士女稱沒發現",
+   "source": "自由時報・社會",
+   "published_at": "2026-12-26T12:41:40+08:00",
+   "event_key": "art:c1bd7c8bd34963761484f9b73cd53eb7a29bfa0f66d037558f7e7d23ebd089c5",
+   "primary": true,
+   "summary": "平安夜竟成「撞車夜」!台中市西屯區逢甲商圈24日晚間,一輛賓士轎車行經福星路,不明原因連續撞倒3輛停放路旁的機車,肇事後竟直接開車離去,過程被路人目擊並PO網引發熱議,警方循線......",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "逢甲商圈"
+   ]
+  },
   {
    "url": "https://estate.ltn.com.tw/article/29785",
    "title": "【台北】 大巨蛋救回人流 東區商圈轉型加速都更改建 新案站穩200萬",
@@ -192,6 +207,17 @@
    ]
   },
   {
+   "url": "https://n.yam.com/Article/20261224790499",
+   "title": "海安、鹽水等台南4商圈 獲全國卓越商圈獎肯定",
+   "source": "蕃新聞",
+   "published_at": "2026-12-24T16:53:00+08:00",
+   "event_key": "art:62b3216109fca9db98e372e2084ae76cd52658cfb49550c3eda0d7b096fa0f07",
+   "primary": true,
+   "cities": [
+    "台南市"
+   ]
+  },
+  {
    "url": "https://newtalk.tw/news/view/2026-12-24/1078611",
    "title": "日月潭連假交管!環潭公路2線道禁停 2大商圈改行人徒步區",
    "source": "Newtalk新聞",
@@ -272,31 +298,43 @@
   {
    "url": "https://www.taiwanhot.net/news/1158081/%E5%BE%9E%E5%BA%9C%E5%9F%8E%E8%A1%97%E5%8D%80%E5%88%B0%E7%99%BE%E5%B9%B4%E5%8F%A4%E9%8E%AE+%E8%87%BA%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E",
    "title": "從府城街區到百年古鎮 臺南4處商圈榮獲全國卓越商圈獎",
-   "source": "台灣好新聞",
-   "published_at": "2026-12-24T11:40:00+08:00",
+   "source": "台灣好新聞 TaiwanHot",
+   "published_at": "2026-12-24T11:39:00+08:00",
    "event_key": "art:23f903317465dd20d2e6e385c7c3861a8098cbb1f90325fd7ac8e9c7efb984d5",
    "primary": true,
+   "summary": "經濟部商業發展署辦理「2026全國卓越商圈獎」,臺南共有4處商圈獲獎,其中海安觀光商圈榮獲「友善環境獎」、鹽水商圈榮獲「魅力特色獎」,赤嵌朋派商圈及國華友愛新商圈則獲選優選商圈。自該獎項2024年設立以來,臺南已連續3年有商圈獲獎,展現臺南商圈的豐富樣貌與城市商業魅力。市長黃偉哲表示,商圈不僅是地方 ...",
    "cities": [
     "台南市"
-   ]
+   ],
+   "date_only": true
+  },
+  {
+   "url": "https://www.taiwanhot.net/news/focus/1158081/%E5%BE%9E%E5%BA%9C%E5%9F%8E%E8%A1%97%E5%8D%80%E5%88%B0%E7%99%BE%E5%B9%B4%E5%8F%A4%E9%8E%AE+%E8%87%BA%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E/134/%E5%8F%B0%E5%8D%97",
+   "title": "從府城街區到百年古鎮 臺南4處商圈榮獲全國卓越商圈獎",
+   "source": "台灣好新聞 TaiwanHot",
+   "published_at": "2026-12-24T11:39:00+08:00",
+   "event_key": "art:23f903317465dd20d2e6e385c7c3861a8098cbb1f90325fd7ac8e9c7efb984d5",
+   "primary": false,
+   "summary": "經濟部商業發展署辦理「2026全國卓越商圈獎」,臺南共有4處商圈獲獎,其中海安觀光商圈榮獲「友善環境獎」、鹽水商圈榮獲「魅力特色獎」,赤嵌朋派商圈及國華友愛新商圈則獲選優選商圈。自該獎項2024年設立以來,臺南已連續3年有商圈獲獎,展現臺南商圈的豐富樣貌與城市商業魅力。市長黃偉哲表示,商圈不僅是地方 ...",
+   "cities": [
+    "台南市"
+   ],
+   "date_only": true
   },
   {
    "url": "https://n.yam.com/Article/20261224786906",
    "title": "臺南4處商圈獲2026全國卓越商圈獎 海安、鹽水各獲特色獎項",
    "source": "蕃新聞",
    "published_at": "2026-12-24T11:18:00+08:00",
-   "event_key": "art:bd7d5d1ebd80092669e620792ef1ccd1cdd651e2b396a27ecacb81e153182edc",
-   "primary": true,
-   "cities": [
-    "台南市"
-   ]
+   "event_key": "archive:e4698e217d121571",
+   "primary": true
   },
   {
    "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6400984001&PU=0010",
    "title": "《興櫃股》乾杯黑毛屋插旗中山商圈 南西店今迎賓",
    "source": "富聯網",
    "published_at": "2026-12-24T11:01:00+08:00",
-   "event_key": "art:4cbd7738251cf472c28437927f0b81aa1d83699df70dd0c139a34cab0fef0854",
+   "event_key": "archive:3a4229a706d3f5f3",
    "primary": true
   },
   {
@@ -304,7 +342,7 @@
    "title": "深港通勤熱!羅湖口岸客流破7000萬 2027實現「出關即商圈」",
    "source": "中時新聞網",
    "published_at": "2026-12-24T10:53:00+08:00",
-   "event_key": "art:f358e67b1a7b7f1961746fbf8d4b36ebcec374569c4aed6738fbcc22aca66efb",
+   "event_key": "archive:b689625c8d433d3c",
    "primary": true
   },
   {
@@ -312,7 +350,7 @@
    "title": "日月潭耶誕連假交管 環潭2線道禁停、2大商圈禁行車輛",
    "source": "自由時報",
    "published_at": "2026-12-24T10:21:00+08:00",
-   "event_key": "art:7934697334ef0d899f7bde79d94d662a896cf017ed72b2df286e456ed69e2332",
+   "event_key": "archive:d5425a5cfca25fa8",
    "primary": true
   },
   {
@@ -330,10 +368,11 @@
    "title": "海安、鹽水等台南4商圈 獲全國卓越商圈獎肯定",
    "source": "報新聞",
    "published_at": "2026-12-24T08:53:00+08:00",
-   "event_key": "archive:7b761dc0528c0ba3",
-   "primary": true,
-   "summary": "臺南商圈再傳捷報!經濟部商業發展署辦理「2026全國卓越商圈獎」,臺南共有4處商圈獲得肯定,其中海安觀光商圈榮獲「友善環境獎」、鹽水商圈榮獲「魅力特色獎」,赤嵌朋派商圈及國華友愛新商圈則獲選優選商圈。自該獎項2024年設立以來,臺南已連續3年有商圈榮獲該獎項的肯定,展現臺南商圈的豐富樣貌與城市商業... ...",
-   "date_only": true
+   "event_key": "art:62b3216109fca9db98e372e2084ae76cd52658cfb49550c3eda0d7b096fa0f07",
+   "primary": false,
+   "cities": [
+    "台南市"
+   ]
   },
   {
    "url": "https://www.cdns.com.tw/articles/1510436",
@@ -356,20 +395,11 @@
    "published_at": "2026-12-24T04:16:00+08:00",
    "event_key": "art:23f903317465dd20d2e6e385c7c3861a8098cbb1f90325fd7ac8e9c7efb984d5",
    "primary": false,
+   "summary": "經濟部商業發展署辦理「2026全國卓越商圈獎」,臺南共有4處商圈獲獎,其中海安觀光商圈榮獲「友善環境獎」、鹽水商圈榮獲「魅力特色獎」,赤嵌朋派商圈及國華友愛新商圈則獲選優選商圈。自該獎項2024年設立以來,臺南已連續3年有商圈獲獎,展現臺南商圈的豐富樣貌與城市商業魅力。市長黃偉哲表示,商圈不僅是地方 ...",
    "cities": [
     "台南市"
-   ]
-  },
-  {
-   "url": "https://www.taiwanhot.net/news/focus/1158081/%E5%BE%9E%E5%BA%9C%E5%9F%8E%E8%A1%97%E5%8D%80%E5%88%B0%E7%99%BE%E5%B9%B4%E5%8F%A4%E9%8E%AE+%E8%87%BA%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E/134/%E5%8F%B0%E5%8D%97",
-   "title": "從府城街區到百年古鎮 臺南4處商圈榮獲全國卓越商圈獎",
-   "source": "台灣好新聞 TaiwanHot",
-   "published_at": "2026-12-24T04:16:00+08:00",
-   "event_key": "art:23f903317465dd20d2e6e385c7c3861a8098cbb1f90325fd7ac8e9c7efb984d5",
-   "primary": false,
-   "cities": [
-    "台南市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.stheadline.com/daily-hongkong/3651355/%E5%AF%A6%E7%8F%BE%E5%87%BA%E9%97%9C%E5%8D%B3%E5%85%A5%E5%95%86%E5%9C%88-%E8%AD%9A%E9%8E%AE%E5%9C%8B%E5%B8%B6%E6%97%BA%E5%8F%A3%E5%B2%B8%E7%B6%93%E6%BF%9F",
@@ -392,7 +422,7 @@
    "title": "《興櫃股》乾杯黑毛屋插旗中山商圈 南西店今迎賓",
    "source": "中時新聞網",
    "published_at": "2026-12-24T00:00:00+08:00",
-   "event_key": "art:4cbd7738251cf472c28437927f0b81aa1d83699df70dd0c139a34cab0fef0854",
+   "event_key": "archive:3a4229a706d3f5f3",
    "primary": false
   },
   {
@@ -400,7 +430,7 @@
    "title": "深港通勤熱!羅湖口岸客流破7000萬 2027實現「出關即商圈」",
    "source": "工商時報",
    "published_at": "2026-12-24T00:00:00+08:00",
-   "event_key": "art:f358e67b1a7b7f1961746fbf8d4b36ebcec374569c4aed6738fbcc22aca66efb",
+   "event_key": "archive:b689625c8d433d3c",
    "primary": false
   },
   {
@@ -418,7 +448,7 @@
    "title": "獨家/高雄「便宜海鮮」商圈恐消失 5店面連貼招租告示 | 三立新聞網",
    "source": "LINE TODAY",
    "published_at": "2026-12-23T23:08:00+08:00",
-   "event_key": "art:7ccc34eeea7aaa212bbd927a4fbdc4a85643dc6b0eb30faf8c0c3352ea736f0e",
+   "event_key": "art:8c4e217b2f971b5253dec10ac9bdb8fb17c44dc846a8388ab820543e6bfb379e",
    "primary": false,
    "summary": "高雄五甲媽祖港橋旁知名的平價海鮮市集,近日傳出多達五家店面拉下鐵門招租,昔日熱鬧景象不再。攤販無奈表示,歷時三年半的橋樑拓寬工程嚴重影響生意,完工後周邊又劃設白線無法停車,加上攤商年事已高、年輕人外食習慣改變及電費分攤成本增加,多重打擊下導致海鮮一條街逐漸沒落蕭條。",
    "cities": [
@@ -441,8 +471,8 @@
    "title": "獨家/高雄「便宜海鮮」商圈恐消失 5店面連貼招租告示",
    "source": "Yahoo奇摩新聞",
    "published_at": "2026-12-23T21:29:00+08:00",
-   "event_key": "art:7ccc34eeea7aaa212bbd927a4fbdc4a85643dc6b0eb30faf8c0c3352ea736f0e",
-   "primary": true,
+   "event_key": "art:8c4e217b2f971b5253dec10ac9bdb8fb17c44dc846a8388ab820543e6bfb379e",
+   "primary": false,
    "summary": "高雄五甲媽祖港橋旁知名的平價海鮮市集,近日傳出多達五家店面拉下鐵門招租,昔日熱鬧景象不再。攤販無奈表示,歷時三年半的橋樑拓寬工程嚴重影響生意,完工後周邊又劃設白線無法停車,加上攤商年事已高、年輕人外食習慣改變及電費分攤成本增加,多重打擊下導致海鮮一條街逐漸沒落蕭條。",
    "cities": [
     "高雄市"
@@ -452,10 +482,10 @@
   {
    "url": "https://www.setn.com/news/1960646",
    "title": "獨家/高雄「便宜海鮮」商圈恐消失 5店面連貼招租告示",
-   "source": "三立新聞",
-   "published_at": "2026-12-23T21:24:00+08:00",
-   "event_key": "art:7ccc34eeea7aaa212bbd927a4fbdc4a85643dc6b0eb30faf8c0c3352ea736f0e",
-   "primary": false,
+   "source": "三立新聞網",
+   "published_at": "2026-12-23T21:23:00+08:00",
+   "event_key": "art:8c4e217b2f971b5253dec10ac9bdb8fb17c44dc846a8388ab820543e6bfb379e",
+   "primary": true,
    "summary": "高雄五甲媽祖港橋旁知名的平價海鮮市集,近日傳出多達五家店面拉下鐵門招租,昔日熱鬧景象不再。攤販無奈表示,歷時三年半的橋樑拓寬工程嚴重影響生意,完工後周邊又劃設白線無法停車,加上攤商年事已高、年輕人外食習慣改變及電費分攤成本增加,多重打擊下導致海鮮一條街逐漸沒落蕭條。",
    "cities": [
     "高雄市"
@@ -467,7 +497,7 @@
    "title": "數位轉型、環境升級、觀光導流 經部3支箭活絡商圈",
    "source": "Yahoo奇摩新聞",
    "published_at": "2026-12-23T21:05:55+08:00",
-   "event_key": "archive:473da5e03f4797cc",
+   "event_key": "art:cedff9a88c340e9a40c21577a8c97cc60ac57bfc395d790488aed53cf39167af",
    "primary": true,
    "summary": "經濟部商業發展署長蘇文玲昨(廿三)日主持記者會,公布一一五年度商圈、市場及夜市輔導成果,透過「數位轉型、體質強化、觀光行銷」三大策略,協助商圈店家及市場攤商提升經營效率、優化消費環境及拓展商機,全年帶動消費人流達一一四七萬人次、創造十五·四四億元營業額,展現商圈市場轉型升級的具體成效。商業署表示,全國目前有三五三處商圈",
    "date_only": true
@@ -636,11 +666,11 @@
    "date_only": true
   },
   {
-   "url": "https://www.mirrormedia.mg/external/setn_1960646",
-   "title": "獨/高雄便宜海鮮商圈恐消失 5店連貼招租",
-   "source": "鏡週刊",
+   "url": "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84-%E4%BE%BF%E5%AE%9C%E6%B5%B7%E9%AE%AE-%E5%95%86%E5%9C%88%E6%81%90%E6%B6%88%E5%A4%B1-5%E5%BA%97%E9%9D%A2%E9%80%A3%E8%B2%BC%E6%8B%9B%E7%A7%9F%E5%91%8A%E7%A4%BA/ar-AA2kcBsx",
+   "title": "獨家/高雄「便宜海鮮」商圈恐消失 5店面連貼招租告示",
+   "source": "三立新聞網",
    "published_at": "2026-12-23T13:24:00+08:00",
-   "event_key": "art:7ccc34eeea7aaa212bbd927a4fbdc4a85643dc6b0eb30faf8c0c3352ea736f0e",
+   "event_key": "art:8c4e217b2f971b5253dec10ac9bdb8fb17c44dc846a8388ab820543e6bfb379e",
    "primary": false,
    "summary": "高雄五甲媽祖港橋旁知名的平價海鮮市集,近日傳出多達五家店面拉下鐵門招租,昔日熱鬧景象不再。攤販無奈表示,歷時三年半的橋樑拓寬工程嚴重影響生意,完工後周邊又劃設白線無法停車,加上攤商年事已高、年輕人外食習慣改變及電費分攤成本增加,多重打擊下導致海鮮一條街逐漸沒落蕭條。",
    "cities": [
@@ -649,11 +679,11 @@
    "date_only": true
   },
   {
-   "url": "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84-%E4%BE%BF%E5%AE%9C%E6%B5%B7%E9%AE%AE-%E5%95%86%E5%9C%88%E6%81%90%E6%B6%88%E5%A4%B1-5%E5%BA%97%E9%9D%A2%E9%80%A3%E8%B2%BC%E6%8B%9B%E7%A7%9F%E5%91%8A%E7%A4%BA/ar-AA2kcBsx",
-   "title": "獨家/高雄「便宜海鮮」商圈恐消失 5店面連貼招租告示",
-   "source": "三立新聞網",
+   "url": "https://www.mirrormedia.mg/external/setn_1960646",
+   "title": "獨/高雄便宜海鮮商圈恐消失 5店連貼招租",
+   "source": "鏡週刊",
    "published_at": "2026-12-23T13:24:00+08:00",
-   "event_key": "art:7ccc34eeea7aaa212bbd927a4fbdc4a85643dc6b0eb30faf8c0c3352ea736f0e",
+   "event_key": "art:8c4e217b2f971b5253dec10ac9bdb8fb17c44dc846a8388ab820543e6bfb379e",
    "primary": false,
    "summary": "高雄五甲媽祖港橋旁知名的平價海鮮市集,近日傳出多達五家店面拉下鐵門招租,昔日熱鬧景象不再。攤販無奈表示,歷時三年半的橋樑拓寬工程嚴重影響生意,完工後周邊又劃設白線無法停車,加上攤商年事已高、年輕人外食習慣改變及電費分攤成本增加,多重打擊下導致海鮮一條街逐漸沒落蕭條。",
    "cities": [
@@ -694,7 +724,7 @@
    "title": "黑毛屋插旗中山商圈! 南西店開幕首3日送文蛤 冬季限定相撲鍋雙享受",
    "source": "鏡新聞",
    "published_at": "2026-12-23T09:02:00+08:00",
-   "event_key": "art:d1d7ff70c58420824ca1786ec2abf0a3c142bc19d9b429bbd625f19601d60f97",
+   "event_key": "archive:c69c4983c9d1ce66",
    "primary": true,
    "summary": "乾杯集團旗下日式鍋物品牌「黑毛屋」,12月24日進駐新光三越台北南西店,插旗中山商圈。開幕首3天推出免費送文蛤活動,480元起就能品嘗日本和牛鍋,全台門市則推出季節限定「相撲鍋」,以鹽味雞湯為基底,結合火鍋與日式雞湯拉麵一鍋雙享,另有9款限定配料,加購每款只要28元。",
    "date_only": true
@@ -704,7 +734,7 @@
    "title": "黑毛屋插旗中山商圈! 南西店開幕首3日送文蛤 冬季限定相撲鍋雙享受",
    "source": "鏡新聞",
    "published_at": "2026-12-23T09:02:00+08:00",
-   "event_key": "art:d1d7ff70c58420824ca1786ec2abf0a3c142bc19d9b429bbd625f19601d60f97",
+   "event_key": "archive:c69c4983c9d1ce66",
    "primary": false,
    "summary": "乾杯集團旗下日式鍋物品牌「黑毛屋」,12月24日進駐新光三越台北南西店,插旗中山商圈。開幕首3天推出免費送文蛤活動,480元起就能品嘗日本和牛鍋,全台門市則推出季節限定「相撲鍋」,以鹽味雞湯為基底,結合火鍋與日式雞湯拉麵一鍋雙享,另有9款限定配料,加購每款只要28元。",
    "date_only": true
@@ -1355,12 +1385,9 @@
    "title": "台灣大道商圈添金融新據點 王道銀行台中分行開幕",
    "source": "ETtoday新聞雲",
    "published_at": "2026-12-21T00:00:00+08:00",
-   "event_key": "art:3bd8e8ed4c150fbca1c35f967effb5468f5081fde67d2d7c78dd8b70f93780a7",
+   "event_key": "archive:87eff56f556dab19",
    "primary": true,
    "summary": "王道銀行(O-Bank)拓展中部實體服務據點,台中分行今(21)日正式開幕,落腳台灣大道商業核心區,提供全功能金融服務。配合開幕,銀行推出新資金定存3個月年利率3%、簽帳金融卡限時加碼2%現金回饋,以及指定理財商品免手續費等優惠,讓民眾就近辦理金融業務。",
-   "cities": [
-    "台中市"
-   ],
    "date_only": true
   },
   {
