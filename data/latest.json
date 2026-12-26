@@ -1,7 +1,99 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T16:51:30+08:00",
+ "generated_at": "2026-12-26T20:51:45+08:00",
  "items": [
+  {
+   "id": "20261222-fuzhong-aguo-noodle",
+   "title": "板橋府中商圈深夜麵線店宣布明年1月底暫停營運",
+   "summary": "CTWANT報導，板橋府中商圈知名深夜美食店家表示長期受檢舉與開罰影響、無法恢復內用，決定明年1月30日起暫停營業。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-26T21:36:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "板橋府中商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/196189",
+     "published_at": "2026-12-26T21:36:00+08:00"
+    },
+    {
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1959541",
+     "published_at": "2026-12-22T15:48:00+08:00"
+    },
+    {
+     "outlet": "NOWnews今日新聞",
+     "url": "https://www.nownews.com/news/6902790",
+     "published_at": "2026-12-22T14:15:00+08:00"
+    },
+    {
+     "outlet": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/life/4068724",
+     "published_at": "2026-12-22T13:15:00+08:00"
+    },
+    {
+     "outlet": "鏡週刊",
+     "url": "https://www.mirrormedia.mg/story/20261222edi005",
+     "published_at": "2026-12-22T11:27:00+08:00"
+    },
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20261222001407-260405",
+     "published_at": "2026-12-22T09:11:00+08:00"
+    },
+    {
+     "outlet": "CTWANT",
+     "url": "https://www.ctwant.com/article/512476/",
+     "published_at": "2026-12-22T06:12:00+08:00"
+    },
+    {
+     "outlet": "YouTube",
+     "url": "https://www.msn.com/zh-tw/news/other/%E6%9D%BF%E6%A9%8B%E5%90%8D%E5%BA%97%E9%98%BF%E5%9C%8B%E9%BA%B5%E7%B7%9A%E9%81%AD%E6%AA%A2%E8%88%89%E9%A0%BB%E9%96%8B%E7%BD%B0%E6%98%8E%E5%B9%B41%E6%9C%88%E5%BA%95%E5%81%9C%E6%A5%AD-newsebc/vi-AA2k8YOM",
+     "published_at": "2026-12-22T00:00:00+08:00"
+    }
+   ],
+   "admin_note": "板橋府中商圈為115年補助名單，店家歇業報導可能涉及商圈營運現況，可留意商圈活力與KPI。",
+   "image": "https://attach.setn.com/newsimages/2026/12/22/5834186-PH.jpg"
+  },
+  {
+   "id": "20261226-east-district-redevelop",
+   "title": "東區都更拆遷、橋頭火鍋將遷至敦化南路西側，商圈餐飲版圖面臨洗牌",
+   "summary": "東森新聞報導，東區名店橋頭火鍋因都更搬往敦化南路西側，東區約10多處面臨拆遷，餐飲店家逐漸西移。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-26T20:19:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "東區商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "東區商圈為115年補助名單，報導指店家因都更西移，可留意商圈店家結構變動對補助案的影響。",
+   "sources": [
+    {
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/living/587681",
+     "published_at": "2026-12-26T20:19:00+08:00"
+    },
+    {
+     "outlet": "EBC 東森新聞",
+     "url": "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E9%83%BD%E6%9B%B4%E6%8E%80%E5%95%86%E5%9C%88%E6%B4%97%E7%89%8C%E6%A9%8B%E9%A0%AD%E7%81%AB%E9%8D%8B%E8%B7%A8-%E6%95%A6%E5%8C%96%E5%8D%97-%E5%8F%A6%E8%B5%B7%E7%88%90%E7%81%B6-newsebc/vi-AA2kmQms",
+     "published_at": "2026-12-26T00:00:00+08:00"
+    }
+   ],
+   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/26/1798310922_27722.jpg"
+  },
   {
    "id": "20261225-miaoli-lantern-stamp",
    "title": "2027台灣燈會落腳苗栗，縣府推「集章遊苗栗」串聯八大商圈、約200家店家",
@@ -58,6 +150,11 @@
     {
      "outlet": "台視新聞網",
      "url": "https://news.ttv.com.tw/news/11512250029600L",
+     "published_at": "2026-12-25T18:05:00+08:00"
+    },
+    {
+     "outlet": "壹電視",
+     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Society/2026-12-25/2566402.html",
      "published_at": "2026-12-25T18:05:00+08:00"
     }
    ],
@@ -407,6 +504,29 @@
     }
    ],
    "image": "https://images.storm.mg/cloud/8a07ec46adf238b87be9973ae6b61fe72d3f0be2.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2193452%2F73foXezcJBvNyufcrETFyuddJ0JBkAndFFVqbAV4.png&g=sm&h=900&resize=fill&w=1600&format=jpg"
+  },
+  {
+   "id": "20261224-moea-district-transform",
+   "title": "商業署：商圈市場轉型全年吸引1,147萬人次、創造15.44億元營業額，116年再投入25.5億元",
+   "summary": "商業署表示商圈以數位轉型、環境優化與觀光行銷三大策略推動升級，全年吸引1,147萬人次消費，116年將再投入25.5億元擴大輔導。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-24T11:44:00+08:00",
+   "cities": [],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "天天上新聞",
+     "url": "https://mknews.com.tw/2026/12/1061548/",
+     "published_at": "2026-12-24T11:44:00+08:00"
+    },
+    {
+     "outlet": "商傳媒",
+     "url": "https://sunmedia.tw/news/collaborative/5j1fwDoLlsQb3gFzs3nNbMttg8nKsKOgwkKqNKjQnNTYFCPDmTV3Q9Qg",
+     "published_at": "2026-12-24T10:57:00+08:00"
+    }
+   ],
+   "image": "https://MKnews.com.tw/wp-content/uploads/2026/12/A650BA2B-2C34-4D1C-A50E-92A03493DE40-1024x578-1.jpg"
   },
   {
    "id": "20261223-kuromoya-nanxi",
@@ -1013,62 +1133,6 @@
     }
    ],
    "image": "https://www.thehubnews.net/wp-content/uploads/2026/12/de9f5cf38250cbef8b122e93b56c926b.jpg"
-  },
-  {
-   "id": "20261222-fuzhong-aguo-noodle",
-   "title": "板橋府中商圈深夜麵線店宣布明年1月底暫停營運",
-   "summary": "CTWANT報導，板橋府中商圈知名深夜美食店家表示長期受檢舉與開罰影響、無法恢復內用，決定明年1月30日起暫停營業。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-22T15:48:00+08:00",
-   "cities": [
-    "新北市"
-   ],
-   "districts": [
-    {
-     "name": "板橋府中商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "三立新聞網",
-     "url": "https://www.setn.com/news/1959541",
-     "published_at": "2026-12-22T15:48:00+08:00"
-    },
-    {
-     "outlet": "NOWnews今日新聞",
-     "url": "https://www.nownews.com/news/6902790",
-     "published_at": "2026-12-22T14:15:00+08:00"
-    },
-    {
-     "outlet": "TVBS新聞網",
-     "url": "https://news.tvbs.com.tw/life/4068724",
-     "published_at": "2026-12-22T13:15:00+08:00"
-    },
-    {
-     "outlet": "鏡週刊",
-     "url": "https://www.mirrormedia.mg/story/20261222edi005",
-     "published_at": "2026-12-22T11:27:00+08:00"
-    },
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/realtimenews/20261222001407-260405",
-     "published_at": "2026-12-22T09:11:00+08:00"
-    },
-    {
-     "outlet": "CTWANT",
-     "url": "https://www.ctwant.com/article/512476/",
-     "published_at": "2026-12-22T06:12:00+08:00"
-    },
-    {
-     "outlet": "YouTube",
-     "url": "https://www.msn.com/zh-tw/news/other/%E6%9D%BF%E6%A9%8B%E5%90%8D%E5%BA%97%E9%98%BF%E5%9C%8B%E9%BA%B5%E7%B7%9A%E9%81%AD%E6%AA%A2%E8%88%89%E9%A0%BB%E9%96%8B%E7%BD%B0%E6%98%8E%E5%B9%B41%E6%9C%88%E5%BA%95%E5%81%9C%E6%A5%AD-newsebc/vi-AA2k8YOM",
-     "published_at": "2026-12-22T00:00:00+08:00"
-    }
-   ],
-   "admin_note": "板橋府中商圈為115年補助名單，店家歇業報導可能涉及商圈營運現況，可留意商圈活力與KPI。",
-   "image": "https://attach.setn.com/newsimages/2026/12/22/5834186-PH.jpg"
   },
   {
    "id": "20261219-east-district-hiphop",
@@ -3492,77 +3556,6 @@
     }
    ],
    "image": "https://more-news.tw/more-news-media/2026/12/1-172.jpg"
-  },
-  {
-   "id": "20261210-tamsui-shanbian-mazu",
-   "title": "山邊媽祖12日遶境淡水老街，中正路老街等路段下午彈性交管",
-   "summary": "苗栗山邊媽祖宮12日步行遶境淡水老街周邊約2.1公里，警方下午1時至晚間7時於老街周邊路段實施彈性交管。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-12T19:59:00+08:00",
-   "cities": [
-    "新北市"
-   ],
-   "districts": [
-    {
-     "name": "淡水老街商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "淡水老街商圈為115年補助名單，遶境交管期間人車湧入，可能影響通行與店家營業，可留意。",
-   "sources": [
-    {
-     "outlet": "壹電視",
-     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-12-12/2553775.html",
-     "published_at": "2026-12-12T19:59:00+08:00"
-    },
-    {
-     "outlet": "壹電視",
-     "url": "https://www.nexttv.com.tw/NextTV/News/Home/Life/m/2026-12-12/2553775.html",
-     "published_at": "2026-12-12T19:59:00+08:00"
-    },
-    {
-     "outlet": "知新聞",
-     "url": "https://www.knews.com.tw/news/02618B6AB37EAEF9D729D57E58C96F7D",
-     "published_at": "2026-12-12T08:00:00+08:00"
-    },
-    {
-     "outlet": "客新聞",
-     "url": "https://hakkanews.tw/2026/12/10/317255/",
-     "published_at": "2026-12-10T18:04:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/news/acul/202612100192.aspx",
-     "published_at": "2026-12-10T15:44:00+08:00"
-    },
-    {
-     "outlet": "華視新聞網",
-     "url": "https://news.cts.com.tw/cna/local/202612/202612103110607.html",
-     "published_at": "2026-12-10T15:40:00+08:00"
-    },
-    {
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5668968",
-     "published_at": "2026-12-10T15:32:00+08:00"
-    },
-    {
-     "outlet": "東森新聞",
-     "url": "https://news.ebc.net.tw/news/society/584907",
-     "published_at": "2026-12-10T15:32:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E5%B1%B1%E9%82%8A%E5%AA%BD%E7%A5%96%E5%A4%A7%E8%87%BA%E5%8C%97%E6%87%B7%E5%8F%A4%E8%B4%8A%E5%A2%83%E4%B9%8B%E6%97%85%E9%81%B6%E5%A2%83-%E6%B1%BD%E6%A9%9F%E8%BB%8A%E5%85%88%E5%88%A5%E9%80%B2%E8%80%81%E8%A1%97-%E6%B9%8A%E7%86%B1%E9%AC%A7-%E6%B7%A1%E6%B0%B4%E5%88%86%E5%B1%80%E5%AF%A6%E6%96%BD%E5%BD%88%E6%80%A7%E4%BA%A4%E7%AE%A1-060539842.html",
-     "published_at": "2026-12-10T14:05:00+08:00"
-    },
-    {
-     "outlet": "中華新聞雲",
-     "url": "https://www.cdns.com.tw/articles/1503390",
-     "published_at": "2026-12-10T14:03:00+08:00"
-    }
-   ],
-   "image": "https://image.nexttv.com.tw/material/news/img/2026/12/f1faeaa3cf033fbdd6c9de7ecd108056.jpg"
   }
  ],
  "discussions": []
