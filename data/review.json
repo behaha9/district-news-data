@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-26T20:51:45+08:00",
+ "updated_at": "2026-12-27T07:18:08+08:00",
  "reviewed": {
   "http://ah.people.com.cn/BIG5/n2/2026/1216/c374164-41780967.html": {
    "decision": "hidden",
@@ -72,11 +72,6 @@
    "item": "20261218-miaoli-lantern-districts",
    "at": "2026-12-20"
   },
-  "https://house.udn.com/house/story/123590/9935266": {
-   "decision": "hidden",
-   "reason": "房地產",
-   "at": "2026-12-12"
-  },
   "https://house.udn.com/house/story/123590/9949227": {
    "decision": "hidden",
    "reason": "房地產",
@@ -131,11 +126,6 @@
    "decision": "hidden",
    "reason": "業配遊記",
    "at": "2026-12-18"
-  },
-  "https://money.udn.com/money/story/5930/9935266": {
-   "decision": "hidden",
-   "reason": "房地產",
-   "at": "2026-12-12"
   },
   "https://money.udn.com/money/story/5930/9949227": {
    "decision": "hidden",
@@ -392,16 +382,6 @@
    "reason": "治安車禍",
    "at": "2026-12-23"
   },
-  "https://tw.stock.yahoo.com/news/%E9%87%91%E5%B1%B1%E3%80%81%E9%97%9C%E5%9F%94%E5%95%86%E5%9C%88%E6%A9%9F%E8%83%BD%E5%88%B0%E4%BD%8D-%E5%AF%B6%E5%B1%B1%E7%94%9F%E6%B4%BB%E6%A9%9F%E8%83%BD%E9%80%90%E6%BC%B8%E6%88%90%E7%86%9F-010000547.html": {
-   "decision": "hidden",
-   "reason": "房地產",
-   "at": "2026-12-12"
-  },
-  "https://udn.com/news/amp/story/7241/9934507": {
-   "decision": "kept",
-   "item": "20261211-dome-east-district-vacancy",
-   "at": "2026-12-12"
-  },
   "https://udn.com/news/story/7241/9953719": {
    "decision": "hidden",
    "reason": "房地產",
@@ -557,11 +537,6 @@
    "reason": "房地產",
    "at": "2026-12-14"
   },
-  "https://www.fountmedia.io/article/453143": {
-   "decision": "hidden",
-   "reason": "非商圈",
-   "at": "2026-12-12"
-  },
   "https://www.gq.com.tw/article/shopping-spots-1212": {
    "decision": "hidden",
    "reason": "業配遊記",
@@ -692,6 +667,11 @@
    "reason": "非商圈",
    "at": "2026-12-18"
   },
+  "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E9%83%BD%E6%9B%B4%E6%8E%80%E5%95%86%E5%9C%88%E6%B4%97%E7%89%8C-%E6%A9%8B%E9%A0%AD%E7%81%AB%E9%8D%8B%E8%B7%A8-%E6%95%A6%E5%8C%96%E5%8D%97-%E5%8F%A6%E8%B5%B7%E7%88%90%E7%81%B6-newsebc/vi-AA2kmQms": {
+   "decision": "kept",
+   "item": "20261226-east-district-redevelop",
+   "at": "2026-12-27"
+  },
   "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84-%E4%BE%BF%E5%AE%9C%E6%B5%B7%E9%AE%AE-%E5%95%86%E5%9C%88%E6%81%90%E6%B6%88%E5%A4%B1-5%E5%BA%97%E9%9D%A2%E9%80%A3%E8%B2%BC%E6%8B%9B%E7%A7%9F%E5%91%8A%E7%A4%BA/ar-AA2kcBsx": {
    "decision": "kept",
    "item": "20261223-kaohsiung-seafood-district",
@@ -741,11 +721,6 @@
    "decision": "kept",
    "item": "20261223-moea-district-results",
    "at": "2026-12-23"
-  },
-  "https://www.sohu.com/a/1113001476_121448078": {
-   "decision": "hidden",
-   "reason": "國外",
-   "at": "2026-12-12"
   },
   "https://www.sohu.com/a/1115792825_122546696": {
    "decision": "hidden",
