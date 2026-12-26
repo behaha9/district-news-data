@@ -1,10 +1,32 @@
 {
- "fetched_at": "2026-12-26T07:17:09+08:00",
- "generated_at": "2026-12-26T07:17:08+08:00",
+ "fetched_at": "2026-12-26T09:24:04+08:00",
+ "generated_at": "2026-12-26T09:24:04+08:00",
  "window": "7d",
- "event_count": 85,
- "article_count": 139,
+ "event_count": 87,
+ "article_count": 143,
  "items": [
+  {
+   "url": "https://estate.ltn.com.tw/article/29785",
+   "title": "【台北】 大巨蛋救回人流 東區商圈轉型加速都更改建 新案站穩200萬",
+   "source": "自由時報",
+   "published_at": "2026-12-26T04:30:00+08:00",
+   "event_key": "art:90813bd8355f59c491f919fdb52a5bf10d10ef6eac9a9d69832013c98bcbd13a",
+   "primary": true,
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    "東區商圈"
+   ]
+  },
+  {
+   "url": "https://epaper.tkww.hk/a/202612/26/AP6b2ecea1e4b0c7e15e21a677.html",
+   "title": "羅湖新躍進2/日均客流逾4萬人次 推動通關流量變消費留量 羅湖口岸連廊開通 8分鐘進核心商圈",
+   "source": "大公文匯網",
+   "published_at": "2026-12-26T04:14:00+08:00",
+   "event_key": "art:613b22f11709b50c66b0a6d87d065e9de5b4f5295b10fd338cecc112bcb748dc",
+   "primary": true
+  },
   {
    "url": "https://tw.news.yahoo.com/2027%E5%8F%B0%E7%81%A3%E7%87%88%E6%9C%83%E5%9C%A8%E8%8B%97%E6%A0%97-%E9%80%9B%E5%95%86%E5%9C%88%E9%9B%86%E7%AB%A0%E6%8A%BDiphone-%E9%80%81%E6%A9%9F%E7%A5%A8-124034513.html",
    "title": "2027台灣燈會在苗栗 逛商圈集章抽iPhone、送機票",
@@ -21,8 +43,8 @@
    "title": "逢甲商圈熱舞熊貓突「漏氣消風」笑翻全場 舞者都是店家孩子",
    "source": "Yahoo新聞",
    "published_at": "2026-12-25T20:12:00+08:00",
-   "event_key": "art:c162ac58848d2897e2392fff8a8c0aec93d8062b0c4fe90cf5f7900dc17d0d57",
-   "primary": true,
+   "event_key": "art:e622575ba52be1dfda2baf60d1fb239fb4f4fd4958eff0ddce220f5418de6a98",
+   "primary": false,
    "cities": [
     "台中市"
    ],
@@ -47,28 +69,34 @@
    "primary": false
   },
   {
+   "url": "https://www.cmoney.tw/forum/article/192492106",
+   "title": "8436 大江 - 中壢商圈連假午後車流湧現警加派人力並調控號誌疏導- 股市爆料同學會",
+   "source": "CMoney",
+   "published_at": "2026-12-25T18:06:00+08:00",
+   "event_key": "art:3ea86dbb494bffaea98b965ac1edd79f5a8839070abd34bf80604d683fde3c5f",
+   "primary": true
+  },
+  {
+   "url": "https://news.ttv.com.tw/news/11512250029600L",
+   "title": "逢甲商圈熱舞熊貓突「漏氣消風」笑翻全場 舞者都是店家孩子",
+   "source": "台視新聞網",
+   "published_at": "2026-12-25T18:05:00+08:00",
+   "event_key": "art:e622575ba52be1dfda2baf60d1fb239fb4f4fd4958eff0ddce220f5418de6a98",
+   "primary": true,
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "逢甲商圈"
+   ]
+  },
+  {
    "url": "https://tyenews.com/2026/12/1444831/",
    "title": "中壢商圈連假午後車流湧現 警加派人力並調控號誌疏導",
    "source": "桃園電子報",
    "published_at": "2026-12-25T16:56:00+08:00",
-   "event_key": "art:ec5a895222ab0e5ec71688b0ab0bce63da63ac88b8f6eb804128315c8ebb39dc",
-   "primary": true
-  },
-  {
-   "url": "https://estate.ltn.com.tw/article/29785",
-   "title": "【台北】 大巨蛋救回人流 東區商圈轉型加速都更改建 新案站穩200萬",
-   "source": "地產天下 - 自由電子報",
-   "published_at": "2026-12-25T14:31:00+08:00",
-   "event_key": "art:90813bd8355f59c491f919fdb52a5bf10d10ef6eac9a9d69832013c98bcbd13a",
-   "primary": true,
-   "summary": "台北市東區生活圈長年被視為台北核心商業與住宅指標,隨著台北大巨蛋開幕、大型商場陸續到位,近年商圈人流及熱度逐漸回升;在高端住宅市場上,因具備地段稀缺性,近期豪宅出現不少成交數據,維持蛋黃區黃金地段地位不敗。",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "東區商圈"
-   ],
-   "date_only": true
+   "event_key": "art:3ea86dbb494bffaea98b965ac1edd79f5a8839070abd34bf80604d683fde3c5f",
+   "primary": false
   },
   {
    "url": "https://www.contentplatform.info/articles/639475/%E9%9D%92%E6%A3%AE%E5%8D%81%E5%92%8C%E7%94%B0%E8%80%81%E8%A1%97%E7%A9%BA%E5%BA%97%E8%AE%8A%E8%A7%80%E5%85%89%E6%93%9A%E9%BB%9E%E3%80%801%E6%9C%8810%E6%97%A5%E8%A9%A6%E7%87%9F%E9%81%8B%EF%BC%8C/",
@@ -99,7 +127,7 @@
    "title": "中壢商圈連假午後車流湧現 警加派人力並調控號誌疏導",
    "source": "聯合新聞網",
    "published_at": "2026-12-25T03:51:00+08:00",
-   "event_key": "art:ec5a895222ab0e5ec71688b0ab0bce63da63ac88b8f6eb804128315c8ebb39dc",
+   "event_key": "art:3ea86dbb494bffaea98b965ac1edd79f5a8839070abd34bf80604d683fde3c5f",
    "primary": false
   },
   {
@@ -119,7 +147,7 @@
    "title": "南市四處商圈榮獲經濟部全國卓越商圈獎 展現商圈豐富樣貌與城市商業魅力",
    "source": "Yahoo奇摩新聞",
    "published_at": "2026-12-24T18:20:15+08:00",
-   "event_key": "art:f1d2b613466f60469bfb80e687a9670d7abfba28f01bb9f128e91b11ad07c5fc",
+   "event_key": "archive:408c987edb49b01d",
    "primary": true,
    "summary": "經濟部商業發展署辦理「2026全國卓越商圈獎」,臺南共有4處商圈獲得肯定,其中海安觀光商圈榮獲「友善環境獎」、鹽水商圈榮獲「魅力特色獎」,赤嵌朋派商圈及國華友愛新商圈則獲選優選商圈;統計自該獎項2024年設立以來,臺南已連續3年有商圈榮獲該獎項肯定,展現臺南商圈的豐富樣貌與城市商業魅力。市長黃偉哲表示,商圈不僅是地方經",
    "date_only": true
@@ -234,6 +262,14 @@
    ]
   },
   {
+   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-&isvideo=&category=all&shortvideo=0",
+   "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
+   "source": "TDM",
+   "published_at": "2026-12-24T11:59:00+08:00",
+   "event_key": "art:99238a537f5e4f56357464e5dc65e7d8277bf88d591f35651afdd4c9e1fc497a",
+   "primary": true
+  },
+  {
    "url": "https://www.taiwanhot.net/news/1158081/%E5%BE%9E%E5%BA%9C%E5%9F%8E%E8%A1%97%E5%8D%80%E5%88%B0%E7%99%BE%E5%B9%B4%E5%8F%A4%E9%8E%AE+%E8%87%BA%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E",
    "title": "從府城街區到百年古鎮 臺南4處商圈榮獲全國卓越商圈獎",
    "source": "台灣好新聞",
@@ -297,9 +333,12 @@
    "title": "海安、鹽水等台南4商圈 獲全國卓越商圈獎肯定",
    "source": "報新聞",
    "published_at": "2026-12-24T08:53:00+08:00",
-   "event_key": "archive:7b761dc0528c0ba3",
+   "event_key": "art:260b27831a97985e92a403914e744d5af889c624772b0a00cff9a1dc3c58021a",
    "primary": true,
    "summary": "臺南商圈再傳捷報!經濟部商業發展署辦理「2026全國卓越商圈獎」,臺南共有4處商圈獲得肯定,其中海安觀光商圈榮獲「友善環境獎」、鹽水商圈榮獲「魅力特色獎」,赤嵌朋派商圈及國華友愛新商圈則獲選優選商圈。自該獎項2024年設立以來,臺南已連續3年有商圈榮獲該獎項的肯定,展現臺南商圈的豐富樣貌與城市商業... ...",
+   "cities": [
+    "台南市"
+   ],
    "date_only": true
   },
   {
@@ -339,19 +378,19 @@
    ]
   },
   {
-   "url": "https://www.stheadline.com/daily-hongkong/3651355/%E5%AF%A6%E7%8F%BE%E3%80%8C%E5%87%BA%E9%97%9C%E5%8D%B3%E5%85%A5%E5%95%86%E5%9C%88%E3%80%8D-%E8%AD%9A%E9%8E%AE%E5%9C%8B%E5%B8%B6%E6%97%BA%E5%8F%A3%E5%B2%B8%E7%B6%93%E6%BF%9F",
-   "title": "實現「出關即入商圈」 譚鎮國:帶旺口岸經濟",
-   "source": "星島頭條",
-   "published_at": "2026-12-24T03:00:00+08:00",
-   "event_key": "art:1b1176c14c0146c63913d205ed8639d4ef336af106d2775b116d28a7e39b892a",
-   "primary": true
-  },
-  {
    "url": "https://www.stheadline.com/daily-hongkong/3651355/%E5%AF%A6%E7%8F%BE%E5%87%BA%E9%97%9C%E5%8D%B3%E5%85%A5%E5%95%86%E5%9C%88-%E8%AD%9A%E9%8E%AE%E5%9C%8B%E5%B8%B6%E6%97%BA%E5%8F%A3%E5%B2%B8%E7%B6%93%E6%BF%9F",
    "title": "實現「出關即入商圈」 譚鎮國:帶旺口岸經濟",
    "source": "星島頭條",
    "published_at": "2026-12-24T03:00:00+08:00",
-   "event_key": "art:1b1176c14c0146c63913d205ed8639d4ef336af106d2775b116d28a7e39b892a",
+   "event_key": "archive:44d73777a558034b",
+   "primary": true
+  },
+  {
+   "url": "https://www.stheadline.com/daily-hongkong/3651355/%E5%AF%A6%E7%8F%BE%E3%80%8C%E5%87%BA%E9%97%9C%E5%8D%B3%E5%85%A5%E5%95%86%E5%9C%88%E3%80%8D-%E8%AD%9A%E9%8E%AE%E5%9C%8B%E5%B8%B6%E6%97%BA%E5%8F%A3%E5%B2%B8%E7%B6%93%E6%BF%9F",
+   "title": "實現「出關即入商圈」 譚鎮國:帶旺口岸經濟",
+   "source": "星島頭條",
+   "published_at": "2026-12-24T03:00:00+08:00",
+   "event_key": "archive:44d73777a558034b",
    "primary": false
   },
   {
@@ -375,15 +414,9 @@
    "title": "《興櫃股》乾杯牛舌佑介連開2店 插旗南西、松山商圈",
    "source": "中時新聞網",
    "published_at": "2026-12-24T00:00:00+08:00",
-   "event_key": "art:219b73d395e1a5862d0bb4b872280c98ac3deced6eb5e692472dac022114a626",
+   "event_key": "archive:d69ad208b03747f5",
    "primary": true,
    "summary": "連鎖餐飲集團乾杯(1269)旗下仙台牛舌定食品牌「牛舌佑介」於2025年底開出統一時代百貨首店後市場反應良好,集團正式啟動展店計畫,今(24)日進駐新光三越台北南西店,2027年1月8日再拓展松山CITYLINK店,將全台據點 ...",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "松山商圈"
-   ],
    "date_only": true
   },
   {
@@ -391,50 +424,56 @@
    "title": "獨家/高雄「便宜海鮮」商圈恐消失 5店面連貼招租告示 | 三立新聞網",
    "source": "LINE TODAY",
    "published_at": "2026-12-23T23:08:00+08:00",
-   "event_key": "art:c350cabc20b6ba66095b2d65685f785a9ea50caaa7c7a4c260eb07b8db778771",
-   "primary": true,
+   "event_key": "art:7ccc34eeea7aaa212bbd927a4fbdc4a85643dc6b0eb30faf8c0c3352ea736f0e",
+   "primary": false,
+   "summary": "高雄五甲媽祖港橋旁知名的平價海鮮市集,近日傳出多達五家店面拉下鐵門招租,昔日熱鬧景象不再。攤販無奈表示,歷時三年半的橋樑拓寬工程嚴重影響生意,完工後周邊又劃設白線無法停車,加上攤商年事已高、年輕人外食習慣改變及電費分攤成本增加,多重打擊下導致海鮮一條街逐漸沒落蕭條。",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://taichung-estate.com.tw/articles/detail.php?id=11498",
    "title": "逢甲回春了!商圈人潮復甦 聖誕「瘋狂辣翻天」近百萬好禮大方送",
    "source": "taichung-estate.com.tw",
    "published_at": "2026-12-23T22:03:00+08:00",
-   "event_key": "art:d76e1baca65132836668d49874b84029865b3a221802cb6588576bea82d973f9",
-   "primary": false,
+   "event_key": "archive:383f1e1eb5e38eec",
+   "primary": true,
    "summary": "富比士地產王記者莊亞築/台中報導 逢甲回春了!台中指標性觀光商圈逢甲迎接年底聖誕消費旺季,將於12月23日至24日舉辦「逢甲瘋狂辣翻天」聖誕系列活動,集結在地人氣美食、特色店家、旅宿業者及娛樂消費資源,打造吃喝玩樂的城市嘉年華,透過跨產業聯合行銷,盼為商圈重新聚集人潮、帶動消費。 本次活動集結數十家人氣美食及特色店家,",
    "date_only": true
   },
   {
    "url": "https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84-%E4%BE%BF%E5%AE%9C%E6%B5%B7%E9%AE%AE-%E5%95%86%E5%9C%88%E6%81%90%E6%B6%88%E5%A4%B1-5%E5%BA%97%E9%9D%A2%E9%80%A3%E8%B2%BC%E6%8B%9B%E7%A7%9F%E5%91%8A%E7%A4%BA-132900663.html",
    "title": "獨家/高雄「便宜海鮮」商圈恐消失 5店面連貼招租告示",
-   "source": "Yahoo新聞",
+   "source": "Yahoo奇摩新聞",
    "published_at": "2026-12-23T21:29:00+08:00",
-   "event_key": "art:c350cabc20b6ba66095b2d65685f785a9ea50caaa7c7a4c260eb07b8db778771",
-   "primary": false,
+   "event_key": "art:7ccc34eeea7aaa212bbd927a4fbdc4a85643dc6b0eb30faf8c0c3352ea736f0e",
+   "primary": true,
+   "summary": "高雄五甲媽祖港橋旁知名的平價海鮮市集,近日傳出多達五家店面拉下鐵門招租,昔日熱鬧景象不再。攤販無奈表示,歷時三年半的橋樑拓寬工程嚴重影響生意,完工後周邊又劃設白線無法停車,加上攤商年事已高、年輕人外食習慣改變及電費分攤成本增加,多重打擊下導致海鮮一條街逐漸沒落蕭條。",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.setn.com/news/1960646",
    "title": "獨家/高雄「便宜海鮮」商圈恐消失 5店面連貼招租告示",
    "source": "三立新聞",
    "published_at": "2026-12-23T21:24:00+08:00",
-   "event_key": "art:c350cabc20b6ba66095b2d65685f785a9ea50caaa7c7a4c260eb07b8db778771",
+   "event_key": "art:7ccc34eeea7aaa212bbd927a4fbdc4a85643dc6b0eb30faf8c0c3352ea736f0e",
    "primary": false,
+   "summary": "高雄五甲媽祖港橋旁知名的平價海鮮市集,近日傳出多達五家店面拉下鐵門招租,昔日熱鬧景象不再。攤販無奈表示,歷時三年半的橋樑拓寬工程嚴重影響生意,完工後周邊又劃設白線無法停車,加上攤商年事已高、年輕人外食習慣改變及電費分攤成本增加,多重打擊下導致海鮮一條街逐漸沒落蕭條。",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://tw.news.yahoo.com/%E6%95%B8%E4%BD%8D%E8%BD%89%E5%9E%8B-%E7%92%B0%E5%A2%83%E5%8D%87%E7%B4%9A-%E8%A7%80%E5%85%89%E5%B0%8E%E6%B5%81-%E7%B6%93%E9%83%A83%E6%94%AF%E7%AE%AD%E6%B4%BB%E7%B5%A1%E5%95%86%E5%9C%88-130555714.html",
    "title": "數位轉型、環境升級、觀光導流 經部3支箭活絡商圈",
    "source": "Yahoo奇摩新聞",
    "published_at": "2026-12-23T21:05:55+08:00",
-   "event_key": "art:cedff9a88c340e9a40c21577a8c97cc60ac57bfc395d790488aed53cf39167af",
+   "event_key": "archive:473da5e03f4797cc",
    "primary": true,
    "summary": "經濟部商業發展署長蘇文玲昨(廿三)日主持記者會,公布一一五年度商圈、市場及夜市輔導成果,透過「數位轉型、體質強化、觀光行銷」三大策略,協助商圈店家及市場攤商提升經營效率、優化消費環境及拓展商機,全年帶動消費人流達一一四七萬人次、創造十五·四四億元營業額,展現商圈市場轉型升級的具體成效。商業署表示,全國目前有三五三處商圈",
    "date_only": true
@@ -464,9 +503,9 @@
    "date_only": true
   },
   {
-   "url": "https://udn.com/vote2026/story/7241/9958716",
-   "title": "迎接年底聖誕消費旺季!逢甲商圈「瘋狂辣翻天」聖誕系列活動熱鬧登場| 產業綜合| 產經",
-   "source": "UDN",
+   "url": "https://money.udn.com/money/story/122328/9958716",
+   "title": "迎接年底聖誕消費旺季!逢甲商圈「瘋狂辣翻天」聖誕系列活動熱鬧登場",
+   "source": "經濟日報",
    "published_at": "2026-12-23T20:13:00+08:00",
    "event_key": "art:82b6db4c901c8edaf28dba491d41ba32a8295b41c4cda5df5f1751f269ae5a82",
    "primary": false,
@@ -480,9 +519,9 @@
    "date_only": true
   },
   {
-   "url": "https://money.udn.com/money/story/122328/9958716",
-   "title": "迎接年底聖誕消費旺季!逢甲商圈「瘋狂辣翻天」聖誕系列活動熱鬧登場",
-   "source": "經濟日報",
+   "url": "https://udn.com/vote2026/story/7241/9958716",
+   "title": "迎接年底聖誕消費旺季!逢甲商圈「瘋狂辣翻天」聖誕系列活動熱鬧登場| 產業綜合| 產經",
+   "source": "UDN",
    "published_at": "2026-12-23T20:13:00+08:00",
    "event_key": "art:82b6db4c901c8edaf28dba491d41ba32a8295b41c4cda5df5f1751f269ae5a82",
    "primary": false,
@@ -500,15 +539,9 @@
    "title": "逢甲商圈回春!店租疫後腰斬? 主委曝真相:商旅增80家、這店成新寵 | 聯合新聞網",
    "source": "LINE TODAY",
    "published_at": "2026-12-23T19:24:00+08:00",
-   "event_key": "art:f170bdfc142a08381bcf06b47cd30b5010ece7a791df13570f6da9a6ea000655",
-   "primary": false,
+   "event_key": "archive:260a44ab9fc09bc4",
+   "primary": true,
    "summary": "台中指標性逢甲觀光商圈今起連二天舉辦「逢甲瘋狂辣翻天」耶誕系列活動,吸引遊客參與。對於逢甲商圈近年傳沒落、租金從約20萬元腰斬至8萬元,逢甲商店街管委會主委王朝藝觀察,商圈「新陳代謝」速度變快,人氣老店屹立不搖,攤位數因外送變少,但商旅暴增80多家,動漫周邊公仔店成新寵。",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    "逢甲商圈"
-   ],
    "date_only": true
   },
   {
@@ -516,15 +549,9 @@
    "title": "逢甲商圈回春!店租疫後腰斬?主委曝真相:商旅增80家、這店成新寵",
    "source": "聯合新聞網",
    "published_at": "2026-12-23T19:19:00+08:00",
-   "event_key": "art:f170bdfc142a08381bcf06b47cd30b5010ece7a791df13570f6da9a6ea000655",
-   "primary": true,
+   "event_key": "archive:260a44ab9fc09bc4",
+   "primary": false,
    "summary": "台中指標性逢甲觀光商圈今起連二天舉辦「逢甲瘋狂辣翻天」耶誕系列活動,吸引遊客參與。對於逢甲商圈近年傳沒落、租金從約20萬元腰斬至8萬元,逢甲商店街管委會主委王朝藝觀察,商圈「新陳代謝」速度變快,人氣老店屹立不搖,攤位數因外送變少,但商旅暴增80多家,動漫周邊公仔店成新寵。",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    "逢甲商圈"
-   ],
    "date_only": true
   },
   {
@@ -532,8 +559,8 @@
    "title": "逢甲回春了!商圈人潮復甦 聖誕「瘋狂辣翻天」近百萬好禮大方送",
    "source": "fbs168",
    "published_at": "2026-12-23T18:07:00+08:00",
-   "event_key": "art:d76e1baca65132836668d49874b84029865b3a221802cb6588576bea82d973f9",
-   "primary": true,
+   "event_key": "archive:383f1e1eb5e38eec",
+   "primary": false,
    "summary": "富比士地產王記者莊亞築/台中報導 逢甲回春了!台中指標性觀光商圈逢甲迎接年底聖誕消費旺季,將於12月23日至24日舉辦「逢甲瘋狂辣翻天」聖誕系列活動,集結在地人氣美食、特色店家、旅宿業者及娛樂消費資源,打造吃喝玩樂的城市嘉年華,透過跨產業聯合行銷,盼為商圈重新聚集人潮、帶動消費。 本次活動集結數十家人氣美食及特色店家,",
    "date_only": true
   },
@@ -542,7 +569,7 @@
    "title": "逢甲整排店面招租、租金腰斬 主委揭商圈轉型內幕",
    "source": "ETtoday房產雲",
    "published_at": "2026-12-23T17:40:00+08:00",
-   "event_key": "art:ae010608ca382c95d2b36bce2d52336dd0c41076fc5dfffa4672c26648641ba3",
+   "event_key": "archive:c1843a82ec8c42b6",
    "primary": true,
    "summary": "▲指標觀光夜市「逢甲商圈」近年屢遭網友貼上「沒落」標籤。(圖/記者陳筱惠攝) 記者陳筱惠/台中報導 逢甲商圈真的沒落了?福星路一帶近年出現整排店面招租,昔日月租18至22萬元的金店面,如今部分已降至8萬元,租金明顯下修。不過,逢甲商圈主委王朝藝認為,這是商圈必經的「新陳代謝」,從早期約500家店家,擴張至如今約1500",
    "date_only": true
@@ -607,22 +634,26 @@
    "title": "獨/高雄便宜海鮮商圈恐消失 5店連貼招租",
    "source": "鏡週刊",
    "published_at": "2026-12-23T13:24:00+08:00",
-   "event_key": "art:c350cabc20b6ba66095b2d65685f785a9ea50caaa7c7a4c260eb07b8db778771",
+   "event_key": "art:7ccc34eeea7aaa212bbd927a4fbdc4a85643dc6b0eb30faf8c0c3352ea736f0e",
    "primary": false,
+   "summary": "高雄五甲媽祖港橋旁知名的平價海鮮市集,近日傳出多達五家店面拉下鐵門招租,昔日熱鬧景象不再。攤販無奈表示,歷時三年半的橋樑拓寬工程嚴重影響生意,完工後周邊又劃設白線無法停車,加上攤商年事已高、年輕人外食習慣改變及電費分攤成本增加,多重打擊下導致海鮮一條街逐漸沒落蕭條。",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84-%E4%BE%BF%E5%AE%9C%E6%B5%B7%E9%AE%AE-%E5%95%86%E5%9C%88%E6%81%90%E6%B6%88%E5%A4%B1-5%E5%BA%97%E9%9D%A2%E9%80%A3%E8%B2%BC%E6%8B%9B%E7%A7%9F%E5%91%8A%E7%A4%BA/ar-AA2kcBsx",
    "title": "獨家/高雄「便宜海鮮」商圈恐消失 5店面連貼招租告示",
    "source": "三立新聞網",
    "published_at": "2026-12-23T13:24:00+08:00",
-   "event_key": "art:c350cabc20b6ba66095b2d65685f785a9ea50caaa7c7a4c260eb07b8db778771",
+   "event_key": "art:7ccc34eeea7aaa212bbd927a4fbdc4a85643dc6b0eb30faf8c0c3352ea736f0e",
    "primary": false,
+   "summary": "高雄五甲媽祖港橋旁知名的平價海鮮市集,近日傳出多達五家店面拉下鐵門招租,昔日熱鬧景象不再。攤販無奈表示,歷時三年半的橋樑拓寬工程嚴重影響生意,完工後周邊又劃設白線無法停車,加上攤商年事已高、年輕人外食習慣改變及電費分攤成本增加,多重打擊下導致海鮮一條街逐漸沒落蕭條。",
    "cities": [
     "高雄市"
-   ]
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.taisounds.com/news/content/78/316841",
@@ -729,7 +760,7 @@
    "title": "經部明年砸逾25億 助至少200處商圈市集更新硬體",
    "source": "中央廣播電臺",
    "published_at": "2026-12-23T00:01:00+08:00",
-   "event_key": "art:acabf98707f262612fb06d14c41d7059c4f8da2b5ab9e2852101d183d50fd782",
+   "event_key": "archive:64ef6fe593054805",
    "primary": true,
    "summary": "中共近年不斷宣傳地方債務化解取得重大進展,聲稱地方政府隱性債務大幅下降,地方融資平台亦正逐步退出歷史舞台。然而,路人皆見,所謂下降、消失者,並非債務,而是中國地方政府的財政可信度。 其實,中國的中央地方財政關係,真的是一個千百年間最艱深的學問,歷代皇朝都為之頭痛,赤色皇朝也不例外。中共在1994年... 經濟部商業發展",
    "date_only": true
@@ -739,15 +770,9 @@
    "title": "迎聖誕旺季!逢甲商圈祭近50萬元好禮、美食集章活動",
    "source": "工商時報",
    "published_at": "2026-12-23T00:00:00+08:00",
-   "event_key": "art:faab7a05a42290c5518d6718dacfde5a0a68537e4abe4251837254f0c1f520d4",
+   "event_key": "archive:ac10d493d50b1f0c",
    "primary": true,
    "summary": "台中逢甲觀光商圈迎接年底聖誕消費旺季,今(23)、明(24)兩天舉辦「逢甲瘋狂辣翻天」聖誕系列活動,集結在地人氣美食、特色店家、旅宿業者及娛樂消費資源,打造吃喝玩樂城市嘉年華。透過跨產業聯合行銷,祭出近50萬元獎品及美食集章活動,盼重新聚集商圈人潮、帶動消費,也為逢甲商圈注入新活力。",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    "逢甲商圈"
-   ],
    "date_only": true
   },
   {
@@ -1107,19 +1132,6 @@
    "primary": true
   },
   {
-   "url": "https://sunmedia.tw/news/collaborative/2xuYGIVnGFSDZepyhGJD4jpSKkWrspUb1darEDyg8fkQLimFbFebH07rY",
-   "title": "公園、商圈都在附近,住起來差在哪?高雄文山特區帝匯、麗馳、文山方城市 劉羽菲解析生活動線",
-   "source": "商傳媒",
-   "published_at": "2026-12-21T16:50:00+08:00",
-   "event_key": "art:92cef3e387be5da58e9f2e5b61b5e6937080d5c7168ecce8287251c826b3811d",
-   "primary": true,
-   "summary": "買房時,很多人希望樓下就能買晚餐,走幾步又能到公園散步。但真正住進去之後,方便的不只是附近有什麼,而是從家門口走出去,能不能順手完成每天的生活。 高屏房小飛劉羽菲以高雄市三民區文山特區的「帝匯」、「麗馳」及「文山方城市」為例,從公園、採買及出入動線觀察住宅選擇。三個社區位於文安南街、褒揚東街及文濱路一帶,生活機能相近,",
-   "cities": [
-    "高雄市"
-   ],
-   "date_only": true
-  },
-  {
    "url": "https://www.travel.taipei/zh-tw/event-calendar/details/68558",
    "title": "商圈嘉年華-台北生活祭",
    "source": "臺北旅遊網",
@@ -1137,12 +1149,9 @@
    "title": "高雄聖誕生活節首週末湧16萬人潮 商圈市集買氣同步升溫",
    "source": "品觀點",
    "published_at": "2026-12-21T15:49:00+08:00",
-   "event_key": "art:7eb8f0c5a49348c61cd2b6bea146fdcb5de853dadffd17677422b0057970de56",
+   "event_key": "archive:e01012bc6b3e6717",
    "primary": true,
    "summary": "「2026高雄聖誕生活節」持續發燒,壓軸重頭戲「聖誕黃金週」19、20日在中央公園熱鬧登場,結合高達26公尺的主燈「星光之冠」、定時飄雪秀、特色市集及大型音樂演出,吸引大批民眾共襄盛舉,首週末兩天累計湧入超過16萬人次。活動人潮也進一步外溢至新堀江、玉竹及六合夜市等周邊商圈,帶動餐飲、零售及特色店家消費,展現高雄歲末節",
-   "cities": [
-    "高雄市"
-   ],
    "date_only": true
   },
   {
@@ -1166,13 +1175,11 @@
    "title": "高雄聖誕生活節黃金週首週末湧現逾16萬人潮 串聯商圈市集帶動歲末商機",
    "source": "三立新聞",
    "published_at": "2026-12-21T13:30:00+08:00",
-   "event_key": "art:7163c675e01c95900632cfb46d3f1d12242112a2f963c38fbc2a629fee531e00",
+   "event_key": "art:6f10972eaf0d143fbbc39571793a1b38b63f5e64c046dcd14533ce16db41a03d",
    "primary": false,
-   "summary": "來自高雄旗山商圈、傳承三十年手作技藝的市集攤商「迷路。麋鹿糖藝鋪」表示,今年聖誕生活節在音樂舞台與璀璨燈海的雙重加持下,人潮從午後便絡繹不絕;特別是現場推出市集限定的草莓龍鬚糖、招牌花生捲冰淇淋與古早味畫糖體驗,深受親子家庭與年輕族群喜愛,排隊人龍幾乎沒有間斷,整體買氣與備貨量都比平時翻倍成長,也成功讓更多市區民眾與外",
    "cities": [
     "高雄市"
-   ],
-   "date_only": true
+   ]
   },
   {
    "url": "https://www.taisounds.com/news/content/71/316433",
@@ -1229,11 +1236,22 @@
    "title": "高雄聖誕生活節黃金週首週末湧現逾16萬人潮 串聯商圈市集帶動歲末商機",
    "source": "allnews",
    "published_at": "2026-12-21T12:10:00+08:00",
-   "event_key": "art:7163c675e01c95900632cfb46d3f1d12242112a2f963c38fbc2a629fee531e00",
-   "primary": true,
-   "summary": "來自高雄旗山商圈、傳承三十年手作技藝的市集攤商「迷路。麋鹿糖藝鋪」表示,今年聖誕生活節在音樂舞台與璀璨燈海的雙重加持下,人潮從午後便絡繹不絕;特別是現場推出市集限定的草莓龍鬚糖、招牌花生捲冰淇淋與古早味畫糖體驗,深受親子家庭與年輕族群喜愛,排隊人龍幾乎沒有間斷,整體買氣與備貨量都比平時翻倍成長,也成功讓更多市區民眾與外",
+   "event_key": "art:6f10972eaf0d143fbbc39571793a1b38b63f5e64c046dcd14533ce16db41a03d",
+   "primary": false,
    "cities": [
     "高雄市"
+   ]
+  },
+  {
+   "url": "https://www.cna.com.tw/news/aloc/202612210066.aspx",
+   "title": "台中七期商圈工地天降鋁片砸車 都發局:開罰1.8萬元台中七期商圈工地天降鋁片砸車 都發局:開罰1.8萬元",
+   "source": "中央社",
+   "published_at": "2026-12-21T12:06:00+08:00",
+   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
+   "primary": false,
+   "summary": "台中七期百貨商圈一處工地發生鋁片掉落砸中車輛意外,所幸無傷亡。翻攝自[email protected] 台中七期百貨商圈一處工地昨天發生鋁片掉落意外,鋁片砸中行經車輛,所幸未造成人員傷亡。台中市都發局今天表示,工地違反《建築法》,已裁處1萬8000元罰鍰,並要求限期2日內完成改善。 事發地點位於惠中路與市政北七路口附近",
+   "cities": [
+    "台中市"
    ],
    "date_only": true
   },
@@ -1290,19 +1308,6 @@
    "date_only": true
   },
   {
-   "url": "https://www.cna.com.tw/news/aloc/202612210066.aspx",
-   "title": "台中七期商圈工地天降鋁片砸車 都發局:開罰1.8萬元",
-   "source": "中央通訊社・地方",
-   "published_at": "2026-12-21T11:41:29+08:00",
-   "event_key": "art:fb123688ac9fd7d5f53f1e9e2dcc0243f8cd39879aa30f28d373687855e8334d",
-   "primary": false,
-   "summary": "台中七期百貨商圈一處工地發生鋁片掉落砸中車輛意外,所幸無傷亡。翻攝自[email protected] 台中七期百貨商圈一處工地昨天發生鋁片掉落意外,鋁片砸中行經車輛,所幸未造成人員傷亡。台中市都發局今天表示,工地違反《建築法》,已裁處1萬8000元罰鍰,並要求限期2日內完成改善。 事發地點位於惠中路與市政北七路口附近",
-   "cities": [
-    "台中市"
-   ],
-   "date_only": true
-  },
-  {
    "url": "https://woman.udn.com/woman/story/123162/9952269",
    "title": "百年天井老宅咖啡藝廊【森高砂咖啡迪化烘焙館】(迪化街商圈)",
    "source": "udn 女子漾",
@@ -1324,9 +1329,22 @@
    "title": "公園、商圈都在附近,住起來差在哪?高雄文山特區帝匯、麗馳、文山方城市 劉羽菲解析生活動線",
    "source": "newsdaily",
    "published_at": "2026-12-21T08:49:00+08:00",
-   "event_key": "art:92cef3e387be5da58e9f2e5b61b5e6937080d5c7168ecce8287251c826b3811d",
+   "event_key": "art:b2b48bf2497d11ae9d529977895935f4caf9d096e07c1c9db9244e40775c52a1",
+   "primary": true,
+   "summary": "公園、商圈都在附近,住起來差在哪?高雄文山特區帝匯、麗馳、文山方城市劉羽菲解析生活動線 【M傳媒/綜合報導】 買房時,很多人希望樓下就能買晚餐,走幾步又能到公園散步。但真正住進去之... 【M傳媒/綜合報導】 買房時,很多人希望樓下就能買晚餐,走幾步又能到公園散步。但真正住進去之後,方便的不只是附近有什麼,而是從家門口",
+   "cities": [
+    "高雄市"
+   ],
+   "date_only": true
+  },
+  {
+   "url": "https://sunmedia.tw/news/collaborative/2xuYGIVnGFSDZepyhGJD4jpSKkWrspUb1darEDyg8fkQLimFbFebH07rY",
+   "title": "公園、商圈都在附近,住起來差在哪?高雄文山特區帝匯、麗馳、文山方城市 劉羽菲解析生活動線",
+   "source": "商傳媒",
+   "published_at": "2026-12-21T02:51:00+08:00",
+   "event_key": "art:b2b48bf2497d11ae9d529977895935f4caf9d096e07c1c9db9244e40775c52a1",
    "primary": false,
-   "summary": "買房時,很多人希望樓下就能買晚餐,走幾步又能到公園散步。但真正住進去之後,方便的不只是附近有什麼,而是從家門口走出去,能不能順手完成每天的生活。 高屏房小飛劉羽菲以高雄市三民區文山特區的「帝匯」、「麗馳」及「文山方城市」為例,從公園、採買及出入動線觀察住宅選擇。三個社區位於文安南街、褒揚東街及文濱路一帶,生活機能相近,",
+   "summary": "公園、商圈都在附近,住起來差在哪?高雄文山特區帝匯、麗馳、文山方城市劉羽菲解析生活動線 【M傳媒/綜合報導】 買房時,很多人希望樓下就能買晚餐,走幾步又能到公園散步。但真正住進去之... 【M傳媒/綜合報導】 買房時,很多人希望樓下就能買晚餐,走幾步又能到公園散步。但真正住進去之後,方便的不只是附近有什麼,而是從家門口",
    "cities": [
     "高雄市"
    ],
@@ -1341,30 +1359,26 @@
    "primary": false
   },
   {
-   "url": "https://www.ctee.com.tw/news/20261221700955-430104",
-   "title": "高雄聖誕生活節黃金週首周末湧現逾16萬人潮 串聯商圈市集帶動歲末商機",
-   "source": "工商時報",
-   "published_at": "2026-12-21T00:00:00+08:00",
-   "event_key": "art:7163c675e01c95900632cfb46d3f1d12242112a2f963c38fbc2a629fee531e00",
-   "primary": false,
-   "summary": "來自高雄旗山商圈、傳承三十年手作技藝的市集攤商「迷路。麋鹿糖藝鋪」表示,今年聖誕生活節在音樂舞台與璀璨燈海的雙重加持下,人潮從午後便絡繹不絕;特別是現場推出市集限定的草莓龍鬚糖、招牌花生捲冰淇淋與古早味畫糖體驗,深受親子家庭與年輕族群喜愛,排隊人龍幾乎沒有間斷,整體買氣與備貨量都比平時翻倍成長,也成功讓更多市區民眾與外",
-   "cities": [
-    "高雄市"
-   ],
-   "date_only": true
-  },
-  {
    "url": "https://n.yam.com/Article/20261221662339",
    "title": "高雄聖誕生活節黃金週首週末湧現逾16萬人潮 串聯商圈市集帶動歲末商機",
    "source": "蕃新聞・地方",
    "published_at": "2026-12-21T00:00:00+08:00",
-   "event_key": "art:7163c675e01c95900632cfb46d3f1d12242112a2f963c38fbc2a629fee531e00",
-   "primary": false,
-   "summary": "來自高雄旗山商圈、傳承三十年手作技藝的市集攤商「迷路。麋鹿糖藝鋪」表示,今年聖誕生活節在音樂舞台與璀璨燈海的雙重加持下,人潮從午後便絡繹不絕;特別是現場推出市集限定的草莓龍鬚糖、招牌花生捲冰淇淋與古早味畫糖體驗,深受親子家庭與年輕族群喜愛,排隊人龍幾乎沒有間斷,整體買氣與備貨量都比平時翻倍成長,也成功讓更多市區民眾與外",
+   "event_key": "art:6f10972eaf0d143fbbc39571793a1b38b63f5e64c046dcd14533ce16db41a03d",
+   "primary": true,
    "cities": [
     "高雄市"
-   ],
-   "date_only": true
+   ]
+  },
+  {
+   "url": "https://www.ctee.com.tw/news/20261221700955-430104",
+   "title": "高雄聖誕生活節黃金週首周末湧現逾16萬人潮 串聯商圈市集帶動歲末商機",
+   "source": "工商時報",
+   "published_at": "2026-12-21T00:00:00+08:00",
+   "event_key": "art:6f10972eaf0d143fbbc39571793a1b38b63f5e64c046dcd14533ce16db41a03d",
+   "primary": false,
+   "cities": [
+    "高雄市"
+   ]
   },
   {
    "url": "https://www.ettoday.net/news/20261221/3292608.htm",
@@ -1384,7 +1398,7 @@
    "title": "師大商圈逾25億元公辦都更案啟動招商 明年3/25截止收件",
    "source": "工商時報",
    "published_at": "2026-12-21T00:00:00+08:00",
-   "event_key": "archive:74143fc76dd8e9a4",
+   "event_key": "art:990be74bfe91ebeeaad844b8488a595cd7070d78036da65d3daa3870ada3eb7d",
    "primary": true,
    "summary": "國家住都中心擔任實施者推動的「臺北市大安區龍泉段二小段662地號等11筆土地公辦都更案」(下稱「大安龍泉案」),自今(21)日公告招商徵求出資人,受理申請至116年3月25日止。本案基地位於師大核心生活圈,面積2,772平方公尺(約839坪),採權利變換方式實施,預估投資金額逾25億元。",
    "date_only": true
@@ -1412,8 +1426,10 @@
    "title": "貴族世家第2家旗艦店插旗林口長庚商圈 招募員工中",
    "source": "ETtoday旅遊雲",
    "published_at": "2026-12-20T16:00:00+08:00",
-   "event_key": "archive:9bca31161697aa0a",
-   "primary": true
+   "event_key": "art:2198be5c4fd1e9ad88687372625f6e5255a8f6a9cdc0cb865f4f835163b11dbb",
+   "primary": true,
+   "summary": "貴族世家是台灣平價連鎖牛排館,雖然近年來加盟店數逐漸變少,不過去年開出首家旗艦店「板橋板新店」,除了排餐之外,還主打上百道菜色吃到飽,與「我家牛排」較勁意味濃厚。經過1年多後,有網友發現,第2家旗艦店插旗林口長庚商圈,距離長庚醫院約1公里,業者也積極在人力銀行上召募員工。",
+   "date_only": true
   },
   {
    "url": "https://www.ttv.com.tw/videocity/video_play.asp?id=954045&sid=5",
