@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T09:24:19+08:00",
+ "fetched_at": "2026-12-26T12:17:29+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-26T07:17+08:00",
@@ -336,1954 +336,20 @@
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
-  "https://www.msn.com/zh-tw/news/other/%E6%BC%86%E7%B4%85%E7%B7%9A%E6%BC%86%E5%88%B0%E8%90%BD%E8%91%89%E4%B8%8A-%E7%B6%A0%E7%87%9F%E8%AD%B0%E5%93%A1%E7%97%9B%E6%89%B9%E5%8C%97%E5%B8%82%E5%BA%9C%E8%9E%BA%E7%B5%B2%E6%8E%89%E6%BB%BF%E5%9C%B0-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2jVkHY": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://ssno1.net/news_detail.php?NewsID=94463": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-12-23T07:49+08:00",
-   "site_name": "南部最大聲",
-   "description": "城市治理再創佳績！台南深耕文化傳承、提升救護效能、帶動商圈與建設發展",
-   "cities": {
-    "台南市": 8,
-    "高雄市": 2,
-    "屏東縣": 1
-   },
-   "districts": [
-    "海安商圈（台南市）",
-    "國華友愛新商圈（台南市）",
-    "鹽水商圈（台南市）"
-   ],
-   "body_chars": 1836,
-   "image": "https://ssno1.net/images/newsimg/small/20261223074905.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-23",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.msn.cn/zh-cn/news/other/%E4%BD%A0%E5%A5%89%E7%8C%AE%E6%88%91%E5%9B%9E%E9%A6%88-%E5%90%B4%E6%B1%9F%E5%8C%BA%E9%A6%96%E4%B8%AA-%E5%BF%97%E7%BE%8E%E5%95%86%E5%9C%88-%E8%90%BD%E5%9C%B0/ar-AA2k8Dqc": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://n.yam.com/Article/20261217449149": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-12-17T00:20+08:00",
-   "site_name": "蕃新聞",
-   "description": "【勁報記者于郁金/臺南報導】邁入第16屆「新化年貨大街」將於明(2027)年1月29日至2月4日在",
-   "cities": {
-    "台南市": 10,
-    "台中市": 2
-   },
-   "districts": [],
-   "body_chars": 1161,
-   "image": "https://ni.yam.com/20261217/588426b22b8c5eb075-26bf11bc7ef5b7c6.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-17",
-   "date_hint_from": "原文時間"
-  },
-  "https://more-news.tw/797746/": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-12-20T07:40+08:00",
-   "site_name": "墨新聞 MORE News",
-   "description": "嘻哈界年度盛事來了！睽違三年，台灣指標性嘻哈選秀節目《大嘻哈時代3》將於（19日）晚間10點在三立都會台正式首 […]",
-   "cities": {
-    "嘉義市": 2,
-    "台北市": 1
-   },
-   "districts": [
-    "東區商圈（台北市）"
-   ],
-   "body_chars": 2228,
-   "image": "https://more-news.tw/more-news-media/2026/12/DSC_4910_0-scaled.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-20",
-   "date_hint_from": "原文時間"
-  },
-  "https://star.ettoday.net/news/3291602": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T16:12+08:00",
-   "site_name": "ETtoday星光雲",
-   "description": "嘻哈界年度盛事來了！睽違三年，台灣指標性嘻哈選秀節目《大嘻哈時代3》將於今（19日）晚間10點在三立都會台正式首播。為迎接節目強勢回歸，三立特別攜手東區商圈發展協會舉辦「大嘻哈FUN東區」活動，將台北東區頂好廣場打造成大型街頭嘻哈舞台，其中「大嘻哈攏來」首映派對更集結第三季31位選手，從下午2點一路嗨唱到晚間6點。節目",
-   "cities": {
-    "台北市": 4
-   },
-   "districts": [
-    "東區商圈（台北市）"
-   ],
-   "body_chars": 1387,
-   "image": "https://cdn2.ettoday.net/images/9066/e9066820.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.setn.com/news/893917": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2021-02-05T18:00+08:00",
-   "site_name": "三立新聞網",
-   "description": "在大溪老街上一座百年歷史的宮廟大溪普濟堂，創立於民國前十年，發起人姚回想先生順應日治政府，寺廟管理人制度曁發想「普施濟世」的宏願，變更「善堂」名稱為「普濟堂」，委請近鄰摯友江序益先生等人擔任經理人，建立堂內信仰儀式、規範等事宜。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1492,
-   "image": "https://attach.setn.com/newsimages/2021/02/05/3017106-PH.jpg",
-   "image_checked": true,
-   "date_hint": "2021-02-05",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.229119.com.tw/uninews_view.php?new_sn=153945&lang=TS": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "民安救護車事業有限公司，緊急救護、急診轉院、出院、門診回診、安寧返家、各大型活動救護車服務支援，行駛全省各地並代聘特別護士。",
-   "cities": {
-    "屏東縣": 5
-   },
-   "districts": [],
-   "body_chars": 1082,
-   "image": "https://uploads.posu.tw/20/2048/1797943376_2.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-&isvideo=false&category=all&shortvideo=0": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://udn.com/vote2026/story/6656/9920203": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-12-04T13:57+08:00",
-   "site_name": "聯合新聞網",
-   "description": "毒油風暴牽連全台油品供應，因中聯油脂停工影響，導致大桶裝沙拉油仍缺貨且價格上漲。行政院長卓榮泰今在立法院表示，價格達1200元以上絕對不合理，會加強送貨頻率。經濟部長龔明鑫說，其他業者增產及進口增加後，總量可補足缺口。",
-   "cities": {
-    "新北市": 3,
-    "嘉義市": 2,
-    "台北市": 1,
-    "台中市": 1,
-    "台東縣": 1
-   },
-   "districts": [],
-   "body_chars": 2817,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35582018.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-04",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/6656/9920080": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-12-04T13:01+08:00",
-   "site_name": "聯合新聞網",
-   "description": "中聯油脂停工影響國內沙拉油供應，國民黨立委涂權吉今天質詢指出，大桶裝沙拉油仍缺貨且價格上漲。行政院長卓榮泰表示，已要求法...",
-   "cities": {
-    "新北市": 3,
-    "嘉義市": 2,
-    "台北市": 1,
-    "台中市": 1,
-    "台東縣": 1
-   },
-   "districts": [],
-   "body_chars": 2882,
-   "image": "https://udn.com/static/img/UDN_BABY.png",
-   "image_checked": true,
-   "date_hint": "2026-12-04",
-   "date_hint_from": "原文時間"
-  },
-  "https://money.udn.com/money/story/7307/9920080?from=edn_related_storybottom": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-12-04T13:01+08:00",
-   "site_name": "經濟日報",
-   "description": "中聯油脂停工影響國內沙拉油供應，國民黨立委涂權吉今天質詢指出，大桶裝沙拉油仍缺貨且價格上漲。行政院長卓榮泰表示，已要求法...",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1324,
-   "image": "https://money.udn.com/static/img/moneyudn.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-04",
-   "date_hint_from": "原文時間"
-  },
-  "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6399589001&PU=1002": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "MONEY-LINK 富聯網首創「看懂財經、解讀資訊」，幫助投資人看懂、讀懂、聽懂全球股市/債市/匯市財經訊息，係台灣最大財經軟體資訊商精誠資訊旗下唯一開放式資訊平台。",
-   "cities": {
-    "台中市": 4,
-    "台北市": 2
-   },
-   "districts": [],
-   "body_chars": 818,
-   "image": "https://ww2.money-link.com.tw/images/news/4/0.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://tw.news.yahoo.com/%E7%87%9F%E6%A5%AD%E7%94%A8%E6%B2%99%E6%8B%89%E6%B2%B9%E5%9D%87%E5%83%B9%E7%AB%99%E4%B8%8A%E5%8D%83%E5%85%83-%E9%A4%90%E9%A3%B2%E8%88%87%E5%AE%B6%E5%BA%AD%E5%B0%8B%E6%9B%BF%E4%BB%A3%E7%94%A8%E6%B2%B9-%E9%A2%A8%E5%91%B3%E8%88%87%E8%80%90%E9%AB%98%E6%BA%AB%E6%88%90%E9%97%9C%E9%8D%B5-065110450.html": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-11-22T14:51+08:00",
-   "site_name": "Yahoo News",
-   "description": "生活中心／綜合報導 近期因國內大型油脂廠產線停工，國內沙拉油市場供應一度出現波動，連帶影響餐飲業進貨成本。據台中市政府11月公布的市場稽查結果顯示，18公升營業用食用油平均價格已由8月的925元攀升至約 […]",
-   "cities": {
-    "台中市": 4,
-    "台北市": 2,
-    "高雄市": 2,
-    "新北市": 1,
-    "台南市": 1
-   },
-   "districts": [],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/lifetoutiao_news_333/ace94ebe806a4606284a7405b7eee93a.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/7N1rv5m": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 中聯沙拉油「苯駢芘」超標原因？　台大教授：恐和進口黃豆有關",
-   "cities": {},
-   "districts": [],
-   "body_chars": 123,
-   "image": "https://today-obs.line-scdn.net/0hgwbajbjMOFhfGCR3zVVHD2dONClsfiJRfXpxOCgZY2l3NHoPZX5rOykeY3R7LHoIfyp1NihMbm16eHoOZg/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://life.tw/article/%E8%8B%A6%E8%8C%B6%E6%B2%B9%E5%B9%B4%E4%BE%9B%E6%87%89%E9%87%8F%E5%83%85%E7%B4%84%E5%8D%83%E5%99%B8-%E7%B1%BD%E7%86%8A%E5%AF%B6%E7%9E%84%E6%BA%96%E9%AB%98%E5%96%AE%E5%83%B9%E6%A4%8D%E7%89%A9%E6%B2%B9%E5%B8%82%E5%A0%B4-%E5%BE%9E%E9%A3%9F%E7%94%A8%E6%B2%B9-3241348": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-11-30T14:56+08:00",
-   "site_name": "LIFE 生活網",
-   "description": "籽熊寶茶油創立於2024年，以台灣苦茶油切入市場，並延伸至南瓜籽油、紫蘇籽油等特色植物油產品。",
-   "cities": {
-    "台中市": 2
-   },
-   "districts": [],
-   "body_chars": 1538,
-   "image": "https://www.moneyweekly.com.tw/Photo/Article/S__101883915.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/Vx6w1wB": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 沙拉油價格降不下來！換個角度想，我們該投資黃豆嗎？｜芷娟、峰哥｜人人都能學會E...",
-   "cities": {},
-   "districts": [],
-   "body_chars": 136,
-   "image": "https://today-obs.line-scdn.net/0h89wCxAeyZxZKOnpgFvsYQXJsa2d5XH0faFV_dmoza3VvFnBHdQ80dW06PzpvCSZDaggtIz9qOi81CnBAcQ/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://n.yam.com/Article/20261122252056": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-11-22T07:45+08:00",
-   "site_name": "蕃新聞",
-   "description": "本文原刊於品傳媒：食用油缺貨要趕快多囤嗎？破解「囤越多越有保障」迷思，看懂適量的智慧示意圖（圖／St",
-   "cities": {
-    "台南市": 6,
-    "台中市": 2
-   },
-   "districts": [],
-   "body_chars": 1956,
-   "image": "https://ni.yam.com/20261122/pantry-jars-hoarding-myth-20261122-c40b6b5aef94a29a.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261116727391": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-11-16T15:51+08:00",
-   "site_name": "蕃新聞",
-   "description": "報新聞/編輯部因應中聯油品事件引發的營業用食用油短缺，近期市面上仍有部分餐飲業者反映缺貨及異常漲價情",
-   "cities": {
-    "台中市": 4
-   },
-   "districts": [],
-   "body_chars": 1097,
-   "image": "https://ni.yam.com/20261116/taichung-cover-261116065646215-c553654dd0457e44.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ltn.com.tw/news/world/breakingnews/5656150": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-11-28T11:24+08:00",
-   "site_name": "自由時報電子報",
-   "description": "【更多內容  請見影片】",
-   "cities": {},
-   "districts": [],
-   "body_chars": 251,
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/11/28/phpM0aIqX.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/Nv50LqP": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 食用油缺貨 議員籲落實平價直供",
-   "cities": {},
-   "districts": [],
-   "body_chars": 109,
-   "image": "https://today-obs.line-scdn.net/0hIedYLd4uFkpZIArTuTJpHWF2GjtqRgxDe05dLH0lGilzDFAUYUJFKS8iTWZ8FlEUeRYKKy4pSH5xQAEVZA/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5645810": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-11-19T09:21+08:00",
-   "site_name": "自由時報電子報",
-   "description": "自從台中中聯毒沙拉油品事件後，炸油缺貨與飆漲危機未解，台南餐飲業持續受到影響。台南市議員李宗霖今天指出，全台灣最重要的油脂生產基地如台糖、大統益皆設於台南，但台南在地餐廳與小吃業卻仍面臨「缺油炸專用油」的狀況，甚至有店家因貨源不足被迫縮短營業天數，他要求中央與地方政府正視這問題。李宗霖期盼中央與台南市府考量第一線業者處",
-   "cities": {
-    "台南市": 19,
-    "台中市": 2
-   },
-   "districts": [],
-   "body_chars": 1003,
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/11/19/5645810_1_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ebc.net.tw/news/living/578875": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-11-03T17:38+08:00",
-   "site_name": "東森新聞",
-   "description": "中聯油脂停工衝擊國內沙拉油供應，桶裝沙拉油缺貨狂漲4成。經濟部協調增產、擴大進口，並協助夜市及商圈媒合用油需求，台糖十二月起每月有望再增供七百噸油品。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1163,
-   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/11/03/1793727405_61779.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-03",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.chinatimes.com/realtimenews/20261103003217-260405": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-11-03T15:13+08:00",
-   "site_name": "中時新聞網",
-   "description": "中聯致癌油爆發至今4個月，市面上大豆沙拉油嚴重缺貨，台中市食安處3日表示，福壽實業申請油品上架，隨即展開審查，除逐項勾稽文件、要求限期補正等，並送第三方公正單位檢驗苯駢芘，13件樣品結果全數符合規定， 2日",
-   "cities": {
-    "台中市": 5
-   },
-   "districts": [],
-   "body_chars": 740,
-   "image": "https://images.chinatimes.com/newsphoto/2026-11-03/1600/20261103003218.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-03",
-   "date_hint_from": "原文時間"
-  },
-  "https://life.tw/article/%E4%B8%AD%E8%81%AF%E6%B2%B9%E8%84%82%E5%81%9C%E5%B7%A5%E8%A1%9D%E6%93%8A%E6%B2%99%E6%8B%89%E6%B2%B9%E4%BE%9B%E6%87%89-%E7%B6%93%E6%BF%9F%E9%83%A8%E5%8D%94%E8%AA%BF%E5%A2%9E%E7%94%A2-%E9%80%B2%E5%8F%A3%E8%A3%9C%E8%B6%B3%E7%BC%BA%E5%8F%A3-3203169": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-11-03T15:37+08:00",
-   "site_name": "LIFE 生活網",
-   "description": "中聯油脂停工導致國內沙拉油供應吃緊，影響部分食品加工及餐飲業者。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1741,
-   "image": "https://www.twcn.com.tw/uploads/2026/11/2a29926aac7f68afba1a9d02f1fa1d62.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-03",
-   "date_hint_from": "原文時間"
-  },
-  "https://newsdaily.tw/news/feb03khn9x6": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T22:01+08:00",
-   "site_name": "記者新聞網",
-   "description": "【創新聞記者 陳雅琪／雲林報導】逛老街不只看古蹟、吃美食，還能跟著線索闖關、解開地方故事！雲林縣土庫鎮公所16",
-   "cities": {
-    "雲林縣": 7
-   },
-   "districts": [],
-   "body_chars": 939,
-   "image": "https://pronews.tw/wp-content/uploads/2026/12/LINE_ALBUM_20261214%E5%9C%9F%E5%BA%AB%E5%AF%A6%E5%A2%83%E8%A7%A3%E8%AC%8E%E5%AE%A3%E5%82%B3%E8%A8%98%E8%80%85%E6%9C%83_261216_21_0.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.chinatimes.com/realtimenews/20261030003398-260410": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-10-30T17:37+08:00",
-   "site_name": "中時新聞網",
-   "description": "中聯致癌油事件停工後，對國內沙拉油供應衝擊未解。經濟部今（30）日證實，國內油品缺口仍然很大，因應食品業者用油需求，已責成台糖12月起每月再增產500噸，另協調油品進口商第四季多進口5000公噸。經濟部也呼籲地",
-   "cities": {},
-   "districts": [],
-   "body_chars": 712,
-   "image": "https://images.chinatimes.com/newsphoto/2026-10-30/1600/20261030003399_20261030173538.jpg",
-   "image_checked": true,
-   "date_hint": "2026-10-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://ec.ltn.com.tw/amp/article/breakingnews/5627970": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-11-03T15:25+08:00",
-   "site_name": "自由時報電子報",
-   "description": "〔記者廖家寧／台北報導〕中聯油脂停工造成國內市面上沙拉油供應短缺，經濟部產業發展署表示，經濟部已協調大統益、長輝及台糖增產，每月合計增加4400噸沙拉油供應量，同時協調台糖加速辦理粗油採購及擴大",
-   "cities": {
-    "台北市": 2,
-    "高雄市": 1
-   },
-   "districts": [],
-   "body_chars": 1417,
-   "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/11/03/5627970_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-03",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/zNM1E2j": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "1則貼文 | 快來參與LINE TODAY討論牆上的討論 | 中聯停工引爆沙拉油荒 經部協調第4季擴大進口5千噸",
-   "cities": {},
-   "districts": [],
-   "body_chars": 119,
-   "image": "https://today-obs.line-scdn.net/0hN7f5FlSZERhbTA2bz8FuT2MaHWloKgsReSlaKy1PGyBxYAVJZCxCeytMHDR-dQYaeyhYKXhOTC4kKwVOZg/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.mirrormedia.mg/story/20261103-181fin-164851": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-11-03T16:48+08:00",
-   "site_name": "鏡週刊 Mirror Media",
-   "description": "中聯油脂今年中爆發苯駢芘超標的食安事件後，迄今仍未完全恢復生產，導致全台沙拉油大缺貨，連鎖餐飲業者跟本刊透露，政府完全補不上，任憑業者「被放生」，接下來更是有年底尾牙、年菜旺季，外界擔心會因此出現漲價，經濟部今（3）日坦承「國內油品尚有缺口」，已協調油品進口商第4季擴大進口5,000噸。",
-   "cities": {
-    "台中市": 1
-   },
-   "districts": [],
-   "body_chars": 990,
-   "image": "https://v3-statics.mirrormedia.mg/images/6c689d1d-c02f-484b-b5c9-2a31f9a35a84-w1600.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-03",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E4%B8%AD%E8%81%AF%E6%B2%B9%E8%84%82%E5%81%9C%E5%B7%A5-%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E5%8F%A3%E4%BB%8D%E5%A4%A7-%E7%B6%93%E6%BF%9F%E9%83%A8%E5%8D%94%E8%AA%BF%E7%AC%AC4%E5%AD%A3%E6%93%B4%E5%A4%A7%E9%80%B2%E5%8F%A35000%E5%99%B8-090547595.html": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-10-30T17:05+08:00",
-   "site_name": "Yahoo News",
-   "description": "經濟部今（30）日表示，為因應中聯油脂停工對國內沙拉油供應造成的影響，持續受理食品業者用油需求，透過供需媒合、協調增產及鼓勵進口等措施，增加市場供應來源，協助業者取得所需原料。目前經濟部收到各界用油請",
-   "cities": {
-    "新北市": 1,
-    "台南市": 1
-   },
-   "districts": [],
-   "body_chars": 3290,
-   "image": "https://media.zenfs.com/ko/news_ttv_com_tw_433/9d5cd9aa12e3ffb1326d1e798d726053.jpg",
-   "image_checked": true,
-   "date_hint": "2026-10-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.ctee.com.tw/news/20261103701444-431401": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-11-03T15:13+08:00",
-   "site_name": "中時即時",
-   "description": "中聯致癌油爆發至今4個月，市面上大豆沙拉油嚴重缺貨，台中市食安處3日表示，福壽實業申請油品上架，隨即展開審查，除逐項勾稽文件、要求限期補正等，並送第三方公正單位檢驗苯駢芘，13件樣品結果全數符合規定， 2日已准予約1205公噸油品重新上架販售。 台中市食安處表示，衛福部於民國115年7月29日函文公...",
-   "cities": {
-    "台中市": 6
-   },
-   "districts": [],
-   "body_chars": 666,
-   "image": "https://images.ctee.com.tw/newsphoto/2026-11-03/1024/20261103701445.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-03",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/amp/story/7238/9847358": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-10-30T16:16+08:00",
-   "site_name": "聯合新聞網",
-   "description": "經濟部今（30）日表示，為因應中聯油脂停工對國內沙拉油供應造成的影響，持續受理食品業者用油需求，透過供需媒合、協調增產及鼓勵進口等措施，增加市場供應來源，協助業者取得所需原料。目前經濟部收到各界用油請求，除先前媒合大型業者外，也將協助中小型業者以商圈或夜市自治會為單位，由經濟部進行媒合協助，另外也呼籲地方政府及業者能讓",
-   "cities": {},
-   "districts": [],
-   "body_chars": 692,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/10/30/35470093.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=889&sl=W&fw=800&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-10-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cna.com.tw/news/afe/202610300234.aspx": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-10-30T17:14+08:00",
-   "site_name": "中央社 CNA",
-   "description": "中聯油脂停工影響國內沙拉油供應，經濟部今天表示，持續透過供需媒合、協調國內業者增產及鼓勵進口等方式增加供應，截至10月中旬，合計已協助89家食品業者取得共1842噸沙拉油，另已協調油品進口商第4季擴大進口5000噸，後續也將協助中小型業者以商圈或夜市自治會為單位進行媒合。",
-   "cities": {
-    "台北市": 1
-   },
-   "districts": [],
-   "body_chars": 990,
-   "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261030/2000x1333_wmky_235466486830_202607060033000000.jpg",
-   "image_checked": true,
-   "date_hint": "2026-10-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.tvbs.com.tw/life/4041024": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-10-26T18:50+08:00",
-   "site_name": "TVBS新聞網",
-   "description": "中聯油脂因苯駢芘超標遭勒令停工，導致市面食用油供貨吃緊，價格漲幅將近30%，油品批發商更祭出限購措施，每人僅能購買一桶。雲林縣古坑樟湖生態國中小學校長陳清圳在社群發文求助，請求幫忙上山採購油品，凸顯供貨緊張問題已延燒至校園，影響學校營養午餐供應。",
-   "cities": {
-    "雲林縣": 3,
-    "台北市": 2
-   },
-   "districts": [],
-   "body_chars": 945,
-   "image": null,
-   "image_checked": true,
-   "date_hint": "2026-10-26",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.crntt.tw/doc/docDetail.jsp?coluid=92&kindid=0&docid=160282749": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": "https://www.crntt.tw/upload/202610/29/160282756.jpg",
-   "image_checked": true,
-   "date_hint": "2026-10-29",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://news.pts.org.tw/article/833042": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-10-26T20:53+08:00",
-   "site_name": "公視新聞 PNN",
-   "description": "中聯油脂遭到勒令停工，因為市占率超過3成，甚至導致有雲林古坑的學校買不到油，影響到為學童準備的餐食。實際走訪小吃店，店家普遍提及油品漲價，卻只能自行吸收。對此，經濟部強調，除了請3家業者增產供應，也會進口油品，填補空缺。",
-   "cities": {
-    "雲林縣": 3,
-    "台北市": 2,
-    "台中市": 1
-   },
-   "districts": [],
-   "body_chars": 809,
-   "image": "https://news-data.pts.org.tw/media/299725/conversions/PpjsfHJKnyW6aBUHSJXFhAen9Epb8WOQBfLQOq1g-og_jpg.jpg",
-   "image_checked": true,
-   "date_hint": "2026-10-26",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.pts.org.tw/video/22788": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-10-26T21:23+08:00",
-   "site_name": "公視新聞 PNN",
-   "description": "中聯油脂遭到勒令停工，因為市占率超過3成，甚至導致有雲林古坑的學校買不到油，影響到為學童準備的餐食。實際走訪小吃店，店家普遍提及油品漲價，卻只能自行吸收。對此，經濟部強調，除了請3家業者增產供應，也會進口油品，填補空缺。 詳細新聞內容請見【公視新聞網】 https://news.pts.org.tw/article/8",
-   "cities": {
-    "雲林縣": 1
-   },
-   "districts": [],
-   "body_chars": 535,
-   "image": "https://news-data.pts.org.tw/media/305722/conversions/3fTCKOLOSYi3kTtPVz3Z4NNLajYx6YjxqJklbzWN-thumb_webp.webp",
-   "image_checked": true,
-   "date_hint": "2026-10-26",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-10-28/2509249.html": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-10-28T18:56+08:00",
-   "site_name": "壹電視",
-   "description": "七月爆發中聯食用油風暴，至今盤商庫存幾乎見底，甚至有人發現一桶18公升食用油，已翻倍漲到1500元。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 325,
-   "image": "https://image.nexttv.com.tw/material/news/img/2026/10/202610281841373QZm.jpg",
-   "image_checked": true,
-   "date_hint": "2026-10-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://life.tw/article/%E5%BE%9E%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%88%B0%E5%A4%A7%E5%B7%A8%E8%9B%8B%E5%95%86%E5%9C%88-%E8%90%8A%E7%88%BE%E5%AF%8C%E6%93%B4%E5%A4%A7%E8%B7%A8%E5%B9%B4%E6%9C%8D%E5%8B%99%E9%87%8F%E8%83%BD-%E7%86%B1%E9%96%80%E9%9B%B6%E9%A3%9F-%E5%92%96%E5%95%A1-3278361": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T21:34+08:00",
-   "site_name": "LIFE 生活網",
-   "description": "萊爾富為迎接跨年活動，擴大服務量能並升級熱門零食、咖啡及日本茶飲的備貨。",
-   "cities": {
-    "台北市": 4,
-    "嘉義市": 3
-   },
-   "districts": [],
-   "body_chars": 1742,
-   "image": "https://www.winnews.com.tw/wp-content/uploads/2026/12/hilife20261222-008-1024x855.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://money.udn.com/money/amp/story/7307/9847302": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-10-30T15:52+08:00",
-   "site_name": "經濟日報",
-   "description": "經濟部30日表示，為因應中聯油脂停工對國內沙拉油供應造成的影響，持續受理食品業者用油需求，透過供需媒合、協調增產及鼓勵進口等措施，增加市場供應來源，協助業者取得所需原料。目前經濟部收到各界用油請求，除先前媒合大型業者外，也將協助中小型業者以商圈或夜市自治會為單位，由經濟部進行媒合協助，另外也呼籲地方政府及業者能讓合格檢",
-   "cities": {},
-   "districts": [],
-   "body_chars": 700,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/07/13/35129897.jpg&M=1&s=Y&x=0&y=29&sw=929&sh=619&sl=W&fw=1200&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-10-30",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7266/9835468": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-10-25T00:00+08:00",
-   "site_name": "聯合新聞網",
-   "description": "中聯油脂生產的大豆沙拉油七月爆出致癌物苯駢芘超標，遭勒令停工，中聯油品市占率達三成，經濟部喊話已協調其他業者增產、庫存無虞，不過各地仍傳供銷吃緊，雲林縣有學校自購營養午餐沙拉油，因當地食品行每人限購一桶、現金結帳，校方拜託家長、教師排隊搶購；餐飲業者則抱怨，油不僅難買，每桶還從八百元，漲到破千元。",
-   "cities": {
-    "雲林縣": 7,
-    "桃園市": 2,
-    "台北市": 1,
-    "新北市": 1,
-    "台中市": 1
-   },
-   "districts": [],
-   "body_chars": 2697,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/10/24/35451422.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-10-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cdns.com.tw/articles/1509424": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-12-23T08:00+08:00",
-   "site_name": "中華新聞雲 / China Daily News",
-   "description": "記者李錫銘／台北報導 交通部航港局宣布，為配合三貂角燈塔停車場、廣場施工，三貂角燈塔園區自115年12月23日起園區暫停開放。 航港局表示，為提供遊客安全、舒適之遊憩環境及維護景點觀光品質，東北角及宜蘭海岸國家風景區管理處即日起至明(116)年八月一日辦理三貂角燈塔停車場、廣場及極東觀景台步道等區域之整體改善工程，並於",
-   "cities": {
-    "宜蘭縣": 4,
-    "台北市": 2
-   },
-   "districts": [],
-   "body_chars": 471,
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/22190806/368006-1024x768.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-23",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7266/9835478": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-10-25T00:00+08:00",
-   "site_name": "聯合新聞網",
-   "description": "市占逾三成的中聯油脂繼續停工，國內沙拉油供應吃緊，經濟部表示，沙拉油百分之五進口關稅自十月起已減免，並鼓勵油品進口商擴大進口量，第四季可擴大進口五千噸沙拉油，以緩解國內沙拉油供應壓力；同時，責成台糖評估各種增加沙拉油供應量的可能方案。",
-   "cities": {
-    "基隆市": 1
-   },
-   "districts": [],
-   "body_chars": 2380,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/10/24/35451487.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-10-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://mknews.com.tw/2026/12/1036040/": {
-   "checked_at": "2026-12-23T09:29+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T15:54+08:00",
-   "site_name": "天天上新聞",
-   "description": "圖/觀光局長高閔琳、議員黃香菽，以及立委李昆澤、議員曾俊傑、 … Read More",
-   "cities": {
-    "高雄市": 10
-   },
-   "districts": [
-    "中央公園商圈（高雄市）",
-    "三鳳中街（高雄市）"
-   ],
-   "body_chars": 999,
-   "image": "https://MKnews.com.tw/wp-content/uploads/2026/12/s-150331542-0-800x600-1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
   "https://news.st-media.com.tw/news/65373": {
    "checked_at": "2026-12-26T07:17+08:00",
    "status": "error",
    "error": "<urlopen error timed out>"
-  },
-  "https://www.msn.com/zh-tw/money/%E4%B8%80%E8%88%AC/%E5%AF%A9%E8%A8%88%E6%96%B0%E6%9D%91-%E5%8F%B0%E5%91%B3%E5%90%B8%E5%AE%A2-%E7%94%9F%E6%B4%BB%E6%84%9F%E7%BF%BB%E8%BD%89%E5%95%86%E5%9C%88-%E5%B9%B4%E5%89%B52%E5%84%84%E5%95%86%E6%A9%9F-newsebc/vi-AA2jXM2t": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.ctee.com.tw/news/20261219700515-431401": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T11:19+08:00",
-   "site_name": "中時即時",
-   "description": "睽違16年，台灣燈會2027年將重返苗栗，苗栗縣政府除規畫夜間賞燈，也推出「集章遊苗栗」活動，串聯全縣八大商圈、約200家合作店家，明年1月16日至3月7日，民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券，另有9款限定磁鐵等特色好禮，盼將燈會人潮帶進地方商圈帶動觀光消費。 縣府工商發展...",
-   "cities": {
-    "苗栗縣": 10
-   },
-   "districts": [
-    "桂花巷商圈（苗栗縣）"
-   ],
-   "body_chars": 756,
-   "image": "https://images.ctee.com.tw/newsphoto/2026-12-19/1024/20261219700516.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261217315912": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-17T11:09+08:00",
-   "site_name": "蕃新聞",
-   "description": "雲林首套實境解謎包「土庫萬事屋」正式發表，縣府攜手在地創生夥伴，以數位科技結合歷史文化，為土庫老街打",
-   "cities": {
-    "雲林縣": 9,
-    "宜蘭縣": 1
-   },
-   "districts": [
-    "花蓮市 百年老街商圈（花蓮縣）"
-   ],
-   "body_chars": 946,
-   "image": "https://ni.yam.com/20261217/20261217110321_73-scaled-098de7297a3e6884.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-17",
-   "date_hint_from": "原文時間"
-  },
-  "https://macrocosm.tw/%E8%A1%97%E8%A7%92%E6%8F%9B%E4%B8%8A%E6%96%B0%E8%A1%A3%E6%96%97%E5%8D%97%E4%BA%AE%E5%87%BA%E5%85%89%E8%8A%92-%E6%96%97%E5%8D%97%E5%95%86%E5%9C%88%E6%94%9C%E6%89%8B%E6%96%97%E5%85%AD%E9%AB%98%E4%B8%AD/": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 5,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://new-reporter.com/news/336818/": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-18T13:00+08:00",
-   "site_name": "記者爆料網",
-   "description": "【警政時報 薛秀蓮",
-   "cities": {
-    "新北市": 12
-   },
-   "districts": [],
-   "body_chars": 1041,
-   "image": "https://d3h0lptj307thd.cloudfront.net/tcpttw/imports/a57d1f49-1026-4b23-8675-b8348aa83659.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-18",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.wealth.com.tw/articles/7b5e9919-8ba3-45a5-b0ff-eabf349d8447": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.setn.com/news/1957025": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-17T17:27+08:00",
-   "site_name": "三立新聞網",
-   "description": "板橋人回憶再減一！昔日人潮絡繹不絕的新北市板橋府中商圈，近年陸續有店家退出，如今就連飄香半世紀、以55元平價燴飯聞名的「金扶輪燴飯」，也傳出將於今年底前歇業。令人惋惜的是，一旁同樣深受在地人喜愛的金扶輪鐵板燒，老闆也坦言面臨無人接班的困境，恐怕無法再經營太久。",
-   "cities": {
-    "新北市": 2,
-    "台中市": 2,
-    "新竹縣": 2,
-    "高雄市": 1
-   },
-   "districts": [
-    "板橋府中商圈（新北市）"
-   ],
-   "body_chars": 1487,
-   "image": "https://attach.setn.com/newsimages/2026/12/17/5828938-PH.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-17",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/ai-%E7%B5%90%E5%90%88%E8%80%81%E8%A1%97-%E5%9C%9F%E5%BA%AB%E8%90%AC%E4%BA%8B%E5%B1%8B-%E5%AF%A6%E5%A2%83%E8%A7%A3%E8%AC%8E%E5%8C%85%E7%99%BB%E5%A0%B4-%E9%8E%AE%E9%95%B7%E8%A6%AA%E8%87%AA%E9%AB%94%E9%A9%97-004732110.html": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-17T09:03+08:00",
-   "site_name": "Yahoo News",
-   "description": "【記者 劉峻文／雲林 報導】為推動地方觀光數位轉型，土庫鎮公所於(16)日舉辦「土庫萬事屋」實境解謎包體驗發佈",
-   "cities": {
-    "雲林縣": 5,
-    "嘉義市": 4,
-    "台北市": 3,
-    "桃園市": 3,
-    "彰化縣": 3
-   },
-   "districts": [],
-   "body_chars": 3636,
-   "image": "https://media.zenfs.com/ko/newstaiwandigi_com_938/447ba39c1a7d9222dba5b03f8032b012.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-17",
-   "date_hint_from": "原文時間"
-  },
-  "https://money.udn.com/money/story/7843/9943955": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-17T10:01+08:00",
-   "site_name": "經濟日報",
-   "description": "敏盛醫療體系宣布，桃園在地知名餐飲品牌「阿莫品味餐廳」及連鎖咖啡品牌「路易莎咖啡」陸續進駐位於桃園站前商圈的敏盛智醫城。其中，路易莎咖啡已於11月18日正式開幕，阿莫品味餐廳目前展開試營運，預計2027年1月1日正式開幕。透過兩大餐飲品牌加入，整合住宿、咖啡、餐飲及健康照護資源，打造兼具旅宿與健康生活機能的複合式服務場",
-   "cities": {
-    "桃園市": 10
-   },
-   "districts": [
-    "桃園站前商圈（桃園市）"
-   ],
-   "body_chars": 1554,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/16/35618238.jpg&M=1&s=Y&x=0&y=0&sw=850&sh=567&sl=W&fw=1050&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-17",
-   "date_hint_from": "原文時間"
-  },
-  "https://money.udn.com/money/story/5637/9944263": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-17T10:01+08:00",
-   "site_name": "經濟日報",
-   "description": "首屆《阿嬤的家 A Ma De Jia 2026》當代藝術博覽會於2026年12月11日至2026年12月20日在雲林西螺舉行。展會由謝盈盈創辦、本屆由陳子澂擔任策展人、何忠堂負責空間規劃，茶莊的廳室、齒科的診間與街屋的房間，各有不同的採光、格局與觀看距離。策展團隊與藝廊依各處建築的條件選件、布展，部分場址透過加設展牆",
-   "cities": {
-    "雲林縣": 9,
-    "台北市": 1,
-    "台中市": 1,
-    "台南市": 1
-   },
-   "districts": [],
-   "body_chars": 2328,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/16/35618756.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1050&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-17",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.thehubnews.net/archives/694253": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-10T20:03+08:00",
-   "site_name": "新頭條-TheHubNews",
-   "description": "生活中心 / 綜合報導 「2026臺南魔法聖誕節 Magic and Love’s Promise」12/5-12/6在臺南市立圖書館新總館、大東橋商圈熱鬧登場，活動兩天吸引4.5萬人次到訪，集結超過200家美食、文創等特色品牌進駐，搭配1...",
-   "cities": {
-    "台南市": 15
-   },
-   "districts": [
-    "大東橋商圈（台南市）"
-   ],
-   "body_chars": 1189,
-   "image": "https://www.thehubnews.net/wp-content/uploads/2026/12/jv3GZFwAFhBsAfkO02EU.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-10",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.taichung.gov.tw/3433774/post": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "臺中市政府全球資訊網",
-   "description": "中科大、一中商圈人行道改善工程進度達7成！中市斥資近8,000萬元打造友善步行網",
-   "cities": {
-    "台中市": 5
-   },
-   "districts": [],
-   "body_chars": 1032,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.epochtimes.com/b5/26/12/1/n14898857.htm": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-02T06:48+08:00",
-   "site_name": "大紀元 www.epochtimes.com",
-   "description": "2026西螺老街藝術節將於12月11、12日展開，今年除了街頭表演、藝術展覽、創意市集及平原社區大學成果嘉年華，更加入由謝盈盈推動的「阿嬤的家」當代藝術博覽會，邀集16家國內外畫廊，將藝術作品帶進西螺老街九處展覽空間，其中還有知名藝術家常玉的手稿。",
-   "cities": {
-    "雲林縣": 1
-   },
-   "districts": [],
-   "body_chars": 1553,
-   "image": "https://i.epochtimes.com/assets/uploads/2026/12/id14898873-888350-1200x951.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-02",
-   "date_hint_from": "原文時間"
-  },
-  "https://money.udn.com/money/story/5637/9922474": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-07T17:12+08:00",
-   "site_name": "經濟日報",
-   "description": "台灣布克沃福公司於12月5日在台北市北門商圈，為台灣1號店「BOOKOFF動漫店」舉辦盛大開幕活動。這是BOOKOFF首度在台灣展店，也是一間動漫與模型玩具專門店，店內除了日本直送的豐富動漫玩具商品，也陳列自12月1日搶先開放收購以來、由台灣顧客出售的商品。配合台灣1號店盛大開幕，株式會社BOOKOFF INTERNA",
-   "cities": {
-    "台北市": 8
-   },
-   "districts": [
-    "西門町商圈（台北市）",
-    "北門商圈（台南市）"
-   ],
-   "body_chars": 1702,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35585478.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=721&sl=W&fw=1050&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-07",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.msn.com/zh-tw/news/other/%E8%B6%85%E5%A4%9A%E6%B3%A1%E6%B3%A1-%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E6%B0%B4%E6%BA%9D%E8%93%8B%E5%86%92%E6%B3%A1-%E6%B0%91%E7%9C%BE%E5%82%BB%E7%9C%BC%E5%9C%8D%E8%A7%80-newsebc/vi-AA2j449p": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
   },
   "https://www.rti.org.tw/news?uid=3&pid=1059165": {
    "checked_at": "2026-12-26T07:17+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
-  "https://reader.turnnewsapp.com/ctl/20261216/b23aa9/q1rmxziwmjyxmje2x0e5xze1/share": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "翻爆 - 翻報",
-   "description": "屏東縣「里港老街」昔日因水運商貿繁華一時，後來隨商圈外移而沒落，如今遊客多半吃完扁食就離去，即便屏東縣政府修復日據時期「里港郵便局」，不過帶動人潮仍有限。立委鍾佳濱日前邀集文化部與運動部考察，並與由議員轉戰里港鄉長成功的陳明達研商，盼能結合老街文化與自行車路線，為地方注入觀光活水。",
-   "cities": {
-    "屏東縣": 7
-   },
-   "districts": [],
-   "body_chars": 773,
-   "image": "https://pad.chinatimes.com/action/l/20261216/b23aa9/img/03110_130271004.C15.T26C151302704H.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://truemii.chinatimes.com/content/20261205000907-265003": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-05T09:46+08:00",
-   "site_name": "觸潮流 - 觸mii",
-   "description": "週末不知道去哪裡逛？找美食、買衣服、挖掘特色小店，或是單純想感受熱鬧的人潮，商圈總能成為出遊的好選擇！有些商圈靠著琳瑯滿目的美食，讓人邊走邊吃回味無窮；有些則藏著特色選物、文創小店與打卡景點，成為遊客",
-   "cities": {
-    "台中市": 22,
-    "台北市": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）",
-    "中山商圈（台北市）",
-    "淡水老街商圈（新北市）",
-    "美術園道商圈（台中市）",
-    "一中街商圈（台中市）",
-    "逢甲商圈（台中市）"
-   ],
-   "body_chars": 2267,
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-05/1024/20261205001203.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-05",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7270/9921531": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-05T08:05+08:00",
-   "site_name": "聯合新聞網",
-   "description": "逢甲商圈稱霸全臺、士林與寧夏夜市緊追其後！本文透過網路聲量揭曉十大人氣商圈排行，解析熱門商圈特色及觀光消費趨勢。",
-   "cities": {
-    "台中市": 31,
-    "台北市": 1,
-    "台南市": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）",
-    "中山商圈（台北市）",
-    "淡水老街商圈（新北市）",
-    "美術園道商圈（台中市）",
-    "一中街商圈（台中市）",
-    "逢甲商圈（台中市）"
-   ],
-   "body_chars": 4000,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/05/35583846.jpg&M=1&s=Y&x=0&y=0&sw=1079&sh=719&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-05",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E5%8F%B0%E9%90%B5%E7%B2%BE%E8%8F%AF%E7%89%A9%E4%BB%B6%E5%85%AC%E9%96%8B%E6%8B%9B%E5%95%86-%E9%AB%98%E9%9B%84%E8%BB%8A%E7%AB%99%E6%97%85%E9%A4%A8%E5%A4%A7%E6%A8%93%E7%87%9F%E9%81%8B%E7%A7%BB%E8%BD%89%E6%A1%88-%E5%AF%A6%E7%8F%BE-%E4%BD%8F%E5%AE%BF-%E7%AB%99%E5%BC%8F%E6%9C%8D%E5%8B%99-083400376.html": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-09T16:34+08:00",
-   "site_name": "Yahoo News",
-   "description": "[FTNN新聞網]記者盧逸峰／台北報導高雄車站站區坐擁台鐵、高雄捷運、國道客運與市區公車的無縫轉乘優勢，是南台灣旅運往來的核心樞紐。看準站區匯聚的龐大人...",
-   "cities": {
-    "高雄市": 16,
-    "台北市": 5,
-    "嘉義市": 4,
-    "彰化縣": 3,
-    "台中市": 2
-   },
-   "districts": [],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/ftnn_com_tw_939/8528085230af36ea253545c02e0225b7.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-09",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.msn.cn/zh-cn/money/%E9%80%9A%E7%94%A8/%E4%BD%A0%E5%A5%89%E7%8C%AE%E6%88%91%E5%9B%9E%E9%A6%88-%E5%90%B4%E6%B1%9F%E5%8C%BA%E9%A6%96%E4%B8%AA-%E5%BF%97%E7%BE%8E%E5%95%86%E5%9C%88-%E8%90%BD%E5%9C%B0/ar-AA2k8Dqc": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://hoomedia.com.tw/2026/12/18/187470/": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-18T19:29+08:00",
-   "site_name": "互傳媒",
-   "description": "【互傳媒／記者 林學均／苗栗 報導】睽違16年，台灣燈會2027年將再度回到苗栗，苗栗縣政府為擴大燈會觀光效益，推出「集章遊苗栗」活動，串聯全縣八大商圈、約200家合作店家，自2027年1月16日至3月7日登場。民眾只要到合作店家消費集章，就有機會抽中iPhone 18、住宿券及苗栗特色伴手禮，集滿八大商圈磁鐵兌換券，",
-   "cities": {
-    "苗栗縣": 23,
-    "彰化縣": 1
-   },
-   "districts": [
-    "桂花巷商圈（苗栗縣）"
-   ],
-   "body_chars": 1459,
-   "image": "https://hoomedia.com.tw/wp-content/uploads/2026/12/2d87c81c-f1d9-48bd-a476-144cb7154920.jpg?v=1797622148",
-   "image_checked": true,
-   "date_hint": "2026-12-18",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.storm.mg/article/11190547": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-14T09:47+08:00",
-   "site_name": null,
-   "description": "來自日本的高品質襯衫品牌 Maker's Shirt Kamakura 台灣鎌倉襯衫，宣布台北專門店正式開幕，目前已展開試營運。全新門市坐落於中山商圈，延續品牌對日本製造工藝與高品質服裝的堅持，以更完整的商品系列與細緻的服務體驗，為台灣消費者帶來兼具質感、舒適與實穿性的日常衣著提案。為慶祝台北專門店正式開幕，Maker",
-   "cities": {
-    "台北市": 11
-   },
-   "districts": [
-    "中山商圈（台北市）"
-   ],
-   "body_chars": 1279,
-   "image": "https://images.storm.mg/cloud/3ee8592b3a9e60ee251e1af5d34b2b05365bed7e.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2272242%2FiYKs0i13imZcWOEBjYiRfxwV1sUSKr4kDZ2dAqJB.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-14",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.macaodaily.com/content/202612/20/c635006.html": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "澳門日報—（一家之言）軟硬兼備助商圈引流消費",
-   "cities": {},
-   "districts": [],
-   "body_chars": 814,
-   "image": "https://www.macaodaily.com/resource/templateRes/pcbasic-new/images/btn-one.png",
-   "image_checked": true,
-   "date_hint": "2026-12-20",
-   "date_hint_from": "網址"
-  },
-  "https://news.ltn.com.tw/news/Tainan/breakingnews/5674951": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T21:32+08:00",
-   "site_name": "自由時報電子報",
-   "description": "受到聖嬰現象影響，今年冬季偏暖，不過，台南楠西知名的梅嶺風景區中海拔處已有萬傳、青心、阿榜等品種梅花提早綻放，當地農民研判可能與雨水較為充足有關，目前天氣還不錯，歡迎大家上山一遊，踏青兼賞花。梅嶺中海拔「大湖桶」聚落的福來老梅園已見白梅初綻，楠西商圈發展協會常務監事陳居峰說，雖然目前中午會出太陽，但山區早晚溫度下降，帶",
-   "cities": {
-    "台南市": 3
-   },
-   "districts": [
-    "楠西商圈（台南市）"
-   ],
-   "body_chars": 643,
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/16/5674951_1_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
   "https://www.myhousing.com.tw/n/n01/north-taiwan/taipei-city-estate/323220/": {
    "checked_at": "2026-12-25T07:17+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
-  },
-  "https://17news.net/archives/350465": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-23T11:22+08:00",
-   "site_name": "17news民生好報",
-   "description": "【記者林文強/台北報導】",
-   "cities": {
-    "台北市": 3,
-    "新竹市": 2,
-    "新北市": 1,
-    "台南市": 1,
-    "高雄市": 1
-   },
-   "districts": [
-    "小西商圈（彰化縣）",
-    "新鹽埕商圈（高雄市）",
-    "南方澳商圈（宜蘭縣）"
-   ],
-   "body_chars": 755,
-   "image": "https://17news.net/wp-content/uploads/2026/12/8cd1461301ef8bf.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-23",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cmoney.tw/forum/article/191977438": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-20T08:27+08:00",
-   "site_name": "股市爆料同學會",
-   "description": "今天去參加拜懺法會，騎車經過臺北市羅斯福路熟悉的公館商圈。在指標性的轉角路段，一眼望去竟然連續四間店面掛著紅底白字的「招租」布條；往前再騎沒幾步，又是一間鐵門深",
-   "cities": {
-    "台北市": 2
-   },
-   "districts": [],
-   "body_chars": 140,
-   "image": "https://image.cmoney.tw/attachment/post/1797696000/742fe616-e066-41ba-a2af-9e461e6a062c.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-20",
-   "date_hint_from": "原文時間"
-  },
-  "https://mknews.com.tw/2026/12/1035325/": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-18T08:50+08:00",
-   "site_name": "天天上新聞",
-   "description": "墨新聞｜新聞策劃編輯部 記者李婉如／綜合報導 新北環狀線20 … Read More",
-   "cities": {
-    "新北市": 16,
-    "桃園市": 5,
-    "嘉義": 5,
-    "台中市": 4,
-    "新竹": 4
-   },
-   "districts": [],
-   "body_chars": 3852,
-   "image": "https://MKnews.com.tw/wp-content/uploads/2026/12/IMG_8088.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-12-18",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E9%9D%9C%E6%80%9D%E8%AA%9E%E6%99%A8%E8%AE%80%E7%AC%AC%E5%9B%9B%E5%B9%B4-%E8%80%81%E8%A1%97%E5%A0%B4%E8%8F%AF%E5%B0%8F%E6%96%B0%E8%8A%BD%E8%8C%81%E5%A3%AF-225436637.html": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-23T06:54+08:00",
-   "site_name": "Yahoo News",
-   "description": "馬來西亞吉打雙溪大年，老街場華小的校園裡，每個星期三都會迎來一群大愛爸爸和大愛媽媽。自2023年起，慈濟志工透過靜思語晨讀及生活教育，引導孩子學習感恩、尊重與關懷。今年邁入第四年，服務班級從最初的...",
-   "cities": {
-    "嘉義市": 6,
-    "台北市": 3,
-    "台中市": 3,
-    "彰化縣": 3,
-    "桃園市": 2
-   },
-   "districts": [],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/zh-tw/daaitv_news_673/9a216a1c04f578dfc6d7f0366f8a788d.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-23",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.nownews.com/news/6903047": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-23T12:08+08:00",
-   "site_name": "NOWnews今日新聞",
-   "description": "全台灣有1378個市場商圈，共有15萬家攤商店家，是台灣庶民經濟代表。經濟部商業署今（23）日公布今年商圈市場輔導成果，輔導商家共創造15.4億元營收，明年也爭25.5億元...",
-   "cities": {
-    "台北市": 2
-   },
-   "districts": [],
-   "body_chars": 666,
-   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1797998581341-df6d143ffd3e41478fa77db0da2a588f-430x299.webp?unShow=false",
-   "image_checked": true,
-   "date_hint": "2026-12-23",
-   "date_hint_from": "原文時間"
-  },
-  "https://money.udn.com/money/story/7307/9943274?from=edn_newestlist_cate_side": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T13:12+08:00",
-   "site_name": "經濟日報",
-   "description": "沙拉油供應吃緊自今年7月延燒至今，消基會今天發表聲明，呼籲政府啟動跨部會專案調查，嚴防春節前民生物資供應危機。消基會提醒政府記取過去蛋荒教訓，在農曆春節前超前建立備援供應與緊急調度制度；業者若涉違法，應依法追究，不能僅以行政協調或業者承諾結案。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1441,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/16/35617099.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1050&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=47FF591570E439CC": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-15T00:00+08:00",
-   "site_name": "臺北市政府全球資訊網",
-   "description": null,
-   "cities": {
-    "台北市": 25
-   },
-   "districts": [],
-   "body_chars": 2476,
-   "image": "https://www-ws.gov.taipei/001/Upload/405/relpic/10162/9756454/44a7443c-93e9-438f-925a-d5831b651888@710x470.png",
-   "image_checked": true,
-   "date_hint": "2026-12-15",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/article/vXJyVDj": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-21T12:10+08:00",
-   "site_name": "LINE TODAY",
-   "description": "今115年行憲紀念日連假計有3天(12月25日至12月27日)因應連續假期大量遊客湧入桃園大溪老街、石門水庫及知名風景區觀光景點，大溪警分局...",
-   "cities": {
-    "新北市": 3,
-    "桃園市": 3,
-    "新竹縣": 3,
-    "台北市": 1
-   },
-   "districts": [
-    "拉拉山商圈（桃園市）",
-    "角板山商圈（桃園市）"
-   ],
-   "body_chars": 1419,
-   "image": "https://today-obs.line-scdn.net/0hesqUYJ-JOlxMLCcT54BFC3R6Ni1_SiBVbh0nOGspbD5oAHVfJBlpP2kvZnBoGn5abEt1PT4sY2g1FXoKcQ/w1200",
-   "image_checked": true,
-   "date_hint": "2026-12-21",
-   "date_hint_from": "原文時間"
-  },
-  "https://travel.ettoday.net/article/3293392.htm": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-23T10:40+08:00",
-   "site_name": "ETtoday旅遊雲",
-   "description": "尊鴻餐飲集團旗下現代義大利麵品牌「所SUO」，今年1月在台中開出首店後，宣布進軍台北中山南西商圈，台北首店將於12月31日開幕。",
-   "cities": {
-    "台北市": 8,
-    "台中市": 7
-   },
-   "districts": [
-    "中山商圈（台北市）"
-   ],
-   "body_chars": 1367,
-   "image": "https://cdn2.ettoday.net/images/8566/e8566923.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-23",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/l2LeYee": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 中聯油脂停工近半年獲准復工　驗證期間油品全數不得供食用",
-   "cities": {},
-   "districts": [],
-   "body_chars": 121,
-   "image": "https://today-obs.line-scdn.net/0hHmfbpZ7NF0JbGwoPC0xoFWNNGzNofQ1LeXsKLXwYTSV_NwdBM39EISsbQG5_LVQQe3kIJiobGXVxL1YSZA/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://today.line.me/tw/v3/article/j7912ED": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T11:53+08:00",
-   "site_name": "LINE TODAY",
-   "description": "消基會今（16）日發布新聞稿指出，近期食用油供應持續吃緊，市場缺貨及價格壓力已對一般消費者與餐飲業者造成實質影響。尤其沙拉油供應問題自202...",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1875,
-   "image": "https://today-obs.line-scdn.net/0hgM4yEgpGOGIJACUnFdJHNTFWNBM6ZiJrK2V1DX8DZAJxLHkxNG5rASRSMU50MCxhKWR1ACtVY1dxY3wwYg/w1200",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/j7912ED": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 沙拉油供應持續吃緊　消基會籲政府啟動跨部會專案調查",
-   "cities": {},
-   "districts": [],
-   "body_chars": 119,
-   "image": "https://today-obs.line-scdn.net/0hgM4yEgpGOGIJACUnFdJHNTFWNBM6ZiJrK2V1DX8DZAJxLHkxNG5rASRSMU50MCxhKWR1ACtVY1dxY3wwYg/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://new-reporter.com/news/336159/": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-10T23:00+08:00",
-   "site_name": "記者爆料網",
-   "description": "【警政時報 薛秀蓮",
-   "cities": {
-    "台北市": 7
-   },
-   "districts": [
-    "西門町商圈（台北市）",
-    "北門商圈（台南市）"
-   ],
-   "body_chars": 1240,
-   "image": "https://d3h0lptj307thd.cloudfront.net/tcpttw/tcpttw//2707f1b6-f78e-4cb0-b217-731badf5c9ae.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-10",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E5%83%B9%E5%BC%95%E9%97%9C%E6%B3%A8-%E6%A1%83%E6%AA%A2%E8%B7%A8%E9%83%A8%E6%9C%83%E5%95%9F%E5%8B%95%E7%A8%BD%E6%9F%A5-%E5%9C%96-085126659.html": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-09T16:51+08:00",
-   "site_name": "Yahoo News",
-   "description": "近期攤商及餐飲業者反映桶裝沙拉油價格持續上漲，為防止業者趁機囤積、限購或哄抬價格，桃園檢方9日會同調查局、經濟部等相關單位組成「物價聯合稽查小組」，赴新屋區第一公有零售市場實地聯合稽查。",
-   "cities": {
-    "桃園市": 5,
-    "嘉義市": 4,
-    "台北市": 3,
-    "彰化縣": 3,
-    "台中市": 2
-   },
-   "districts": [],
-   "body_chars": 3173,
-   "image": "https://media.zenfs.com/ko/cna.com.tw/fd3b02c6eadc2ed034b0170802f8cf47.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-09",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7321/9930218": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-09T18:01+08:00",
-   "site_name": "聯合新聞網",
-   "description": "國內沙拉油供應受油品食安事件衝擊，18公升桶裝沙拉油傳出缺貨、價格飆漲，甚至每桶喊價1450元，桃園地檢署今啟動查緝民生犯罪聯繫平台，會同跨部會稽查小組前往新屋第一公有零售市場，追查供貨來源、進貨價格及有無囤積哄抬情事，尚未發現異常。",
-   "cities": {
-    "桃園市": 10,
-    "新竹市": 3,
-    "宜蘭縣": 2,
-    "台北市": 1,
-    "台南市": 1
-   },
-   "districts": [],
-   "body_chars": 2091,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35596898.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-09",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E8%BF%912%E6%9C%88%E9%80%B2%E5%83%B9%E6%BC%B21%E6%88%90-%E6%96%B0%E5%8C%97%E6%AA%A2%E7%A8%BD%E6%9F%A5-%E4%BE%9B%E6%87%89%E6%BC%B8%E7%A9%A9-%E6%9C%AA%E8%A6%8B%E5%9B%A4%E7%A9%8D%E5%93%84%E6%8A%AC-155500425.html": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-10T23:55+08:00",
-   "site_name": "Yahoo News",
-   "description": "針對營業用桶裝沙拉油供貨吃緊與價格上揚，新北地檢署聯合調查處與消保官啟動查緝民生犯罪平台，前往大賣場及批發商實地稽查。調查顯示零售食用油平穩，營業用桶裝油雖近兩個月進貨價上漲約一成，但供貨已逐漸穩定，暫無囤積或哄抬物價具體事證。檢方強調將持續跨機關合作掌握物資動態，嚴查不法哄抬，維護市場秩序。",
-   "cities": {
-    "新北市": 10,
-    "彰化縣": 4,
-    "嘉義市": 4,
-    "台北市": 2,
-    "台中市": 2
-   },
-   "districts": [],
-   "body_chars": 3758,
-   "image": "https://media.zenfs.com/ko/setn.com.tw/f00d02e85f2a27aaee4d6b896380995c.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-10",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ltn.com.tw/news/Yilan/paper/1781855": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-11T05:30+08:00",
-   "site_name": "自由時報電子報",
-   "description": "全台因中聯油脂停產引發營業用桶裝沙拉油短缺與飆漲，宜蘭地檢署昨率物價聯合稽查小組訪查轄內食用油品供應商，防範不肖業者藉機囤積或哄抬物價。法務部、公平會及各地檢署因應食用油短缺致價格波動，十二月上旬啟動聯合稽查，嚴查中盤商囤積哄抬。宜蘭地檢署召開查緝民生犯罪聯繫平台會議，邀警調、縣府工旅處及衛生局研商。",
-   "cities": {
-    "宜蘭縣": 5
-   },
-   "districts": [],
-   "body_chars": 444,
-   "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
-   "image_checked": true,
-   "date_hint": "2026-12-11",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/PGYroy7": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 傳大桶沙拉油漲破1300元　經濟部：配合法務部及公平會啟動聯合稽查",
-   "cities": {},
-   "districts": [],
-   "body_chars": 127,
-   "image": "https://today-obs.line-scdn.net/0hiMdDuEcrNmJZPSsT8qFJNWFrOhNqWyxre159VyxoaFAjESVmYlxlAXw_PU59XiY9eVJ6DXtobAZ0CSJmbA/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://udn.com/news/story/7321/9933191": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-10T23:04+08:00",
-   "site_name": "聯合新聞網",
-   "description": "近期國內餐飲及攤商業者反映，18公升營業用桶裝沙拉油供貨吃緊、價格持續上漲，為防止業者趁機囤積居奇、哄抬物價，屏東地檢署啟動「查緝民生犯罪聯繫平台」，今指派檢察官會同縣府、調查站等單位，前往縣內3家食品原料及代理商實地稽查，了解進貨、庫存及價格波動情形。屏檢強調，若查獲涉及不法，將從嚴、從速偵辦。",
-   "cities": {
-    "屏東縣": 8,
-    "新竹市": 3,
-    "新北市": 2,
-    "宜蘭縣": 2,
-    "台北市": 1
-   },
-   "districts": [],
-   "body_chars": 1757,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/10/35601284.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-10",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/1DzwjO2": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 桶裝沙拉油700元飆破1450元！餐飲業喊漲「尾牙桌菜貴5％」 揭免關稅仍缺油...",
-   "cities": {},
-   "districts": [],
-   "body_chars": 136,
-   "image": "https://today-obs.line-scdn.net/0h7Am4xYKhaG5QTXUfA1MXOWgbZB9jK3JnciglWnRFP1ctYSw6PCI7DXVLN0ItKS1tcC4hWidENFktLicxbw/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.mirrormedia.mg/story/20261208-181fin-100751": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-08T10:07+08:00",
-   "site_name": "鏡週刊 Mirror Media",
-   "description": "本刊報導近期因中聯油脂缺貨事件，導致一連串餐飲業價格變動，經濟部昨（7）日晚間證實已初步掌握部分可能涉及價格異常的經銷商及批發商資訊，將配合法務部及公平會啟動聯合稽查，經濟部甚至掀業者底牌，表示目前掌握國內沙拉油製造商包括大統益、長輝及台糖等3家業者，「均配合政府政策，出廠價格均未超過每桶1,100元的價格基準。」",
-   "cities": {
-    "台中市": 1
-   },
-   "districts": [],
-   "body_chars": 1345,
-   "image": "https://v3-statics.mirrormedia.mg/images/c7a47992-06c4-4ddd-9e08-631f747acf86-w1600.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-08",
-   "date_hint_from": "原文時間"
-  },
-  "https://0916776467.posu.tw/uninews_view.php?new_sn=152549": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "王金鑾 - 雲端商務名片",
-   "cities": {
-    "屏東縣": 5
-   },
-   "districts": [],
-   "body_chars": 715,
-   "image": "https://uploads.posu.tw/1/1/202210311336000152.png",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://news.ebc.net.tw/news/business/584385": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-07T19:07+08:00",
-   "site_name": "東森新聞",
-   "description": "經濟部表示，國內3家沙拉油製造商均以最大產能出貨，出廠價未超過每桶1100元，將聯合法務部及公平會稽查價格達1200元以上的異常經銷商，防止囤貨哄抬。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 512,
-   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/07/1796670571_61366.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-07",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/wJKa85Y": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "2則貼文 | 快來參與LINE TODAY討論牆上的討論 | 中聯沙拉油原料「一級致癌物」超標！台中食安處：勒令停工全面下架",
-   "cities": {
-    "台中市": 3
-   },
-   "districts": [],
-   "body_chars": 125,
-   "image": "https://today-obs.line-scdn.net/0h_2AVJwHlAB18Lxw_Wqh_SkR5DGxPSRoUXkAYcw4pDX8GA0NMF0hTflwuWDFYTBMbXBtLL1B_Vy1QSEIfSQ/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.chinatimes.com/newspapers/20261205000405-260121": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-05T04:10+08:00",
-   "site_name": "中時新聞網",
-   "description": "中聯油脂停工影響國內沙拉油供應，至今中聯仍未復工，營業用的18公升大桶裝沙拉油持續缺貨且價格上漲。行政院長卓榮泰4日在立法院坦言，價格達1200元以上「絕對不合理」，將要求法務部及公平會查處，並希望業者分批",
-   "cities": {},
-   "districts": [],
-   "body_chars": 624,
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-05/1600/B02A00_P_01_02.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-05",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/Vx6QGN1": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "148則貼文 | 快來參與LINE TODAY討論牆上的討論 | 叫10桶來2桶！大桶沙拉油仍缺貨價格飆 卓榮泰：超過1200元不合理要查",
-   "cities": {},
-   "districts": [],
-   "body_chars": 136,
-   "image": "https://today-obs.line-scdn.net/0hDXZ69lUeG3dnTwYCGhdkIF8ZFwZUKQF-RSwDEBdNQEJPYw90XiFIFEZGF1saKF4lR3sBERBPRkJNKlxzXQ/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://today.line.me/tw/v3/posts/list/article/vXLRQ2j": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 得油者得天下!桶裝沙拉油漲又缺 便當店哀號:只能撐4天",
-   "cities": {},
-   "districts": [],
-   "body_chars": 121,
-   "image": "https://today-obs.line-scdn.net/0hZcKUanxoBUx2LBnTR3F6G056CT1FSh9FVEgfeQB8D3oJAEMYQ0hWL1V7XmBTGhIdVk4dLgQqCCwPH0FOQw/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://tw.news.yahoo.com/%E5%A4%A7%E6%A1%B6%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B41300%E5%85%83%E5%8D%93%E6%8F%86%E5%96%8A%E6%9F%A5-%E7%B6%93%E6%BF%9F%E9%83%A8-%E5%B7%B2%E6%8E%8C%E6%8F%A1%E5%83%B9%E6%A0%BC%E7%95%B0%E5%B8%B8%E5%BB%A0%E5%95%86-102426684.html": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-07T18:24+08:00",
-   "site_name": "Yahoo News",
-   "description": "行政院長卓榮泰上周五在立法院答詢表示，市售18公升大桶沙拉油出現每桶1300元「價格已明顯異常」，要求法務部及公平會追查；經濟部今（7）日表示，已初步掌握可能涉及「價格異常」的經銷商及批發商資訊，經濟部將配合聯合稽查，絕不容許不法行為破壞市場秩序。",
-   "cities": {
-    "嘉義市": 4,
-    "彰化縣": 3,
-    "台北市": 2,
-    "台中市": 2,
-    "新竹縣": 2
-   },
-   "districts": [],
-   "body_chars": 2948,
-   "image": "https://media.zenfs.com/ko/taisounds_com_380/b3e0bca667274b00a73fd7130d10cb20.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-07",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261204772962": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-04T23:35+08:00",
-   "site_name": "蕃新聞",
-   "description": "重點摘要【沙拉油價】涂權吉稱18公升桶裝從600到800元漲到1300元；卓榮泰請委員提供資料一定查",
-   "cities": {
-    "桃園市": 3,
-    "宜蘭縣": 1
-   },
-   "districts": [],
-   "body_chars": 1550,
-   "image": "https://ni.yam.com/20261204/ly-ivod-2026-12-04_m01_p-cover-261204114727680-3f70082b6fe18f83.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-04",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261204309704": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-04T21:18+08:00",
-   "site_name": "蕃新聞",
-   "description": "【記者葉志成 ／桃園報導】中聯油脂因食安問題自今年 7 月停工至今已超過 5 個月，由於該廠原本供應",
-   "cities": {
-    "桃園市": 2,
-    "台南市": 1
-   },
-   "districts": [],
-   "body_chars": 1193,
-   "image": "https://ni.yam.com/20261204/f_29939511_1-da129261d3b03a62.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-04",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/8njODDK": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "2則貼文 | 快來參與LINE TODAY討論牆上的討論 | 食用油漲價風暴2／進口沙拉油關稅降到0仍無解　揭油荒「遠水難救近火」原因",
-   "cities": {},
-   "districts": [],
-   "body_chars": 130,
-   "image": "https://today-obs.line-scdn.net/0hF4VabZ2jGRtrGARphWRmTFNOFWpYfgMSSXZXL0gfEikVNAwdAi5KeEwZTjcVLFZES35eLkZPEn8RellNBA/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.ctwant.com/article/509899/": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-04T14:51+08:00",
-   "site_name": "CTWANT",
-   "description": "中聯油脂停工造成國內沙拉油供應受到衝擊，餐飲業使用的18公升大桶裝沙拉油至今仍傳出缺貨及價格上漲情況。國民黨立委涂權吉今（4）日在立法院質詢指出，部分業者反映叫貨10桶卻只能取得2至3桶，價格更從過去...",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1624,
-   "image": "https://static.ctwant.com/images/cover/99/509899/lg-d85e6928c6ae74b44b7fdeefe16180ef.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-04",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/DRmv7mp": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 中聯油脂申請復工遭駁回　中市府：苯駢芘超標原因未明、欠缺成效驗證",
-   "cities": {},
-   "districts": [],
-   "body_chars": 126,
-   "image": "https://today-obs.line-scdn.net/0h97yw8TFbZhhEDnoL4d8ZT3xYaml3aHwRZmkofWcGano5IiZJcWo1e2VdajRhaidIZDotdjVbPy9ubSJHLw/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://today.line.me/tw/v3/posts/list/article/j7Kgo9L": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 烏軍狂轟煉油廠！俄羅斯鬧油荒擬進口燃料　克里米亞宵禁",
-   "cities": {},
-   "districts": [],
-   "body_chars": 120,
-   "image": "https://today-obs.line-scdn.net/0hg75CGSuhOBgIOiRFo9xHTzBsNGk7XCIRKg8nLSw7ZCElFnpOMV5re3ptMjQsXStOKF5_Ky09NSsgAnwbZw/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://today.line.me/tw/v3/article/GgN7E3L": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-22T16:16+08:00",
-   "site_name": "LINE TODAY",
-   "description": "為因應中聯油脂停工對國內沙拉油供應造成的影響，經濟部和台糖全力投入沙拉油增產，協助沙拉油逐步供應穩定，包括擴大增產、增加進口，預計11月中旬...",
-   "cities": {},
-   "districts": [],
-   "body_chars": 602,
-   "image": "https://today-obs.line-scdn.net/0haO6nzAbjPmALFyMFqoNBNzNBMhE4cSRpKSEhAioVZlMnO35lNnltAypDZEwvLnxiKyJ2VipEYQUuJyxjYg/w1200",
-   "image_checked": true,
-   "date_hint": "2026-11-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.tvbs.com.tw/health/4059880": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-02T22:36+08:00",
-   "site_name": "TVBS新聞網",
-   "description": "自助餐的炒青菜也可能吃到棕櫚油！營養師蔡正亮分享，某日經過餐廳門口，發現業者堆放的大型食用油桶竟是100%棕櫚油，而非一般認知的大豆沙拉油，而棕櫚油雖然是植物油，飽和脂肪酸比例卻比豬油還高。",
-   "cities": {
-    "台北市": 2,
-    "雲林縣": 1,
-    "屏東縣": 1
-   },
-   "districts": [],
-   "body_chars": 3153,
-   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a23727-236b-7328-8a6e-3e53724d8294.jpg?t=16x9&wp=l,t&c=0,625,6000,4000&w=1200&h=675",
-   "image_checked": true,
-   "date_hint": "2026-12-02",
-   "date_hint_from": "原文時間"
-  },
-  "https://video.udn.com/news/1332564": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-19T15:21+08:00",
-   "site_name": "聯合影音",
-   "description": "台中油品事件引發油炸專用油缺貨潮，台南餐飲業也受到衝擊。 台南市議員李宗霖今天指出，在市場或夜市掃街拜票時接獲不少餐飲店家及小吃攤商陳情，反映營業用桶裝沙拉油價格上漲、炸油限額配貨，部分業者甚至因油量不足，被迫縮短每周營..",
-   "cities": {
-    "台南市": 12,
-    "台中市": 2
-   },
-   "districts": [],
-   "body_chars": 1037,
-   "image": "https://cdn.udn.com/img/960/photo/web/video/452743_3f19b9cf76370f8a_o.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://focus.586.com.tw/2026/11/22/p412812/": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-22T16:41+08:00",
-   "site_name": "焦點時報",
-   "description": "食用油保存有學問！台南衛生局籲落實先進先",
-   "cities": {
-    "台南市": 6
-   },
-   "districts": [],
-   "body_chars": 878,
-   "image": "https://focus.586.com.tw/wp-content/uploads/2026/11/S__288243715.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7266/9889168": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-19T15:21+08:00",
-   "site_name": "聯合新聞網",
-   "description": "台中油品事件引發油炸專用油缺貨潮，台南餐飲業也受到衝擊。 台南市議員李宗霖今天指出，在市場或夜市掃街拜票時接獲不少餐飲店家及小吃攤商陳情，反映營業用桶裝沙拉油價格上漲、炸油限額配貨，部分業者甚至因油量不足，被迫縮短每周營業天數。",
-   "cities": {
-    "台南市": 15,
-    "台中市": 2,
-    "基隆市": 1
-   },
-   "districts": [],
-   "body_chars": 3056,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/19/35533780.jpg&M=1&s=Y&x=0&y=107&sw=1279&sh=853&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-11-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E9%A3%9F%E7%94%A8%E6%B2%B9%E7%9F%AD%E7%BC%BA%E9%A3%86%E6%BC%B2-%E6%9D%8E%E5%AE%97%E9%9C%96%E7%B1%B2%E5%B8%82%E5%BA%9C%E5%BF%AB%E5%87%BA%E6%89%8B%E5%88%A5%E8%AE%93%E7%BE%8E%E9%A3%9F%E8%AE%8A%E6%B2%92%E9%A3%9F-050852451.html": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-19T13:08+08:00",
-   "site_name": "Yahoo News",
-   "description": "▲油炸油問題台南市議員李宗霖呼籲中央與市府應公開即時數據與相關資訊，並穩定鋪貨通路與批發價格。(服務處提供）",
-   "cities": {
-    "台南市": 9,
-    "彰化縣": 4,
-    "嘉義市": 4,
-    "台北市": 3,
-    "桃園市": 2
-   },
-   "districts": [],
-   "body_chars": 3626,
-   "image": "https://media.zenfs.com/ko/taiwantimes_374/aefb22691cc2bdc9c05d1cbe11892152.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://m.cnyes.com/news/id/6674575": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-28T21:13+08:00",
-   "site_name": "鉅亨網",
-   "description": "中聯油脂因沙拉油含致癌苯駢芘超標、違反食安法，遭裁罰1.66億元，約1300公噸問題油流入市面。&#10;公司自7月起停工，11月雖3度申請復工仍待審，今董事會通過申請停止股票公開發行。&#10;中聯油脂2026年上半年淨損5.91億元、每股虧損9.85元；事件也拖累福懋油、福壽、泰山回收認列損失。",
-   "cities": {
-    "台北市": 1,
-    "台中市": 1
-   },
-   "districts": [],
-   "body_chars": 618,
-   "image": "https://cimg.cnyes.cool/prod/news/6674575/o/1a1184f77c3d7eeab990d72fb0910f97.jpg",
-   "image_checked": true,
-   "date_hint": "2026-11-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261119308415": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-19T11:25+08:00",
-   "site_name": "蕃新聞",
-   "description": "【勁報記者杜忠聰/臺南報導】油炸專用油缺貨及價格飆漲問題持續延燒，臺南餐飲業者營運壓力日益沉重。臺",
-   "cities": {
-    "台南市": 19
-   },
-   "districts": [],
-   "body_chars": 1278,
-   "image": "https://ni.yam.com/20261119/88876afe6cd39d23b-d08b5ff2672cfe7d.webp",
-   "image_checked": true,
-   "date_hint": "2026-11-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://life.tw/article/%E5%8C%97%E5%B8%82%E4%B8%AD%E5%B1%B1%E5%8D%801000%E8%90%AC%E8%B2%B7%E6%88%BF%E6%80%8E%E9%BA%BC%E9%81%B8-3%E5%A4%A7%E5%95%86%E5%9C%88%E8%A1%8C%E6%83%85%E4%B8%80%E6%AC%A1%E7%9C%8B-%E6%88%BF%E4%BB%B2%E6%8F%AD%E8%B3%BC-3278850": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-23T10:02+08:00",
-   "site_name": "LIFE 生活網",
-   "description": "房仲曾柏憲指出，台北市中山區1000萬元預算可購買挑高小宅、中古電梯套房及老公寓等3類產品。",
-   "cities": {
-    "台北市": 5,
-    "高雄市": 1
-   },
-   "districts": [
-    "晴光商圈（台北市）"
-   ],
-   "body_chars": 2135,
-   "image": null,
-   "image_checked": true,
-   "date_hint": "2026-12-23",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/amp/story/7238/9894681": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-11-22T16:16+08:00",
-   "site_name": "聯合新聞網",
-   "description": "為因應中聯油脂停工對國內沙拉油供應造成的影響，經濟部和台糖全力投入沙拉油增產，協助沙拉油逐步供應穩定，包括擴大增產、增加進口，預計11月中旬起逐步到貨，年底前穩定增加供應。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 534,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/22/35542274.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=942&sl=W&fw=800&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-11-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://truemii.chinatimes.com/content/20261223000015-265002": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-23T12:00+08:00",
-   "site_name": "品文化 - 觸mii",
-   "description": "走進岡山縣倉敷美觀地區，眼前多是白壁土藏、黑色瓦頂、木格子窗與沿著倉敷川低垂的柳樹。這座因商業與紡織業繁榮而留下的老城，色彩向來沉穩。然而，在白牆與黑瓦之間，卻藏著一道鮮明的靛藍風景—「倉敷デニムスト",
-   "cities": {
-    "台北市": 1
-   },
-   "districts": [],
-   "body_chars": 1401,
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-22/1024/20261222002673.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-23",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ltn.com.tw/news/Miaoli/breakingnews/5681246": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": "2026-12-23T11:43+08:00",
-   "site_name": "自由時報電子報",
-   "description": "行憲紀念日及元旦連續假期將至，適逢大湖草莓季、泰安溫泉季，苗栗縣警察局預估各觀光景點將湧現大量車潮，規劃交通疏導措施。另，國道3號西濱交流道北上入口取消過去連假匝道封閉措施，改採匝道儀控管制；台61線則有7處平交路口將分時段封閉，提醒用路人出遊前留意交通管制資訊。行憲紀念日連假為12月25日至27日，元旦連假為明年1月",
-   "cities": {
-    "苗栗縣": 11
-   },
-   "districts": [],
-   "body_chars": 1011,
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/23/5681246_1_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-23",
-   "date_hint_from": "原文時間"
-  },
-  "https://times.586.com.tw/2026/12/1027620/": {
-   "checked_at": "2026-12-23T12:17+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "媒事網",
-   "description": "(焦點時報/記者鄒志中報導)  為營造人本交通環境，更有效改善台中科技大學、台中一中及周邊百貨商圈的步行環境， […]",
-   "cities": {
-    "台中市": 21
-   },
-   "districts": [],
-   "body_chars": 837,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
   },
   "https://www.storm.mg/lifestyle/11193483": {
    "checked_at": "2026-12-23T14:19+08:00",
@@ -17607,6 +15673,1581 @@
    "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
    "image_checked": true,
    "date_hint": "2026-12-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.msn.com/zh-tw/money/%E4%B8%80%E8%88%AC/%E5%AF%A9%E8%A8%88%E6%96%B0%E6%9D%91-%E5%8F%B0%E5%91%B3%E5%90%B8%E5%AE%A2-%E7%94%9F%E6%B4%BB%E6%84%9F%E7%BF%BB%E8%BD%89%E5%95%86%E5%9C%88-%E5%B9%B4%E5%89%B52%E5%84%84%E5%95%86%E6%A9%9F-newsebc/vi-AA2jXM2t": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://17news.net/archives/350465": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-23T11:22+08:00",
+   "site_name": "17news民生好報",
+   "description": "【記者林文強/台北報導】",
+   "cities": {
+    "台北市": 3,
+    "新竹市": 2,
+    "新北市": 1,
+    "台南市": 1,
+    "高雄市": 1
+   },
+   "districts": [
+    "小西商圈（彰化縣）",
+    "新鹽埕商圈（高雄市）",
+    "南方澳商圈（宜蘭縣）"
+   ],
+   "body_chars": 755,
+   "image": "https://17news.net/wp-content/uploads/2026/12/8cd1461301ef8bf.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-23",
+   "date_hint_from": "原文時間"
+  },
+  "https://ssno1.net/news_detail.php?NewsID=94463": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-23T07:49+08:00",
+   "site_name": "南部最大聲",
+   "description": "城市治理再創佳績！台南深耕文化傳承、提升救護效能、帶動商圈與建設發展",
+   "cities": {
+    "台南市": 8,
+    "高雄市": 2,
+    "屏東縣": 1
+   },
+   "districts": [
+    "海安商圈（台南市）",
+    "國華友愛新商圈（台南市）",
+    "鹽水商圈（台南市）"
+   ],
+   "body_chars": 1836,
+   "image": "https://ssno1.net/images/newsimg/small/20261223074905.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-23",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ctee.com.tw/news/20261219700515-431401": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T11:19+08:00",
+   "site_name": "中時即時",
+   "description": "睽違16年，台灣燈會2027年將重返苗栗，苗栗縣政府除規畫夜間賞燈，也推出「集章遊苗栗」活動，串聯全縣八大商圈、約200家合作店家，明年1月16日至3月7日，民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券，另有9款限定磁鐵等特色好禮，盼將燈會人潮帶進地方商圈帶動觀光消費。 縣府工商發展...",
+   "cities": {
+    "苗栗縣": 10
+   },
+   "districts": [
+    "桂花巷商圈（苗栗縣）"
+   ],
+   "body_chars": 756,
+   "image": "https://images.ctee.com.tw/newsphoto/2026-12-19/1024/20261219700516.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261217315912": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-17T11:09+08:00",
+   "site_name": "蕃新聞",
+   "description": "雲林首套實境解謎包「土庫萬事屋」正式發表，縣府攜手在地創生夥伴，以數位科技結合歷史文化，為土庫老街打",
+   "cities": {
+    "雲林縣": 9
+   },
+   "districts": [
+    "花蓮市 百年老街商圈（花蓮縣）"
+   ],
+   "body_chars": 947,
+   "image": "https://ni.yam.com/20261217/20261217110321_73-scaled-098de7297a3e6884.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-17",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/article/vXJyVDj": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-21T12:10+08:00",
+   "site_name": "LINE TODAY",
+   "description": "今115年行憲紀念日連假計有3天(12月25日至12月27日)因應連續假期大量遊客湧入桃園大溪老街、石門水庫及知名風景區觀光景點，大溪警分局...",
+   "cities": {
+    "新北市": 3,
+    "桃園市": 3,
+    "新竹縣": 3,
+    "台北市": 1
+   },
+   "districts": [
+    "拉拉山商圈（桃園市）",
+    "角板山商圈（桃園市）"
+   ],
+   "body_chars": 1419,
+   "image": "https://today-obs.line-scdn.net/0hesqUYJ-JOlxMLCcT54BFC3R6Ni1_SiBVbh0nOGspbD5oAHVfJBlpP2kvZnBoGn5abEt1PT4sY2g1FXoKcQ/w1200",
+   "image_checked": true,
+   "date_hint": "2026-12-21",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/ai-%E7%B5%90%E5%90%88%E8%80%81%E8%A1%97-%E5%9C%9F%E5%BA%AB%E8%90%AC%E4%BA%8B%E5%B1%8B-%E5%AF%A6%E5%A2%83%E8%A7%A3%E8%AC%8E%E5%8C%85%E7%99%BB%E5%A0%B4-%E9%8E%AE%E9%95%B7%E8%A6%AA%E8%87%AA%E9%AB%94%E9%A9%97-004732110.html": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-17T09:03+08:00",
+   "site_name": "Yahoo News",
+   "description": "【記者 劉峻文／雲林 報導】為推動地方觀光數位轉型，土庫鎮公所於(16)日舉辦「土庫萬事屋」實境解謎包體驗發佈",
+   "cities": {
+    "高雄市": 4,
+    "台中市": 3,
+    "台南市": 3,
+    "雲林縣": 3,
+    "屏東縣": 2
+   },
+   "districts": [],
+   "body_chars": 3444,
+   "image": "https://media.zenfs.com/ko/newstaiwandigi_com_938/447ba39c1a7d9222dba5b03f8032b012.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-17",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.setn.com/news/1957025": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-17T17:27+08:00",
+   "site_name": "三立新聞網",
+   "description": "板橋人回憶再減一！昔日人潮絡繹不絕的新北市板橋府中商圈，近年陸續有店家退出，如今就連飄香半世紀、以55元平價燴飯聞名的「金扶輪燴飯」，也傳出將於今年底前歇業。令人惋惜的是，一旁同樣深受在地人喜愛的金扶輪鐵板燒，老闆也坦言面臨無人接班的困境，恐怕無法再經營太久。",
+   "cities": {
+    "新北市": 4
+   },
+   "districts": [
+    "板橋府中商圈（新北市）"
+   ],
+   "body_chars": 1472,
+   "image": "https://attach.setn.com/newsimages/2026/12/17/5828938-PH.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-17",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.taichung.gov.tw/3433774/post": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "臺中市政府全球資訊網",
+   "description": "中科大、一中商圈人行道改善工程進度達7成！中市斥資近8,000萬元打造友善步行網",
+   "cities": {
+    "台中市": 5
+   },
+   "districts": [],
+   "body_chars": 1032,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://macrocosm.tw/%E8%A1%97%E8%A7%92%E6%8F%9B%E4%B8%8A%E6%96%B0%E8%A1%A3%E6%96%97%E5%8D%97%E4%BA%AE%E5%87%BA%E5%85%89%E8%8A%92-%E6%96%97%E5%8D%97%E5%95%86%E5%9C%88%E6%94%9C%E6%89%8B%E6%96%97%E5%85%AD%E9%AB%98%E4%B8%AD/": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 5,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://n.yam.com/Article/20261217449149": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-17T00:20+08:00",
+   "site_name": "蕃新聞",
+   "description": "【勁報記者于郁金/臺南報導】邁入第16屆「新化年貨大街」將於明(2027)年1月29日至2月4日在",
+   "cities": {
+    "台南市": 10
+   },
+   "districts": [],
+   "body_chars": 1175,
+   "image": "https://ni.yam.com/20261217/588426b22b8c5eb075-26bf11bc7ef5b7c6.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-17",
+   "date_hint_from": "原文時間"
+  },
+  "https://money.udn.com/money/story/5637/9944263": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-17T10:01+08:00",
+   "site_name": "經濟日報",
+   "description": "首屆《阿嬤的家 A Ma De Jia 2026》當代藝術博覽會於2026年12月11日至2026年12月20日在雲林西螺舉行。展會由謝盈盈創辦、本屆由陳子澂擔任策展人、何忠堂負責空間規劃，茶莊的廳室、齒科的診間與街屋的房間，各有不同的採光、格局與觀看距離。策展團隊與藝廊依各處建築的條件選件、布展，部分場址透過加設展牆",
+   "cities": {
+    "雲林縣": 9,
+    "台北市": 1,
+    "台中市": 1,
+    "台南市": 1
+   },
+   "districts": [],
+   "body_chars": 2285,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/16/35618756.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1050&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-17",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.wealth.com.tw/articles/7b5e9919-8ba3-45a5-b0ff-eabf349d8447": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://newsdaily.tw/news/feb03khn9x6": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T22:01+08:00",
+   "site_name": "記者新聞網",
+   "description": "【創新聞記者 陳雅琪／雲林報導】逛老街不只看古蹟、吃美食，還能跟著線索闖關、解開地方故事！雲林縣土庫鎮公所16",
+   "cities": {
+    "雲林縣": 7
+   },
+   "districts": [],
+   "body_chars": 939,
+   "image": "https://pronews.tw/wp-content/uploads/2026/12/LINE_ALBUM_20261214%E5%9C%9F%E5%BA%AB%E5%AF%A6%E5%A2%83%E8%A7%A3%E8%AC%8E%E5%AE%A3%E5%82%B3%E8%A8%98%E8%80%85%E6%9C%83_261216_21_0.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://travel.ettoday.net/article/3293392.htm": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-23T10:40+08:00",
+   "site_name": "ETtoday旅遊雲",
+   "description": "尊鴻餐飲集團旗下現代義大利麵品牌「所SUO」，今年1月在台中開出首店後，宣布進軍台北中山南西商圈，台北首店將於12月31日開幕。",
+   "cities": {
+    "台中市": 8,
+    "台北市": 7,
+    "宜蘭縣": 1
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 1334,
+   "image": "https://cdn2.ettoday.net/images/8566/e8566923.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-23",
+   "date_hint_from": "原文時間"
+  },
+  "https://money.udn.com/money/story/7843/9943955": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-17T10:01+08:00",
+   "site_name": "經濟日報",
+   "description": "敏盛醫療體系宣布，桃園在地知名餐飲品牌「阿莫品味餐廳」及連鎖咖啡品牌「路易莎咖啡」陸續進駐位於桃園站前商圈的敏盛智醫城。其中，路易莎咖啡已於11月18日正式開幕，阿莫品味餐廳目前展開試營運，預計2027年1月1日正式開幕。透過兩大餐飲品牌加入，整合住宿、咖啡、餐飲及健康照護資源，打造兼具旅宿與健康生活機能的複合式服務場",
+   "cities": {
+    "桃園市": 10
+   },
+   "districts": [
+    "桃園站前商圈（桃園市）"
+   ],
+   "body_chars": 1511,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/16/35618238.jpg&M=1&s=Y&x=0&y=0&sw=850&sh=567&sl=W&fw=1050&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-17",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.nownews.com/news/6903047": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-23T12:08+08:00",
+   "site_name": "NOWnews今日新聞",
+   "description": "全台灣有1378個市場商圈，共有15萬家攤商店家，是台灣庶民經濟代表。經濟部商業署今（23）日公布今年商圈市場輔導成果，輔導商家共創造15.4億元營收，明年也爭25.5億元...",
+   "cities": {
+    "台北市": 2
+   },
+   "districts": [],
+   "body_chars": 667,
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1797998581341-df6d143ffd3e41478fa77db0da2a588f-430x299.webp?unShow=false",
+   "image_checked": true,
+   "date_hint": "2026-12-23",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.msn.cn/zh-cn/news/other/%E4%BD%A0%E5%A5%89%E7%8C%AE%E6%88%91%E5%9B%9E%E9%A6%88-%E5%90%B4%E6%B1%9F%E5%8C%BA%E9%A6%96%E4%B8%AA-%E5%BF%97%E7%BE%8E%E5%95%86%E5%9C%88-%E8%90%BD%E5%9C%B0/ar-AA2k8Dqc": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.msn.cn/zh-cn/money/%E9%80%9A%E7%94%A8/%E4%BD%A0%E5%A5%89%E7%8C%AE%E6%88%91%E5%9B%9E%E9%A6%88-%E5%90%B4%E6%B1%9F%E5%8C%BA%E9%A6%96%E4%B8%AA-%E5%BF%97%E7%BE%8E%E5%95%86%E5%9C%88-%E8%90%BD%E5%9C%B0/ar-AA2k8Dqc": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://reader.turnnewsapp.com/ctl/20261216/b23aa9/q1rmxziwmjyxmje2x0e5xze1/share": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "翻爆 - 翻報",
+   "description": "屏東縣「里港老街」昔日因水運商貿繁華一時，後來隨商圈外移而沒落，如今遊客多半吃完扁食就離去，即便屏東縣政府修復日據時期「里港郵便局」，不過帶動人潮仍有限。立委鍾佳濱日前邀集文化部與運動部考察，並與由議員轉戰里港鄉長成功的陳明達研商，盼能結合老街文化與自行車路線，為地方注入觀光活水。",
+   "cities": {
+    "屏東縣": 7
+   },
+   "districts": [],
+   "body_chars": 773,
+   "image": "https://pad.chinatimes.com/action/l/20261216/b23aa9/img/03110_130271004.C15.T26C151302704H.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "圖片路徑"
+  },
+  "https://www.chinatimes.com/newspapers/20261224000851-263306": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-24T04:10+08:00",
+   "site_name": "中時新聞網",
+   "description": "乾杯集團旗下日式鍋物品牌「黑毛屋」插旗中山商圈，24日進駐新光三越台北南西店三館7樓，480元起即可享用日本和牛個人鍋，開幕首3日用餐打卡，店家將免費招待文蛤；全台門店也推期間限定「相撲鍋」，另推鮭魚、牡蠣",
+   "cities": {
+    "台北市": 2
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 298,
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-24/1600/BD0300_P_06_02.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-24",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.pchome.com.tw/travel/sharelife/20261224/index-79807040050493216015.html": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://www.msn.com/zh-tw/news/other/%E6%BC%86%E7%B4%85%E7%B7%9A%E6%BC%86%E5%88%B0%E8%90%BD%E8%91%89%E4%B8%8A-%E7%B6%A0%E7%87%9F%E8%AD%B0%E5%93%A1%E7%97%9B%E6%89%B9%E5%8C%97%E5%B8%82%E5%BA%9C%E8%9E%BA%E7%B5%B2%E6%8E%89%E6%BB%BF%E5%9C%B0-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2jVkHY": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://new-reporter.com/news/336818/": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-18T13:00+08:00",
+   "site_name": "記者爆料網",
+   "description": "【警政時報 薛秀蓮",
+   "cities": {
+    "新北市": 12
+   },
+   "districts": [],
+   "body_chars": 1041,
+   "image": "https://d3h0lptj307thd.cloudfront.net/tcpttw/imports/a57d1f49-1026-4b23-8675-b8348aa83659.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-18",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-&isvideo=false&category=all&shortvideo=0": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.storm.mg/article/11190547": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-14T09:47+08:00",
+   "site_name": null,
+   "description": "來自日本的高品質襯衫品牌 Maker's Shirt Kamakura 台灣鎌倉襯衫，宣布台北專門店正式開幕，目前已展開試營運。全新門市坐落於中山商圈，延續品牌對日本製造工藝與高品質服裝的堅持，以更完整的商品系列與細緻的服務體驗，為台灣消費者帶來兼具質感、舒適與實穿性的日常衣著提案。為慶祝台北專門店正式開幕，Maker",
+   "cities": {
+    "台北市": 11
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 1279,
+   "image": "https://images.storm.mg/cloud/3ee8592b3a9e60ee251e1af5d34b2b05365bed7e.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2272242%2FiYKs0i13imZcWOEBjYiRfxwV1sUSKr4kDZ2dAqJB.jpg&g=sm&h=900&resize=fill&w=1600&format=jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-14",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cmoney.tw/forum/article/191977438": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-20T08:27+08:00",
+   "site_name": "股市爆料同學會",
+   "description": "今天去參加拜懺法會，騎車經過臺北市羅斯福路熟悉的公館商圈。在指標性的轉角路段，一眼望去竟然連續四間店面掛著紅底白字的「招租」布條；往前再騎沒幾步，又是一間鐵門深",
+   "cities": {
+    "台北市": 2
+   },
+   "districts": [],
+   "body_chars": 140,
+   "image": "https://image.cmoney.tw/attachment/post/1797696000/742fe616-e066-41ba-a2af-9e461e6a062c.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-20",
+   "date_hint_from": "原文時間"
+  },
+  "https://vocus.cc/article/6b2e5371fd897800015e5f70": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-26T10:40+08:00",
+   "site_name": "vocus",
+   "description": "12月26日台南海安路二段中正路至民生路14:00–24:00交管。雙層巴士中正商圈站暫不停靠，出門前查即時站位與替代動線。",
+   "cities": {
+    "台南市": 12
+   },
+   "districts": [
+    "海安商圈（台南市）"
+   ],
+   "body_chars": 2128,
+   "image": "https://img.vocus.cc/Tw_zvwEoVETcXF6Vf3CCGH85kiq1Cu5mzXL8SgXagS0/w:1200/el:1/f:jpg/plain/https://images.vocus.cc/abfa9d58-b5cf-4190-84d5-a43d211b2e4b.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-26",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261224790499": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-24T16:53+08:00",
+   "site_name": "蕃新聞",
+   "description": "報新聞/編輯部臺南商圈再傳捷報！經濟部商業發展署辦理「2026全國卓越商圈獎」，臺南共有4處商圈獲得",
+   "cities": {
+    "台南市": 16
+   },
+   "districts": [
+    "國華友愛新商圈（台南市）",
+    "鹽水商圈（台南市）",
+    "花蓮市 百年老街商圈（花蓮縣）"
+   ],
+   "body_chars": 1274,
+   "image": "https://ni.yam.com/20261224/tainan-cover-261224051819864-293e878eae6abd8c.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-24",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.macaodaily.com/content/202612/20/c635006.html": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "澳門日報—（一家之言）軟硬兼備助商圈引流消費",
+   "cities": {},
+   "districts": [],
+   "body_chars": 814,
+   "image": "https://www.macaodaily.com/resource/templateRes/pcbasic-new/images/btn-one.png",
+   "image_checked": true,
+   "date_hint": "2026-12-20",
+   "date_hint_from": "網址"
+  },
+  "https://new-reporter.com/news/337662/": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-26T11:27+08:00",
+   "site_name": "記者爆料網",
+   "description": "【記者新聞網、記者爆料網/地方中心/綜合報導】迎接2027年元旦連假，許多民眾開始規劃新年第一趟旅行。位於苗栗三義的舊山線鐵道自行車，結合百年鐵道歷史、山林景觀與特色隧道體驗，是苗栗具有代表性的觀光行程，適合親子家庭、情侶及朋友相約出遊。",
+   "cities": {
+    "苗栗縣": 10
+   },
+   "districts": [],
+   "body_chars": 1297,
+   "image": "https://uploads.posu.tw/18/1894/s2026122611303990.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-26",
+   "date_hint_from": "原文時間"
+  },
+  "https://more-news.tw/797746/": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-20T07:40+08:00",
+   "site_name": "墨新聞 MORE News",
+   "description": "嘻哈界年度盛事來了！睽違三年，台灣指標性嘻哈選秀節目《大嘻哈時代3》將於（19日）晚間10點在三立都會台正式首 […]",
+   "cities": {
+    "嘉義市": 2,
+    "台北市": 1
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 2228,
+   "image": "https://more-news.tw/more-news-media/2026/12/DSC_4910_0-scaled.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-20",
+   "date_hint_from": "原文時間"
+  },
+  "https://mknews.com.tw/2026/12/1036040/": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T15:54+08:00",
+   "site_name": "天天上新聞",
+   "description": "圖/觀光局長高閔琳、議員黃香菽，以及立委李昆澤、議員曾俊傑、 … Read More",
+   "cities": {
+    "高雄市": 10
+   },
+   "districts": [
+    "中央公園商圈（高雄市）",
+    "三鳳中街（高雄市）"
+   ],
+   "body_chars": 999,
+   "image": "https://MKnews.com.tw/wp-content/uploads/2026/12/s-150331542-0-800x600-1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://star.ettoday.net/news/3291602": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T16:12+08:00",
+   "site_name": "ETtoday星光雲",
+   "description": "嘻哈界年度盛事來了！睽違三年，台灣指標性嘻哈選秀節目《大嘻哈時代3》將於今（19日）晚間10點在三立都會台正式首播。為迎接節目強勢回歸，三立特別攜手東區商圈發展協會舉辦「大嘻哈FUN東區」活動，將台北東區頂好廣場打造成大型街頭嘻哈舞台，其中「大嘻哈攏來」首映派對更集結第三季31位選手，從下午2點一路嗨唱到晚間6點。節目",
+   "cities": {
+    "台北市": 4
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 1393,
+   "image": "https://cdn2.ettoday.net/images/9066/e9066820.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/j7912ED": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 沙拉油供應持續吃緊　消基會籲政府啟動跨部會專案調查",
+   "cities": {},
+   "districts": [],
+   "body_chars": 119,
+   "image": "https://today-obs.line-scdn.net/0hgM4yEgpGOGIJACUnFdJHNTFWNBM6ZiJrK2V1DX8DZAJxLHkxNG5rASRSMU50MCxhKWR1ACtVY1dxY3wwYg/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://money.udn.com/money/story/7307/9943274?from=edn_newestlist_cate_side": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T13:12+08:00",
+   "site_name": "經濟日報",
+   "description": "沙拉油供應吃緊自今年7月延燒至今，消基會今天發表聲明，呼籲政府啟動跨部會專案調查，嚴防春節前民生物資供應危機。消基會提醒政府記取過去蛋荒教訓，在農曆春節前超前建立備援供應與緊急調度制度；業者若涉違法，應依法追究，不能僅以行政協調或業者承諾結案。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1398,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/16/35617099.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&sl=W&fw=1050&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/article/j7912ED": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T11:53+08:00",
+   "site_name": "LINE TODAY",
+   "description": "消基會今（16）日發布新聞稿指出，近期食用油供應持續吃緊，市場缺貨及價格壓力已對一般消費者與餐飲業者造成實質影響。尤其沙拉油供應問題自202...",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1875,
+   "image": "https://today-obs.line-scdn.net/0hgM4yEgpGOGIJACUnFdJHNTFWNBM6ZiJrK2V1DX8DZAJxLHkxNG5rASRSMU50MCxhKWR1ACtVY1dxY3wwYg/w1200",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/l2LeYee": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 中聯油脂停工近半年獲准復工　驗證期間油品全數不得供食用",
+   "cities": {},
+   "districts": [],
+   "body_chars": 121,
+   "image": "https://today-obs.line-scdn.net/0hHmfbpZ7NF0JbGwoPC0xoFWNNGzNofQ1LeXsKLXwYTSV_NwdBM39EISsbQG5_LVQQe3kIJiobGXVxL1YSZA/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6399589001&PU=1002": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "MONEY-LINK 富聯網首創「看懂財經、解讀資訊」，幫助投資人看懂、讀懂、聽懂全球股市/債市/匯市財經訊息，係台灣最大財經軟體資訊商精誠資訊旗下唯一開放式資訊平台。",
+   "cities": {
+    "台中市": 4,
+    "台北市": 2
+   },
+   "districts": [],
+   "body_chars": 818,
+   "image": "https://ww2.money-link.com.tw/images/news/4/0.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E8%BF%912%E6%9C%88%E9%80%B2%E5%83%B9%E6%BC%B21%E6%88%90-%E6%96%B0%E5%8C%97%E6%AA%A2%E7%A8%BD%E6%9F%A5-%E4%BE%9B%E6%87%89%E6%BC%B8%E7%A9%A9-%E6%9C%AA%E8%A6%8B%E5%9B%A4%E7%A9%8D%E5%93%84%E6%8A%AC-155500425.html": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-10T23:55+08:00",
+   "site_name": "Yahoo News",
+   "description": "針對營業用桶裝沙拉油供貨吃緊與價格上揚，新北地檢署聯合調查處與消保官啟動查緝民生犯罪平台，前往大賣場及批發商實地稽查。調查顯示零售食用油平穩，營業用桶裝油雖近兩個月進貨價上漲約一成，但供貨已逐漸穩定，暫無囤積或哄抬物價具體事證。檢方強調將持續跨機關合作掌握物資動態，嚴查不法哄抬，維護市場秩序。",
+   "cities": {
+    "新北市": 12,
+    "高雄市": 4,
+    "台北市": 3,
+    "台南市": 2,
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 3681,
+   "image": "https://media.zenfs.com/ko/setn.com.tw/f00d02e85f2a27aaee4d6b896380995c.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-10",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/PGYroy7": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 傳大桶沙拉油漲破1300元　經濟部：配合法務部及公平會啟動聯合稽查",
+   "cities": {},
+   "districts": [],
+   "body_chars": 127,
+   "image": "https://today-obs.line-scdn.net/0hiMdDuEcrNmJZPSsT8qFJNWFrOhNqWyxre159VyxoaFAjESVmYlxlAXw_PU59XiY9eVJ6DXtobAZ0CSJmbA/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E5%83%B9%E5%BC%95%E9%97%9C%E6%B3%A8-%E6%A1%83%E6%AA%A2%E8%B7%A8%E9%83%A8%E6%9C%83%E5%95%9F%E5%8B%95%E7%A8%BD%E6%9F%A5-%E5%9C%96-085126659.html": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-09T16:51+08:00",
+   "site_name": "Yahoo News",
+   "description": "近期攤商及餐飲業者反映桶裝沙拉油價格持續上漲，為防止業者趁機囤積、限購或哄抬價格，桃園檢方9日會同調查局、經濟部等相關單位組成「物價聯合稽查小組」，赴新屋區第一公有零售市場實地聯合稽查。",
+   "cities": {
+    "桃園市": 4,
+    "高雄市": 4,
+    "台北市": 1,
+    "新北市": 1,
+    "嘉義": 1
+   },
+   "districts": [],
+   "body_chars": 2718,
+   "image": "https://media.zenfs.com/ko/cna.com.tw/fd3b02c6eadc2ed034b0170802f8cf47.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-09",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/story/7321/9930218": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-09T18:01+08:00",
+   "site_name": "聯合新聞網",
+   "description": "國內沙拉油供應受油品食安事件衝擊，18公升桶裝沙拉油傳出缺貨、價格飆漲，甚至每桶喊價1450元，桃園地檢署今啟動查緝民生犯罪聯繫平台，會同跨部會稽查小組前往新屋第一公有零售市場，追查供貨來源、進貨價格及有無囤積哄抬情事，尚未發現異常。",
+   "cities": {
+    "桃園市": 9,
+    "台中市": 6,
+    "宜蘭縣": 3,
+    "台南市": 1,
+    "高雄市": 1
+   },
+   "districts": [],
+   "body_chars": 2212,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35596898.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-09",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/Yilan/paper/1781855": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-11T05:30+08:00",
+   "site_name": "自由時報電子報",
+   "description": "全台因中聯油脂停產引發營業用桶裝沙拉油短缺與飆漲，宜蘭地檢署昨率物價聯合稽查小組訪查轄內食用油品供應商，防範不肖業者藉機囤積或哄抬物價。法務部、公平會及各地檢署因應食用油短缺致價格波動，十二月上旬啟動聯合稽查，嚴查中盤商囤積哄抬。宜蘭地檢署召開查緝民生犯罪聯繫平台會議，邀警調、縣府工旅處及衛生局研商。",
+   "cities": {
+    "宜蘭縣": 5
+   },
+   "districts": [],
+   "body_chars": 444,
+   "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+   "image_checked": true,
+   "date_hint": "2026-12-11",
+   "date_hint_from": "原文時間"
+  },
+  "https://0916776467.posu.tw/uninews_view.php?new_sn=152549": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "王金鑾 - 雲端商務名片",
+   "cities": {
+    "屏東縣": 5
+   },
+   "districts": [],
+   "body_chars": 715,
+   "image": "https://uploads.posu.tw/1/1/202210311336000152.png",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://today.line.me/tw/v3/posts/list/article/1DzwjO2": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 桶裝沙拉油700元飆破1450元！餐飲業喊漲「尾牙桌菜貴5％」 揭免關稅仍缺油...",
+   "cities": {},
+   "districts": [],
+   "body_chars": 136,
+   "image": "https://today-obs.line-scdn.net/0h7Am4xYKhaG5QTXUfA1MXOWgbZB9jK3JnciglWnRFP1ctYSw6PCI7DXVLN0ItKS1tcC4hWidENFktLicxbw/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://tw.news.yahoo.com/%E5%A4%A7%E6%A1%B6%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B41300%E5%85%83%E5%8D%93%E6%8F%86%E5%96%8A%E6%9F%A5-%E7%B6%93%E6%BF%9F%E9%83%A8-%E5%B7%B2%E6%8E%8C%E6%8F%A1%E5%83%B9%E6%A0%BC%E7%95%B0%E5%B8%B8%E5%BB%A0%E5%95%86-102426684.html": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-07T18:24+08:00",
+   "site_name": "Yahoo News",
+   "description": "行政院長卓榮泰上周五在立法院答詢表示，市售18公升大桶沙拉油出現每桶1300元「價格已明顯異常」，要求法務部及公平會追查；經濟部今（7）日表示，已初步掌握可能涉及「價格異常」的經銷商及批發商資訊，經濟部將配合聯合稽查，絕不容許不法行為破壞市場秩序。",
+   "cities": {
+    "高雄市": 4,
+    "新北市": 2,
+    "台北市": 1,
+    "台南市": 1
+   },
+   "districts": [],
+   "body_chars": 3235,
+   "image": "https://media.zenfs.com/ko/taisounds_com_380/b3e0bca667274b00a73fd7130d10cb20.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-07",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ebc.net.tw/news/business/584385": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-07T19:07+08:00",
+   "site_name": "東森新聞",
+   "description": "經濟部表示，國內3家沙拉油製造商均以最大產能出貨，出廠價未超過每桶1100元，將聯合法務部及公平會稽查價格達1200元以上的異常經銷商，防止囤貨哄抬。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 526,
+   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/07/1796670571_61366.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-07",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/8njODDK": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "2則貼文 | 快來參與LINE TODAY討論牆上的討論 | 食用油漲價風暴2／進口沙拉油關稅降到0仍無解　揭油荒「遠水難救近火」原因",
+   "cities": {},
+   "districts": [],
+   "body_chars": 130,
+   "image": "https://today-obs.line-scdn.net/0hF4VabZ2jGRtrGARphWRmTFNOFWpYfgMSSXZXL0gfEikVNAwdAi5KeEwZTjcVLFZES35eLkZPEn8RellNBA/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.chinatimes.com/newspapers/20261205000405-260121": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-05T04:10+08:00",
+   "site_name": "中時新聞網",
+   "description": "中聯油脂停工影響國內沙拉油供應，至今中聯仍未復工，營業用的18公升大桶裝沙拉油持續缺貨且價格上漲。行政院長卓榮泰4日在立法院坦言，價格達1200元以上「絕對不合理」，將要求法務部及公平會查處，並希望業者分批",
+   "cities": {},
+   "districts": [],
+   "body_chars": 624,
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-05/1600/B02A00_P_01_02.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-05",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/story/7321/9933191": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-10T23:04+08:00",
+   "site_name": "聯合新聞網",
+   "description": "近期國內餐飲及攤商業者反映，18公升營業用桶裝沙拉油供貨吃緊、價格持續上漲，為防止業者趁機囤積居奇、哄抬物價，屏東地檢署啟動「查緝民生犯罪聯繫平台」，今指派檢察官會同縣府、調查站等單位，前往縣內3家食品原料及代理商實地稽查，了解進貨、庫存及價格波動情形。屏檢強調，若查獲涉及不法，將從嚴、從速偵辦。",
+   "cities": {
+    "屏東縣": 9,
+    "台中市": 6,
+    "宜蘭縣": 3,
+    "新北市": 2,
+    "台南市": 1
+   },
+   "districts": [],
+   "body_chars": 1878,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/10/35601284.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-10",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/wJKa85Y": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "2則貼文 | 快來參與LINE TODAY討論牆上的討論 | 中聯沙拉油原料「一級致癌物」超標！台中食安處：勒令停工全面下架",
+   "cities": {
+    "台中市": 3
+   },
+   "districts": [],
+   "body_chars": 125,
+   "image": "https://today-obs.line-scdn.net/0h_2AVJwHlAB18Lxw_Wqh_SkR5DGxPSRoUXkAYcw4pDX8GA0NMF0hTflwuWDFYTBMbXBtLL1B_Vy1QSEIfSQ/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://n.yam.com/Article/20261204772962": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T23:35+08:00",
+   "site_name": "蕃新聞",
+   "description": "重點摘要【沙拉油價】涂權吉稱18公升桶裝從600到800元漲到1300元；卓榮泰請委員提供資料一定查",
+   "cities": {
+    "桃園市": 3
+   },
+   "districts": [],
+   "body_chars": 1551,
+   "image": "https://ni.yam.com/20261204/ly-ivod-2026-12-04_m01_p-cover-261204114727680-3f70082b6fe18f83.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261204309704": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T21:18+08:00",
+   "site_name": "蕃新聞",
+   "description": "【記者葉志成 ／桃園報導】中聯油脂因食安問題自今年 7 月停工至今已超過 5 個月，由於該廠原本供應",
+   "cities": {
+    "宜蘭縣": 3,
+    "桃園市": 2
+   },
+   "districts": [],
+   "body_chars": 1190,
+   "image": "https://ni.yam.com/20261204/f_29939511_1-da129261d3b03a62.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.mirrormedia.mg/story/20261208-181fin-100751": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-08T10:07+08:00",
+   "site_name": "鏡週刊 Mirror Media",
+   "description": "本刊報導近期因中聯油脂缺貨事件，導致一連串餐飲業價格變動，經濟部昨（7）日晚間證實已初步掌握部分可能涉及價格異常的經銷商及批發商資訊，將配合法務部及公平會啟動聯合稽查，經濟部甚至掀業者底牌，表示目前掌握國內沙拉油製造商包括大統益、長輝及台糖等3家業者，「均配合政府政策，出廠價格均未超過每桶1,100元的價格基準。」",
+   "cities": {
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 1345,
+   "image": "https://v3-statics.mirrormedia.mg/images/c7a47992-06c4-4ddd-9e08-631f747acf86-w1600.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-08",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/vXLRQ2j": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 得油者得天下!桶裝沙拉油漲又缺 便當店哀號:只能撐4天",
+   "cities": {},
+   "districts": [],
+   "body_chars": 121,
+   "image": "https://today-obs.line-scdn.net/0hZcKUanxoBUx2LBnTR3F6G056CT1FSh9FVEgfeQB8D3oJAEMYQ0hWL1V7XmBTGhIdVk4dLgQqCCwPH0FOQw/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://money.udn.com/money/story/7307/9920080?from=edn_related_storybottom": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T13:01+08:00",
+   "site_name": "經濟日報",
+   "description": "中聯油脂停工影響國內沙拉油供應，國民黨立委涂權吉今天質詢指出，大桶裝沙拉油仍缺貨且價格上漲。行政院長卓榮泰表示，已要求法...",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1281,
+   "image": "https://money.udn.com/static/img/moneyudn.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/Vx6QGN1": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "148則貼文 | 快來參與LINE TODAY討論牆上的討論 | 叫10桶來2桶！大桶沙拉油仍缺貨價格飆 卓榮泰：超過1200元不合理要查",
+   "cities": {},
+   "districts": [],
+   "body_chars": 136,
+   "image": "https://today-obs.line-scdn.net/0hDXZ69lUeG3dnTwYCGhdkIF8ZFwZUKQF-RSwDEBdNQEJPYw90XiFIFEZGF1saKF4lR3sBERBPRkJNKlxzXQ/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://udn.com/news/story/6656/9920080": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T13:01+08:00",
+   "site_name": "聯合新聞網",
+   "description": "中聯油脂停工影響國內沙拉油供應，國民黨立委涂權吉今天質詢指出，大桶裝沙拉油仍缺貨且價格上漲。行政院長卓榮泰表示，已要求法...",
+   "cities": {
+    "基隆市": 2,
+    "台中市": 1,
+    "屏東縣": 1,
+    "台東縣": 1
+   },
+   "districts": [],
+   "body_chars": 2883,
+   "image": "https://udn.com/static/img/UDN_BABY.png",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ctwant.com/article/509899/": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T14:51+08:00",
+   "site_name": "CTWANT",
+   "description": "中聯油脂停工造成國內沙拉油供應受到衝擊，餐飲業使用的18公升大桶裝沙拉油至今仍傳出缺貨及價格上漲情況。國民黨立委涂權吉今（4）日在立法院質詢指出，部分業者反映叫貨10桶卻只能取得2至3桶，價格更從過去...",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1624,
+   "image": "https://static.ctwant.com/images/cover/99/509899/lg-d85e6928c6ae74b44b7fdeefe16180ef.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/DRmv7mp": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 中聯油脂申請復工遭駁回　中市府：苯駢芘超標原因未明、欠缺成效驗證",
+   "cities": {},
+   "districts": [],
+   "body_chars": 126,
+   "image": "https://today-obs.line-scdn.net/0h97yw8TFbZhhEDnoL4d8ZT3xYaml3aHwRZmkofWcGano5IiZJcWo1e2VdajRhaidIZDotdjVbPy9ubSJHLw/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://udn.com/vote2026/story/6656/9920203": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-04T13:57+08:00",
+   "site_name": "聯合新聞網",
+   "description": "毒油風暴牽連全台油品供應，因中聯油脂停工影響，導致大桶裝沙拉油仍缺貨且價格上漲。行政院長卓榮泰今在立法院表示，價格達1200元以上絕對不合理，會加強送貨頻率。經濟部長龔明鑫說，其他業者增產及進口增加後，總量可補足缺口。",
+   "cities": {
+    "基隆市": 2,
+    "台中市": 1,
+    "屏東縣": 1,
+    "台東縣": 1
+   },
+   "districts": [],
+   "body_chars": 2818,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/04/35582018.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-04",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/j7Kgo9L": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 烏軍狂轟煉油廠！俄羅斯鬧油荒擬進口燃料　克里米亞宵禁",
+   "cities": {},
+   "districts": [],
+   "body_chars": 120,
+   "image": "https://today-obs.line-scdn.net/0hg75CGSuhOBgIOiRFo9xHTzBsNGk7XCIRKg8nLSw7ZCElFnpOMV5re3ptMjQsXStOKF5_Ky09NSsgAnwbZw/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://today.line.me/tw/v3/posts/list/article/7N1rv5m": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 中聯沙拉油「苯駢芘」超標原因？　台大教授：恐和進口黃豆有關",
+   "cities": {},
+   "districts": [],
+   "body_chars": 123,
+   "image": "https://today-obs.line-scdn.net/0hgwbajbjMOFhfGCR3zVVHD2dONClsfiJRfXpxOCgZY2l3NHoPZX5rOykeY3R7LHoIfyp1NihMbm16eHoOZg/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://today.line.me/tw/v3/posts/list/article/Vx6w1wB": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 沙拉油價格降不下來！換個角度想，我們該投資黃豆嗎？｜芷娟、峰哥｜人人都能學會E...",
+   "cities": {},
+   "districts": [],
+   "body_chars": 136,
+   "image": "https://today-obs.line-scdn.net/0h89wCxAeyZxZKOnpgFvsYQXJsa2d5XH0faFV_dmoza3VvFnBHdQ80dW06PzpvCSZDaggtIz9qOi81CnBAcQ/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://life.tw/article/%E8%8B%A6%E8%8C%B6%E6%B2%B9%E5%B9%B4%E4%BE%9B%E6%87%89%E9%87%8F%E5%83%85%E7%B4%84%E5%8D%83%E5%99%B8-%E7%B1%BD%E7%86%8A%E5%AF%B6%E7%9E%84%E6%BA%96%E9%AB%98%E5%96%AE%E5%83%B9%E6%A4%8D%E7%89%A9%E6%B2%B9%E5%B8%82%E5%A0%B4-%E5%BE%9E%E9%A3%9F%E7%94%A8%E6%B2%B9-3241348": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-30T14:56+08:00",
+   "site_name": "LIFE 生活網",
+   "description": "籽熊寶茶油創立於2024年，以台灣苦茶油切入市場，並延伸至南瓜籽油、紫蘇籽油等特色植物油產品。",
+   "cities": {
+    "台中市": 2
+   },
+   "districts": [],
+   "body_chars": 1538,
+   "image": "https://www.moneyweekly.com.tw/Photo/Article/S__101883915.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/world/breakingnews/5656150": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-28T11:24+08:00",
+   "site_name": "自由時報電子報",
+   "description": "【更多內容  請見影片】",
+   "cities": {},
+   "districts": [],
+   "body_chars": 251,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/11/28/phpM0aIqX.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/article/GgN7E3L": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-22T16:16+08:00",
+   "site_name": "LINE TODAY",
+   "description": "為因應中聯油脂停工對國內沙拉油供應造成的影響，經濟部和台糖全力投入沙拉油增產，協助沙拉油逐步供應穩定，包括擴大增產、增加進口，預計11月中旬...",
+   "cities": {},
+   "districts": [],
+   "body_chars": 602,
+   "image": "https://today-obs.line-scdn.net/0haO6nzAbjPmALFyMFqoNBNzNBMhE4cSRpKSEhAioVZlMnO35lNnltAypDZEwvLnxiKyJ2VipEYQUuJyxjYg/w1200",
+   "image_checked": true,
+   "date_hint": "2026-11-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://m.cnyes.com/news/id/6674575": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-28T21:13+08:00",
+   "site_name": "鉅亨網",
+   "description": "中聯油脂因沙拉油含致癌苯駢芘超標、違反食安法，遭裁罰1.66億元，約1300公噸問題油流入市面。&#10;公司自7月起停工，11月雖3度申請復工仍待審，今董事會通過申請停止股票公開發行。&#10;中聯油脂2026年上半年淨損5.91億元、每股虧損9.85元；事件也拖累福懋油、福壽、泰山回收認列損失。",
+   "cities": {
+    "台北市": 1,
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 618,
+   "image": "https://cimg.cnyes.cool/prod/news/6674575/o/1a1184f77c3d7eeab990d72fb0910f97.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E7%87%9F%E6%A5%AD%E7%94%A8%E6%B2%99%E6%8B%89%E6%B2%B9%E5%9D%87%E5%83%B9%E7%AB%99%E4%B8%8A%E5%8D%83%E5%85%83-%E9%A4%90%E9%A3%B2%E8%88%87%E5%AE%B6%E5%BA%AD%E5%B0%8B%E6%9B%BF%E4%BB%A3%E7%94%A8%E6%B2%B9-%E9%A2%A8%E5%91%B3%E8%88%87%E8%80%90%E9%AB%98%E6%BA%AB%E6%88%90%E9%97%9C%E9%8D%B5-065110450.html": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-22T14:51+08:00",
+   "site_name": "Yahoo News",
+   "description": "生活中心／綜合報導 近期因國內大型油脂廠產線停工，國內沙拉油市場供應一度出現波動，連帶影響餐飲業進貨成本。據台中市政府11月公布的市場稽查結果顯示，18公升營業用食用油平均價格已由8月的925元攀升至約 […]",
+   "cities": {
+    "高雄市": 4,
+    "台中市": 3,
+    "屏東縣": 2,
+    "台北市": 1,
+    "新北市": 1
+   },
+   "districts": [],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/ko/lifetoutiao_news_333/ace94ebe806a4606284a7405b7eee93a.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.tvbs.com.tw/health/4059880": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-02T22:36+08:00",
+   "site_name": "TVBS新聞網",
+   "description": "自助餐的炒青菜也可能吃到棕櫚油！營養師蔡正亮分享，某日經過餐廳門口，發現業者堆放的大型食用油桶竟是100%棕櫚油，而非一般認知的大豆沙拉油，而棕櫚油雖然是植物油，飽和脂肪酸比例卻比豬油還高。",
+   "cities": {
+    "台北市": 2,
+    "雲林縣": 1,
+    "屏東縣": 1
+   },
+   "districts": [],
+   "body_chars": 3153,
+   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a23727-236b-7328-8a6e-3e53724d8294.jpg?t=16x9&wp=l,t&c=0,625,6000,4000&w=1200&h=675",
+   "image_checked": true,
+   "date_hint": "2026-12-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261122252056": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-22T07:45+08:00",
+   "site_name": "蕃新聞",
+   "description": "本文原刊於品傳媒：食用油缺貨要趕快多囤嗎？破解「囤越多越有保障」迷思，看懂適量的智慧示意圖（圖／St",
+   "cities": {
+    "台南市": 6
+   },
+   "districts": [],
+   "body_chars": 1970,
+   "image": "https://ni.yam.com/20261122/pantry-jars-hoarding-myth-20261122-c40b6b5aef94a29a.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://focus.586.com.tw/2026/11/22/p412812/": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-22T16:41+08:00",
+   "site_name": "焦點時報",
+   "description": "食用油保存有學問！台南衛生局籲落實先進先",
+   "cities": {
+    "台南市": 6
+   },
+   "districts": [],
+   "body_chars": 878,
+   "image": "https://focus.586.com.tw/wp-content/uploads/2026/11/S__288243715.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/Nv50LqP": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 食用油缺貨 議員籲落實平價直供",
+   "cities": {},
+   "districts": [],
+   "body_chars": 109,
+   "image": "https://today-obs.line-scdn.net/0hIedYLd4uFkpZIArTuTJpHWF2GjtqRgxDe05dLH0lGilzDFAUYUJFKS8iTWZ8FlEUeRYKKy4pSH5xQAEVZA/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://n.yam.com/Article/20261119308415": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-19T11:25+08:00",
+   "site_name": "蕃新聞",
+   "description": "【勁報記者杜忠聰/臺南報導】油炸專用油缺貨及價格飆漲問題持續延燒，臺南餐飲業者營運壓力日益沉重。臺",
+   "cities": {
+    "台南市": 19,
+    "桃園市": 1,
+    "高雄市": 1
+   },
+   "districts": [],
+   "body_chars": 1266,
+   "image": "https://ni.yam.com/20261119/88876afe6cd39d23b-d08b5ff2672cfe7d.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E9%A3%9F%E7%94%A8%E6%B2%B9%E7%9F%AD%E7%BC%BA%E9%A3%86%E6%BC%B2-%E6%9D%8E%E5%AE%97%E9%9C%96%E7%B1%B2%E5%B8%82%E5%BA%9C%E5%BF%AB%E5%87%BA%E6%89%8B%E5%88%A5%E8%AE%93%E7%BE%8E%E9%A3%9F%E8%AE%8A%E6%B2%92%E9%A3%9F-050852451.html": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-19T13:08+08:00",
+   "site_name": "Yahoo News",
+   "description": "▲油炸油問題台南市議員李宗霖呼籲中央與市府應公開即時數據與相關資訊，並穩定鋪貨通路與批發價格。(服務處提供）",
+   "cities": {
+    "台南市": 9,
+    "嘉義市": 6,
+    "台北市": 5,
+    "台中市": 4,
+    "高雄市": 4
+   },
+   "districts": [],
+   "body_chars": 3547,
+   "image": "https://media.zenfs.com/ko/taiwantimes_374/aefb22691cc2bdc9c05d1cbe11892152.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/life/breakingnews/5645810": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-19T09:21+08:00",
+   "site_name": "自由時報電子報",
+   "description": "自從台中中聯毒沙拉油品事件後，炸油缺貨與飆漲危機未解，台南餐飲業持續受到影響。台南市議員李宗霖今天指出，全台灣最重要的油脂生產基地如台糖、大統益皆設於台南，但台南在地餐廳與小吃業卻仍面臨「缺油炸專用油」的狀況，甚至有店家因貨源不足被迫縮短營業天數，他要求中央與地方政府正視這問題。李宗霖期盼中央與台南市府考量第一線業者處",
+   "cities": {
+    "台南市": 19,
+    "台中市": 2
+   },
+   "districts": [],
+   "body_chars": 1003,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/11/19/5645810_1_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261116727391": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-16T15:51+08:00",
+   "site_name": "蕃新聞",
+   "description": "報新聞/編輯部因應中聯油品事件引發的營業用食用油短缺，近期市面上仍有部分餐飲業者反映缺貨及異常漲價情",
+   "cities": {
+    "台中市": 4
+   },
+   "districts": [],
+   "body_chars": 1093,
+   "image": "https://ni.yam.com/20261116/taichung-cover-261116065646215-c553654dd0457e44.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/story/7266/9889168": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-19T15:21+08:00",
+   "site_name": "聯合新聞網",
+   "description": "台中油品事件引發油炸專用油缺貨潮，台南餐飲業也受到衝擊。 台南市議員李宗霖今天指出，在市場或夜市掃街拜票時接獲不少餐飲店家及小吃攤商陳情，反映營業用桶裝沙拉油價格上漲、炸油限額配貨，部分業者甚至因油量不足，被迫縮短每周營業天數。",
+   "cities": {
+    "台南市": 15,
+    "台中市": 3,
+    "桃園市": 2,
+    "新竹縣": 2,
+    "新北市": 1
+   },
+   "districts": [
+    "小琉球商圈（屏東縣）"
+   ],
+   "body_chars": 2784,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/19/35533780.jpg&M=1&s=Y&x=0&y=107&sw=1279&sh=853&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-11-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.chinatimes.com/realtimenews/20261103003217-260405": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-03T15:13+08:00",
+   "site_name": "中時新聞網",
+   "description": "中聯致癌油爆發至今4個月，市面上大豆沙拉油嚴重缺貨，台中市食安處3日表示，福壽實業申請油品上架，隨即展開審查，除逐項勾稽文件、要求限期補正等，並送第三方公正單位檢驗苯駢芘，13件樣品結果全數符合規定， 2日",
+   "cities": {
+    "台中市": 5
+   },
+   "districts": [],
+   "body_chars": 740,
+   "image": "https://images.chinatimes.com/newsphoto/2026-11-03/1600/20261103003218.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ebc.net.tw/news/living/578875": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-03T17:38+08:00",
+   "site_name": "東森新聞",
+   "description": "中聯油脂停工衝擊國內沙拉油供應，桶裝沙拉油缺貨狂漲4成。經濟部協調增產、擴大進口，並協助夜市及商圈媒合用油需求，台糖十二月起每月有望再增供七百噸油品。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1163,
+   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/11/03/1793727405_61779.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://life.tw/article/%E4%B8%AD%E8%81%AF%E6%B2%B9%E8%84%82%E5%81%9C%E5%B7%A5%E8%A1%9D%E6%93%8A%E6%B2%99%E6%8B%89%E6%B2%B9%E4%BE%9B%E6%87%89-%E7%B6%93%E6%BF%9F%E9%83%A8%E5%8D%94%E8%AA%BF%E5%A2%9E%E7%94%A2-%E9%80%B2%E5%8F%A3%E8%A3%9C%E8%B6%B3%E7%BC%BA%E5%8F%A3-3203169": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-03T15:37+08:00",
+   "site_name": "LIFE 生活網",
+   "description": "中聯油脂停工導致國內沙拉油供應吃緊，影響部分食品加工及餐飲業者。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1741,
+   "image": "https://www.twcn.com.tw/uploads/2026/11/2a29926aac7f68afba1a9d02f1fa1d62.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://video.udn.com/news/1332564": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-19T15:21+08:00",
+   "site_name": "聯合影音",
+   "description": "台中油品事件引發油炸專用油缺貨潮，台南餐飲業也受到衝擊。 台南市議員李宗霖今天指出，在市場或夜市掃街拜票時接獲不少餐飲店家及小吃攤商陳情，反映營業用桶裝沙拉油價格上漲、炸油限額配貨，部分業者甚至因油量不足，被迫縮短每周營..",
+   "cities": {
+    "台南市": 12,
+    "台中市": 2
+   },
+   "districts": [],
+   "body_chars": 1037,
+   "image": "https://cdn.udn.com/img/960/photo/web/video/452743_3f19b9cf76370f8a_o.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.chinatimes.com/realtimenews/20261030003398-260410": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-10-30T17:37+08:00",
+   "site_name": "中時新聞網",
+   "description": "中聯致癌油事件停工後，對國內沙拉油供應衝擊未解。經濟部今（30）日證實，國內油品缺口仍然很大，因應食品業者用油需求，已責成台糖12月起每月再增產500噸，另協調油品進口商第四季多進口5000公噸。經濟部也呼籲地",
+   "cities": {},
+   "districts": [],
+   "body_chars": 712,
+   "image": "https://images.chinatimes.com/newsphoto/2026-10-30/1600/20261030003399_20261030173538.jpg",
+   "image_checked": true,
+   "date_hint": "2026-10-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://ec.ltn.com.tw/amp/article/breakingnews/5627970": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-03T15:25+08:00",
+   "site_name": "自由時報電子報",
+   "description": "〔記者廖家寧／台北報導〕中聯油脂停工造成國內市面上沙拉油供應短缺，經濟部產業發展署表示，經濟部已協調大統益、長輝及台糖增產，每月合計增加4400噸沙拉油供應量，同時協調台糖加速辦理粗油採購及擴大",
+   "cities": {
+    "台北市": 2
+   },
+   "districts": [],
+   "body_chars": 1435,
+   "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/11/03/5627970_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.mirrormedia.mg/story/20261103-181fin-164851": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-03T16:48+08:00",
+   "site_name": "鏡週刊 Mirror Media",
+   "description": "中聯油脂今年中爆發苯駢芘超標的食安事件後，迄今仍未完全恢復生產，導致全台沙拉油大缺貨，連鎖餐飲業者跟本刊透露，政府完全補不上，任憑業者「被放生」，接下來更是有年底尾牙、年菜旺季，外界擔心會因此出現漲價，經濟部今（3）日坦承「國內油品尚有缺口」，已協調油品進口商第4季擴大進口5,000噸。",
+   "cities": {
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 990,
+   "image": "https://v3-statics.mirrormedia.mg/images/6c689d1d-c02f-484b-b5c9-2a31f9a35a84-w1600.webp",
+   "image_checked": true,
+   "date_hint": "2026-11-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/amp/story/7238/9894681": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-22T16:16+08:00",
+   "site_name": "聯合新聞網",
+   "description": "為因應中聯油脂停工對國內沙拉油供應造成的影響，經濟部和台糖全力投入沙拉油增產，協助沙拉油逐步供應穩定，包括擴大增產、增加進口，預計11月中旬起逐步到貨，年底前穩定增加供應。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 534,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/11/22/35542274.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=942&sl=W&fw=800&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-11-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ctee.com.tw/news/20261103701444-431401": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-11-03T15:13+08:00",
+   "site_name": "中時即時",
+   "description": "中聯致癌油爆發至今4個月，市面上大豆沙拉油嚴重缺貨，台中市食安處3日表示，福壽實業申請油品上架，隨即展開審查，除逐項勾稽文件、要求限期補正等，並送第三方公正單位檢驗苯駢芘，13件樣品結果全數符合規定， 2日已准予約1205公噸油品重新上架販售。 台中市食安處表示，衛福部於民國115年7月29日函文公...",
+   "cities": {
+    "台中市": 6
+   },
+   "districts": [],
+   "body_chars": 666,
+   "image": "https://images.ctee.com.tw/newsphoto/2026-11-03/1024/20261103701445.jpg",
+   "image_checked": true,
+   "date_hint": "2026-11-03",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E4%B8%AD%E8%81%AF%E6%B2%B9%E8%84%82%E5%81%9C%E5%B7%A5-%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E5%8F%A3%E4%BB%8D%E5%A4%A7-%E7%B6%93%E6%BF%9F%E9%83%A8%E5%8D%94%E8%AA%BF%E7%AC%AC4%E5%AD%A3%E6%93%B4%E5%A4%A7%E9%80%B2%E5%8F%A35000%E5%99%B8-090547595.html": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-10-30T17:05+08:00",
+   "site_name": "Yahoo News",
+   "description": "經濟部今（30）日表示，為因應中聯油脂停工對國內沙拉油供應造成的影響，持續受理食品業者用油需求，透過供需媒合、協調增產及鼓勵進口等措施，增加市場供應來源，協助業者取得所需原料。目前經濟部收到各界用油請",
+   "cities": {
+    "高雄市": 4,
+    "台北市": 2,
+    "新北市": 2,
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 3466,
+   "image": "https://media.zenfs.com/ko/news_ttv_com_tw_433/9d5cd9aa12e3ffb1326d1e798d726053.jpg",
+   "image_checked": true,
+   "date_hint": "2026-10-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/amp/story/7238/9847358": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-10-30T16:16+08:00",
+   "site_name": "聯合新聞網",
+   "description": "經濟部今（30）日表示，為因應中聯油脂停工對國內沙拉油供應造成的影響，持續受理食品業者用油需求，透過供需媒合、協調增產及鼓勵進口等措施，增加市場供應來源，協助業者取得所需原料。目前經濟部收到各界用油請求，除先前媒合大型業者外，也將協助中小型業者以商圈或夜市自治會為單位，由經濟部進行媒合協助，另外也呼籲地方政府及業者能讓",
+   "cities": {},
+   "districts": [],
+   "body_chars": 692,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/10/30/35470093.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=889&sl=W&fw=800&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-10-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/zNM1E2j": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "1則貼文 | 快來參與LINE TODAY討論牆上的討論 | 中聯停工引爆沙拉油荒 經部協調第4季擴大進口5千噸",
+   "cities": {},
+   "districts": [],
+   "body_chars": 119,
+   "image": "https://today-obs.line-scdn.net/0hN7f5FlSZERhbTA2bz8FuT2MaHWloKgsReSlaKy1PGyBxYAVJZCxCeytMHDR-dQYaeyhYKXhOTC4kKwVOZg/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.ltn.com.tw/news/life/breakingnews/5684193": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-26T09:50+08:00",
+   "site_name": "自由時報電子報",
+   "description": "桃園市立美術館串聯本館及兒童美術館的人行連通空橋，今年1月竣工，為進行空橋鋼構養護作業，原訂本月23日起實施交通管制，因施工作業需要，延至明年1月6日起一連5天，屆時將管制中壢區高鐵南路二段部分南下慢車道，施工路段速限也將降至30公里，提醒用路人注意。新工處表示，此次空橋鋼構養護作業，施工範圍涵蓋高鐵南路二段與公園路、",
+   "cities": {
+    "桃園市": 4,
+    "新北市": 1,
+    "高雄市": 1
+   },
+   "districts": [],
+   "body_chars": 702,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/26/5684193_1_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-26",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.msn.cn/zh-cn/news/other/ai%E5%86%99%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93-%E6%95%B0%E5%AD%97%E5%85%A8%E5%AF%B9-%E6%80%8E%E4%B9%88%E6%BC%8F%E4%BA%86%E9%A1%B9%E7%9B%AE%E5%BB%B6%E6%9C%9F/ar-AA2km1dm": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.cna.com.tw/news/afe/202610300234.aspx": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-10-30T17:14+08:00",
+   "site_name": "中央社 CNA",
+   "description": "中聯油脂停工影響國內沙拉油供應，經濟部今天表示，持續透過供需媒合、協調國內業者增產及鼓勵進口等方式增加供應，截至10月中旬，合計已協助89家食品業者取得共1842噸沙拉油，另已協調油品進口商第4季擴大進口5000噸，後續也將協助中小型業者以商圈或夜市自治會為單位進行媒合。",
+   "cities": {
+    "台北市": 2
+   },
+   "districts": [],
+   "body_chars": 992,
+   "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261030/2000x1333_wmky_235466486830_202607060033000000.jpg",
+   "image_checked": true,
+   "date_hint": "2026-10-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://money.udn.com/money/amp/story/7307/9847302": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-10-30T15:52+08:00",
+   "site_name": "經濟日報",
+   "description": "經濟部30日表示，為因應中聯油脂停工對國內沙拉油供應造成的影響，持續受理食品業者用油需求，透過供需媒合、協調增產及鼓勵進口等措施，增加市場供應來源，協助業者取得所需原料。目前經濟部收到各界用油請求，除先前媒合大型業者外，也將協助中小型業者以商圈或夜市自治會為單位，由經濟部進行媒合協助，另外也呼籲地方政府及業者能讓合格檢",
+   "cities": {},
+   "districts": [],
+   "body_chars": 700,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/07/13/35129897.jpg&M=1&s=Y&x=0&y=29&sw=929&sh=619&sl=W&fw=1200&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-10-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.crntt.tw/doc/docDetail.jsp?coluid=92&kindid=0&docid=160282749": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": "https://www.crntt.tw/upload/202610/29/160282756.jpg",
+   "image_checked": true,
+   "date_hint": "2026-10-29",
+   "date_hint_from": "圖片路徑"
+  },
+  "https://www.nexttv.com.tw/NextTV/News/Home/Life/2026-10-28/2509249.html": {
+   "checked_at": "2026-12-26T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-10-28T18:56+08:00",
+   "site_name": "壹電視",
+   "description": "七月爆發中聯食用油風暴，至今盤商庫存幾乎見底，甚至有人發現一桶18公升食用油，已翻倍漲到1500元。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 325,
+   "image": "https://image.nexttv.com.tw/material/news/img/2026/10/202610281841373QZm.jpg",
+   "image_checked": true,
+   "date_hint": "2026-10-28",
    "date_hint_from": "原文時間"
   }
  }
