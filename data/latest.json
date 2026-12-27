@@ -1,7 +1,33 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T07:23:33+08:00",
+ "generated_at": "2026-12-27T12:18:53+08:00",
  "items": [
+  {
+   "id": "20261226-fengjia-goddess-champion",
+   "title": "逢甲美食競賽首屆女神冠軍出爐，7小時走訪20多家名店",
+   "summary": "報導指觀光旅遊大使QQ姐姐奪下首屆逢甲美食女神冠軍，並在7小時內走訪20多家美食名店。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-26T23:13:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    {
+     "name": "逢甲商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "逢甲商圈為115年補助名單，美食競賽結果已公開報導，可作為活動執行佐證參考。",
+   "sources": [
+    {
+     "outlet": "警政時報",
+     "url": "https://www.tcpttw.com/article/eyyLlffm0C",
+     "published_at": "2026-12-26T23:13:00+08:00"
+    }
+   ],
+   "image": "https://image.havppen.com/_next/image?url=https%3A%2F%2Fd3h0lptj307thd.cloudfront.net%2Ftcpttw%2Ftcpttw%2F%2Fcd6a20e0-0677-4430-86d6-9cb6bb42befd.jpeg&w=1200&q=75"
+  },
   {
    "id": "20261222-fuzhong-aguo-noodle",
    "title": "板橋府中商圈深夜麵線店宣布明年1月底暫停營運",
@@ -22,6 +48,11 @@
     {
      "outlet": "三立新聞網",
      "url": "https://www.setn.com/news/196189",
+     "published_at": "2026-12-26T21:36:00+08:00"
+    },
+    {
+     "outlet": "三立新聞網",
+     "url": "https://www.setn.com/news/1961894",
      "published_at": "2026-12-26T21:36:00+08:00"
     },
     {
@@ -1235,6 +1266,31 @@
    "image": "https://media.nownews.com/nn_media/thumbnail/2025/07/1752898058189-165984280c354b7caeca134a0dfd5f26-1200x800.webp?unShow=false"
   },
   {
+   "id": "20261222-tainan-holiday-haian",
+   "title": "台南警方預估行憲紀念日連假車潮，提醒出遊人車集中地點含海安商圈",
+   "summary": "台南交通警察大隊預估24日下午起湧現首波連假車潮，並提醒出遊人車集中的地點，內文提及海安商圈。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-22T09:25:00+08:00",
+   "cities": [
+    "台南市"
+   ],
+   "districts": [
+    {
+     "name": "海安商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7266/9954639",
+     "published_at": "2026-12-22T09:25:00+08:00"
+    }
+   ],
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35633598.jpg&M=1&s=Y&x=0&y=0&sw=1278&sh=853&exp=3600"
+  },
+  {
    "id": "20261221-kaohsiung-xmas-districts",
    "title": "高雄聖誕生活節黃金週首個週末吸引逾16萬人次，串聯商圈與市集帶動歲末商機",
    "summary": "報導指高雄聖誕生活節聖誕黃金週首個週末在中央公園吸引逾16萬人潮，並串聯商圈與市集帶動歲末消費。",
@@ -2091,7 +2147,7 @@
     }
    ],
    "published_at": "2026-12-18T11:43:00+08:00",
-   "image": "https://ni.yam.com/20261203/EYVO2CtzR4ZnIlgsYTfC-123d96596830dcee.webp"
+   "image": "https://www.thehubnews.net/wp-content/uploads/2026/12/GSliSpVjWRqTCbQ7fBiR.jpg"
   },
   {
    "id": "20261217-yizhong-sidewalk-works",
@@ -2162,7 +2218,7 @@
      "published_at": "2026-12-17T12:05:00+08:00"
     }
    ],
-   "image": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/17358/article_1797508456761.jpg"
+   "image": "https://ni.yam.com/20261218/unname33d12-1024x576-efd411fa99c4844d.webp"
   },
   {
    "id": "20261218-taipei-xmas-park-district",
@@ -2277,7 +2333,7 @@
      "published_at": "2026-12-17T20:36:00+08:00"
     }
    ],
-   "image": "https://images.storm.mg/cloud/d96659ce5867d3fd5db232052d161eaa30c9e4da.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2274695%2FY7o1MOYCv7Pr5f9vQMYXhBoosmksWfIl3MTAjeFr.jpg&g=fp&h=900&resize=fill&w=1600&x=0.5&y=0.5708&zoom=1&format=jpg"
+   "image": "https://media.zenfs.com/ko/stormmediagroup.com/c9138a0afb4d34e9e3d0fed66bd485cf_up.jpg"
   },
   {
    "id": "20261216-tuku-oldstreet-puzzle",
@@ -2347,7 +2403,7 @@
      "published_at": "2026-12-16T22:01:00+08:00"
     }
    ],
-   "image": "https://ni.yam.com/20261217/yunlin-cover-261217045735864-2632fb82341bc322.webp"
+   "image": "https://www.kingtop.com.tw/uploadfiles/l/20261217223421_77011.jpg"
   },
   {
    "id": "20261217-jins-pingtung-dingshan",
@@ -2671,7 +2727,7 @@
      "published_at": "2026-12-16T16:38:00+08:00"
     }
    ],
-   "image": "https://bellawebsite.s3.ap-northeast-1.amazonaws.com/ogimage/5365cdfc-f953-11f1-a71a-06fff40b2857.webp"
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/16/35619036.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600"
   },
   {
    "id": "20261217-xinyi-buffet-brands",
@@ -3070,8 +3126,7 @@
      "url": "https://www.twmarket.tw/2027-01-2302-04-%e9%ab%98%e9%9b%84%e5%b8%82-%e4%b8%89%e9%b3%b3%e4%b8%ad%e8%a1%97-2027%e4%b8%89%e9%b3%b3%e4%b8%ad%e8%a1%97%e6%98%a5%e7%af%80%e5%b8%82%e9%9b%86%e6%94%a4%e4%bd%8d%e6%8b%9b%e7%a7%9f/",
      "published_at": "2026-12-15T00:00:00+08:00"
     }
-   ],
-   "image": "https://www.twmarket.tw/wp-content/uploads/2023/09/LINE-PAY-100x500-1.jpg"
+   ]
   },
   {
    "id": "20261214-pingtung-sandi-mall",
