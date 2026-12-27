@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T20:50:26+08:00",
+ "fetched_at": "2026-12-27T21:43:27+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-27T20:50+08:00",
@@ -13725,9 +13725,21 @@
    "date_hint_from": "原文時間"
   },
   "https://www.ettoday.net/news/20261227/3295388.htm": {
-   "checked_at": "2026-12-27T14:07+08:00",
-   "status": "error",
-   "error": "[Errno 104] Connection reset by peer"
+   "checked_at": "2026-12-27T21:43+08:00",
+   "status": 200,
+   "published_at": "2026-12-27T11:05+08:00",
+   "site_name": "ETtoday新聞雲",
+   "description": "日前有韓國網友來台，被光南醒目的黃色招牌吸引，直呼看起來很好逛。但其實不只黃色大招牌，桃紅色招牌的寶雅也是不少人一逛就忘了時間的地方！有男網友苦笑透露，3名女生走進寶雅，忍不住求問自己究竟要等多久，還幽幽補了一句「晚上有點冷……」貼文引來大票網友笑翻，紛紛勸他先回家睡覺，更有網友神比喻，「三個人一起逛，時間不是相加是相",
+   "cities": {
+    "台北市": 1,
+    "屏東縣": 1
+   },
+   "districts": [],
+   "body_chars": 1148,
+   "image": "https://cdn2.ettoday.net/images/6557/e6557866.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-27",
+   "date_hint_from": "原文時間"
   },
   "https://money.udn.com/money/story/5612/9960497": {
    "checked_at": "2026-12-27T16:50+08:00",
@@ -15964,6 +15976,110 @@
    "districts": [],
    "body_chars": 1231,
    "image": "https://ni.yam.com/20261227/restaurant-reservation-20261227-eb5e9cd14ab4ea91.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-27",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ebc.net.tw/search/tags/竊盜/": {
+   "checked_at": "2026-12-27T21:43+08:00",
+   "status": "error",
+   "error": "'ascii' codec can't encode characters in position 17-18: ordinal not in range(128)"
+  },
+  "https://www.msn.com/zh-tw/news/news/%E5%8E%AD%E5%A5%B3-%E5%8F%B0%E5%8C%97%E4%B8%AD%E5%B1%B1%E5%8D%80%E9%A9%9A%E8%A6%8B-%E6%92%9E%E4%BA%BA%E6%97%8F-%E5%B0%88%E6%8C%91%E5%A5%B3%E6%80%A7%E8%93%84%E6%84%8F%E7%8C%9B%E6%92%9E-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2kpu5U": {
+   "checked_at": "2026-12-27T21:43+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.msn.com/zh-tw/news/other/%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E7%94%B7%E9%81%AD%E6%8E%A7%E6%95%85%E6%84%8F%E9%9D%A0%E8%BF%91%E5%A5%B3%E6%80%A7%E6%93%A6%E6%92%9E-%E8%AD%A6-%E5%B7%B2%E9%80%9A%E7%9F%A5%E5%88%B0%E6%A1%88/ar-AA2kpczE": {
+   "checked_at": "2026-12-27T21:43+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.vocofm.com/%E5%9C%8B%E9%9A%9B%E6%96%B0%E8%81%9E/226453/": {
+   "checked_at": "2026-12-27T21:43+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E4%B9%9F%E6%9C%89%E6%92%9E%E4%BA%BA%E6%97%8F-%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E6%80%AA%E7%94%B7%E7%96%91%E5%B0%88%E6%8C%91%E5%A5%B3%E6%80%A7%E6%92%9E%E8%82%A9%E8%86%80-%E5%A5%B9%E8%B9%B2%E9%BB%9E%E9%A9%9A%E8%A6%8B-%E6%AF%8F%E5%80%8B%E5%A5%B3%E7%94%9F%E9%83%BD%E6%9C%83%E8%B2%BC-124300265.html": {
+   "checked_at": "2026-12-27T21:43+08:00",
+   "status": 200,
+   "published_at": "2026-12-27T20:43+08:00",
+   "site_name": "Yahoo News",
+   "description": "[FTNN新聞網]記者吳欣穎／綜合報導台灣也有撞人族？一名女網友控訴，姊姊在北市中山區遭一名頭戴黑色鴨舌帽的男子撞上，她們蹲點觀察發現，該男一直在當地繞...",
+   "cities": {
+    "高雄市": 6,
+    "台南市": 4,
+    "台北市": 2,
+    "新北市": 2,
+    "台中市": 1
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 3470,
+   "image": "https://media.zenfs.com/ko/ftnn_com_tw_939/df01fec92b54dca059d8f92c4a5ceeb2.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-27",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.mnews.tw/external/tyenews_1444831": {
+   "checked_at": "2026-12-27T21:43+08:00",
+   "status": 200,
+   "published_at": "2026-12-25T16:56+08:00",
+   "site_name": "鏡新聞",
+   "description": "適逢行憲紀念日連假且天候不佳，中壢地區各交通樞紐及大型購物商圈今（25）日陸續湧入車潮，截至下午4時，華泰名品城及大江購物中心周邊道路仍有嚴重回堵情形。中壢警分局自中午12時起加派逾10名員警，並協請桃園市交通控制中心調整周邊路口號誌秒數，加強交通指揮與車流疏導。 中壢分局指出，考量連假降雨易導致車流壅塞，今日中午12",
+   "cities": {
+    "桃園市": 8
+   },
+   "districts": [],
+   "body_chars": 918,
+   "image": "https://tyenews.com/wp-content/uploads/2026/12/S__29818998_0-1200x900.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.mirrormedia.mg/external/mirrordaily_106407": {
+   "checked_at": "2026-12-27T21:43+08:00",
+   "status": 200,
+   "published_at": "2026-12-27T16:54+08:00",
+   "site_name": "鏡週刊 Mirror Media",
+   "description": "台北市政府致力於2026年起推動「無菸城市」，採取「原則禁止、例外開放」新模式，大幅限制路邊抽菸，先前西門、中山商圈都已陸續建置戶外負壓吸菸區。怎料卻有民眾拍下負壓吸菸區竟需「人工撈菸蒂」的畫面，隨即引發網友傻眼質疑設計不良、清潔方式不衛生：「這設計也太蠢了！」",
+   "cities": {
+    "台北市": 3
+   },
+   "districts": [
+    "中山商圈（台北市）",
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 789,
+   "image": "https://statics-prod.mirrordaily.news/images/926572df-848b-40c8-b455-544f83c803b6-w1600.jpg",
    "image_checked": true,
    "date_hint": "2026-12-27",
    "date_hint_from": "原文時間"
