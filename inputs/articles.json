@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T07:17:40+08:00",
+ "fetched_at": "2026-12-27T08:57:23+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-27T07:17+08:00",
@@ -16810,6 +16810,49 @@
    "image_checked": true,
    "date_hint": "2026-12-08",
    "date_hint_from": "原文時間"
+  },
+  "https://www.tcpttw.com/article/eyyLlffm0C": {
+   "checked_at": "2026-12-27T08:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-26T23:13+08:00",
+   "site_name": "警政時報｜全台第一公義的新銳媒體",
+   "description": "觀光旅遊大使 QQ姐姐勇奪首屆逢甲美食女神冠軍，7小時走訪20多家美食名店，展現親和魅力與品牌行銷實力。（圖／AI合成示意圖）     【警政時報 林照東／台中報導】從舞台魔術到街頭美食，從網路人氣到實體商圈互動，新世代人氣女星「QQ姐姐」展現多元演藝實力！台中逢甲商圈於12月23、24日舉辦「逢甲瘋狂辣翻天」聖誕系列",
+   "cities": {
+    "台中市": 6,
+    "台北市": 1
+   },
+   "districts": [
+    "逢甲商圈（台中市）",
+    "在地商圈（南投縣）"
+   ],
+   "body_chars": 1323,
+   "image": "https://image.havppen.com/_next/image?url=https%3A%2F%2Fd3h0lptj307thd.cloudfront.net%2Ftcpttw%2Ftcpttw%2F%2Fcd6a20e0-0677-4430-86d6-9cb6bb42befd.jpeg&w=1200&q=75",
+   "image_checked": true,
+   "date_hint": "2026-12-26",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261227639662": {
+   "checked_at": "2026-12-27T08:57+08:00",
+   "status": 200,
+   "published_at": "2026-12-27T08:00+08:00",
+   "site_name": "蕃新聞",
+   "description": "雙角犀鳥日前搬遷到鳥園雉類珍禽區旁。為配合動物生活空間改善工程，臺北市立動物園熱帶雨林區後半段即日起",
+   "cities": {
+    "台北市": 3,
+    "高雄市": 1,
+    "屏東縣": 1
+   },
+   "districts": [],
+   "body_chars": 1076,
+   "image": "https://ni.yam.com/20261227/17f0822b-5915-403a-bae2-6cc26946f0ea-bb9965a635d2f860.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-27",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.bella.tw/articles/aigc/answer/%E7%92%B0%E7%90%83%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83-61156632": {
+   "checked_at": "2026-12-27T08:57+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
   }
  }
 }
