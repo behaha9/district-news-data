@@ -74,6 +74,131 @@
    ],
    "discussions_added": 0,
    "discussions_updated": 0
+  },
+  {
+   "at": "2026-12-28T16:50:25+08:00",
+   "added": 3,
+   "merged": 1,
+   "items": [
+    {
+     "id": "20261228-tamsui-fireworks",
+     "title": "新北跨年煙火移至淡水金色水岸，31日下午起淡水老街等路段交通管制",
+     "summary": "新北跨河煙火31日晚間在淡水金色水岸廣場施放，下午4時起淡水老街等路段交管，並建議搭乘捷運分流。",
+     "category": "活動與街區",
+     "alert": null,
+     "published_at": "2026-12-28T12:45:00+08:00",
+     "cities": [
+      "新北市"
+     ],
+     "districts": [
+      {
+       "name": "淡水老街商圈",
+       "priority": true
+      }
+     ],
+     "admin_note": "淡水老街商圈為115年補助名單，跨年活動交管可能影響周邊人潮與店家營業，可留意。",
+     "sources": [
+      {
+       "outlet": "聯合新聞網",
+       "url": "https://udn.com/news/story/7323/9966092",
+       "published_at": "2026-12-28T12:45:00+08:00"
+      },
+      {
+       "outlet": "中央社",
+       "url": "https://www.cna.com.tw/news/aloc/202612280081.aspx",
+       "published_at": "2026-12-28T12:36:00+08:00"
+      }
+     ],
+     "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/28/35651383.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600"
+    },
+    {
+     "id": "20261228-dome-wowprime",
+     "title": "王品集團大巨蛋商圈7大品牌跨年延長營業，搶攻節奏派對夜人潮",
+     "summary": "王品集團集結大巨蛋商圈7個品牌迎接跨年，青花驕、石二鍋延長營業時間，部分品牌推出優惠與聯名。",
+     "category": "開店與消費",
+     "alert": null,
+     "published_at": "2026-12-28T12:48:00+08:00",
+     "cities": [
+      "台北市"
+     ],
+     "districts": [],
+     "sources": [
+      {
+       "outlet": "NOWnews今日新聞",
+       "url": "https://www.nownews.com/news/6904215",
+       "published_at": "2026-12-28T12:48:00+08:00"
+      }
+     ],
+     "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1798432884836-7398d5e3a5cd42b2b47725800929f836-1200x900.webp?unShow=false"
+    },
+    {
+     "id": "20261228-tamsui-agei",
+     "title": "淡水老街文化阿給重新開店，延續油豆腐包冬粉搭魚丸湯經典",
+     "summary": "淡水老街的文化阿給重新開店，標題指出延續油豆腐包冬粉搭魚丸湯的經典吃法。",
+     "category": "開店與消費",
+     "alert": null,
+     "published_at": "2026-12-28T08:14:00+08:00",
+     "cities": [
+      "新北市"
+     ],
+     "districts": [
+      {
+       "name": "淡水老街商圈",
+       "priority": true
+      }
+     ],
+     "sources": [
+      {
+       "outlet": "PChome Online 新聞",
+       "url": "https://news.pchome.com.tw/living/m00363/20261228/index-79844498052969363009.html",
+       "published_at": "2026-12-28T08:14:00+08:00"
+      }
+     ]
+    },
+    {
+     "id": "20261228-zhongping-traffic",
+     "title": "中壢警分局12月加強取締中平商圈徒步區違規，累計近200件並查獲10件白牌車",
+     "summary": "中壢分局針對中平商圈假日徒步區違規駛入與停放加強取締，另查獲10件白牌車違規載客，函請交通局裁罰。",
+     "category": "營運與政策",
+     "alert": null,
+     "published_at": "2026-12-28T12:01:00+08:00",
+     "cities": [
+      "桃園市"
+     ],
+     "districts": [
+      {
+       "name": "中平商圈",
+       "priority": true
+      }
+     ],
+     "admin_note": "中平商圈為115年補助名單，假日徒步區交通秩序整頓，可留意商圈人潮與周邊交通管理。",
+     "sources": [
+      {
+       "outlet": "中時新聞網",
+       "url": "https://www.chinatimes.com/realtimenews/20261228002209-260402",
+       "published_at": "2026-12-28T12:01:00+08:00"
+      },
+      {
+       "outlet": "聯合新聞網",
+       "url": "https://udn.com/news/story/7320/9965612",
+       "published_at": "2026-12-28T10:00:00+08:00"
+      },
+      {
+       "outlet": "newsdaily",
+       "url": "https://newsdaily.tw/news/qclqiu5ufxb",
+       "published_at": "2026-12-28T09:23:00+08:00"
+      },
+      {
+       "outlet": "青年日報",
+       "url": "https://www.msn.com/zh-tw/news/other/%E5%AE%88%E8%AD%B7%E4%B8%AD%E5%B9%B3%E5%95%86%E5%9C%88%E8%A1%8C%E4%BA%BA%E5%AE%89%E5%85%A8-%E4%B8%AD%E5%A3%A2%E8%AD%A6%E5%8F%96%E7%B7%A0%E9%81%95%E8%A6%8F%E8%BB%8A%E8%BC%9B/ar-AA2krWir",
+       "published_at": "2026-12-28T00:00:00+08:00"
+      }
+     ],
+     "image": "https://images.chinatimes.com/newsphoto/2026-12-28/1600/20261228002210.png"
+    }
+   ],
+   "discussions_added": 0,
+   "discussions_updated": 0
   }
  ]
 }

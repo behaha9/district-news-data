@@ -1,7 +1,58 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T12:18:18+08:00",
+ "generated_at": "2026-12-28T16:50:25+08:00",
  "items": [
+  {
+   "id": "20261228-dome-wowprime",
+   "title": "王品集團大巨蛋商圈7大品牌跨年延長營業，搶攻節奏派對夜人潮",
+   "summary": "王品集團集結大巨蛋商圈7個品牌迎接跨年，青花驕、石二鍋延長營業時間，部分品牌推出優惠與聯名。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-28T12:48:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "NOWnews今日新聞",
+     "url": "https://www.nownews.com/news/6904215",
+     "published_at": "2026-12-28T12:48:00+08:00"
+    }
+   ],
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1798432884836-7398d5e3a5cd42b2b47725800929f836-1200x900.webp?unShow=false"
+  },
+  {
+   "id": "20261228-tamsui-fireworks",
+   "title": "新北跨年煙火移至淡水金色水岸，31日下午起淡水老街等路段交通管制",
+   "summary": "新北跨河煙火31日晚間在淡水金色水岸廣場施放，下午4時起淡水老街等路段交管，並建議搭乘捷運分流。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-28T12:45:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "淡水老街商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "淡水老街商圈為115年補助名單，跨年活動交管可能影響周邊人潮與店家營業，可留意。",
+   "sources": [
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7323/9966092",
+     "published_at": "2026-12-28T12:45:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/aloc/202612280081.aspx",
+     "published_at": "2026-12-28T12:36:00+08:00"
+    }
+   ],
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/28/35651383.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600"
+  },
   {
    "id": "20261228-zhongping-traffic",
    "title": "中壢警分局12月加強取締中平商圈徒步區違規，累計近200件並查獲10件白牌車",
@@ -34,9 +85,38 @@
      "outlet": "newsdaily",
      "url": "https://newsdaily.tw/news/qclqiu5ufxb",
      "published_at": "2026-12-28T09:23:00+08:00"
+    },
+    {
+     "outlet": "青年日報",
+     "url": "https://www.msn.com/zh-tw/news/other/%E5%AE%88%E8%AD%B7%E4%B8%AD%E5%B9%B3%E5%95%86%E5%9C%88%E8%A1%8C%E4%BA%BA%E5%AE%89%E5%85%A8-%E4%B8%AD%E5%A3%A2%E8%AD%A6%E5%8F%96%E7%B7%A0%E9%81%95%E8%A6%8F%E8%BB%8A%E8%BC%9B/ar-AA2krWir",
+     "published_at": "2026-12-28T00:00:00+08:00"
     }
    ],
    "image": "https://images.chinatimes.com/newsphoto/2026-12-28/1600/20261228002210.png"
+  },
+  {
+   "id": "20261228-tamsui-agei",
+   "title": "淡水老街文化阿給重新開店，延續油豆腐包冬粉搭魚丸湯經典",
+   "summary": "淡水老街的文化阿給重新開店，標題指出延續油豆腐包冬粉搭魚丸湯的經典吃法。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-28T08:14:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "淡水老街商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "PChome Online 新聞",
+     "url": "https://news.pchome.com.tw/living/m00363/20261228/index-79844498052969363009.html",
+     "published_at": "2026-12-28T08:14:00+08:00"
+    }
+   ]
   },
   {
    "id": "20261227-taipei-smoking-booth",
@@ -3324,77 +3404,6 @@
    "alert": null,
    "districts": [],
    "image": "https://edb.tycg.gov.tw/images/egov.png"
-  },
-  {
-   "id": "20261207-taipei-district-praise",
-   "title": "網友分享台北一商圈近年翻身，氣氛佳且不輸信義區",
-   "summary": "中時報導網友分享台北市一處商圈近年人潮與氣氛改善，比較板橋府中、東區商圈人潮減少的情形。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-14T15:00:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "中山商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/lifestyle/11188352",
-     "published_at": "2026-12-14T15:00:00+08:00"
-    },
-    {
-     "outlet": "中時新聞網",
-     "url": "https://house.chinatimes.com/20261208001934-264401",
-     "published_at": "2026-12-08T15:45:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/120912/9926928",
-     "published_at": "2026-12-08T13:50:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網旅遊",
-     "url": "https://travel.udn.com/travel/story/7205/9926928",
-     "published_at": "2026-12-08T13:50:00+08:00"
-    },
-    {
-     "outlet": "三立新聞網",
-     "url": "https://www.setn.com/news/1951062",
-     "published_at": "2026-12-08T02:44:00+08:00"
-    },
-    {
-     "outlet": "FTNN 新聞網",
-     "url": "https://www.ftnn.com.tw/news/603102",
-     "published_at": "2026-12-07T13:53:00+08:00"
-    },
-    {
-     "outlet": "鏡週刊",
-     "url": "https://www.mirrormedia.mg/story/20261207edi037",
-     "published_at": "2026-12-07T13:53:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E4%BB%96%E8%AE%9A%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88-%E5%A4%A7%E7%BF%BB%E8%BA%AB-%E4%B8%8D%E8%BC%B8%E4%BF%A1%E7%BE%A9%E5%8D%80-%E7%B6%B2%E6%8F%90%E8%B2%AA%E5%A9%AA%E9%9A%B1%E6%86%82-%E4%B8%8D%E7%9F%A5%E9%81%93%E8%83%BD%E6%92%90%E5%A4%9A%E4%B9%85-055300596.html",
-     "published_at": "2026-12-07T13:53:00+08:00"
-    },
-    {
-     "outlet": "ETtoday新聞雲臉書",
-     "url": "https://www.facebook.com/ETtoday/posts/%E4%B8%8D%E8%BC%B8%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%8F%B0%E5%8C%971%E5%95%86%E5%9C%88%E8%AE%8A%E5%A5%BD%E9%80%9B%E4%BA%86-%E7%B6%B2%E8%AE%9A%E5%B9%B4%E8%BC%95%E4%BA%BA%E7%B4%84%E6%9C%83%E9%A6%96%E9%81%B8-%E9%80%99%E4%B8%80%E5%8D%80%E5%A5%BD%E5%90%83%E4%B9%9F%E5%A5%BD%E9%80%9B-01j/1661266882699057/",
-     "published_at": "2026-12-07T12:36:00+08:00"
-    },
-    {
-     "outlet": "ETtoday新聞雲",
-     "url": "https://www.ettoday.net/news/20261207/3284578.htm",
-     "published_at": "2026-12-07T10:58:00+08:00"
-    }
-   ],
-   "image": "https://images.storm.mg/cloud/4a25117b0251c49e04768d1145e41ca591cce862.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2228365%2FdFjbA4dbI16Vxg43ievRFLH0avrEFTsaLm111902.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg",
-   "admin_note": "中山商圈為115年補助名單，報導為網友觀感，可留意商圈人潮與環境改善成效。"
   }
  ],
  "discussions": []
