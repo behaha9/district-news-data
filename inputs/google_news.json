@@ -1,21 +1,101 @@
 {
- "fetched_at": "2026-12-28T12:17:17+08:00",
+ "fetched_at": "2026-12-28T15:02:12+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 126,
-  "kept": 32,
-  "resolved": 32,
-  "items": 30,
+  "raw": 121,
+  "kept": 34,
+  "resolved": 34,
+  "items": 32,
   "resolve_this_run": {
-   "online": 12
+   "online": 10
   },
   "dropped_old": [
    "一中商圈被米粉擠爆！小米之家台中店開幕　明星商品一折（原文日期 2017-11-18）",
-   "烏來好慘！台九甲線道路斷溪水溢堤老街淹| 生活（原文日期 2016-09-27）"
+   "高雄三多商圈沒落　店家爆出走潮！他精闢分析主因（原文日期 2018-07-08）"
   ]
  },
  "items": [
+  {
+   "title": "高雄地王14年不換人！大遠百每坪195萬奪冠 巨蛋商圈居次",
+   "google_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PR09yYWJlM2VBcmd6ZU1xYnNUWEotRHpGTGJQVHR0OF9ZTWNJQ0s3XzEtSWVOUXhvaVMyLUJVdTZuNjVzNi1BalNWeU50c3JRdmVmcHFxY0M4NzV4VXlZ?oc=5",
+   "source": "中時新聞網",
+   "source_site": "https://house.chinatimes.com",
+   "published_at": "2026-12-28T14:15+08:00",
+   "query": "商圈",
+   "url": "https://house.chinatimes.com/20261228001863-264401",
+   "resolved": true
+  },
+  {
+   "title": "影音／幾聲喇叭變戰鬥邀請？東海商圈行車糾紛2男互嗆、當街互毆",
+   "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0taHpCRURRVlBGRVZBX2pQT0RHa1M1bGE4TldlX3JGOXgwQ3RlV1RIR1BLUWxBVUhRU0dlRlh6d2FGOFpqTW9qS2E0enZzS3M?oc=5",
+   "source": "TVBS新聞",
+   "source_site": "https://news.tvbs.com.tw",
+   "published_at": "2026-12-28T13:14+08:00",
+   "query": "商圈",
+   "url": "https://news.tvbs.com.tw/local/4071550",
+   "resolved": true
+  },
+  {
+   "title": "新北跨河煙火即將登場淡水老街31日下午4時起交管、捷運分流- 股市爆料同學會",
+   "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYX2tyblR4OTNObUJUd2JJZE82M0VoTkhRUjFEMFFRMHR3WmZuWms5RGg2TkRJNkNUZVNRYk00UzRvTUpydFN3REdyeWRfSF9FeU5vSjBrNEM?oc=5",
+   "source": "CMoney",
+   "source_site": "https://www.cmoney.tw",
+   "published_at": "2026-12-28T13:07+08:00",
+   "query": "老街",
+   "url": "https://www.cmoney.tw/forum/article/192547136",
+   "resolved": true
+  },
+  {
+   "title": "北海道岩內町商店街大火 6棟建物陷火海已知4死1失聯",
+   "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyWlhEWW85cThLeGxDWDZQbGRmVEpVX0JfXy1veHM4N2k3cHlaZUxkdUQ2VmNmaHhLNnhXaFBiUjRNQk9SVVZtX1hhcjZkTnJoemJnR1dfaW5DWEVkcHE5ODR6V0ZGQUY5dm91OVZEbUx4QktCRktz?oc=5",
+   "source": "VOCO News",
+   "source_site": "https://news.vocofm.com",
+   "published_at": "2026-12-28T13:07+08:00",
+   "query": "商店街",
+   "url": "https://news.vocofm.com/%E4%BA%9E%E6%B4%B2%E6%96%B0%E8%81%9E/226453/",
+   "resolved": true
+  },
+  {
+   "title": "跨年衝大巨蛋商圈！王品青花驕、石二鍋延長營業 7大品牌一次看 | 美食旅遊 | 生活",
+   "google_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQMHRMTFpWNlVHQ3BuWjNja1h6TFFYOG5ZMDVRdkZsNE80enJPdmtLTkF6QlF0bWJHNDZmVERTOHFGWTBrS1B4S1hIaUw?oc=5",
+   "source": "NOWnews今日新聞",
+   "source_site": "https://www.nownews.com",
+   "published_at": "2026-12-28T12:48+08:00",
+   "query": "商圈",
+   "url": "https://www.nownews.com/news/6904215",
+   "resolved": true
+  },
+  {
+   "title": "新北跨河煙火即將登場淡水老街31日下午4時起交管、捷運分流| 大台北| 地方",
+   "google_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94dngtWFlVbUZ0bDJXMmZpQXVyaDFEVnJ6b2ZGMWRaQjRpZDBXMVNaUVZIdTUwM29qM2VYUjJUWDN4WExxRU9XbFp0WEtKdUdQSHp5d3o5SU05WEs0NkxrbktKc3JUeHdPbnJiVWdnWmplQQ?oc=5",
+   "source": "聯合新聞網",
+   "source_site": "https://udn.com",
+   "published_at": "2026-12-28T12:45+08:00",
+   "query": "老街",
+   "url": "https://udn.com/news/story/7323/9966092?from=udn-relatednews_ch2",
+   "resolved": true
+  },
+  {
+   "title": "新北跨河煙火移至金色水岸　31日下午淡水老街等路段交管",
+   "google_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vYUZlVU9Gay04VkZZZFdCNmtCdWtGN3BXSTdiX1I2NFFXTll6TENoSE9uS29wbDY3UVZ6ejZTNG5heEVudWtOeFlyOHhJY3R3bkt3SnpsbnBfSzZqX1ZaTnZwcXJSX2tz0gFuQVVfeXFMUE5iUVk2c3QzbDl5SERvemdGRWZKc09mWlhGakE5YUpQZ1ZvdEp3Zzc5aFg2OGpDQ2VDWmZtUFV6cE9FUFlEMGxVQWNQTndKU2MwWklraGNNY3ptM01kWU5kUXRuV3V0czhYc2FMcFE?oc=5",
+   "source": "自由時報",
+   "source_site": "https://news.ltn.com.tw",
+   "published_at": "2026-12-28T12:45+08:00",
+   "query": "老街",
+   "url": "https://news.ltn.com.tw/news/society/breakingnews/5685719",
+   "resolved": true
+  },
+  {
+   "title": "守護中平商圈行人安全 中壢警取締違規車輛",
+   "google_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOT09sZUpUUkRpb3dxR0FIQ3hyMlRuWVhQY2JPdkVMOTRfY2l0bEk5UU05OFp2UFRXQTByYlVUNHNFdzZ6NzBmNDFROTJtSHVvQ0FvTkFKOTlwN0wxbnFHcHR0aUIwZlFpam1laTloYUFYWUZHWHIya1VQSzBKcm5PczJSbmxybTlmekJJZU9vaHF5a3hXbDNDVVFfVm9DZDhmcUZZY0pfdHU3SVFtZmZTTXJXX095OVh5RHBRcW9fV0tuYlR0SERGUGE2N3drTHVOR3ExblY4cDRFN181RHdlWnNiVWZqMXlHaGQyMGtWVHhfTWlIeDFISnpyYXkxcDhsZklSVVlnbEFzLVJhcVdjUU9kTmJnSUowR000b3lDMEozMTFWVGFMSjR1eUZrR2hKakRLcTgtY24?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-28T12:25+08:00",
+   "query": "商圈",
+   "url": "https://tw.news.yahoo.com/%E5%AE%88%E8%AD%B7%E4%B8%AD%E5%B9%B3%E5%95%86%E5%9C%88%E8%A1%8C%E4%BA%BA%E5%AE%89%E5%85%A8-%E4%B8%AD%E5%A3%A2%E8%AD%A6%E5%8F%96%E7%B7%A0%E9%81%95%E8%A6%8F%E8%BB%8A%E8%BC%9B-035900612.html",
+   "resolved": true
+  },
   {
    "title": "中壢中平商圈交通亂象 警開罰近200件揪10輛白牌車",
    "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5VmgxMTN3bjJ3VjZLMWNmcDJNSmZIN1VWNXRtTVpTZngzSmtZWkVEUk80ckIwT3RwbVlseUxKZmpvNlVZbTV2aEtDS0I0cnFVRVo2R2p1cXNYelh4TmNlbkNGWnc0UkNvWXdyXzJR?oc=5",
@@ -58,12 +138,12 @@
   },
   {
    "title": "北海道商店街大火 | 燒毀6棟民房 釀4死1傷1失蹤",
-   "google_url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOdEt5ampIM2lSdHkyOUp5WU9PYmlOTmFoSDc2ZGxTd185WldocUlKZ1h1dmpDZFMyT3Q3dUc5am9FNWVNdDhiXzZkRXhmYlg5LUEyRGFWRFVsRGpjbXo3T3EzdFNFODhPNk0xSU5XMmJZLWRrOVJlSWgtYXh3TVJWbmJ5QnViTE8wOXhUNFhINjlpMThaeUxBNnRDLXZXaXVyNldhVWJvVGRhWnoyRGwyTllWVGM0WFlkVWVnTVNqZU5FbVVaa0VOWVV6VWx6blBfRVFxc1JEYnBpeEtKZ3IyS3EtWWl2d3ZySTJNdFRUSVMyWno3NGNXSl9kMllMRGhLVmZ3My0zMFRITVZwbkpQdWFZdTdITm1lVjluUkhpaDRwWVU4MlBwT0VBR2M0Y3VOT1daT1pnR0N2Y0xFVUNj?oc=5",
-   "source": "星島頭條",
-   "source_site": "https://www.stheadline.com",
-   "published_at": "2026-12-28T10:33+08:00",
+   "google_url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxONFZRNzZEdUVUeEh6bzJUNGd0UVV0aVR1NG0weC1SaEhmNzNtZEd1cldJb21RN0htYWJVR0JsT1NJdWN4VmdMSXlZd1FRRUh5OVgzVFR0YV9kd2MtNU90dUxXWlg3Q3pDNXZzRGF0OWhNeVpnSU5oX292U3d0YW1fMlRCMVcwNXlTTzNlU1pHX2NoMzhIVlpSaWlxaDFwdTRRbUhVeWoyd09zaWFFcGhuLU9Fa0llX0w5X3BKVk00aUg2NGVibTRMUXRRNlotQ3czLWdQTk5tRDBrSFBCTnQtaEpmUldkZHdoWVI4OVhEZXNFbnV4NVhzMTBaVjJVNnlBQzdEWXdlV21NcGxfWmNSWFdBWDBZRm9aRmsxOXBIeHBMblhNTk5lY3BoSFJOaVpRV1pSb3ZubGQ1dDZXR3BrNmZn0gGMAUFVX3lxTE96VUV0Tmt2dVFlOWhtVktFeFJ5Wk1iY0xlMmNlWV9ydHFCYUhhenNWUUs0Qm1GN3pHNEw5T29td1Fib0JsXy1DdFk2U2JxQWExQ0ZYVmYtYmZlMy1WWk9RUXFHMHNvVFVCZHFHQW5nMEhzdEJITm9tYlZYcUM5TWtXN2tnSkZ6ZERMcGpF?oc=5",
+   "source": "singtao.ca",
+   "source_site": "https://www.singtao.ca",
+   "published_at": "2026-12-28T10:44+08:00",
    "query": "商店街",
-   "url": "https://www.stheadline.com/realtime-world/3652559/%E5%8C%97%E6%B5%B7%E9%81%93%E5%95%86%E5%BA%97%E8%A1%97%E5%A4%A7%E7%81%AB-%E7%87%92%E6%AF%806%E6%A3%9F%E6%B0%91%E6%88%BF-%E9%87%804%E6%AD%BB1%E5%82%B71%E5%A4%B1%E8%B9%A4",
+   "url": "https://www.singtao.ca/7723610/2026-12-27/news-%E5%8C%97%E6%B5%B7%E9%81%93%E5%95%86%E5%BA%97%E8%A1%97%E5%A4%A7%E7%81%AB+%7C+%E7%87%92%E6%AF%806%E6%A3%9F%E6%B0%91%E6%88%BF+%E9%87%804%E6%AD%BB1%E5%82%B71%E5%A4%B1%E8%B9%A4/",
    "resolved": true
   },
   {
@@ -87,8 +167,18 @@
    "resolved": true
   },
   {
-   "title": "路線大翻轉！淡海線二期改採河岸方案 避開淡水老街串聯觀光景點",
-   "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFVlhkRXZPbkdKdDVUc0FzRVkwRVVSRTE4ZmZ5em1QQWhWNnRWcXJOVXRiNkRuSTZJM3ZUbXdqamZTU1k3QUlxRW1HdkFUOXlRN1d1Rnh3bUN2d0g1QzJzaTZ5RHdlQm9nN2h3?oc=5",
+   "title": "內地多地聖誕前突拆聖誕樹及取消慶祝活動原因超荒謬 打卡撲空超失望",
+   "google_url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNSmFzbmI4NVU0cjVocHIyVkhPaFc2bHBRZ2k1VThiMFhtaEtVMkRIU1N3QjFzRE9ZRlBYQ1JEMXRMbDVrSW9CZE56cV9ja3VQVjl3bmRmX1o3RGxLemJJcEJJWklNSFpUZTVjS1I5Y0NoZjNWa09jejhQVEVwVzVVQ00xaUlRVDY3LS1tcGN3ZHdkdGs4OW50TDVjcDA0OEJkU0lEYmxKdElyS05QTGZlZkNsYk5fVVlrOWhtcEFWTzhONUVEZUM4NXlvd2o2bW5JWHV4MHVjVXVySnZadWxLdXJORHhDY1Znb0NlcERfSXJxd1lYelgxcklKWmJpOU85cGtTVDBLcWlkN3BLcjlKOGlROFRYZGMxX2pXLWVyazN0OUVEV2hHSzdQcG1OSS1pb1RrQ2puS3dWU29ycmV0WlU3Q3J4ZFpsb3c?oc=5",
+   "source": "GOtrip.hk",
+   "source_site": "https://www.gotrip.hk",
+   "published_at": "2026-12-28T09:55+08:00",
+   "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
+   "url": "https://www.gotrip.hk/%E6%97%85%E9%81%8A%E8%A9%B1%E9%A1%8C/%E8%81%96%E8%AA%95%E6%A8%B9-%E6%8B%86%E8%81%96%E8%AA%95%E6%A8%B9-%E5%85%A7%E5%9C%B0-%E8%B7%A8%E5%B9%B4-%E5%80%92%E6%95%B8-%E8%81%96%E8%AA%95%E8%A3%9D%E7%BD%AE-1927199/",
+   "resolved": true
+  },
+  {
+   "title": "路線大翻轉！淡海線二期改採河岸方案　避開淡水老街串聯觀光景點",
+   "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFVlhkRXZPbkdKdDVUc0FzRVkwRVVSRTE4ZmZ5em1QQWhWNnRWcXJOVXRiNkRuSTZJM3ZUbXdqamZTU1k3QUlxRW1HdkFUOXlRN1d1Rnh3bUN2d0g1QzJzaTZ5RHdlQm9nN2h30gFwQVVfeXFMTVB6RjJGUzgwak1CTUdFOFpkZ2VDOVp2WHFQT3NINUJieE9XVE9mZVlDX3AtN3NoR3RYaHk1a1I5WGpBVGdtNU13RWZfRmVkYlJKdFFreVRTRDRVaXJ4X2J0SHUyYlVuQlNXa1hLMEJqSg?oc=5",
    "source": "好房網News",
    "source_site": "https://news.housefun.com.tw",
    "published_at": "2026-12-28T08:40+08:00",
@@ -108,22 +198,12 @@
   },
   {
    "title": "台中中友商圈拉麵店驚爆偷拍女客如廁 色店員一審判1年4月",
-   "google_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84WWg5WFF5MHdUMlhXQXlueFIyU0pPM1QyQnVJcG1rVGVEWEZEVlFYdFB0MF9sS2I0Y093WWxldGUzYU9OcFVReEJUWGlFcnF5OEhLelEtTHhCal9SeDRFYm5fQzJLNDJK0gFuQVVfeXFMTXU3SllHSFphcE0teWRpT3dfMWZWanJxa2FsZ2t0Y3I3SExiSktpVDk5T28xQlgzNlpRWGJIbW9FUE9XYTVPcFBFaDJoZlBuUUdlSENMQldnYnlqNkVwY2k4Vzh0NWVLRlBmM050V2c?oc=5",
-   "source": "自由時報",
-   "source_site": "https://news.ltn.com.tw",
+   "google_url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQQkRsNUh5U0p1ZnpfT2FETVJUTzVmMEtwcU1ia3pBMHB6YzdkTEVzN2JDS25nZ3NydzhvSVJQTnl5ZVR4YWNWUEx4OW1GME0zSjNMd0VWWFFub2I0c0lYcUo2eC0ycEZtdGRLbWRWVnVTcTE5RDh4cUhXSHJNM1lDTnBaS2JoX3QzcmlYN1lnZ200YXp1OF9FLXp0SkU4QTRXYnF0clJBMFNJSGZxZVdTRWNKcG5fTFpOWWxMSDRSQ3c5bmtwZGI2U0puSGl6Q0U5dzlkWFY1SGo2ZTAyTmdiNTNsM0gzaFBVQXE2THhXUXhvc1loRGtXeXRRck1uUDlPS3NJVTFBTDhaYnU5VjJyZjZXSEd3a2JUUjFCVDZ1N3JVNXFjY3FOUlZjemhQYTNpWDhJdVYxUDVGNmdrZlNTbkdqVnZqbVh2TlNObWNrTHZuTlZGb0lXdUNndEt2S0lVUF8tSVhZeGtoZ0ZKdVdXQTNVOWs1SnJ6?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
    "published_at": "2026-12-28T07:54+08:00",
    "query": "商圈",
-   "url": "https://news.ltn.com.tw/news/society/breakingnews/5685407",
-   "resolved": true
-  },
-  {
-   "title": "討論牆 | 中山商圈驚見「撞人族」！怪男沿路繞圈「專撞女子肩膀」畫面瘋傳 警方回應了",
-   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zcXBDaHJfUVg2UGNVZUdyMUpmaFBkeExkVTIxWGFQaEZxNC1rRDhBVlhucmMwVTYxTTJqclVOQmdrLThIbVNSeTJ1UXJ3M0ItZkxvWGdfcFJ3U0RwNmh3c1Uycno?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-28T05:36+08:00",
-   "query": "商圈",
-   "url": "https://today.line.me/tw/v3/posts/list/article/kE1rKNw",
+   "url": "https://tw.news.yahoo.com/%E5%8F%B0%E4%B8%AD%E4%B8%AD%E5%8F%8B%E5%95%86%E5%9C%88%E6%8B%89%E9%BA%B5%E5%BA%97%E9%A9%9A%E7%88%86%E5%81%B7%E6%8B%8D%E5%A5%B3%E5%AE%A2%E5%A6%82%E5%BB%81-%E8%89%B2%E5%BA%97%E5%93%A1-%E5%AF%A9%E5%88%A41%E5%B9%B44%E6%9C%88-235458190.html",
    "resolved": true
   },
   {
@@ -164,16 +244,6 @@
    "published_at": "2026-12-27T18:50+08:00",
    "query": "商圈",
    "url": "https://news.cts.com.tw/cts/general/202612/202612273116416.html",
-   "resolved": true
-  },
-  {
-   "title": "北海道岩內町商店街大火 6棟建物陷火海已知4死1失聯",
-   "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4ZldQNFZLZFZGZHlMdV9GLXB2a0tUX2p6eS1XWTE0TWVhTDBhNmNKc3lFdFNqNXdEWVJuQUp0amMybnBCY2Exa05hT0V3WE92bGxOX0NjMHV5V0pOWXdycWkxUmhKcG1ybGktNVRKOFFvbnVEdFNN?oc=5",
-   "source": "VOCO News",
-   "source_site": "https://news.vocofm.com",
-   "published_at": "2026-12-27T18:43+08:00",
-   "query": "商店街",
-   "url": "https://news.vocofm.com/%E5%9C%8B%E9%9A%9B%E6%96%B0%E8%81%9E/226453/",
    "resolved": true
   },
   {
@@ -264,56 +334,6 @@
    "published_at": "2026-12-26T16:26+08:00",
    "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
    "url": "https://metrohk.com.hk/%E4%B8%AD%E5%9C%8B/%E5%85%A7%E5%9C%B0%E5%A4%9A%E5%B8%82%E5%8F%96%E6%B6%88%E8%B7%A8%E5%B9%B4%E6%B4%BB%E5%8B%95%E9%98%B2%E8%81%9A%E9%9B%86-61e90d",
-   "resolved": true
-  },
-  {
-   "title": "四重溪溫泉村設計展登場重現老街與生活記憶- 股市爆料同學會",
-   "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PRkVtZ0JuRDYyeE40Tm0xenk3RnAxNjB2N2x5N2VYQktXeTZKc1RkMXlkTTRiZjFQcHJpMmt6S0ItMmdzUVFiYkxJLXZEcEtWNnA4cHFJM20?oc=5",
-   "source": "CMoney",
-   "source_site": "https://www.cmoney.tw",
-   "published_at": "2026-12-26T13:19+08:00",
-   "query": "老街",
-   "url": "https://www.cmoney.tw/forum/article/192496673",
-   "resolved": true
-  },
-  {
-   "title": "四重溪溫泉村設計展登場 重現老街與生活記憶",
-   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TV0dSbTdKU3VpVkFpV1BoWFRETFEyZVRQTTVtQy04alpIVzVPQUoxTzhsYjVBSlp1OTNRV29Ram52OFhsWUpoSmE5MWNSZ2Vsa1ZRUGd5YWZyRVZvMTlmYWo3T3rSAWpBVV95cUxNUW5pNW1OeXA1VHlsakExczUwM0ROaEtwR0lpZkRaeVFuMkZOX180VG9GcDFyY1hnNC1lVXBWRl9OSFh6WWhtMHBPOFRGOXhiVkNKcFNGSmFyeERzYko0VGVmdm4tQUFSZ2VB?oc=5",
-   "source": "自由時報",
-   "source_site": "https://news.ltn.com.tw",
-   "published_at": "2026-12-26T13:07+08:00",
-   "query": "老街",
-   "url": "https://news.ltn.com.tw/news/life/breakingnews/5684330",
-   "resolved": true
-  },
-  {
-   "title": "平安夜逢甲商圈撞倒3機車落跑21歲賓士女稱沒發現- 股市爆料同學會",
-   "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SWGFIYk9nMHhtOE9ZWmpmRzR2WHpWbDFLWFRzS3dVdnNDeXhNbEx6aUhuSGhFZ3VKNFNNQjIyUWpPSWt1LUNMT01fVnhsM3M4SDd4b00xMVk?oc=5",
-   "source": "CMoney",
-   "source_site": "https://www.cmoney.tw",
-   "published_at": "2026-12-26T12:49+08:00",
-   "query": "商圈",
-   "url": "https://www.cmoney.tw/forum/article/192496507",
-   "resolved": true
-  },
-  {
-   "title": "平安夜逢甲商圈撞倒3機車落跑 21歲賓士女稱沒發現",
-   "google_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YNlVwMkQ2dGQ3SGdKenBNQnVZUjhfaXBSWFI0ZzF6YU5rTlJ1MXJPSy1LYUdHX0JaS2U3b2hxTVBBYkF6SS00d0h3eTZDaVBZeG1aTERNVFBxbTlNWnd2d0RWQXRGdnFkV3fSAW9BVV95cUxOU2oyLWxaS1U2TDlMT2ZQeHVRem16aWVkclM1bkkwSjJQTURiRXdMY2N1bkNVVEpLYmlvQVRKcWVwY2plb0paTU9ETGozVzhUbE9yczh4a3JFU3JnclhTSXVfMDEtMHdQOG52bWFPYUU?oc=5",
-   "source": "自由時報",
-   "source_site": "https://news.ltn.com.tw",
-   "published_at": "2026-12-26T12:41+08:00",
-   "query": "商圈",
-   "url": "https://news.ltn.com.tw/news/Taichung/breakingnews/5684315",
-   "resolved": true
-  },
-  {
-   "title": "踩踏陰影 陸多地取消耶誕跨年活動",
-   "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2MnlkNHZnUzVZY3RnUDdMaDM1Ym5WQ1MyQmVyWmNPX1VfN2s0TnFQOFB0cUlJQ25QR0FaZTBRNDlzamk3c28tc1JxTHFSaUU?oc=5",
-   "source": "翻爆",
-   "source_site": "https://turnnewsapp.com",
-   "published_at": "2026-12-26T12:40+08:00",
-   "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
-   "url": "https://turnnewsapp.com/wd/426771.html",
    "resolved": true
   }
  ]
