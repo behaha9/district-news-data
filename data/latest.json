@@ -1,65 +1,14 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T16:50:25+08:00",
+ "generated_at": "2026-12-28T20:51:58+08:00",
  "items": [
-  {
-   "id": "20261228-dome-wowprime",
-   "title": "王品集團大巨蛋商圈7大品牌跨年延長營業，搶攻節奏派對夜人潮",
-   "summary": "王品集團集結大巨蛋商圈7個品牌迎接跨年，青花驕、石二鍋延長營業時間，部分品牌推出優惠與聯名。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-28T12:48:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "NOWnews今日新聞",
-     "url": "https://www.nownews.com/news/6904215",
-     "published_at": "2026-12-28T12:48:00+08:00"
-    }
-   ],
-   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1798432884836-7398d5e3a5cd42b2b47725800929f836-1200x900.webp?unShow=false"
-  },
-  {
-   "id": "20261228-tamsui-fireworks",
-   "title": "新北跨年煙火移至淡水金色水岸，31日下午起淡水老街等路段交通管制",
-   "summary": "新北跨河煙火31日晚間在淡水金色水岸廣場施放，下午4時起淡水老街等路段交管，並建議搭乘捷運分流。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-28T12:45:00+08:00",
-   "cities": [
-    "新北市"
-   ],
-   "districts": [
-    {
-     "name": "淡水老街商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "淡水老街商圈為115年補助名單，跨年活動交管可能影響周邊人潮與店家營業，可留意。",
-   "sources": [
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7323/9966092",
-     "published_at": "2026-12-28T12:45:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/news/aloc/202612280081.aspx",
-     "published_at": "2026-12-28T12:36:00+08:00"
-    }
-   ],
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/28/35651383.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600"
-  },
   {
    "id": "20261228-zhongping-traffic",
    "title": "中壢警分局12月加強取締中平商圈徒步區違規，累計近200件並查獲10件白牌車",
    "summary": "中壢分局針對中平商圈假日徒步區違規駛入與停放加強取締，另查獲10件白牌車違規載客，函請交通局裁罰。",
    "category": "營運與政策",
    "alert": null,
-   "published_at": "2026-12-28T12:01:00+08:00",
+   "published_at": "2026-12-28T20:35:00+08:00",
    "cities": [
     "桃園市"
    ],
@@ -71,6 +20,11 @@
    ],
    "admin_note": "中平商圈為115年補助名單，假日徒步區交通秩序整頓，可留意商圈人潮與周邊交通管理。",
    "sources": [
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/life/breakingnews/5686251",
+     "published_at": "2026-12-28T20:35:00+08:00"
+    },
     {
      "outlet": "中時新聞網",
      "url": "https://www.chinatimes.com/realtimenews/20261228002209-260402",
@@ -92,7 +46,129 @@
      "published_at": "2026-12-28T00:00:00+08:00"
     }
    ],
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-28/1600/20261228002210.png"
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/28/5686251_2_1.jpg"
+  },
+  {
+   "id": "20261228-htc-vivee-zhongshan",
+   "title": "宏達電VIVEE麻吉快閃店12/31進駐中山商圈，跨年限定推加購優惠",
+   "summary": "宏達電宣布12月31日在台北中山商圈誠品生活南西1樓騎樓快閃區開設VIVEE麻吉快閃店，並推出跨年限定活動。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-28T19:57:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "中山商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "中山商圈為115年補助名單，跨年快閃店進駐可留意商圈人潮與消費帶動。",
+   "sources": [
+    {
+     "outlet": "樂聯網",
+     "url": "https://leho.com.tw/archives/464568",
+     "published_at": "2026-12-28T19:57:00+08:00"
+    },
+    {
+     "outlet": "自由時報",
+     "url": "https://ec.ltn.com.tw/article/breakingnews/5686182",
+     "published_at": "2026-12-28T19:13:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/htc-vivee%E9%BA%BB%E5%90%89%E5%BF%AB%E9%96%83%E5%BA%97-%E6%8F%92%E6%97%97%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88-%E8%B7%A8%E5%B9%B4%E9%99%90%E5%AE%9A1%E5%85%83%E5%8A%A0%E8%B3%BC%E6%96%B0%E8%A1%A3-102200048.html",
+     "published_at": "2026-12-28T18:22:00+08:00"
+    }
+   ],
+   "image": "https://leho.com.tw/wp-content/uploads/2024/05/51321666_1130212570489228_3047363104208846848_n-150x150.jpg"
+  },
+  {
+   "id": "20261228-qingpu-xmas",
+   "title": "桃園青埔聖誕活動串聯商圈與社區，跨多個場域舉辦",
+   "summary": "報導指2026青埔聖誕跳脫單一場地，首度大規模串聯多處商業場域與社區舉辦。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-28T19:52:00+08:00",
+   "cities": [
+    "桃園市"
+   ],
+   "districts": [
+    {
+     "name": "青埔商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "台灣好新聞",
+     "url": "https://www.taiwanhot.net/news/1158346/%E9%9D%92%E5%9F%94%E8%81%96%E8%AA%95%E5%A4%9A%E9%BB%9E%E4%B8%B2%E8%81%AF+%E5%95%86%E5%9C%88%E8%88%87%E7%A4%BE%E5%8D%80%E6%94%9C%E6%89%8B%E6%89%93%E9%80%A0%E5%9F%8E%E5%B8%82%E8%81%96%E8%AA%95%E7%9B%9B%E6%9C%83",
+     "published_at": "2026-12-28T19:52:00+08:00"
+    }
+   ],
+   "image": "https://www.taiwanhot.net/cache/1326451/lgnw/medias-20261228-6b323f61f3192.jpeg"
+  },
+  {
+   "id": "20261228-tamsui-fireworks",
+   "title": "新北跨年煙火移至淡水金色水岸，31日下午起淡水老街等路段交通管制",
+   "summary": "新北跨河煙火31日晚間在淡水金色水岸廣場施放，下午4時起淡水老街等路段交管，並建議搭乘捷運分流。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-28T13:07:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "淡水老街商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "淡水老街商圈為115年補助名單，跨年活動交管可能影響周邊人潮與店家營業，可留意。",
+   "sources": [
+    {
+     "outlet": "股市爆料同學會",
+     "url": "https://www.cmoney.tw/forum/article/192547136",
+     "published_at": "2026-12-28T13:07:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7323/9966092",
+     "published_at": "2026-12-28T12:45:00+08:00"
+    },
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/5685719",
+     "published_at": "2026-12-28T12:45:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/aloc/202612280081.aspx",
+     "published_at": "2026-12-28T12:36:00+08:00"
+    }
+   ],
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/28/35651384.jpg&M=1&s=Y&x=0&y=0&sw=1200&sh=1200&sl=W&fw=800&exp=3600&w=800"
+  },
+  {
+   "id": "20261228-dome-wowprime",
+   "title": "王品集團大巨蛋商圈7大品牌跨年延長營業，搶攻節奏派對夜人潮",
+   "summary": "王品集團集結大巨蛋商圈7個品牌迎接跨年，青花驕、石二鍋延長營業時間，部分品牌推出優惠與聯名。",
+   "category": "開店與消費",
+   "alert": null,
+   "published_at": "2026-12-28T12:48:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [],
+   "sources": [
+    {
+     "outlet": "NOWnews今日新聞",
+     "url": "https://www.nownews.com/news/6904215",
+     "published_at": "2026-12-28T12:48:00+08:00"
+    }
+   ],
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1798432884836-7398d5e3a5cd42b2b47725800929f836-1200x900.webp?unShow=false"
   },
   {
    "id": "20261228-tamsui-agei",
@@ -585,7 +661,7 @@
      "published_at": "2026-12-24T13:49:00+08:00"
     }
    ],
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2024/11/23011305/%E4%B8%AD%E8%8F%AF%E6%96%B0%E8%81%9E%E9%9B%B2%E5%88%8A%E9%A0%AD-600x264-1.png"
+   "image": "https://www.ntpc.gov.tw/uploaddowndoc?file=news/202612241349411.jpg&filedisplay=687409_0.jpg&flag=pic"
   },
   {
    "id": "20261224-sunmoonlake-xmas-traffic",
@@ -1829,7 +1905,7 @@
      "published_at": "2026-12-19T13:20:00+08:00"
     }
    ],
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/19/5677865_1_1.jpg"
+   "image": "https://news-data.pts.org.tw/media/305405/conversions/aQCex1B1PhkD0iKH9MTIgajhOQisaHcEIAAzamCu-og_jpg.jpg"
   },
   {
    "id": "20261218-east-district-sheep-night",
@@ -3263,147 +3339,6 @@
      "published_at": "2026-12-15T00:00:00+08:00"
     }
    ]
-  },
-  {
-   "id": "20261214-pingtung-sandi-mall",
-   "title": "屏東三地新天地百貨尚未開幕招牌先拆，站前商圈復甦報導指仍需等待",
-   "summary": "報導指屏東三地集團斥資14億元的百貨擬將3樓以上改為飯店，站前商圈復甦恐還得再等等。",
-   "category": "商圈動向",
-   "published_at": "2026-12-14T19:00:00+08:00",
-   "cities": [
-    "屏東縣"
-   ],
-   "districts": [
-    {
-     "name": "站前商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "地產天下 - 自由電子報",
-     "url": "https://estate.ltn.com.tw/article/29657",
-     "published_at": "2026-12-14T19:00:00+08:00"
-    }
-   ],
-   "alert": null,
-   "image": "https://img.ltn.com.tw/Upload/house/page/2026/12/14/261214-29657-55-jv6Nj.jpg"
-  },
-  {
-   "id": "20261214-chongde-fire-remains",
-   "title": "台中崇德商圈9店遭火燒317天，殘破鐵皮仍未拆除",
-   "summary": "報導指台中北屯崇德商圈年初大火燒毀9間店面，現場鐵皮仍未拆除、清運期限10月已到，市府將持續追蹤清理進度。",
-   "category": "商圈動向",
-   "published_at": "2026-12-14T18:36:00+08:00",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    {
-     "name": "崇德商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "東森新聞",
-     "url": "https://news.ebc.net.tw/news/living/585549",
-     "published_at": "2026-12-14T18:36:00+08:00"
-    },
-    {
-     "outlet": "LINE TODAY",
-     "url": "https://today.line.me/tw/v3/article/DRqvJOo",
-     "published_at": "2026-12-14T18:36:00+08:00"
-    },
-    {
-     "outlet": "東森新聞（MSN）",
-     "url": "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E5%8F%B0%E4%B8%AD%E5%B4%87%E5%BE%B7%E5%95%86%E5%9C%889%E5%BA%97%E9%81%AD%E7%A5%9D%E8%9E%8D317%E5%A4%A9-%E9%90%B5%E7%9A%AE%E4%BB%8D%E6%9C%AA%E6%8B%86%E9%99%A4-newsebc/vi-AA2jwSuP",
-     "published_at": "2026-12-14T00:00:00+08:00"
-    }
-   ],
-   "alert": null,
-   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/14/1797272383_19705.jpg"
-  },
-  {
-   "id": "20261214-huayin-xmas",
-   "title": "台北華陰街北車商圈店家耶誕商品上架，街頭擺出應景充氣裝置",
-   "summary": "耶誕節將至，台北市華陰街北車商圈店家開始販售應景商品，並以耶誕老公公造型充氣裝置布置街頭，民眾到店選購。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-14T17:14:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "華陰街商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "華陰街商圈為115年補助名單，節慶氛圍報導可作為商圈營運與活動成效的參考。",
-   "sources": [
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%8F%AF%E9%99%B0%E5%95%86%E5%9C%88%E5%85%85%E6%BB%BF%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-2-%E5%9C%96-091401510.html",
-     "published_at": "2026-12-14T17:14:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%8F%AF%E9%99%B0%E5%95%86%E5%9C%88%E5%85%85%E6%BB%BF%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-3-%E5%9C%96-091403797.html",
-     "published_at": "2026-12-14T17:14:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E8%8F%AF%E9%99%B0%E5%95%86%E5%9C%88%E5%85%85%E6%BB%BF%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-1-%E5%9C%96-091359011.html",
-     "published_at": "2026-12-14T17:13:00+08:00"
-    }
-   ],
-   "image": "https://media.zenfs.com/zh-tw/cna.com.tw/b2787fcde0d472e1e1a034dd53fa83a0.jpg_up.jpg"
-  },
-  {
-   "id": "20261214-yanshui-moon-museum",
-   "title": "鹽水老街「月之美術館」12/18登場，6件新作與13件常設作品於巷弄展出",
-   "summary": "報導指台南鹽水老街年度藝術活動「月之美術館」12月18日起展出，今年有6件新作品與13件常設作品。",
-   "category": "活動與街區",
-   "published_at": "2026-12-14T17:11:00+08:00",
-   "cities": [
-    "台南市"
-   ],
-   "districts": [
-    {
-     "name": "鹽水老街",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "ETtoday旅遊雲",
-     "url": "https://travel.ettoday.net/article/3288616.htm",
-     "published_at": "2026-12-14T17:11:00+08:00"
-    }
-   ],
-   "alert": null,
-   "image": "https://cdn2.ettoday.net/images/9058/e9058460.jpg"
-  },
-  {
-   "id": "20261214-tycg-subsidy-116",
-   "title": "桃園市經發局公告受理116年度振興商圈商機補助申請",
-   "summary": "桃園市政府經濟發展局公告，開始受理116年度「桃園市振興商圈商機補助」申請。",
-   "category": "營運與政策",
-   "published_at": "2026-12-14T17:00:00+08:00",
-   "cities": [
-    "桃園市"
-   ],
-   "sources": [
-    {
-     "outlet": "桃園市政府經濟發展局",
-     "url": "https://edb.tycg.gov.tw/News_Content.aspx?n=3749&s=2045430",
-     "published_at": "2026-12-14T17:00:00+08:00"
-    }
-   ],
-   "alert": null,
-   "districts": [],
-   "image": "https://edb.tycg.gov.tw/images/egov.png"
   }
  ],
  "discussions": []
