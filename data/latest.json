@@ -1,7 +1,43 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T07:18:41+08:00",
+ "generated_at": "2026-12-28T12:18:18+08:00",
  "items": [
+  {
+   "id": "20261228-zhongping-traffic",
+   "title": "中壢警分局12月加強取締中平商圈徒步區違規，累計近200件並查獲10件白牌車",
+   "summary": "中壢分局針對中平商圈假日徒步區違規駛入與停放加強取締，另查獲10件白牌車違規載客，函請交通局裁罰。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2026-12-28T12:01:00+08:00",
+   "cities": [
+    "桃園市"
+   ],
+   "districts": [
+    {
+     "name": "中平商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "中平商圈為115年補助名單，假日徒步區交通秩序整頓，可留意商圈人潮與周邊交通管理。",
+   "sources": [
+    {
+     "outlet": "中時新聞網",
+     "url": "https://www.chinatimes.com/realtimenews/20261228002209-260402",
+     "published_at": "2026-12-28T12:01:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7320/9965612",
+     "published_at": "2026-12-28T10:00:00+08:00"
+    },
+    {
+     "outlet": "newsdaily",
+     "url": "https://newsdaily.tw/news/qclqiu5ufxb",
+     "published_at": "2026-12-28T09:23:00+08:00"
+    }
+   ],
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-28/1600/20261228002210.png"
+  },
   {
    "id": "20261227-taipei-smoking-booth",
    "title": "台北戶外負壓吸菸區遭拍到清潔員以湯勺撈菸蒂，畫面在網路流傳",
@@ -1657,7 +1693,7 @@
      "published_at": "2026-12-19T13:59:00+08:00"
     }
    ],
-   "image": "https://ssno1.net/images/newsimg/small/20261219185320.jpg"
+   "image": "https://media.zenfs.com/ko/newstaiwandigi_com_938/6ad96e444e75dec74e9b17109a9e8cd8.jpg_up.jpg"
   },
   {
    "id": "20261218-yanshui-manyuemei",
@@ -1784,7 +1820,7 @@
      "published_at": "2026-12-18T00:00:00+08:00"
     }
    ],
-   "image": "https://img.talknews.app/2026/12/taipei-90997798F3F30C61-1.jpg"
+   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/19121802/taipei-cover-261219041759378.jpeg"
   },
   {
    "id": "20261219-chifeng-rent",
@@ -3359,61 +3395,6 @@
    ],
    "image": "https://images.storm.mg/cloud/4a25117b0251c49e04768d1145e41ca591cce862.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2228365%2FdFjbA4dbI16Vxg43ievRFLH0avrEFTsaLm111902.jpeg&g=sm&h=900&resize=fill&w=1600&format=jpg",
    "admin_note": "中山商圈為115年補助名單，報導為網友觀感，可留意商圈人潮與環境改善成效。"
-  },
-  {
-   "id": "20261211-kamakura-zhongshan",
-   "title": "鎌倉襯衫台北專門店於中山商圈開幕，推限定款與訂製活動",
-   "summary": "日本襯衫品牌Maker's Shirt Kamakura在台北中山商圈開設台北專門店，開幕期間推出台北限定襯衫與襯衫、西服訂製活動。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-14T10:00:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "中山商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "經濟日報",
-     "url": "https://money.udn.com/money/story/5637/9934995",
-     "published_at": "2026-12-14T10:00:00+08:00"
-    },
-    {
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/article/11190547",
-     "published_at": "2026-12-14T09:47:00+08:00"
-    },
-    {
-     "outlet": "壹蘋新聞網",
-     "url": "https://news.nextapple.com/entertainment/20261213/23A116643CC173C00EA2873F2D76BDEE",
-     "published_at": "2026-12-13T16:05:00+08:00"
-    },
-    {
-     "outlet": "商業新聞",
-     "url": "https://www.businessnews.com.tw/43500",
-     "published_at": "2026-12-13T00:00:00+08:00"
-    },
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/newspapers/20261212000631-260113",
-     "published_at": "2026-12-12T04:10:00+08:00"
-    },
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/realtimenews/20261212000631-263302",
-     "published_at": "2026-12-12T04:10:00+08:00"
-    },
-    {
-     "outlet": "信傳媒",
-     "url": "https://www.cmmedia.com.tw/home/articles/64402",
-     "published_at": "2026-12-11T17:14:00+08:00"
-    }
-   ],
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35604254.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=1707&sl=W&fw=1050&exp=3600"
   }
  ],
  "discussions": []
