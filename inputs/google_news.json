@@ -1,22 +1,41 @@
 {
- "fetched_at": "2026-12-29T01:58:09+08:00",
+ "fetched_at": "2026-12-29T07:17:23+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 154,
+  "raw": 153,
   "kept": 51,
   "resolved": 51,
-  "items": 48,
+  "items": 49,
   "resolve_this_run": {
-   "online": 8
+   "online": 2
   },
   "dropped_old": [
    "一中商圈被米粉擠爆！小米之家台中店開幕　明星商品一折（原文日期 2017-11-18）",
-   "烏來好慘！台九甲線道路斷溪水溢堤老街淹| 生活（原文日期 2016-09-27）",
-   "高雄三多商圈沒落　店家爆出走潮！他精闢分析主因（原文日期 2018-07-08）"
+   "烏來好慘！台九甲線道路斷溪水溢堤老街淹| 生活（原文日期 2016-09-27）"
   ]
  },
  "items": [
+  {
+   "title": "桃園 中平商圈交通亂 警開罰近200件",
+   "google_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YamdZVjhsMkl4TzNpZ0R5MllsMVBkV05McjRVbUlKSmpTc3FMSlpMQktUMHFLYzBJekl0QjA0T3Boc2dzVFFkSjhqQkJmdnRpTGl0QWVUYXVURDZZcGxwQVhQODZuR0JLZkgw?oc=5",
+   "source": "中時新聞網",
+   "source_site": "https://www.chinatimes.com",
+   "published_at": "2026-12-29T04:10+08:00",
+   "query": "商圈",
+   "url": "https://www.chinatimes.com/newspapers/20261229000625-260107",
+   "resolved": true
+  },
+  {
+   "title": "【班級活動】十分瀑布、十分老街 feat. 水溝蓋跑法｜七年級班遊",
+   "google_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2QUUzMk1mSGdEeksyTzVWeEhEZVBmdGdHczFxVkNDYldCRmo4QVNqeWdpMDZwS1dkQlMwT2Zlc2U1RnJySjF0TE13UTRHUGU5OVlfUzRSQXpBZjloLWF5YkpTdEpXUnIxLUNMc0laOG9FQzIxNHdSN9IBeEFVX3lxTFB2QUUzMk1mSGdEeksyTzVWeEhEZVBmdGdHczFxVkNDYldCRmo4QVNqeWdpMDZwS1dkQlMwT2Zlc2U1RnJySjF0TE13UTRHUGU5OVlfUzRSQXpBZjloLWF5YkpTdEpXUnIxLUNMc0laOG9FQzIxNHdSNw?oc=5",
+   "source": "vocus.cc",
+   "source_site": "https://vocus.cc",
+   "published_at": "2026-12-29T03:02+08:00",
+   "query": "老街",
+   "url": "https://vocus.cc/article/amp/6b31e36cfd89780001483f4f?amp_next_page=1",
+   "resolved": true
+  },
   {
    "title": "HTC VIVEE 麻吉快閃店進駐台北中山商圈 打卡抽獎再享四重限定好康",
    "google_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdTFyUlVUM2FUQ0pxVXZkOXVwSEJPM0p3UngwdFp6QlB4U2pQR0FVMk9wb0lxb2ltYWRGUUsxd0ZiMFF5cS05RnpLcGZYcC1rcl83R0JpY0tpUVYtTHlIcHEtbWFDUUNpaXVoTGFXdE5wV0k3S3REY2dGNHR3UW16cm1oMF94dHM?oc=5",
@@ -128,7 +147,7 @@
    "resolved": true
   },
   {
-   "title": "淡水老味道搬進老街！文化阿給重新開店 油豆腐包冬粉搭魚丸湯延續經典",
+   "title": "淡水老味道搬進老街！文化阿給重新開店油豆腐包冬粉搭魚丸湯延續經典- 生活新聞",
    "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU0c3Y3NVYXl3emNmQWNidVlNSjE0VHpNZHJxQUZwbGRpMVRLSXlxRFZHMmJlazBydkJmTmdRWUF3bWp2ekIxRDl6SGtPS3ZCd1ZScGFReGJmV09ZU1lSX1BXYnJZMzJ5R1VrRkh6VzA5NURKaTVRMkdKTWhURU1Dblp3UDRhT0xp?oc=5",
    "source": "PChome Online 新聞",
    "source_site": "https://news.pchome.com.tw",
@@ -485,16 +504,6 @@
    "published_at": "2026-12-27T11:37+08:00",
    "query": "商店街",
    "url": "https://news.ttv.com.tw/news/11512270001100W",
-   "resolved": true
-  },
-  {
-   "title": "2027元旦苗栗一日遊推薦！舊山線鐵道自行車A、C路線攻略 串聯勝興老街、龍騰斷橋",
-   "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qWWF5SlpwTWhxZkpOVlBpUGVjN1Y1czdhT2ppZzVrNDVFNU5veTdyV0pTN1EtX2hvVlNGOWtCclctS2psRlRrczhvNWpsdw?oc=5",
-   "source": "newsdaily.tw",
-   "source_site": "https://newsdaily.tw",
-   "published_at": "2026-12-27T06:27+08:00",
-   "query": "老街",
-   "url": "https://newsdaily.tw/news/z8987vj31cp",
    "resolved": true
   }
  ]
