@@ -1,18 +1,100 @@
 {
- "fetched_at": "2026-12-28T20:50:20+08:00",
- "generated_at": "2026-12-28T20:50:19+08:00",
+ "fetched_at": "2026-12-29T01:58:05+08:00",
+ "generated_at": "2026-12-29T01:58:04+08:00",
  "window": "7d",
- "event_count": 90,
- "article_count": 146,
+ "event_count": 84,
+ "article_count": 127,
  "items": [
+  {
+   "url": "https://news.ltn.com.tw/news/life/breakingnews/5686251",
+   "title": "白牌車違規喊價載客!中壢中平商圈查獲10輛、最重罰2500萬",
+   "source": "自由時報",
+   "published_at": "2026-12-28T20:35:00+08:00",
+   "event_key": "art:7957ff25baa2301234c95489e0b9b2009a5e84a2a527438ac4f8a939a3f1fa47",
+   "primary": true
+  },
+  {
+   "url": "https://www.taiwanhot.net/news/1158346/%E9%9D%92%E5%9F%94%E8%81%96%E8%AA%95%E5%A4%9A%E9%BB%9E%E4%B8%B2%E8%81%AF+%E5%95%86%E5%9C%88%E8%88%87%E7%A4%BE%E5%8D%80%E6%94%9C%E6%89%8B%E6%89%93%E9%80%A0%E5%9F%8E%E5%B8%82%E8%81%96%E8%AA%95%E7%9B%9B%E6%9C%83",
+   "title": "青埔聖誕多點串聯 商圈與社區攜手打造城市聖誕盛會",
+   "source": "台灣好新聞",
+   "published_at": "2026-12-28T19:52:00+08:00",
+   "event_key": "art:64fce5257e3c2b4c3ef102f2818cafc4de44d5c6d66023294c470961f5d0d650",
+   "primary": true
+  },
   {
    "url": "https://ec.ltn.com.tw/article/breakingnews/5686182",
    "title": "跨年衝中山商圈 宏達電HTC「VIVEE 麻吉快閃店」12/31登場",
-   "source": "自由時報・財經",
-   "published_at": "2026-12-28T19:13:50+08:00",
+   "source": "自由財經",
+   "published_at": "2026-12-28T19:13:00+08:00",
    "event_key": "art:45465b23f62013d53aab1343d362904c98e32056cc9ed6fef948de46f7ee2655",
+   "primary": true
+  },
+  {
+   "url": "https://tw.news.yahoo.com/htc-vivee%E9%BA%BB%E5%90%89%E5%BF%AB%E9%96%83%E5%BA%97-%E6%8F%92%E6%97%97%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88-%E8%B7%A8%E5%B9%B4%E9%99%90%E5%AE%9A1%E5%85%83%E5%8A%A0%E8%B3%BC%E6%96%B0%E8%A1%A3-102200048.html",
+   "title": "HTC「VIVEE麻吉快閃店」插旗中山商圈 跨年限定1元加購新衣",
+   "source": "Yahoo新聞",
+   "published_at": "2026-12-28T18:22:00+08:00",
+   "event_key": "art:8815e182c3870a3185fcd189d31ba5ad628a5749d2afc812542af5737d3fed45",
+   "primary": true
+  },
+  {
+   "url": "https://city.gvm.com.tw/article/140284",
+   "title": "2027全台年貨大街懶人包!台北迪化街、台南新化老街、左營眷村春節市集時間總整理",
+   "source": "城市學",
+   "published_at": "2026-12-28T18:20:00+08:00",
+   "event_key": "art:faff5277bc5bd8cb72f21ffbf999d277b69550d7885f2eaa01b02bc282fe1bbf",
    "primary": true,
-   "summary": "宏達電(HTC)隨身 AI 夥伴 VIVEE 12 月 3 日在台正式開賣,宏達電HTC今(28)日宣布,將於 12 月 31 日推出「VIVEE 麻吉快閃店」,正式進駐......"
+   "cities": [
+    "台北市",
+    "台南市"
+   ],
+   "districts": [
+    "台北大橋頭延三商圈",
+    "永樂商圈",
+    "迪化街商圈"
+   ]
+  },
+  {
+   "url": "https://www.storm.mg/article/11195263",
+   "title": "杭州湖濱商圈轎車衝撞斑馬線行人!至少8人搶救中、2人傷勢較重,25歲駕駛遭警方控制| 中央社 | 新聞",
+   "source": "風傳媒",
+   "published_at": "2026-12-28T18:05:00+08:00",
+   "event_key": "art:cd2d9f8d779e3ab758d21d7095ba3531041d27197d3201d1b17566f2ad67d435",
+   "primary": true
+  },
+  {
+   "url": "https://news.ltn.com.tw/news/society/breakingnews/5686023",
+   "title": "杭州商圈轎車衝撞過馬路行人 8人搶救中",
+   "source": "自由時報",
+   "published_at": "2026-12-28T17:06:00+08:00",
+   "event_key": "art:1e6a71bc676ee2686e880e318c015e6d5bf042c2708a5d8a6d21968a543a91f8",
+   "primary": true
+  },
+  {
+   "url": "https://www.rti.org.tw/news?uid=3&pid=1060074",
+   "title": "杭州商圈轎車衝撞行人 多人倒地送醫",
+   "source": "Rti 中央廣播電臺",
+   "published_at": "2026-12-28T16:08:00+08:00",
+   "event_key": "art:43e75095aa9e1bcbf3d8b884e7a1f9cbcde1981d82e72291eff1b29b4676c0bc",
+   "primary": true
+  },
+  {
+   "url": "https://news.ltn.com.tw/news/society/breakingnews/5685906",
+   "title": "杭州商圈轎車衝撞行人 多人倒地送醫傷亡不明",
+   "source": "自由時報",
+   "published_at": "2026-12-28T15:45:00+08:00",
+   "event_key": "art:43e75095aa9e1bcbf3d8b884e7a1f9cbcde1981d82e72291eff1b29b4676c0bc",
+   "primary": false
+  },
+  {
+   "url": "https://www.contentplatform.info/articles/642574/%E4%B8%AD%E5%A3%A2%E4%B8%AD%E5%B9%B3%E5%95%86%E5%9C%88%E5%BE%92%E6%AD%A5%E5%8D%80%E9%81%95%E8%A6%8F%E5%8F%96%E7%B7%A0%E8%BF%91200%E4%BB%B6%E3%80%80%E8%AD%A6%E6%9F%A5%E7%8D%B210%E4%BB%B6%E7%99%BD/",
+   "title": "中壢中平商圈徒步區違規取締近200件 警查獲10件白牌車",
+   "source": "報新聞",
+   "published_at": "2026-12-28T13:34:00+08:00",
+   "event_key": "art:0b30beb6785e34f8fc22dde918e77eb2848427288f3d5a3f18f23823721e36f7",
+   "primary": true,
+   "summary": "為維護中平商圈交通秩序及行人安全,中壢警分局12月份針對假日徒步區不遵標誌違規駛入及停放車輛加強取締近200件,並於執勤過程中查獲10件白牌車違規載客案件,全數函請桃園市政府交通局依法裁罰,展現警方整頓商圈交通安全的決心。",
+   "date_only": true
   },
   {
    "url": "https://www.cmoney.tw/forum/article/192547136",
@@ -33,7 +115,7 @@
    "title": "北海道岩內町商店街大火 6棟建物陷火海已知4死1失聯",
    "source": "VOCO News",
    "published_at": "2026-12-28T13:07:00+08:00",
-   "event_key": "art:3e3cc9b1e61b6ab29d1a79b028a49c6fbb282255c0e6d9c1c82f1c4592357c3e",
+   "event_key": "archive:b06c1ceb2a4a46fc",
    "primary": true
   },
   {
@@ -47,7 +129,7 @@
   {
    "url": "https://udn.com/news/story/7323/9966092",
    "title": "新北跨河煙火即將登場 淡水老街31日下午4時起交管、捷運分流",
-   "source": "聯合新聞網・地方",
+   "source": "聯合新聞網",
    "published_at": "2026-12-28T12:45:00+08:00",
    "event_key": "art:395613c2a61ec4b246ef1328fc66571e80f007ed870d1d6bce1a971c575d3705",
    "primary": false,
@@ -87,6 +169,20 @@
    ]
   },
   {
+   "url": "https://www.msn.com/zh-tw/news/other/%E8%A5%BF%E9%96%80%E5%95%86%E5%9C%88%E9%9B%9E%E6%8E%92-1%E7%89%87%E8%B3%A3120%E5%85%83-%E8%B2%B4%E5%88%B0%E7%AD%89%E5%90%8C1%E5%80%8B%E4%BE%BF%E7%95%B6%E5%83%B9-%E6%B0%91%E7%9C%BE%E5%AB%8C%E5%A4%AA%E8%B2%B4%E6%8B%92%E5%9C%A8%E5%8F%B0%E5%8C%97%E8%B2%B7-%E8%8A%B1%E8%93%AE%E9%82%84%E8%B3%A370%E5%85%83-%E8%96%AA%E9%85%B8%E5%85%A7%E5%B9%95/vi-AA2ksFWx",
+   "title": "西門商圈雞排「1片賣120元」:貴到等同1個便當價!民眾嫌太貴拒在台北買「花蓮還賣70元」?【薪酸內幕】",
+   "source": "EBC 東森新聞",
+   "published_at": "2026-12-28T12:29:02+08:00",
+   "event_key": "art:8dadbbcea6b92d46774e03d20a92c83368770c6edf0a7344d8a64e3fc5fdd0a1",
+   "primary": true,
+   "summary": "雞排等同便當價! 西門商圈雞排120元/片 雞排反映物價!20年來購買力降35% 中產薪資遭壓縮 【東森深度報導】‪@newsebc‬ 最新》十大漲價銅板小吃!滷肉飯奪冠 雞排快破百‪@newsebc‬ 獨家》食用油漲完換雞肉漲!鹹酥雞攤「難撐」宣布漲5元‪@newsebc‬ #雞排 #西門商圈 #漲價 🌍 🌎 🌏 訂",
+   "cities": [
+    "台北市",
+    "花蓮縣"
+   ],
+   "date_only": true
+  },
+  {
    "url": "https://www.chinatimes.com/realtimenews/20261228002209-260402",
    "title": "中壢中平商圈交通亂象 警開罰近200件揪10輛白牌車",
    "source": "中時新聞網",
@@ -95,10 +191,18 @@
    "primary": true
   },
   {
+   "url": "https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=653635",
+   "title": "守護中平商圈行人安全 中壢警取締違規車輛",
+   "source": "青年日報・生活",
+   "published_at": "2026-12-28T11:59:00+08:00",
+   "event_key": "art:d3233c15cc463e8bac31f96cb42b6641dc8a627becdc7dc2e868327245644e3c",
+   "primary": true
+  },
+  {
    "url": "https://www.stheadline.com/realtime-property/3652589/%E7%BE%85%E7%B4%A0%E8%A1%97%E5%95%86%E5%9C%88%E9%80%A3%E9%96%8B%E5%85%A9%E9%96%93%E5%88%A9%E6%98%AF%E5%B0%81%E5%BA%97-%E9%80%A3%E7%BA%8C7%E5%B9%B4%E7%9F%AD%E7%A7%9F%E9%80%B2%E9%A7%90",
    "title": "羅素街商圈連開兩間利是封店 連續7年短租進駐",
    "source": "星島頭條",
-   "published_at": "2026-12-28T12:00:00+08:00",
+   "published_at": "2026-12-28T11:30:00+08:00",
    "event_key": "art:a522da3e7db35abb37cfcbec1dddf4309c75146cfe614996ce7adf8f94145baf",
    "primary": true
   },
@@ -107,26 +211,17 @@
    "title": "壢警整頓中平商圈交通!12月取締近200件違規 另查獲10件白牌車",
    "source": "newsdaily.tw",
    "published_at": "2026-12-28T10:30:00+08:00",
-   "event_key": "art:1b95df37e6c9668ee994717176be46fc39bcdb7b0f361787b9d69e5b110c105f",
-   "primary": true
+   "event_key": "art:0f94d85973eb516abd27394711b7e0f2c3725c929ad2be9b47ae2808d1a918e9",
+   "primary": false
   },
   {
-   "url": "https://city.gvm.com.tw/article/140284",
-   "title": "2027全台年貨大街懶人包!台北迪化街、台南新化老街、左營眷村春節市集時間總整理",
-   "source": "城市學",
-   "published_at": "2026-12-28T10:20:00+08:00",
-   "event_key": "art:faff5277bc5bd8cb72f21ffbf999d277b69550d7885f2eaa01b02bc282fe1bbf",
+   "url": "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E7%8D%A8%E5%AE%B6-%E9%9B%9E%E6%8E%92%E7%AD%89%E5%90%8C%E4%BE%BF%E7%95%B6%E5%83%B9-%E8%A5%BF%E9%96%80%E5%95%86%E5%9C%88%E9%9B%9E%E6%8E%92120%E5%85%83-%E7%89%87-newsebc/vi-AA2kt3qS",
+   "title": "獨家》雞排等同便當價! 西門商圈雞排120元/片@newsebc",
+   "source": "EBC 東森新聞",
+   "published_at": "2026-12-28T10:14:15+08:00",
+   "event_key": "art:870c23e6ef99ffdc95063d776ab689eaa1de4cb00f4a6d0f59724310838e9c56",
    "primary": true,
-   "summary": "2027年農曆春節將於2月6日登場,隨著年節將近,全台年貨大街活動資訊陸續公布,部分市集從1月上旬就開始營業。除了傳統年貨商圈,全台各地的春節市集也結合老街、眷村文化、文創市集及演出活動。《城市學》一次整理全台15場年貨大街及新春市集的活動日期、地點與亮點特色。",
-   "cities": [
-    "台北市",
-    "台南市"
-   ],
-   "districts": [
-    "台北大橋頭延三商圈",
-    "永樂商圈",
-    "迪化街商圈"
-   ],
+   "summary": "雞排可以說是台灣相當著名的國民美食,不過現在一片,動輒就要百元;等於一個便當的價錢。像是西門町商圈,好幾家雞排店,無論是油炸或炭烤,都已經賣到一片120元。業者說,除了雞肉漲價,食用油也貴,漲價是迫於無奈。而元旦之後,還有一波漲價潮。包含艋舺雞排和士林碳烤雞排,都將從100元,上調到110元。 #西門商圈 #雞排 #西",
    "date_only": true
   },
   {
@@ -134,36 +229,36 @@
    "title": "壢警整頓中平商圈交通!12月取締近200件違規另查獲10件白牌車| 社會萬象| 社會",
    "source": "UDN",
    "published_at": "2026-12-28T10:00:00+08:00",
-   "event_key": "art:1b95df37e6c9668ee994717176be46fc39bcdb7b0f361787b9d69e5b110c105f",
+   "event_key": "art:0f94d85973eb516abd27394711b7e0f2c3725c929ad2be9b47ae2808d1a918e9",
    "primary": false
   },
   {
-   "url": "https://www.rti.org.tw/news?uid=3&pid=1060074",
-   "title": "杭州商圈轎車衝撞行人 多人倒地送醫",
-   "source": "中央廣播電臺",
-   "published_at": "2026-12-28T08:09:00+08:00",
-   "event_key": "art:43e75095aa9e1bcbf3d8b884e7a1f9cbcde1981d82e72291eff1b29b4676c0bc",
-   "primary": true,
-   "summary": "民眾黨創黨主席柯文哲胞妹柯美蘭日前透露,監察院發文查核她2024年參選立委選舉期間的政治獻金,引發民眾黨主席黃國昌質疑是「私設刑堂」。監察院28日發出聲明澄清,相關查核順序早在去年4月就已排定,目前已查核150案,柯美蘭案也是其中之一,並未針對特定人士或政黨,發文時機也與政黨內部選舉無關。 監察院表示,... 7 分鐘",
-   "date_only": true
+   "url": "https://tyenews.com/2026/12/1445431/",
+   "title": "壢警整頓中平商圈交通!12月取締近200件違規 另查獲10件白牌車",
+   "source": "桃園電子報",
+   "published_at": "2026-12-28T09:23:00+08:00",
+   "event_key": "art:0f94d85973eb516abd27394711b7e0f2c3725c929ad2be9b47ae2808d1a918e9",
+   "primary": true
   },
   {
    "url": "https://news.ltn.com.tw/news/society/breakingnews/5685407",
    "title": "台中中友商圈拉麵店驚爆偷拍女客如廁 色店員一審判1年4月",
-   "source": "自由時報",
-   "published_at": "2026-12-28T07:54:00+08:00",
-   "event_key": "archive:2610bc90ba1e035d",
-   "primary": true
+   "source": "自由時報・社會",
+   "published_at": "2026-12-28T07:54:58+08:00",
+   "event_key": "art:500bcadd9148bdb98bc31524c42a721b98c564b65e5b82f7e0a48d45b43f27cb",
+   "primary": true,
+   "summary": "台中北區中友百貨附近一家連鎖拉麵店的許姓員工從前年5月起,不但在拉麵店廁所垃圾桶裝針孔偷拍女客如廁,還趁女客走樓梯時偷拍裙底風光,甚至偷拍女友幫他口交性影像,台中地檢署偵辦後將......",
+   "cities": [
+    "台中市"
+   ]
   },
   {
    "url": "https://www.msn.com/zh-tw/news/other/%E5%AE%88%E8%AD%B7%E4%B8%AD%E5%B9%B3%E5%95%86%E5%9C%88%E8%A1%8C%E4%BA%BA%E5%AE%89%E5%85%A8-%E4%B8%AD%E5%A3%A2%E8%AD%A6%E5%8F%96%E7%B7%A0%E9%81%95%E8%A6%8F%E8%BB%8A%E8%BC%9B/ar-AA2krWir",
    "title": "守護中平商圈行人安全 中壢警取締違規車輛",
    "source": "青年日報",
    "published_at": "2026-12-28T03:59:00+08:00",
-   "event_key": "art:b570eb92b928e09fe4e4ba02f0bf4a267b3d2f01858841914eee0a61626bf71c",
-   "primary": true,
-   "summary": "記者鄧榮坤、劉宏梁/桃園報導 為維護中平商圈交通秩序及行人安全,中壢警分局12月份針對假日徒步區不遵標誌違規駛入及停放車輛加強取締近200件,並於執勤過程中查獲10件白牌車違規載客案件,全數函請桃園市政府交通局依法裁罰,展現警方整頓商圈交通安全的決心。",
-   "date_only": true
+   "event_key": "art:d3233c15cc463e8bac31f96cb42b6641dc8a627becdc7dc2e868327245644e3c",
+   "primary": false
   },
   {
    "url": "https://house.udn.com/house/story/123595/9959770",
@@ -181,7 +276,7 @@
    "title": "罗素街商圈连开两间利是封店 连续7年短租进驻",
    "source": "星岛头条",
    "published_at": "2026-12-28T00:00:00+08:00",
-   "event_key": "art:155476c1c505c430eef370ca1e0edcf704e1eac51d750330be2e1e32412cd0ba",
+   "event_key": "archive:734f492b70a3472b",
    "primary": true,
    "summary": "农历新年渐近,铜锣湾一线零售地段罗素街商圈,在短短一分钟步程的范围内,同时涌现两家以短约形式进驻的利是封店。其中一间利是封店落户于罗素街60号地下A舖,建筑面积约400方呎。该租客堪称区内「最忠诚」的短租客,据资料显示,该利是封店已经连续第7年在年末同一时段,以「期间限定」方式承租同一个舖位。 至于另一家则承租了丢空多",
    "date_only": true
@@ -223,18 +318,8 @@
    "title": "北海道岩內町商店街大火 6棟建物陷火海已知4死1失聯",
    "source": "VOCO News",
    "published_at": "2026-12-27T18:43:00+08:00",
-   "event_key": "archive:c2d75218b0dded1e",
+   "event_key": "art:123873afde8fa43995999d011ae9164c578319004807a12292f3a4f868a77914",
    "primary": true
-  },
-  {
-   "url": "https://www.mirrordaily.news/story/106384",
-   "title": "中山商圈驚見「撞人族」!怪男沿路繞圈「專撞女子肩膀」畫面瘋傳 警方回應了",
-   "source": "鏡報",
-   "published_at": "2026-12-27T16:20:00+08:00",
-   "event_key": "art:62cd9ff5d4f5694e548d7c330a07181f410b6fb96479dad1560058191c644994",
-   "primary": true,
-   "summary": "不只日本,台北中山商圈也有「撞人族」?一名女子近日與姐姐在中山區逛街時,竟被一名身穿粉黑色羽絨服的男子刻意擦窗,氣不過的姐妹倆尾隨觀察,卻發現該名男子疑似專挑女性下手。現場影片曝光隨即引發網友熱議,更有人分享曾遇過類似情況,也釣出大同分局員警表示目前已加強沿線巡邏,同時呼籲民眾提高警覺。",
-   "date_only": true
   },
   {
    "url": "https://www.mnews.tw/external/mirrordaily106384",
@@ -242,9 +327,15 @@
    "source": "鏡新聞",
    "published_at": "2026-12-27T14:55:00+08:00",
    "event_key": "art:62cd9ff5d4f5694e548d7c330a07181f410b6fb96479dad1560058191c644994",
-   "primary": false,
-   "summary": "不只日本,台北中山商圈也有「撞人族」?一名女子近日與姐姐在中山區逛街時,竟被一名身穿粉黑色羽絨服的男子刻意擦窗,氣不過的姐妹倆尾隨觀察,卻發現該名男子疑似專挑女性下手。現場影片曝光隨即引發網友熱議,更有人分享曾遇過類似情況,也釣出大同分局員警表示目前已加強沿線巡邏,同時呼籲民眾提高警覺。",
-   "date_only": true
+   "primary": false
+  },
+  {
+   "url": "https://www.mirrordaily.news/story/106384",
+   "title": "中山商圈驚見「撞人族」!怪男沿路繞圈「專撞女子肩膀」畫面瘋傳 警方回應了",
+   "source": "鏡報",
+   "published_at": "2026-12-27T14:54:00+08:00",
+   "event_key": "art:62cd9ff5d4f5694e548d7c330a07181f410b6fb96479dad1560058191c644994",
+   "primary": true
   },
   {
    "url": "https://www.chinatimes.com/realtimenews/20261227001612-260405",
@@ -282,16 +373,14 @@
    "source": "鏡週刊",
    "published_at": "2026-12-27T00:00:00+08:00",
    "event_key": "art:62cd9ff5d4f5694e548d7c330a07181f410b6fb96479dad1560058191c644994",
-   "primary": false,
-   "summary": "不只日本,台北中山商圈也有「撞人族」?一名女子近日與姐姐在中山區逛街時,竟被一名身穿粉黑色羽絨服的男子刻意擦窗,氣不過的姐妹倆尾隨觀察,卻發現該名男子疑似專挑女性下手。現場影片曝光隨即引發網友熱議,更有人分享曾遇過類似情況,也釣出大同分局員警表示目前已加強沿線巡邏,同時呼籲民眾提高警覺。",
-   "date_only": true
+   "primary": false
   },
   {
    "url": "https://news.ebc.net.tw/news/living/587681",
    "title": "獨家/都更掀商圈洗牌!橋頭火鍋跨「敦化南」另起爐灶",
    "source": "東森新聞",
    "published_at": "2026-12-26T20:19:00+08:00",
-   "event_key": "art:9ec99371eaf978acf1eb546e3c36078cd873b4d10da5903412d742c871dd82a7",
+   "event_key": "archive:484f5179f13204b",
    "primary": true
   },
   {
@@ -333,7 +422,7 @@
    "title": "獨家》都更掀商圈洗牌!橋頭火鍋跨「敦化南」另起爐灶@newsebc",
    "source": "EBC 東森新聞",
    "published_at": "2026-12-26T11:32:10+08:00",
-   "event_key": "art:9ec99371eaf978acf1eb546e3c36078cd873b4d10da5903412d742c871dd82a7",
+   "event_key": "archive:484f5179f13204b",
    "primary": false
   },
   {
@@ -341,7 +430,7 @@
    "title": "獨家》都更掀商圈洗牌!橋頭火鍋跨「敦化南」另起爐灶@newsebc",
    "source": "EBC 東森新聞",
    "published_at": "2026-12-26T11:32:10+08:00",
-   "event_key": "art:9ec99371eaf978acf1eb546e3c36078cd873b4d10da5903412d742c871dd82a7",
+   "event_key": "archive:484f5179f13204b",
    "primary": false
   },
   {
@@ -568,7 +657,7 @@
    "title": "日月潭連假交管!環潭公路2線道禁停 2大商圈改行人徒步區",
    "source": "Newtalk新聞",
    "published_at": "2026-12-24T16:22:00+08:00",
-   "event_key": "archive:c9be060476fdd502",
+   "event_key": "art:7f076c73b8c160bd6186b5228d81c1842a49c31335d7482ff361952110ed51be",
    "primary": true,
    "summary": "行憲紀念日及116年元旦連續假期將至,這兩個連假都有3天假期,日月潭風景區將湧現旅遊車潮,轄區集集警方將實施交通管制。警方表示,台21線環潭公路九龍路口至水社壩2線道禁止路邊停車,水社、伊達邵2大商圈則改為行人徒步區,禁止車輛進入。警方提醒,連假期間環潭公路容易車多壅塞,為避免車流回堵,台21線九龍 ...",
    "date_only": true
@@ -634,7 +723,7 @@
    "date_only": true
   },
   {
-   "url": "https://www.taiwanhot.net/news/focus/1158081/%E5%BE%9E%E5%BA%9C%E5%9F%8E%E8%A1%97%E5%8D%80%E5%88%B0%E7%99%BE%E5%B9%B4%E5%8F%A4%E9%8E%AE+%E8%87%BA%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E/134/%E5%8F%B0%E5%8D%97",
+   "url": "https://www.taiwanhot.net/news/focus/1158081/%E5%BE%9E%E5%BA%9C%E5%9F%8E%E8%A1%97%E5%8D%80%E5%88%B0%E7%99%BE%E5%B9%B4%E5%8F%A4%E9%8E%AE+%E8%87%BA%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E/161/%E5%9C%B0%E6%96%B9",
    "title": "從府城街區到百年古鎮 臺南4處商圈榮獲全國卓越商圈獎",
    "source": "台灣好新聞 TaiwanHot",
    "published_at": "2026-12-24T11:39:00+08:00",
@@ -647,7 +736,7 @@
    "date_only": true
   },
   {
-   "url": "https://www.taiwanhot.net/news/focus/1158081/%E5%BE%9E%E5%BA%9C%E5%9F%8E%E8%A1%97%E5%8D%80%E5%88%B0%E7%99%BE%E5%B9%B4%E5%8F%A4%E9%8E%AE+%E8%87%BA%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E/161/%E5%9C%B0%E6%96%B9",
+   "url": "https://www.taiwanhot.net/news/focus/1158081/%E5%BE%9E%E5%BA%9C%E5%9F%8E%E8%A1%97%E5%8D%80%E5%88%B0%E7%99%BE%E5%B9%B4%E5%8F%A4%E9%8E%AE+%E8%87%BA%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E/134/%E5%8F%B0%E5%8D%97",
    "title": "從府城街區到百年古鎮 臺南4處商圈榮獲全國卓越商圈獎",
    "source": "台灣好新聞 TaiwanHot",
    "published_at": "2026-12-24T11:39:00+08:00",
@@ -761,21 +850,21 @@
    "date_only": true
   },
   {
-   "url": "https://www.ctee.com.tw/news/20261224701039-430801",
+   "url": "https://www.chinatimes.com/realtimenews/20261224002211-260409",
    "title": "深港通勤熱!羅湖口岸客流破7000萬 2027實現「出關即商圈」",
-   "source": "工商時報",
+   "source": "中時新聞網",
    "published_at": "2026-12-24T00:00:00+08:00",
-   "event_key": "archive:986023a026cd8201",
+   "event_key": "art:f358e67b1a7b7f1961746fbf8d4b36ebcec374569c4aed6738fbcc22aca66efb",
    "primary": true,
    "summary": "大陸深圳羅湖口岸跨境客流持續攀升,升級改造工程也將進入新階段。羅湖邊檢站統計,截至12月11日,今年累計查驗出入境人員突破7000萬人次,日均超過20萬人次,年增逾6%,多項客流指標創復通以來新高。深圳市建築工務署12月8日發布改造工程設計採購施工總承包(EPC)招標公告,預計2027年1月啟動建設,將全面改善聯檢大樓",
    "date_only": true
   },
   {
-   "url": "https://www.chinatimes.com/realtimenews/20261224002211-260409",
+   "url": "https://www.ctee.com.tw/news/20261224701039-430801",
    "title": "深港通勤熱!羅湖口岸客流破7000萬 2027實現「出關即商圈」",
-   "source": "中時新聞網",
+   "source": "工商時報",
    "published_at": "2026-12-24T00:00:00+08:00",
-   "event_key": "archive:986023a026cd8201",
+   "event_key": "art:f358e67b1a7b7f1961746fbf8d4b36ebcec374569c4aed6738fbcc22aca66efb",
    "primary": false,
    "summary": "大陸深圳羅湖口岸跨境客流持續攀升,升級改造工程也將進入新階段。羅湖邊檢站統計,截至12月11日,今年累計查驗出入境人員突破7000萬人次,日均超過20萬人次,年增逾6%,多項客流指標創復通以來新高。深圳市建築工務署12月8日發布改造工程設計採購施工總承包(EPC)招標公告,預計2027年1月啟動建設,將全面改善聯檢大樓",
    "date_only": true
@@ -844,7 +933,7 @@
    "title": "數位轉型、環境升級、觀光導流 經部3支箭活絡商圈",
    "source": "Yahoo奇摩新聞",
    "published_at": "2026-12-23T21:05:55+08:00",
-   "event_key": "art:cedff9a88c340e9a40c21577a8c97cc60ac57bfc395d790488aed53cf39167af",
+   "event_key": "archive:473da5e03f4797cc",
    "primary": true,
    "summary": "經濟部商業發展署長蘇文玲昨(廿三)日主持記者會,公布一一五年度商圈、市場及夜市輔導成果,透過「數位轉型、體質強化、觀光行銷」三大策略,協助商圈店家及市場攤商提升經營效率、優化消費環境及拓展商機,全年帶動消費人流達一一四七萬人次、創造十五·四四億元營業額,展現商圈市場轉型升級的具體成效。商業署表示,全國目前有三五三處商圈",
    "date_only": true
@@ -944,7 +1033,7 @@
    "title": "逢甲整排店面招租、租金腰斬 主委揭商圈轉型內幕",
    "source": "ETtoday房產雲",
    "published_at": "2026-12-23T17:40:00+08:00",
-   "event_key": "art:ae010608ca382c95d2b36bce2d52336dd0c41076fc5dfffa4672c26648641ba3",
+   "event_key": "archive:c1843a82ec8c42b6",
    "primary": true,
    "summary": "▲指標觀光夜市「逢甲商圈」近年屢遭網友貼上「沒落」標籤。(圖/記者陳筱惠攝) 記者陳筱惠/台中報導 逢甲商圈真的沒落了?福星路一帶近年出現整排店面招租,昔日月租18至22萬元的金店面,如今部分已降至8萬元,租金明顯下修。不過,逢甲商圈主委王朝藝認為,這是商圈必經的「新陳代謝」,從早期約500家店家,擴張至如今約1500",
    "date_only": true
@@ -1018,7 +1107,7 @@
    "date_only": true
   },
   {
-   "url": "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84-%E4%BE%BF%E5%AE%9C%E6%B5%B7%E9%AE%AE-%E5%95%86%E5%9C%88%E6%81%90%E6%B6%88%E5%A4%B1-5%E5%BA%97%E9%9D%A2%E9%80%A3%E8%B2%BC%E6%8B%9B%E7%A7%9F%E5%91%8A%E7%A4%BA/ar-AA2kcBsx",
+   "url": "https://www.msn.com/zh-tw/news/living/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84-%E4%BE%BF%E5%AE%9C%E6%B5%B7%E9%AE%AE-%E5%95%86%E5%9C%88%E6%81%90%E6%B6%88%E5%A4%B1-5%E5%BA%97%E9%9D%A2%E9%80%A3%E8%B2%BC%E6%8B%9B%E7%A7%9F%E5%91%8A%E7%A4%BA/ar-AA2kcBsx",
    "title": "獨家/高雄「便宜海鮮」商圈恐消失 5店面連貼招租告示",
    "source": "三立新聞網",
    "published_at": "2026-12-23T13:24:00+08:00",
@@ -1031,7 +1120,7 @@
    "date_only": true
   },
   {
-   "url": "https://www.msn.com/zh-tw/news/living/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84-%E4%BE%BF%E5%AE%9C%E6%B5%B7%E9%AE%AE-%E5%95%86%E5%9C%88%E6%81%90%E6%B6%88%E5%A4%B1-5%E5%BA%97%E9%9D%A2%E9%80%A3%E8%B2%BC%E6%8B%9B%E7%A7%9F%E5%91%8A%E7%A4%BA/ar-AA2kcBsx",
+   "url": "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E9%AB%98%E9%9B%84-%E4%BE%BF%E5%AE%9C%E6%B5%B7%E9%AE%AE-%E5%95%86%E5%9C%88%E6%81%90%E6%B6%88%E5%A4%B1-5%E5%BA%97%E9%9D%A2%E9%80%A3%E8%B2%BC%E6%8B%9B%E7%A7%9F%E5%91%8A%E7%A4%BA/ar-AA2kcBsx",
    "title": "獨家/高雄「便宜海鮮」商圈恐消失 5店面連貼招租告示",
    "source": "三立新聞網",
    "published_at": "2026-12-23T13:24:00+08:00",
@@ -1177,308 +1266,6 @@
    "districts": [
     "逢甲商圈"
    ],
-   "date_only": true
-  },
-  {
-   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-ha&isvideo=false&shortvideo=0",
-   "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
-   "source": "TDM",
-   "published_at": "2026-12-22T23:21:00+08:00",
-   "event_key": "archive:43a89f7f11372590",
-   "primary": true
-  },
-  {
-   "url": "https://today.line.me/tw/v3/article/5yO8ep7",
-   "title": "龍山寺商圈!消防水箱車加滿油返隊過彎突翻車| EBC 東森新聞",
-   "source": "LINE TODAY",
-   "published_at": "2026-12-22T21:37:00+08:00",
-   "event_key": "archive:d11c65f688bc30e",
-   "primary": true,
-   "summary": "台北市萬華區龍山寺附近,今(22日)上午發生消防車翻覆意外!一輛7.5噸水箱消防車,保養完畢並到加油站加滿油後,準備返回分隊,沒想到行經彎道時突然重心不穩,整輛車當場翻覆。獨家曝光的行車紀錄器畫面顯示,消防車過彎時車身明顯晃動,疑似車速較快、轉彎角度控制不當釀禍,所幸當時沒有波及其他人車,車上兩名消防員也自行脫困。",
-   "date_only": true
-  },
-  {
-   "url": "https://tw.news.yahoo.com/%E5%98%89%E7%B8%A3%E5%95%86%E5%9C%88%E8%81%AF%E5%90%88%E8%B3%BC%E7%89%A9%E7%AF%80-%E5%A4%A7%E7%8D%8E%E5%87%BA%E7%88%90-132916140.html",
-   "title": "嘉縣商圈聯合購物節 大獎出爐",
-   "source": "Yahoo奇摩新聞",
-   "published_at": "2026-12-22T21:29:16+08:00",
-   "event_key": "archive:efaf4384158799ad",
-   "primary": true,
-   "summary": "嘉義縣商圈聯合購物節昨(二十二)日舉辦大獎領獎記者會,今年串聯全縣十九處商圈、十七家觀光工廠,集結近千家在地業者共襄盛舉,活動期間累計登錄筆數高達六點二萬筆,締造突破八億元的亮眼消費總額。嘉義縣商圈購物節規模與內容逐年升級,已成為帶動縣內商圈與觀光工廠買氣的年度指標盛事。嘉義縣長翁章梁表示,本次商圈購物節在縣內各大商圈",
-   "date_only": true
-  },
-  {
-   "url": "https://tw.news.yahoo.com/%E9%BE%8D%E5%B1%B1%E5%AF%BA%E5%95%86%E5%9C%88-%E6%B6%88%E9%98%B2%E6%B0%B4%E7%AE%B1%E8%BB%8A%E5%8A%A0%E6%BB%BF%E6%B2%B9%E8%BF%94%E9%9A%8A-%E9%81%8E%E5%BD%8E%E7%AA%81%E7%BF%BB%E8%BB%8A-124000566.html",
-   "title": "龍山寺商圈!消防水箱車加滿油返隊 過彎突翻車",
-   "source": "Yahoo新聞",
-   "published_at": "2026-12-22T20:40:00+08:00",
-   "event_key": "archive:d11c65f688bc30e",
-   "primary": false,
-   "summary": "台北市萬華區龍山寺附近,今(22日)上午發生消防車翻覆意外!一輛7.5噸水箱消防車,保養完畢並到加油站加滿油後,準備返回分隊,沒想到行經彎道時突然重心不穩,整輛車當場翻覆。獨家曝光的行車紀錄器畫面顯示,消防車過彎時車身明顯晃動,疑似車速較快、轉彎角度控制不當釀禍,所幸當時沒有波及其他人車,車上兩名消防員也自行脫困。",
-   "date_only": true
-  },
-  {
-   "url": "https://news.ebc.net.tw/news/society/587034",
-   "title": "龍山寺商圈!消防水箱車加滿油返隊 過彎突翻車",
-   "source": "東森新聞",
-   "published_at": "2026-12-22T20:40:00+08:00",
-   "event_key": "archive:d11c65f688bc30e",
-   "primary": false,
-   "summary": "台北市萬華區龍山寺附近,今(22日)上午發生消防車翻覆意外!一輛7.5噸水箱消防車,保養完畢並到加油站加滿油後,準備返回分隊,沒想到行經彎道時突然重心不穩,整輛車當場翻覆。獨家曝光的行車紀錄器畫面顯示,消防車過彎時車身明顯晃動,疑似車速較快、轉彎角度控制不當釀禍,所幸當時沒有波及其他人車,車上兩名消防員也自行脫困。",
-   "date_only": true
-  },
-  {
-   "url": "https://tw.news.yahoo.com/%E5%98%89%E7%B8%A3%E8%B3%BC%E7%89%A9%E7%AF%80%E5%A4%A7%E7%8D%8E%E5%BE%97%E4%B8%BB%E9%BD%8A%E8%81%9A%E9%A0%98%E7%8D%8E-8%E5%84%84%E5%85%83%E6%B6%88%E8%B2%BB%E6%88%90%E6%9E%9C%E8%A6%8B%E8%AD%89%E5%95%86%E5%9C%88%E6%B4%BB%E5%8A%9B-120758535.html",
-   "title": "嘉縣購物節大獎得主齊聚領獎 8億元消費成果見證商圈活力",
-   "source": "Yahoo新聞",
-   "published_at": "2026-12-22T20:07:00+08:00",
-   "event_key": "art:7df30d1cc90b315b66619a4a7d9f8f59ebaaa124237e088a74336ce5d516b4d7",
-   "primary": false,
-   "summary": "115年嘉義縣商圈聯合購物節今(22)日舉辦大獎領獎記者會,為本屆活動畫下圓滿句點。今年串聯全縣19處商圈、17家觀光工廠,集結近千家在地業者共襄盛舉,活動期間累計登錄筆數高達6.2萬筆,成功締造突破8億元的亮眼消費總額。",
-   "cities": [
-    "嘉義縣"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://newstaiwan.net/2026/12/22/513648/",
-   "title": "嘉縣購物節大獎得主齊聚領獎 8億元消費成果見證商圈活力",
-   "source": "台灣好報",
-   "published_at": "2026-12-22T20:07:00+08:00",
-   "event_key": "art:7df30d1cc90b315b66619a4a7d9f8f59ebaaa124237e088a74336ce5d516b4d7",
-   "primary": false,
-   "summary": "115年嘉義縣商圈聯合購物節今(22)日舉辦大獎領獎記者會,為本屆活動畫下圓滿句點。今年串聯全縣19處商圈、17家觀光工廠,集結近千家在地業者共襄盛舉,活動期間累計登錄筆數高達6.2萬筆,成功締造突破8億元的亮眼消費總額。",
-   "cities": [
-    "嘉義縣"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://www.4gamers.com.tw/news/detail/84146/kairosoft-kochikame-ryo-sans-billion-yen-beat-trailer",
-   "title": "阿兩迎來新搭檔!?開羅遊戲《烏龍派出所~阿兩的商店街物語~》釋出新宣傳影片",
-   "source": "4Gamers",
-   "published_at": "2026-12-22T19:11:00+08:00",
-   "event_key": "archive:f8fae83d5c664495",
-   "primary": true
-  },
-  {
-   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-&isvideo=&shortvideo=0",
-   "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
-   "source": "TDM",
-   "published_at": "2026-12-22T18:42:00+08:00",
-   "event_key": "archive:43a89f7f11372590",
-   "primary": false
-  },
-  {
-   "url": "https://tw.news.yahoo.com/%E5%98%89%E7%BE%A9%E8%B3%BC%E7%89%A9%E7%AF%80%E5%89%B58%E5%84%84%E5%85%83%E6%B6%88%E8%B2%BB%E4%BD%B3%E7%B8%BE-%E4%B8%B2%E8%81%AF19%E5%95%86%E5%9C%88%E5%B1%95%E7%8F%BE%E5%9C%B0%E6%96%B9%E6%B4%BB%E5%8A%9B-101917057.html",
-   "title": "嘉義購物節創8億元消費佳績 串聯19商圈展現地方活力",
-   "source": "Yahoo新聞",
-   "published_at": "2026-12-22T18:19:00+08:00",
-   "event_key": "archive:bcb18ff50175d9fb",
-   "primary": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261222589505",
-   "title": "台南市政府市政成果再獲肯定 文化、救護、商圈及公共建設屢獲殊榮",
-   "source": "蕃新聞",
-   "published_at": "2026-12-22T18:04:00+08:00",
-   "event_key": "archive:7b9ef6865ab10497",
-   "primary": true
-  },
-  {
-   "url": "https://www.cna.com.tw/postwrite/chi/453780",
-   "title": "嘉義縣購物節大獎得主齊聚領獎 8億元消費成果見證商圈活力",
-   "source": "中央社",
-   "published_at": "2026-12-22T17:05:00+08:00",
-   "event_key": "art:7df30d1cc90b315b66619a4a7d9f8f59ebaaa124237e088a74336ce5d516b4d7",
-   "primary": true,
-   "summary": "115年嘉義縣商圈聯合購物節今(22)日舉辦大獎領獎記者會,為本屆活動畫下圓滿句點。今年串聯全縣19處商圈、17家觀光工廠,集結近千家在地業者共襄盛舉,活動期間累計登錄筆數高達6.2萬筆,成功締造突破8億元的亮眼消費總額。",
-   "cities": [
-    "嘉義縣"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://www2.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-hant&isvideo=false&shortvideo=0",
-   "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
-   "source": "TDM",
-   "published_at": "2026-12-22T16:48:00+08:00",
-   "event_key": "archive:43a89f7f11372590",
-   "primary": false
-  },
-  {
-   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-&isvideo=false&category=all&shortvideo=0",
-   "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
-   "source": "澳門廣播電視股份有限公司",
-   "published_at": "2026-12-22T16:44:00+08:00",
-   "event_key": "archive:43a89f7f11372590",
-   "primary": false
-  },
-  {
-   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1275669?lang=zh-hant&isvideo=false&shortvideo=0",
-   "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
-   "source": "TDM",
-   "published_at": "2026-12-22T16:42:00+08:00",
-   "event_key": "archive:43a89f7f11372590",
-   "primary": false
-  },
-  {
-   "url": "https://www.tdm.com.mo/zh-hant/news-detail/1275669?category=all&isvideo=false",
-   "title": "司打口研建地下停車場 市民盼增車位帶旺商圈",
-   "source": "TDM",
-   "published_at": "2026-12-22T16:38:00+08:00",
-   "event_key": "archive:43a89f7f11372590",
-   "primary": false
-  },
-  {
-   "url": "https://travel.udn.com/travel/story/7205/9955098",
-   "title": "台北商圈沒落了?他走訪3路段嘆人潮冷清 網揭真相:走錯地方",
-   "source": "travel.udn",
-   "published_at": "2026-12-22T15:33:00+08:00",
-   "event_key": "art:7ffe6471134eb747a7e7dd56c2b7eed50743e691e75ea1c2d2b90e88a363e85b",
-   "primary": true,
-   "summary": "台北 商圈正在走下坡?一名網友回憶,1980至2000年間,台北街頭假日總是擠滿逛街人潮,衡陽路、 西門町 、 南陽街 一帶更是熱鬧非凡,沒想到如今再走訪同樣區域,卻發現街道冷清不少,沿途還有許多店面掛出招租告示,讓他不禁感嘆台北實體商圈似乎大不如前。",
-   "cities": [
-    "台北市"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://udn.com/news/story/120912/9955098",
-   "title": "台北商圈沒落了?他走訪3路段嘆人潮冷清 網揭真相:走錯地方",
-   "source": "聯合新聞網",
-   "published_at": "2026-12-22T15:33:00+08:00",
-   "event_key": "art:7ffe6471134eb747a7e7dd56c2b7eed50743e691e75ea1c2d2b90e88a363e85b",
-   "primary": false,
-   "summary": "台北 商圈正在走下坡?一名網友回憶,1980至2000年間,台北街頭假日總是擠滿逛街人潮,衡陽路、 西門町 、 南陽街 一帶更是熱鬧非凡,沒想到如今再走訪同樣區域,卻發現街道冷清不少,沿途還有許多店面掛出招租告示,讓他不禁感嘆台北實體商圈似乎大不如前。",
-   "cities": [
-    "台北市"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://www.msn.cn/zh-cn/money/%E9%80%9A%E7%94%A8/%E4%BD%A0%E5%A5%89%E7%8C%AE%E6%88%91%E5%9B%9E%E9%A6%88-%E5%90%B4%E6%B1%9F%E5%8C%BA%E9%A6%96%E4%B8%AA-%E5%BF%97%E7%BE%8E%E5%95%86%E5%9C%88-%E8%90%BD%E5%9C%B0/ar-AA2k8Dqc",
-   "title": "你奉献我回馈,吴江区首个“志美商圈”落地",
-   "source": "人民网",
-   "published_at": "2026-12-22T15:05:10+08:00",
-   "event_key": "art:98f406d1e8eb6ef1cb55ef98719e9c58d6e784a42f78266c77e9f903fcefbe35",
-   "primary": true,
-   "summary": "本文转自:青浦报通讯员吴江轩日前,吴江区第二批“志美商家”名单公布,首个“志美商圈”同步落地,共有36家门店加入“志美”队伍,志愿者专属优惠进一步扩容,爱心双向传递的氛围愈发浓厚。据了解,第二批共有15家门店获评“志美商家”,涵盖面包店、社区食堂、咖啡店、快餐店等业态。其中,江兴社区新华辰暖心食堂为 ...",
-   "date_only": true
-  },
-  {
-   "url": "https://www.msn.cn/zh-cn/news/other/%E4%BD%A0%E5%A5%89%E7%8C%AE%E6%88%91%E5%9B%9E%E9%A6%88-%E5%90%B4%E6%B1%9F%E5%8C%BA%E9%A6%96%E4%B8%AA-%E5%BF%97%E7%BE%8E%E5%95%86%E5%9C%88-%E8%90%BD%E5%9C%B0/ar-AA2k8Dqc",
-   "title": "你奉献我回馈,吴江区首个“志美商圈”落地",
-   "source": "人民网",
-   "published_at": "2026-12-22T15:05:10+08:00",
-   "event_key": "art:98f406d1e8eb6ef1cb55ef98719e9c58d6e784a42f78266c77e9f903fcefbe35",
-   "primary": false,
-   "summary": "本文转自:青浦报通讯员吴江轩日前,吴江区第二批“志美商家”名单公布,首个“志美商圈”同步落地,共有36家门店加入“志美”队伍,志愿者专属优惠进一步扩容,爱心双向传递的氛围愈发浓厚。据了解,第二批共有15家门店获评“志美商家”,涵盖面包店、社区食堂、咖啡店、快餐店等业态。其中,江兴社区新华辰暖心食堂为 ...",
-   "date_only": true
-  },
-  {
-   "url": "https://tw.sports.yahoo.com/tv/ebcnews/%E9%BE%8D%E5%B1%B1%E5%AF%BA%E5%95%86%E5%9C%88-%E6%B6%88%E9%98%B2%E6%B0%B4%E7%AE%B1%E8%BB%8A%E5%8A%A0%E6%BB%BF%E6%B2%B9%E8%BF%94%E9%9A%8A-%E9%81%8E%E5%BD%8E%E7%AA%81%E7%BF%BB%E8%BB%8A-124000100.html",
-   "title": "龍山寺商圈!消防水箱車加滿油返隊 過彎突翻車",
-   "source": "tw.sports",
-   "published_at": "2026-12-22T14:44:00+08:00",
-   "event_key": "archive:d11c65f688bc30e",
-   "primary": false,
-   "summary": "台北市萬華區龍山寺附近,今(22日)上午發生消防車翻覆意外!一輛7.5噸水箱消防車,保養完畢並到加油站加滿油後,準備返回分隊,沒想到行經彎道時突然重心不穩,整輛車當場翻覆。獨家曝光的行車紀錄器畫面顯示,消防車過彎時車身明顯晃動,疑似車速較快、轉彎角度控制不當釀禍,所幸當時沒有波及其他人車,車上兩名消防員也自行脫困。",
-   "date_only": true
-  },
-  {
-   "url": "https://www.msn.com/zh-tw/news/other/%E9%BE%8D%E5%B1%B1%E5%AF%BA%E5%95%86%E5%9C%88-%E6%B6%88%E9%98%B2%E6%B0%B4%E7%AE%B1%E8%BB%8A%E5%8A%A0%E6%BB%BF%E6%B2%B9%E8%BF%94%E9%9A%8A-%E9%81%8E%E5%BD%8E%E7%AA%81%E7%BF%BB%E8%BB%8A/ar-AA2k8oP0",
-   "title": "龍山寺商圈!消防水箱車加滿油返隊 過彎突翻車",
-   "source": "東森新聞",
-   "published_at": "2026-12-22T12:40:00+08:00",
-   "event_key": "archive:d11c65f688bc30e",
-   "primary": false,
-   "summary": "台北市萬華區龍山寺附近,今(22日)上午發生消防車翻覆意外!一輛7.5噸水箱消防車,保養完畢並到加油站加滿油後,準備返回分隊,沒想到行經彎道時突然重心不穩,整輛車當場翻覆。獨家曝光的行車紀錄器畫面顯示,消防車過彎時車身明顯晃動,疑似車速較快、轉彎角度控制不當釀禍,所幸當時沒有波及其他人車,車上兩名消防員也自行脫困。",
-   "date_only": true
-  },
-  {
-   "url": "https://udn.com/news/story/7326/9955206",
-   "title": "賞鳥吃海味竟抽中百萬純電汽車 嘉義縣商圈購物節總消費破8億",
-   "source": "聯合新聞網",
-   "published_at": "2026-12-22T12:30:00+08:00",
-   "event_key": "art:b32b534dca75594643779c9a64ee98374db6e4baad9b9031721a5d55c36066d3",
-   "primary": true,
-   "summary": "2026年嘉義縣商圈聯合購物節今天舉辦大獎領獎記者會,本屆串聯全縣19處商圈、17家觀光工廠及近千家在地業者,累計登錄達6.2萬筆,消費總額突破8億元。嘉義縣長翁章梁表示,透過購物節能活絡各鄉鎮地方經濟,讓在地商圈做出特色並隨著嘉義發展共同成長。",
-   "cities": [
-    "嘉義縣"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://udn.com/news/amp/story/7326/9955206",
-   "title": "賞鳥吃海味竟抽中百萬純電汽車 嘉義縣商圈購物節總消費破8億",
-   "source": "udn",
-   "published_at": "2026-12-22T12:30:00+08:00",
-   "event_key": "art:b32b534dca75594643779c9a64ee98374db6e4baad9b9031721a5d55c36066d3",
-   "primary": false,
-   "summary": "2026年嘉義縣商圈聯合購物節今天舉辦大獎領獎記者會,本屆串聯全縣19處商圈、17家觀光工廠及近千家在地業者,累計登錄達6.2萬筆,消費總額突破8億元。嘉義縣長翁章梁表示,透過購物節能活絡各鄉鎮地方經濟,讓在地商圈做出特色並隨著嘉義發展共同成長。",
-   "cities": [
-    "嘉義縣"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://www.nownews.com/news/6902749",
-   "title": "貴族世家將開第2間旗艦店!插旗林口長庚商圈 餐價、必吃先看",
-   "source": "NOWnews今日新聞",
-   "published_at": "2026-12-22T12:08:00+08:00",
-   "event_key": "archive:1a935823cc81dc33",
-   "primary": true,
-   "summary": "本文重點:貴族世家板橋旗艦店380元起享百道吃到飽,第2家傳插旗林口長庚,正在招募員工中,但是正式開幕日、新分店座位數、新餐價等資訊,業者尚未回覆;橫濱牛排則將於2027年1月6日開放春節訂位。 我是廣告 請繼續往下閱讀 貴族世家於去(2025)年7月選在板橋開設首家旗艦店「板橋板新店」,餐價親民每人只要430元,就能",
-   "date_only": true
-  },
-  {
-   "url": "https://www.msn.com/zh-tw/news/other/%E9%BE%8D%E5%B1%B1%E5%AF%BA%E5%95%86%E5%9C%88-%E6%B6%88%E9%98%B2%E6%B0%B4%E7%AE%B1%E8%BB%8A%E5%8A%A0%E6%BB%BF%E6%B2%B9%E8%BF%94%E9%9A%8A-%E9%81%8E%E5%BD%8E%E7%AA%81%E7%BF%BB%E8%BB%8A-newsebc/vi-AA2k88cW",
-   "title": "龍山寺商圈! 消防水箱車加滿油返隊 過彎突翻車 @newsebc",
-   "source": "EBC 東森新聞",
-   "published_at": "2026-12-22T11:01:53+08:00",
-   "event_key": "archive:d11c65f688bc30e",
-   "primary": false,
-   "summary": "台北市萬華區龍山寺附近,今(22日)上午發生消防車翻覆意外!一輛7.5噸水箱消防車,保養完畢並到加油站加滿油後,準備返回分隊,沒想到行經彎道時突然重心不穩,整輛車當場翻覆。獨家曝光的行車紀錄器畫面顯示,消防車過彎時車身明顯晃動,疑似車速較快、轉彎角度控制不當釀禍,所幸當時沒有波及其他人車,車上兩名消防員也自行脫困。",
-   "date_only": true
-  },
-  {
-   "url": "https://life.tw/article/8%E5%84%84%E5%85%83%E6%B6%88%E8%B2%BB%E6%88%90%E6%9E%9C%E8%A6%8B%E8%AD%89%E5%95%86%E5%9C%88%E6%B4%BB%E5%8A%9B-%E5%98%89%E7%BE%A9%E7%B8%A3%E8%B3%BC%E7%89%A9%E7%AF%80%E5%A4%A7%E7%8D%8E%E5%BE%97%E4%B8%BB%E9%BD%8A%E8%81%9A%E9%A0%98%E7%8D%8E-3278098",
-   "title": "8億元消費成果見證商圈活力 嘉義縣購物節大獎得主齊聚領獎",
-   "source": "LIFE 生活網",
-   "published_at": "2026-12-22T10:29:00+08:00",
-   "event_key": "art:7df30d1cc90b315b66619a4a7d9f8f59ebaaa124237e088a74336ce5d516b4d7",
-   "primary": false,
-   "summary": "115年嘉義縣商圈聯合購物節今(22)日舉辦大獎領獎記者會,為本屆活動畫下圓滿句點。今年串聯全縣19處商圈、17家觀光工廠,集結近千家在地業者共襄盛舉,活動期間累計登錄筆數高達6.2萬筆,成功締造突破8億元的亮眼消費總額。",
-   "cities": [
-    "嘉義縣"
-   ],
-   "date_only": true
-  },
-  {
-   "url": "https://ssno1.net/news_detail.php?NewsID=94436",
-   "title": "南台灣晨報》高雄槍擊案偵辦有新進展、台南開放重機停放機車格 今日關注聖誕市集商圈效益",
-   "source": "南部最大聲",
-   "published_at": "2026-12-22T09:13:00+08:00",
-   "event_key": "archive:87e332b24a397f1d",
-   "primary": true
-  },
-  {
-   "url": "https://www.storm.mg/article/11192743",
-   "title": "外商圈吹起濃濃科技風!美歐商會改選雙雙由「科技大將」執掌:半導體、西門子成核心力量| 劉煥彥 | 新聞",
-   "source": "風傳媒",
-   "published_at": "2026-12-22T09:00:00+08:00",
-   "event_key": "archive:9e2421de492e34b4",
-   "primary": true
-  },
-  {
-   "url": "https://www.cdns.com.tw/articles/1509279",
-   "title": "從信義區到大巨蛋商圈!萊爾富擴大跨年服務量能",
-   "source": "中華新聞雲",
-   "published_at": "2026-12-22T08:55:00+08:00",
-   "event_key": "archive:1e36ebf60bd1ee6f",
-   "primary": true,
-   "summary": "記者陳建興/台北報導 隨著2026年進入歲末倒數,從年末尾牙聚餐、聖誕派對到跨年倒數,各式節慶活動接連登場,緊接著迎接2027年,元旦1月1日至1月3日還有三天連假,民眾出遊及歡慶行程接連不斷,派對分享美食、飲品及穿搭小物當然也不能少! 萊爾富推薦義大利經典節慶麵包「潘那朵尼麵包」(售價59元),擁有迷人的黃金切面,結",
    "date_only": true
   }
  ]
