@@ -1,19 +1,55 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T16:50:40+08:00",
+ "generated_at": "2026-12-29T20:51:53+08:00",
  "items": [
+  {
+   "id": "20261229-changhua-yongle-revamp",
+   "title": "彰化市永樂商圈改造工程進入收尾，預計1月下旬完工、春節前可逛",
+   "summary": "報導指永樂商圈道路改造改以柏油壓花路面並設曲線車道減速，工程預計明年1月下旬完工。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2026-12-29T20:09:00+08:00",
+   "cities": [
+    "彰化縣"
+   ],
+   "districts": [
+    {
+     "name": "永樂商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "永樂商圈為115年補助名單，改造工程完工時程可能影響商圈活動規劃，可留意執行期程。",
+   "sources": [
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/Changhua/breakingnews/5687245",
+     "published_at": "2026-12-29T20:09:00+08:00"
+    }
+   ],
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/29/5687245_3_1.jpg"
+  },
   {
    "id": "20261229-yanshui-women-trail",
    "title": "南瀛婦女中心推動「Her鹽水・微光女徑」，以鹽水老街串聯女性故事",
    "summary": "臺南市政府新聞稿指南瀛婦女中心推出鹽水老街的女性故事路線，串聯地方故事與女力記憶。",
    "category": "活動與街區",
    "alert": null,
-   "published_at": "2026-12-29T13:54:00+08:00",
+   "published_at": "2026-12-29T17:09:00+08:00",
    "cities": [
     "台南市"
    ],
    "districts": [],
    "sources": [
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261229814540",
+     "published_at": "2026-12-29T17:09:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261229988807",
+     "published_at": "2026-12-29T16:31:00+08:00"
+    },
     {
      "outlet": "蕃新聞",
      "url": "https://n.yam.com/Article/20261229515807",
@@ -35,7 +71,89 @@
      "published_at": "2026-12-29T11:15:00+08:00"
     }
    ],
-   "image": "https://ni.yam.com/20261229/tainan-8853879-1-61ce9fc799c0698d.webp"
+   "image": "https://ni.yam.com/20261229/487126b33790026ad8-e501628483a91be3.webp"
+  },
+  {
+   "id": "20261228-tamsui-fireworks",
+   "title": "新北跨年煙火移至淡水金色水岸，31日下午起淡水老街等路段交通管制",
+   "summary": "新北跨河煙火31日晚間在淡水金色水岸廣場施放，下午4時起淡水老街等路段交管，並建議搭乘捷運分流。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-29T16:10:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "淡水老街商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "淡水老街商圈為115年補助名單，跨年活動交管可能影響周邊人潮與店家營業，可留意。",
+   "sources": [
+    {
+     "outlet": "TVBS新聞網",
+     "url": "https://news.tvbs.com.tw/local/4072273",
+     "published_at": "2026-12-29T16:10:00+08:00"
+    },
+    {
+     "outlet": "股市爆料同學會",
+     "url": "https://www.cmoney.tw/forum/article/192547136",
+     "published_at": "2026-12-28T13:07:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7323/9966092",
+     "published_at": "2026-12-28T12:45:00+08:00"
+    },
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/society/breakingnews/5685719",
+     "published_at": "2026-12-28T12:45:00+08:00"
+    },
+    {
+     "outlet": "中央社",
+     "url": "https://www.cna.com.tw/news/aloc/202612280081.aspx",
+     "published_at": "2026-12-28T12:36:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E6%96%B0%E5%8C%971314%E8%B7%A8%E6%B2%B3%E7%85%99%E7%81%AB12-31%E7%99%BB%E5%A0%B4-%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97%E4%B8%8B%E5%8D%884%E6%99%82%E8%B5%B7%E4%BA%A4%E7%AE%A1-%E6%8D%B7%E9%81%8B%E5%88%86%E6%B5%81-031158588.html",
+     "published_at": "2026-12-28T11:11:00+08:00"
+    }
+   ],
+   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a2c0cd-c99b-7435-a153-65b6c8285b39.jpg?t=16x9&c=0,0,1060,596&w=1200&h=675"
+  },
+  {
+   "id": "20261225-miaoli-lantern-stamp",
+   "title": "2027台灣燈會落腳苗栗，縣府推「集章遊苗栗」串聯八大商圈、約200家店家",
+   "summary": "苗栗縣政府配合2027台灣燈會推出集章活動，串聯全縣八大商圈與約200家合作店家，1月16日至3月7日消費集章可抽獎。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-29T16:02:00+08:00",
+   "cities": [
+    "苗栗縣"
+   ],
+   "districts": [
+    {
+     "name": "桂花巷商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "桂花巷商圈為115年補助名單，報導指其參與縣府集章活動，可留意與補助案行銷、活動成效的關聯。",
+   "sources": [
+    {
+     "outlet": "經濟日報",
+     "url": "https://money.udn.com/money/story/11799/9968431",
+     "published_at": "2026-12-29T16:02:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/2027%E5%8F%B0%E7%81%A3%E7%87%88%E6%9C%83%E5%9C%A8%E8%8B%97%E6%A0%97-%E9%80%9B%E5%95%86%E5%9C%88%E9%9B%86%E7%AB%A0%E6%8A%BDiphone-%E9%80%81%E6%A9%9F%E7%A5%A8-124034513.html",
+     "published_at": "2026-12-25T20:40:00+08:00"
+    }
+   ],
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/29/35654789.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=720&sl=W&fw=1050&exp=3600"
   },
   {
    "id": "20261218-taipei-grease-trap",
@@ -286,52 +404,6 @@
     }
    ],
    "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/28/1798472230_82582.jpg"
-  },
-  {
-   "id": "20261228-tamsui-fireworks",
-   "title": "新北跨年煙火移至淡水金色水岸，31日下午起淡水老街等路段交通管制",
-   "summary": "新北跨河煙火31日晚間在淡水金色水岸廣場施放，下午4時起淡水老街等路段交管，並建議搭乘捷運分流。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-28T13:07:00+08:00",
-   "cities": [
-    "新北市"
-   ],
-   "districts": [
-    {
-     "name": "淡水老街商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "淡水老街商圈為115年補助名單，跨年活動交管可能影響周邊人潮與店家營業，可留意。",
-   "sources": [
-    {
-     "outlet": "股市爆料同學會",
-     "url": "https://www.cmoney.tw/forum/article/192547136",
-     "published_at": "2026-12-28T13:07:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7323/9966092",
-     "published_at": "2026-12-28T12:45:00+08:00"
-    },
-    {
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/society/breakingnews/5685719",
-     "published_at": "2026-12-28T12:45:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/news/aloc/202612280081.aspx",
-     "published_at": "2026-12-28T12:36:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E6%96%B0%E5%8C%971314%E8%B7%A8%E6%B2%B3%E7%85%99%E7%81%AB12-31%E7%99%BB%E5%A0%B4-%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97%E4%B8%8B%E5%8D%884%E6%99%82%E8%B5%B7%E4%BA%A4%E7%AE%A1-%E6%8D%B7%E9%81%8B%E5%88%86%E6%B5%81-031158588.html",
-     "published_at": "2026-12-28T11:11:00+08:00"
-    }
-   ],
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/28/35651384.jpg&M=1&s=Y&x=0&y=0&sw=1200&sh=1200&sl=W&fw=800&exp=3600&w=800"
   },
   {
    "id": "20261228-dome-wowprime",
@@ -730,31 +802,6 @@
     }
    ],
    "image": "https://img.vocus.cc/Tw_zvwEoVETcXF6Vf3CCGH85kiq1Cu5mzXL8SgXagS0/w:1200/el:1/f:jpg/plain/https://images.vocus.cc/abfa9d58-b5cf-4190-84d5-a43d211b2e4b.jpg"
-  },
-  {
-   "id": "20261225-miaoli-lantern-stamp",
-   "title": "2027台灣燈會落腳苗栗，縣府推「集章遊苗栗」串聯八大商圈、約200家店家",
-   "summary": "苗栗縣政府配合2027台灣燈會推出集章活動，串聯全縣八大商圈與約200家合作店家，1月16日至3月7日消費集章可抽獎。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-25T20:40:00+08:00",
-   "cities": [
-    "苗栗縣"
-   ],
-   "districts": [
-    {
-     "name": "桂花巷商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "桂花巷商圈為115年補助名單，報導指其參與縣府集章活動，可留意與補助案行銷、活動成效的關聯。",
-   "sources": [
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/2027%E5%8F%B0%E7%81%A3%E7%87%88%E6%9C%83%E5%9C%A8%E8%8B%97%E6%A0%97-%E9%80%9B%E5%95%86%E5%9C%88%E9%9B%86%E7%AB%A0%E6%8A%BDiphone-%E9%80%81%E6%A9%9F%E7%A5%A8-124034513.html",
-     "published_at": "2026-12-25T20:40:00+08:00"
-    }
-   ]
   },
   {
    "id": "20261224-tainan-excellent-district",
@@ -3122,7 +3169,7 @@
      "published_at": "2026-12-17T13:00:00+08:00"
     }
    ],
-   "image": "https://i0.wp.com/tyenews.com/wp-content/uploads/2026/12/wrwr.webp"
+   "image": "https://tyenews.com/wp-content/uploads/2026/12/wrwr.webp"
   },
   {
    "id": "20261216-wulianzhuang-zhongshan",
@@ -3462,56 +3509,6 @@
     }
    ],
    "image": "https://attach.setn.com/newsimages/2026/01/31/5438947-PH.jpg"
-  },
-  {
-   "id": "20261215-xinyi-xmas-decor",
-   "title": "台北信義商圈妝點耶誕氛圍",
-   "summary": "信義商圈佈置耶誕裝飾，營造節慶氣氛。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-15T17:54:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "信義商圈",
-     "priority": true
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "LINE TODAY",
-     "url": "https://today.line.me/tw/v3/posts/list/article/ZajZxQr",
-     "published_at": "2026-12-15T17:54:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E5%A6%9D%E9%BB%9E%E8%80%B6%E8%AA%95%E6%B0%9B%E5%9C%8D-%E5%9C%96-083110400.html",
-     "published_at": "2026-12-15T16:31:00+08:00"
-    }
-   ],
-   "image": "https://today-obs.line-scdn.net/0htrg2UXzhK11aSzYaqXxUCmIdJyxpLTFUeCxiaXdCfW90Z2Veb3p4Pn0ZfHF_cmsNenpjbn8fIW0nLmReMQ/w1200"
-  },
-  {
-   "id": "20261215-renlai-taipei-station",
-   "title": "「人來食茶」首店進駐台北車站商圈，內用免收服務費",
-   "summary": "米餐飲集團新式人文茶館品牌首店設在台北車站商圈，內用免收服務費。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-15T17:52:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261215301987",
-     "published_at": "2026-12-15T17:52:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261215/mail-9ef64aa385-39d7b6f4d179324e.webp"
   }
  ],
  "discussions": []
