@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T07:18:35+08:00",
+ "updated_at": "2026-12-29T12:17:11+08:00",
  "reviewed": {
   "http://ah.people.com.cn/BIG5/n2/2026/1216/c374164-41780967.html": {
    "decision": "hidden",
@@ -442,6 +442,11 @@
    "reason": "非商圈",
    "at": "2026-12-18"
   },
+  "https://vocus.cc/article/amp/6b31e36cfd89780001483f4f?amp_next_page=1": {
+   "decision": "hidden",
+   "reason": "業配遊記",
+   "at": "2026-12-29"
+  },
   "https://woman.udn.com/woman/amp/story/123162/9943638": {
    "decision": "hidden",
    "reason": "非商圈",
@@ -487,6 +492,11 @@
    "reason": "非商圈",
    "at": "2026-12-23"
   },
+  "https://www.chinatimes.com/newspapers/20261229000625-260107": {
+   "decision": "kept",
+   "item": "20261228-zhongping-traffic",
+   "at": "2026-12-29"
+  },
   "https://www.chinatimes.com/realtimenews/20261224002211-260409": {
    "decision": "hidden",
    "reason": "國外",
@@ -511,6 +521,11 @@
    "decision": "hidden",
    "reason": "治安車禍",
    "at": "2026-12-26"
+  },
+  "https://www.cna.com.tw/news/acn/202612280152.aspx": {
+   "decision": "hidden",
+   "reason": "國外",
+   "at": "2026-12-29"
   },
   "https://www.cna.com.tw/postwrite/chi/453780": {
    "decision": "kept",
