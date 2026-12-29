@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T07:17:30+08:00",
+ "updated_at": "2026-12-29T11:47:35+08:00",
  "topics": [
   {
    "id": "cooking-oil",
@@ -8,6 +8,15 @@
    "until": "2026-12-31",
    "rules": "{\"also\": [{\"label\": \"價格動態\", \"query\": \"(食用油 OR 沙拉油 OR 大豆油 OR 油荒 OR 中聯油脂) (漲價 OR 調漲 OR 缺貨 OR 限購 OR 停工 OR 供應 OR 價格)\", \"require\": [[\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"油荒\", \"中聯油脂\"], [\"漲\", \"價格\", \"價錢\", \"缺貨\", \"搶購\", \"荒\", \"缺\", \"限購\", \"供應\", \"停工\", \"斷貨\", \"囤\", \"擴量\", \"進口\"]]}], \"exclude_words\": [\"國際\", \"美國\", \"美股\", \"歐盟\", \"中東\", \"期貨\", \"匯市\", \"基金\", \"股市\", \"港股\", \"石油\", \"汽油\", \"柴油\", \"中油\", \"台塑化\", \"峇里島\", \"印尼\", \"加油站\", \"瘦瘦針\", \"減肥\", \"醫師\", \"韓國\"], \"keywords\": [\"食用油\", \"沙拉油\", \"大豆油\", \"芥花油\", \"葵花油\", \"調和油\", \"橄欖油\", \"豬油\", \"炸油\", \"棕櫚油\", \"油品漲價\", \"油價漲\", \"油荒\", \"中聯油脂\", \"沙拉油荒\", \"食用油荒\"], \"merchant_words\": [\"店家\", \"攤商\", \"攤販\", \"小吃\", \"早餐\", \"炸物\", \"雞排\", \"鹹酥雞\", \"炸雞\", \"餐飲\", \"餐廳\", \"業者\", \"便當\", \"自助餐\", \"商家\", \"老闆\", \"麵包\", \"烘焙\", \"傳統市場\", \"菜市場\", \"商圈\"], \"since\": \"2026-10-17\"}",
    "items": [
+    {
+     "title": "用橄欖油炸鹹酥雞比較健康？醫曝答案 這3件事千萬別做",
+     "kind": "店家相關",
+     "google_url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQTG1TZnpaNHkteE1TeDQ5YmJia09jZXNPSThqTC1QQjFOS3pRV2xWQUcyTjFDWUZlOW8tQUdlRUVzVWZBLVRHVDJVdS0tQWRlSHRvbDJoRldCc1h5RjB0NExaS0x5OEZSU0VTVk5OYVI4bzdSbm1ydXVWSUxuTmlqOGpjNkFSbENtSXpYRmZxZ0Zrd0tudTRKZDgtbFZDdDVzdTZVYXZOcFhQNUIzaHJPTUUwYkpIQUdLc1d0d2djS092WmRTZEdWNW9CaWZIUkhHVDlsOWNpR0lfZ3MxbW55dTJfNUNzU3RXVHlDZnIwcWhMbWFPdXMtZVczMk9sdDdPbUZHM1dVOXVsU1BHaFM0dm82M3ZPSEk1RjVmN3ZmSjJaVmZJYkRtZGZCSVRITU90SGhsSGpPMXFxdUNYVlZjR0ZwTU1RRVI1TURHZ2x4aGF4bjVhUXp3M1k2eklkeUFzckkzRmg3TmdRbzA?oc=5",
+     "source": "Yahoo新聞",
+     "published_at": "2026-12-29T09:38+08:00",
+     "url": "https://tw.news.yahoo.com/%E7%94%A8%E6%A9%84%E6%AC%96%E6%B2%B9%E7%82%B8%E9%B9%B9%E9%85%A5%E9%9B%9E%E6%AF%94%E8%BC%83%E5%81%A5%E5%BA%B7-%E9%86%AB%E6%9B%9D%E7%AD%94%E6%A1%88-%E9%80%993%E4%BB%B6%E4%BA%8B%E5%8D%83%E8%90%AC%E5%88%A5%E5%81%9A-013000731.html",
+     "resolved": true
+    },
     {
      "title": "討論牆 | 荷莫茲海峽危機引爆石腦油荒 日本釋歷史級戰備油加速去石化",
      "kind": "價格動態",
