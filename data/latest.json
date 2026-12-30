@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T07:19:02+08:00",
+ "generated_at": "2026-12-30T12:18:46+08:00",
  "items": [
   {
    "id": "20261229-changhua-yongle-revamp",
@@ -42,6 +42,31 @@
     }
    ],
    "image": "https://media.zenfs.com/ko/libertytimes_786/ab1fdfd3be4306769c67448e2f249b33.jpg_up.jpg"
+  },
+  {
+   "id": "20261229-xinhua-oldstreet-market",
+   "title": "臺南新化老街1/29年貨開市，主打辦年貨",
+   "summary": "LINE TODAY 討論牆轉載標題指，臺南新化老街將於1月29日熱鬧開市，鼓勵民眾辦年貨。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-29T18:53:00+08:00",
+   "cities": [
+    "台南市"
+   ],
+   "districts": [
+    {
+     "name": "新化老街",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "LINE TODAY",
+     "url": "https://today.line.me/tw/v3/posts/list/article/XYmZO9k",
+     "published_at": "2026-12-29T18:53:00+08:00"
+    }
+   ],
+   "image": "https://today-obs.line-scdn.net/0h3M0lnmnQbGINFXEnuhsTNTVDYBM-c3ZrL3pxVntBZgImOXw9Nno_AXsTOk4pdStkLXQkViscNwUicXk2OQ/w1200"
   },
   {
    "id": "20261229-yanshui-women-trail",
@@ -1125,7 +1150,7 @@
      "published_at": "2026-12-24T12:07:00+08:00"
     }
    ],
-   "image": "https://images.storm.mg/cloud/8a07ec46adf238b87be9973ae6b61fe72d3f0be2.jpg?url=s3%3A%2F%2Fnew-storm-public-resource%2Fgallery%2F2193452%2F73foXezcJBvNyufcrETFyuddJ0JBkAndFFVqbAV4.png&g=sm&h=900&resize=fill&w=1600&format=jpg"
+   "image": "https://images.storm.mg/i/w_1600,h_900,g_sm,s_png/gallery/2193452/73foXezcJBvNyufcrETFyuddJ0JBkAndFFVqbAV4.jpg"
   },
   {
    "id": "20261224-moea-district-transform",
@@ -3453,56 +3478,6 @@
     }
    ],
    "image": "https://img-fnc.ebc.net.tw/EbcFnc/news/2026/12/16/1797430430_70379.jpg"
-  },
-  {
-   "id": "20261211-chiayi-wind-festival-district",
-   "title": "嘉義市管樂節街區巡演開跑，串聯店家並於週末巡迴商圈",
-   "summary": "嘉義市國際管樂節將管樂帶進街區，以巡演串聯在地店家，LED廣告車週末巡迴商圈。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-16T11:23:00+08:00",
-   "cities": [
-    "嘉義市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "台灣大紀元",
-     "url": "https://www.epochtimes.com.tw/n520410/%E5%98%89%E5%B8%82%E5%9C%8B%E9%9A%9B%E7%AE%A1%E6%A8%82%E7%AF%80%E8%A1%97%E5%8D%80%E5%B7%A1%E6%BC%94--LED%E5%BB%A3%E5%91%8A%E8%BB%8A%E9%80%B1%E6%9C%AB%E5%B7%A1%E5%95%86%E5%9C%88.html",
-     "published_at": "2026-12-16T11:23:00+08:00"
-    },
-    {
-     "outlet": "大紀元",
-     "url": "https://www.epochtimes.com/b5/26/12/11/n14905199.htm",
-     "published_at": "2026-12-12T04:18:00+08:00"
-    },
-    {
-     "outlet": "三星傳媒",
-     "url": "https://www.tristarnews.com.tw/news_ii.html?ID=39540",
-     "published_at": "2026-12-11T22:49:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261211323423",
-     "published_at": "2026-12-11T17:47:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.msn.com/zh-tw/news/other/%E7%AE%A1%E6%A8%82%E8%B5%B0%E5%85%A5%E5%9F%8E%E5%B8%82-%E5%98%89%E7%BE%A9%E5%B8%82%E5%9C%8B%E9%9A%9B%E7%AE%A1%E6%A8%82%E7%AF%80%E8%A1%97%E5%8D%80%E5%B7%A1%E6%BC%94%E7%86%B1%E9%AC%A7%E9%96%8B%E8%B7%91-led%E5%BB%A3%E5%91%8A%E8%BB%8A%E9%80%B1%E6%9C%AB%E5%B7%A1%E8%BF%B4%E5%95%86%E5%9C%88/ar-AA2jldpn",
-     "published_at": "2026-12-11T09:47:00+08:00"
-    },
-    {
-     "outlet": "商傳媒",
-     "url": "https://sunmedia.tw/news/collaborative/1i4pc1MpcXmZHD8KvBPi05uC9hZiCbYotnU4fsG6wR03x47yoHh55aSK",
-     "published_at": "2026-12-11T07:44:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/postwrite/chi/452741",
-     "published_at": "2026-12-11T05:47:00+08:00"
-    }
-   ],
-   "image": "https://img.epochtimes.com.tw/upload/images/2026/12/11/890377_medium.jpg"
   }
  ],
  "discussions": []
