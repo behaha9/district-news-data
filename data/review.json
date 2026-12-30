@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T12:18:49+08:00",
+ "updated_at": "2026-12-30T16:50:22+08:00",
  "reviewed": {
   "http://ah.people.com.cn/BIG5/n2/2026/1216/c374164-41780967.html": {
    "decision": "hidden",
@@ -192,6 +192,11 @@
    "reason": "非商圈",
    "at": "2026-12-29"
   },
+  "https://news.cnyes.com/news/id/6708885": {
+   "decision": "hidden",
+   "reason": "房地產",
+   "at": "2026-12-30"
+  },
   "https://news.cts.com.tw/cts/general/202612/202612273116416.html": {
    "decision": "hidden",
    "reason": "治安車禍",
@@ -351,6 +356,11 @@
    "decision": "kept",
    "item": "20261225-zhongli-holiday-traffic",
    "at": "2026-12-28"
+  },
+  "https://ssno1.net/rssnews_detail.php?ProdNum=50557": {
+   "decision": "kept",
+   "item": "20261228-zhongping-traffic",
+   "at": "2026-12-30"
   },
   "https://sunmedia.tw/news/Industry-information/%E5%8F%B0%E5%BC%8F%E7%82%B8%E9%9B%9E%E5%8A%A0%E7%9B%9F%E6%96%B0%E8%B6%A8%E5%8B%A2--%E8%A1%8C%E5%8B%95%E9%A4%90%E8%BB%8A%E6%B8%9B%E5%B0%91%E5%BA%97%E7%A7%9F%E8%A3%9D%E6%BD%A2%E6%94%AF%E5%87%BA-%E5%B0%8F%E8%B3%87%E5%89%B5%E6%A5%AD%E4%B9%9F%E8%83%BD%E5%BD%88%E6%80%A7%E9%80%B2%E8%BB%8D%E5%9C%A8%E5%9C%B0%E5%95%86%E5%9C%88-1798549143810": {
    "decision": "hidden",
