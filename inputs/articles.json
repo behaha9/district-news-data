@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T07:17:40+08:00",
+ "fetched_at": "2026-12-30T09:58:31+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-30T07:17+08:00",
@@ -320,44 +320,6 @@
    "image": "https://image.cmoney.tw/attachment/blog/1796659200/911fcd4a-6035-4422-b67d-8884ebf857aa.jpg",
    "image_checked": true,
    "date_hint": "2026-12-08",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.tcpttw.com/article/eyyLlffm0C": {
-   "checked_at": "2026-12-27T08:57+08:00",
-   "status": 200,
-   "published_at": "2026-12-26T23:13+08:00",
-   "site_name": "警政時報｜全台第一公義的新銳媒體",
-   "description": "觀光旅遊大使 QQ姐姐勇奪首屆逢甲美食女神冠軍，7小時走訪20多家美食名店，展現親和魅力與品牌行銷實力。（圖／AI合成示意圖）     【警政時報 林照東／台中報導】從舞台魔術到街頭美食，從網路人氣到實體商圈互動，新世代人氣女星「QQ姐姐」展現多元演藝實力！台中逢甲商圈於12月23、24日舉辦「逢甲瘋狂辣翻天」聖誕系列",
-   "cities": {
-    "台中市": 6,
-    "台北市": 1
-   },
-   "districts": [
-    "逢甲商圈（台中市）",
-    "在地商圈（南投縣）"
-   ],
-   "body_chars": 1323,
-   "image": "https://image.havppen.com/_next/image?url=https%3A%2F%2Fd3h0lptj307thd.cloudfront.net%2Ftcpttw%2Ftcpttw%2F%2Fcd6a20e0-0677-4430-86d6-9cb6bb42befd.jpeg&w=1200&q=75",
-   "image_checked": true,
-   "date_hint": "2026-12-26",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261227639662": {
-   "checked_at": "2026-12-27T08:57+08:00",
-   "status": 200,
-   "published_at": "2026-12-27T08:00+08:00",
-   "site_name": "蕃新聞",
-   "description": "雙角犀鳥日前搬遷到鳥園雉類珍禽區旁。為配合動物生活空間改善工程，臺北市立動物園熱帶雨林區後半段即日起",
-   "cities": {
-    "台北市": 3,
-    "高雄市": 1,
-    "屏東縣": 1
-   },
-   "districts": [],
-   "body_chars": 1076,
-   "image": "https://ni.yam.com/20261227/17f0822b-5915-403a-bae2-6cc26946f0ea-bb9965a635d2f860.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-27",
    "date_hint_from": "原文時間"
   },
   "https://www.bella.tw/articles/aigc/answer/%E7%92%B0%E7%90%83%E8%B3%BC%E7%89%A9%E4%B8%AD%E5%BF%83-61156632": {
@@ -15637,6 +15599,77 @@
    "checked_at": "2026-12-30T07:17+08:00",
    "status": "error",
    "error": "<urlopen error timed out>"
+  },
+  "https://www.tcpttw.com/article/eyyLlffm0C": {
+   "checked_at": "2026-12-30T09:58+08:00",
+   "status": 200,
+   "published_at": "2026-12-26T23:13+08:00",
+   "site_name": "警政時報｜全台第一公義的新銳媒體",
+   "description": "觀光旅遊大使 QQ姐姐勇奪首屆逢甲美食女神冠軍，7小時走訪20多家美食名店，展現親和魅力與品牌行銷實力。（圖／AI合成示意圖）     【警政時報 林照東／台中報導】從舞台魔術到街頭美食，從網路人氣到實體商圈互動，新世代人氣女星「QQ姐姐」展現多元演藝實力！台中逢甲商圈於12月23、24日舉辦「逢甲瘋狂辣翻天」聖誕系列",
+   "cities": {
+    "台中市": 6,
+    "台北市": 1
+   },
+   "districts": [
+    "逢甲商圈（台中市）",
+    "在地商圈（南投縣）"
+   ],
+   "body_chars": 1327,
+   "image": "https://image.havppen.com/_next/image?url=https%3A%2F%2Fd3h0lptj307thd.cloudfront.net%2Ftcpttw%2Ftcpttw%2F%2Fcd6a20e0-0677-4430-86d6-9cb6bb42befd.jpeg&w=1200&q=75",
+   "image_checked": true,
+   "date_hint": "2026-12-26",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261228316862": {
+   "checked_at": "2026-12-30T09:58+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T09:23+08:00",
+   "site_name": "蕃新聞",
+   "description": "中壢分局於執勤過程中查獲10件白牌車違規載客案件，全數函請桃園市交通局依法裁罰。圖：讀者提供為維護中",
+   "cities": {
+    "桃園市": 7,
+    "新北市": 1,
+    "台南市": 1
+   },
+   "districts": [
+    "西門町商圈（台北市）",
+    "中平商圈（桃園市）"
+   ],
+   "body_chars": 1055,
+   "image": "https://ni.yam.com/20261228/vlcsnap-2026-12-28-09h20m36s956_result-46a5f56a2bcba4ce.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.stheadline.com/realtime-china/3653258/%E6%9D%AD%E5%B7%9E%E8%BB%8A%E6%92%9E%E4%BA%BA%E7%BE%A4%E4%BA%8B%E4%BB%B6%E5%BE%8C-%E6%B9%96%E6%BF%B1%E5%95%86%E5%9C%88%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%87%A8%E6%99%82%E7%AE%A1%E6%8E%A7": {
+   "checked_at": "2026-12-30T09:58+08:00",
+   "status": 200,
+   "published_at": "2026-12-30T09:15+08:00",
+   "site_name": "星島頭條",
+   "description": "杭州湖濱商圈前日發生私家車衝撞人群事件後，杭州市上城區政府昨宣布，加強該商圈的跨年夜人群管控。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 299,
+   "image": "https://image.hkhl.hk/f/1200p0/0x0/100/none/5665fdeba3845f06280cf72bb01a840a/2026-12/New_Project_85_0.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/XYmZO9k": {
+   "checked_at": "2026-12-30T09:58+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 辦年貨首選臺南！新化老街1/29熱鬧開市",
+   "cities": {
+    "台南市": 3
+   },
+   "districts": [],
+   "body_chars": 114,
+   "image": "https://today-obs.line-scdn.net/0h3M0lnmnQbGINFXEnuhsTNTVDYBM-c3ZrL3pxVntBZgImOXw9Nno_AXsTOk4pdStkLXQkViscNwUicXk2OQ/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
   }
  }
 }
