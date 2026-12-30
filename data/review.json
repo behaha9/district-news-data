@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T16:50:22+08:00",
+ "updated_at": "2026-12-30T20:51:52+08:00",
  "reviewed": {
   "http://ah.people.com.cn/BIG5/n2/2026/1216/c374164-41780967.html": {
    "decision": "hidden",
@@ -512,11 +512,6 @@
    "reason": "非商圈",
    "at": "2026-12-24"
   },
-  "https://www.atanews.net/?news=125187": {
-   "decision": "kept",
-   "item": "20261228-zhongping-traffic",
-   "at": "2026-12-29"
-  },
   "https://www.bnext.com.tw/article/93275/3coins-business-strategy": {
    "decision": "hidden",
    "reason": "非商圈",
@@ -787,6 +782,11 @@
    "item": "20261223-kaohsiung-seafood-district",
    "at": "2026-12-28"
   },
+  "https://www.msn.com/zh-tw/news/national/%E4%B8%AD%E5%A3%A2%E4%B8%AD%E5%B9%B3%E5%95%86%E5%9C%88%E4%BA%A4%E9%80%9A%E4%BA%82%E8%B1%A1-%E8%AD%A6%E9%96%8B%E7%BD%B0%E8%BF%91200%E4%BB%B6%E6%8F%AA10%E8%BC%9B%E7%99%BD%E7%89%8C%E8%BB%8A/ar-AA2krYU6": {
+   "decision": "kept",
+   "item": "20261228-zhongping-traffic",
+   "at": "2026-12-30"
+  },
   "https://www.msn.com/zh-tw/news/other/%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E7%94%B7%E9%81%AD%E6%8E%A7%E6%95%85%E6%84%8F%E9%9D%A0%E8%BF%91%E5%A5%B3%E6%80%A7%E6%93%A6%E6%92%9E-%E8%AD%A6-%E5%B7%B2%E9%80%9A%E7%9F%A5%E5%88%B0%E6%A1%88/ar-AA2kpczE": {
    "decision": "hidden",
    "reason": "治安車禍",
@@ -811,6 +811,16 @@
    "decision": "hidden",
    "reason": "治安車禍",
    "at": "2026-12-16"
+  },
+  "https://www.msn.com/zh-tw/news/other/%E5%AE%88%E8%AD%B7%E4%B8%AD%E5%B9%B3%E5%95%86%E5%9C%88%E8%A1%8C%E4%BA%BA%E5%AE%89%E5%85%A8-%E4%B8%AD%E5%A3%A2%E8%AD%A6%E5%8F%96%E7%B7%A0%E9%81%95%E8%A6%8F%E8%BB%8A%E8%BC%9B/ar-AA2krWir": {
+   "decision": "kept",
+   "item": "20261228-zhongping-traffic",
+   "at": "2026-12-30"
+  },
+  "https://www.msn.com/zh-tw/news/other/%E6%9D%BE%E6%B1%9F%E5%8D%97%E4%BA%AC%E5%95%86%E5%9C%88%E5%86%8D%E5%95%9F%E7%99%BE%E5%84%84%E9%83%BD%E6%9B%B4%E6%A1%88-%E5%91%B3%E5%85%A8%E9%87%8D%E8%93%8B%E7%B8%BD%E9%83%A8%E7%9C%8B%E5%A5%BD%E6%98%8E%E5%B9%B4%E5%9B%9E%E7%A9%A9/ar-AA2kA6Q3": {
+   "decision": "hidden",
+   "reason": "房地產",
+   "at": "2026-12-30"
   },
   "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E8%90%8C%E7%8B%97%E6%88%90%E6%B4%BB%E6%8B%9B%E7%89%8C%E6%88%BF%E6%9D%B1%E6%BC%B2%E7%A7%9F-%E4%B9%9D%E9%BE%8D%E5%86%B0%E5%AE%A4%E5%AE%A3%E5%B8%83%E7%86%84%E7%87%88-newsebc/vi-AA2jMc7s": {
    "decision": "hidden",
