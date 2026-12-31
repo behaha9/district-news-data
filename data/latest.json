@@ -1,7 +1,58 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T16:50:02+08:00",
+ "generated_at": "2026-12-31T20:51:43+08:00",
  "items": [
+  {
+   "id": "20261231-fengjia-newyear-crowd",
+   "title": "臺中跨年晚會前夕逢甲商圈人車湧現，店家生意忙碌",
+   "summary": "報導指不少民眾跨年前先到逢甲商圈用餐逛街，再步行前往會場，商圈傍晚起人潮與車潮明顯增加。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-31T20:44:00+08:00",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    {
+     "name": "逢甲商圈",
+     "priority": true
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "自由時報",
+     "url": "https://news.ltn.com.tw/news/Taichung/breakingnews/5689303",
+     "published_at": "2026-12-31T20:44:00+08:00"
+    }
+   ],
+   "admin_note": "逢甲商圈為115年補助名單，跨年人潮可作為商圈人流與活動成效的參考。",
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/31/5689303_1_1.jpg"
+  },
+  {
+   "id": "20261231-zuozhen-oldstreet-youbike",
+   "title": "臺南左鎮老街新增YouBike電動輔助自行車站，元旦連假可騎乘遊老街",
+   "summary": "報導指左鎮老街新增YouBike站，元旦連假可從左鎮化石館騎至老街區，欣賞蔗埕公園並品嘗在地新開發小吃。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-31T20:14:00+08:00",
+   "cities": [
+    "台南市"
+   ],
+   "districts": [
+    {
+     "name": "左鎮老街",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "中華新聞雲",
+     "url": "https://www.cdns.com.tw/articles/1513634",
+     "published_at": "2026-12-31T20:14:00+08:00"
+    }
+   ],
+   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/31201413/U91003a-20261231150031994-0-1024x768.jpg"
+  },
   {
    "id": "20261230-taiping-skyladder-night",
    "title": "嘉義太平雲梯元旦起推夜遊，延長開放並串聯太平老街夜間觀光",
@@ -3126,120 +3177,6 @@
     }
    ],
    "image": "https://www.kingtop.com.tw/uploadfiles/l/20261217223421_77011.jpg"
-  },
-  {
-   "id": "20261217-jins-pingtung-dingshan",
-   "title": "JINS於屏東與高雄鼎山商圈再開兩店",
-   "summary": "報導指眼鏡品牌JINS看好高屏半導體與觀光發展，於屏東及高雄鼎山商圈再開兩家門市。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-17T20:21:00+08:00",
-   "cities": [
-    "屏東縣",
-    "高雄市"
-   ],
-   "districts": [
-    {
-     "name": "鼎山商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "天天上新聞",
-     "url": "https://mknews.com.tw/2026/12/1035170/",
-     "published_at": "2026-12-17T20:21:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261217227463",
-     "published_at": "2026-12-17T20:04:00+08:00"
-    },
-    {
-     "outlet": "南部最大聲",
-     "url": "https://ssno1.net/news_detail.php?NewsID=94324",
-     "published_at": "2026-12-17T20:03:00+08:00"
-    },
-    {
-     "outlet": "樂聯網",
-     "url": "https://leho.com.tw/archives/455949",
-     "published_at": "2026-12-17T20:03:00+08:00"
-    },
-    {
-     "outlet": "ZEEK玩家誌",
-     "url": "https://zeekmagazine.com/archives/270624",
-     "published_at": "2026-12-17T00:00:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261217/jins---1500x1125-2bd9a0f5f4105124.webp"
-  },
-  {
-   "id": "20261217-hanlai-district-expansion",
-   "title": "漢來美食鎖定六都商圈展店，下一步將進駐兩地",
-   "summary": "報導指漢來美食展店策略鎖定六都商圈，並揭露下一步將進駐的兩處據點。",
-   "category": "開店與消費",
-   "alert": null,
-   "published_at": "2026-12-17T17:38:00+08:00",
-   "cities": [],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "好房網News",
-     "url": "https://news.housefun.com.tw/news/article/650210492283.html",
-     "published_at": "2026-12-17T17:38:00+08:00"
-    }
-   ]
-  },
-  {
-   "id": "20261216-fuzhong-district-decline",
-   "title": "板橋府中商圈多家店家歇業，50年老店金扶輪燴飯宣布熄燈",
-   "summary": "報導指府中商圈近年人潮衰退、店家陸續結束營業，開業50年的金扶輪燴飯即將熄燈，隔壁鐵板燒店也表示難以久撐。",
-   "category": "商圈動向",
-   "alert": null,
-   "published_at": "2026-12-17T17:27:00+08:00",
-   "cities": [
-    "新北市"
-   ],
-   "districts": [
-    {
-     "name": "板橋府中商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "板橋府中商圈為115年補助名單，報導指人潮與店家衰退，可留意活動成效與KPI達成。",
-   "sources": [
-    {
-     "outlet": "三立新聞網",
-     "url": "https://www.setn.com/news/1957025",
-     "published_at": "2026-12-17T17:27:00+08:00"
-    },
-    {
-     "outlet": "中天新聞網",
-     "url": "https://ctinews.com/news/items/Q8n82JJgao",
-     "published_at": "2026-12-17T15:08:00+08:00"
-    },
-    {
-     "outlet": "ETtoday新聞雲",
-     "url": "https://www.ettoday.net/news/20261217/3290116.htm",
-     "published_at": "2026-12-17T12:05:00+08:00"
-    },
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.chinatimes.com/realtimenews/20261217000257-260405",
-     "published_at": "2026-12-17T03:32:00+08:00"
-    },
-    {
-     "outlet": "PChome Online新聞",
-     "url": "https://news.pchome.com.tw/living/m00361/20261217/index-79745700790070361009.html",
-     "published_at": "2026-12-17T00:00:00+08:00"
-    },
-    {
-     "outlet": "中時新聞網",
-     "url": "https://www.msn.com/zh-tw/news/living/%E5%BA%9C%E4%B8%AD%E5%95%86%E5%9C%88%E6%B2%92%E8%90%BD-%E7%89%9B%E8%82%89%E7%87%B4%E9%A3%AF55%E5%85%83-50%E5%B9%B4%E9%87%91%E6%89%B6%E8%BC%AA%E5%AE%A3%E5%B8%83%E7%86%84%E7%87%88-%E9%9A%94%E5%A3%81%E9%90%B5%E6%9D%BF%E7%87%92%E4%B9%9F%E6%92%90%E4%B8%8D%E4%BD%8F/ar-AA2jHQTi",
-     "published_at": "2026-12-16T00:00:00+08:00"
-    }
-   ],
-   "image": "https://attach.setn.com/newsimages/2026/12/17/5828938-PH.jpg"
   }
  ],
  "discussions": []
