@@ -1,17 +1,47 @@
 {
- "fetched_at": "2026-12-31T23:30:31+08:00",
- "generated_at": "2026-12-31T23:30:30+08:00",
+ "fetched_at": "2027-01-01T07:17:22+08:00",
+ "generated_at": "2027-01-01T07:17:22+08:00",
  "window": "7d",
- "event_count": 95,
- "article_count": 146,
+ "event_count": 91,
+ "article_count": 138,
  "items": [
+  {
+   "url": "https://news.ebc.net.tw/news/society/588561",
+   "title": "一中商圈、五分埔 百家韓服飾「地下匯兌2.3億」",
+   "source": "東森新聞",
+   "published_at": "2026-12-31T21:51:00+08:00",
+   "event_key": "art:5e0e63b4d1041f10fc9b3247b1c56e47f55885996d9819c07bbec7205b3755e4",
+   "primary": true,
+   "summary": "韓國服飾 在台灣相當流行,不少業者都會飛到韓國 東大門 批貨,不過,由於交易多半需要支付現金,竟意外衍生地下金流網絡!警方查出,近3年來,台中 一中商圈 及台北 五分埔 商圈,有上百家業者透過物流公司合作,再由物流業者找來不法集團進行 地下匯兌 ,藉此節省手續費、賺取匯差,非法金流高達2.3億元,背後恐怕還有更多未爆彈",
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "一中街商圈"
+   ],
+   "date_only": true
+  },
   {
    "url": "https://news.ltn.com.tw/news/Taichung/breakingnews/5689303",
    "title": "逛完街再衝台中跨年場!逢甲商圈人車爆棚 遊客:超有年味",
    "source": "自由時報・地方",
    "published_at": "2026-12-31T20:44:44+08:00",
-   "event_key": "art:c85af9a40bacc4a3187f9ea1a6f25e6f6b967bb63783e09be459389df7f89ed8",
+   "event_key": "art:fd2618931a5a98e809a370a13665644d760f3b4e15770fbaf5e4cef30f0f5746",
    "primary": false,
+   "cities": [
+    "台中市"
+   ],
+   "districts": [
+    "逢甲商圈"
+   ]
+  },
+  {
+   "url": "https://tw.news.yahoo.com/%E9%80%9B%E5%AE%8C%E8%A1%97%E5%86%8D%E8%A1%9D%E5%8F%B0%E4%B8%AD%E8%B7%A8%E5%B9%B4%E5%A0%B4-%E9%80%A2%E7%94%B2%E5%95%86%E5%9C%88%E4%BA%BA%E8%BB%8A%E7%88%86%E6%A3%9A-%E9%81%8A%E5%AE%A2-%E8%B6%85%E6%9C%89%E5%B9%B4%E5%91%B3-124444861.html",
+   "title": "逛完街再衝台中跨年場!逢甲商圈人車爆棚 遊客:超有年味",
+   "source": "Yahoo新聞",
+   "published_at": "2026-12-31T20:44:00+08:00",
+   "event_key": "art:fd2618931a5a98e809a370a13665644d760f3b4e15770fbaf5e4cef30f0f5746",
+   "primary": true,
    "cities": [
     "台中市"
    ],
@@ -24,14 +54,22 @@
    "title": "逛完街再衝台中跨年場!逢甲商圈人車爆棚 遊客:超有年味",
    "source": "自由時報",
    "published_at": "2026-12-31T20:44:00+08:00",
-   "event_key": "art:c85af9a40bacc4a3187f9ea1a6f25e6f6b967bb63783e09be459389df7f89ed8",
-   "primary": true,
+   "event_key": "art:fd2618931a5a98e809a370a13665644d760f3b4e15770fbaf5e4cef30f0f5746",
+   "primary": false,
    "cities": [
     "台中市"
    ],
    "districts": [
     "逢甲商圈"
    ]
+  },
+  {
+   "url": "https://www.singtao.ca/7726676/2026-12-31/news-%E6%96%B0%E5%9C%B0%E3%80%8C%E5%A4%A9%E7%92%B0%C2%B7%E5%BB%A3%E5%B7%9E%E5%8D%97%E3%80%8D%E9%96%8B%E5%B9%95+%E5%9D%90%E8%90%BD%E5%BB%A3%E5%B7%9E%E5%8D%97%E7%AB%99ICC+%E9%83%AD%E5%9F%BA%E7%85%87%EF%BC%9A%E8%AE%93%E3%80%8C%E6%A8%9E%E7%B4%90%E3%80%8D%E8%AE%8A%E6%88%90%E3%80%8C%E5%95%86%E5%9C%88%E3%80%8D/",
+   "title": "新地「天環·廣州南」開幕 坐落廣州南站ICC 郭基煇:讓「樞紐」變成「商圈」",
+   "source": "singtao.ca",
+   "published_at": "2026-12-31T20:44:00+08:00",
+   "event_key": "art:6d613afce43caf3e41185e6a1c06859bcf1be578af989bbf12101f2341240509",
+   "primary": true
   },
   {
    "url": "https://www.bastillepost.com/hongkong/article/17500771-%E7%BE%85%E6%B7%91%E4%BD%A9%EF%BC%9A%E5%85%A8%E5%B9%B4%E6%97%85%E9%81%8A%E6%A5%AD%E5%A2%9E%E5%8A%A0%E5%80%BC%E6%96%99%E9%81%942380%E5%84%84%E5%85%83-%E7%9B%9B%E4%BA%8B%E7%B6%93%E6%BF%9F%E5%B8%B6",
@@ -50,6 +88,14 @@
    "primary": true
   },
   {
+   "url": "https://n.yam.com/Article/20261231562606",
+   "title": "阿里山太平山城夜遊新亮點 太平雲梯點燈串聯老街夜間觀光",
+   "source": "蕃新聞",
+   "published_at": "2026-12-31T15:16:00+08:00",
+   "event_key": "art:8ed063ba7e6bfe6604343240041383c24f5e9398903d46d2c4e93b47d7f4044e",
+   "primary": true
+  },
+  {
    "url": "https://www.sohu.com/a/1122373337_121123871",
    "title": "别跑空!今晚东中街商圈22:00闭店,无聚集性跨年活动!",
    "source": "搜狐",
@@ -62,7 +108,7 @@
   {
    "url": "https://udn.com/news/story/7326/9973080",
    "title": "嘉義太平雲梯推夜遊新玩法 新春連假延長老街營業時間再送折價券",
-   "source": "UDN",
+   "source": "udn",
    "published_at": "2026-12-31T13:58:00+08:00",
    "event_key": "art:67aa4cf2f961112d0a1f41322a801c493f7d061eaed68b0d350aef6918caf637",
    "primary": true
@@ -109,27 +155,13 @@
    "primary": true
   },
   {
-   "url": "https://www.chilling.tw/article/90550",
-   "title": "HTC 隨身AI 夥伴 VIVEE 再推出全新限量毛絨娃包,限定快閃店 12/31 正式進駐台北中山商圈!",
-   "source": "潮癮CHILLING",
-   "published_at": "2026-12-31T12:13:00+08:00",
-   "event_key": "art:cf840269e6feffcf801a043fc00e9e2709a05c399aed8ff06f33394b5d7f8f36",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "中山商圈"
-   ]
-  },
-  {
    "url": "https://www.msn.com/zh-tw/news/other/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88%E4%BA%94%E5%88%86%E5%9F%94-%E7%99%BE%E5%AE%B6%E9%9F%93%E6%9C%8D%E9%A3%BE-%E5%9C%B0%E4%B8%8B%E5%8C%AF%E5%85%8C23%E5%84%84-newsebc/vi-AA2kG1i2",
    "title": "一中商圈.五分埔 百家韓服飾「地下匯兌2.3億」@newsebc",
    "source": "EBC 東森新聞",
    "published_at": "2026-12-31T12:05:20+08:00",
-   "event_key": "art:b4a9b9b3ecc2809d6a947402f71d45802876b8b038744c8db14dcece54415454",
-   "primary": true,
-   "summary": "韓國服飾在台很夯,服飾業者都會飛往東大門批貨,但因為都要付現金,發展成地下金流網絡!警方查出近3年來,「一中商圈、台北五分埔商圈」有上百家業者,都跟物流合作,由物流公司找不法集團來地下匯兌,節省手續費、賺取匯差,非法金流高達2.3億,還有未爆彈。 #一中商圈 #五分埔 #地下匯兌 #東大門 訂閱【東森新聞】現在就加入》",
+   "event_key": "art:5e0e63b4d1041f10fc9b3247b1c56e47f55885996d9819c07bbec7205b3755e4",
+   "primary": false,
+   "summary": "韓國服飾 在台灣相當流行,不少業者都會飛到韓國 東大門 批貨,不過,由於交易多半需要支付現金,竟意外衍生地下金流網絡!警方查出,近3年來,台中 一中商圈 及台北 五分埔 商圈,有上百家業者透過物流公司合作,再由物流業者找來不法集團進行 地下匯兌 ,藉此節省手續費、賺取匯差,非法金流高達2.3億元,背後恐怕還有更多未爆彈",
    "cities": [
     "台中市"
    ],
@@ -170,6 +202,22 @@
    "event_key": "art:c85a30cc9dd65ee2bb83a89646c31630367a5f39efa8f2bd7ae4be02bdd736a0",
    "primary": false,
    "summary": "今年跨年夜,东中街商圈不举办聚集性跨年活动,也没有倒计时、灯光秀一类的现场安排,大家不用专程前往等待、聚集。 跨年夜(2026年12月31日)当晚,东中街商圈内的大型商业综合体(大悦城、吾悦广场、新玛特、华为智慧生活馆)均计划22:00闭店。 请合理规划交通方式和出行时间,建议乘坐地铁、公交,错峰出行,并听从现场工作人",
+   "date_only": true
+  },
+  {
+   "url": "https://www.chilling.tw/article/90550",
+   "title": "HTC 隨身AI 夥伴 VIVEE 再推出全新限量毛絨娃包,限定快閃店 12/31 正式進駐台北中山商圈!",
+   "source": "chilling",
+   "published_at": "2026-12-31T00:00:00+08:00",
+   "event_key": "art:cf840269e6feffcf801a043fc00e9e2709a05c399aed8ff06f33394b5d7f8f36",
+   "primary": true,
+   "summary": "HTC 旗下可換裝的 AI 隨身夥伴 VIVEE 日前宣布進駐台北中山商圈,於誠品生活南西開設「VIVEE 麻吉快閃店」,12 月 30 日展開試營運,12 月 31 日正式開幕。現場首度揭曉三款全新限量毛絨動物造型娃包 VIVEE Suit,其中隱藏款「黑嚕嚕貓」也將於開幕日獨家首賣。",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    "中山商圈"
+   ],
    "date_only": true
   },
   {
@@ -225,7 +273,7 @@
   {
    "url": "https://udn.com/news/story/7324/9971581",
    "title": "LOPIA竹北店明年2月開幕?網猜進駐喜來登商圈「豐采520」 業者回應了",
-   "source": "UDN",
+   "source": "udn",
    "published_at": "2026-12-30T18:58:00+08:00",
    "event_key": "art:72d7bb960c298521d2cf37a34dc8652c69da9834e58ec6be29dd2ff1121ad9e2",
    "primary": true
@@ -333,17 +381,19 @@
   {
    "url": "https://sunmedia.tw/news/Industry-information/%E5%8F%B0%E5%BC%8F%E7%82%B8%E9%9B%9E%E5%8A%A0%E7%9B%9F%E6%96%B0%E8%B6%A8%E5%8B%A2--%E8%A1%8C%E5%8B%95%E9%A4%90%E8%BB%8A%E6%B8%9B%E5%B0%91%E5%BA%97%E7%A7%9F%E8%A3%9D%E6%BD%A2%E6%94%AF%E5%87%BA-%E5%B0%8F%E8%B3%87%E5%89%B5%E6%A5%AD%E4%B9%9F%E8%83%BD%E5%BD%88%E6%80%A7%E9%80%B2%E8%BB%8D%E5%9C%A8%E5%9C%B0%E5%95%86%E5%9C%88-1798549143810",
    "title": "台式炸雞加盟新趨勢 行動餐車減少店租裝潢支出 小資創業也能彈性進軍在地商圈",
-   "source": "商傳媒 - SUN MEDIA",
+   "source": "商傳媒",
    "published_at": "2026-12-29T21:22:00+08:00",
    "event_key": "art:96a7d87f960bdbb628931bd5bba67ce90ce855fc213fc44f52d1060ec4f51c14",
-   "primary": true
+   "primary": true,
+   "summary": "炸雞加盟開放全台洽詢,餐車模式降低固定店面限制 面對店租、裝潢與人事成本持續增加,如何降低初期投入,成為許多餐飲創業者最在意的問題。看見市場對小資創業與彈性經營的需求,全台炸雞加盟品牌《男子漢生鮮炸雞》將餐車模式列為未來發展重點。相較於傳統店面,炸物餐車的創業模式不僅更有機動性,前期投入也相對精簡,讓有意進入炸雞市場的",
+   "date_only": true
   },
   {
    "url": "https://www.contentplatform.info/articles/644782/%E4%B8%B2%E8%81%AF%E8%BF%9120%E5%AE%B6%E4%B8%AD%E5%8E%9F%E5%95%86%E5%9C%88%E5%BA%97%E5%AE%B6%E5%85%B1%E8%A5%84%E7%9B%9B%E8%88%89%EF%BC%81%E5%87%B1%E6%B4%9B%E6%96%AF%E6%99%BA%E6%85%A7%E7%A7%91%E6%8A%80/",
    "title": "串聯近20家中原商圈店家共襄盛舉!凱洛斯智慧科技楊智凱執行長讓12/5盛典從校園暖到街角",
    "source": "報新聞 Mega News",
    "published_at": "2026-12-29T21:01:00+08:00",
-   "event_key": "art:261a87a3e58c53fb31d2c8d28a1c63c8c976dfc0bac57cf5606d27b035b61911",
+   "event_key": "archive:4f8ee715164d2bee",
    "primary": true
   },
   {
@@ -351,15 +401,36 @@
    "title": "柏油路壓花!彰化市永樂商圈大改造春節一定能去逛- 股市爆料同學會",
    "source": "CMoney",
    "published_at": "2026-12-29T20:55:00+08:00",
-   "event_key": "archive:980a1cf1f4570783",
-   "primary": true
+   "event_key": "art:a7db272111718b073cf9b83ddfbc34b0da53716040038f5d7a1f6af1a8155dc9",
+   "primary": false,
+   "summary": "曾經是彰化市最熱鬧的永樂商圈,改造工程進入最後收尾階段,預計明年1月下旬完工,市公所表示,敲掉路緣石與鋪面,改以柏油路面再壓花,改以曲線車道已達到減速效果,因為地下管線非常複雜,加上施作側溝,才會花費較多的時間!彰化市長陳文賓強調,一定會趕上春節市集。彰化市永樂街的永樂商圈曾經是彰化縣民最愛逛的街道,以前有服飾店、牛排",
+   "cities": [
+    "彰化縣"
+   ],
+   "districts": [
+    "永樂商圈"
+   ],
+   "date_only": true
+  },
+  {
+   "url": "https://news.tvbs.com.tw/entertainment/4072315",
+   "title": "獨家影音/張凌赫29歲生日台粉砸重金應援 台北各大商圈「整排都是他」",
+   "source": "TVBS新聞網",
+   "published_at": "2026-12-29T20:41:00+08:00",
+   "event_key": "art:249fbda010737be940db260bbf4c6328d99f7e8340e08debcab2e0269c94bdb5",
+   "primary": true,
+   "summary": "中國大陸演員張凌赫人氣持續攀升,12月30日即將迎來29歲生日,除了家鄉無錫市出現大量應援活動外,台灣也有粉絲在台北各大商圈投放生日影片,規模相當盛大。活動發起人Amy表示,所有費用由她一人獨資負擔,金額並未細算,因為這些都是心意的展現。",
+   "cities": [
+    "台北市"
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.msn.com/zh-tw/news/other/%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88%E7%94%B7%E9%81%AD%E6%8E%A7%E6%95%85%E6%84%8F%E9%9D%A0%E8%BF%91%E5%A5%B3%E6%80%A7%E6%93%A6%E6%92%9E-%E8%AD%A6-%E5%B7%B2%E9%80%9A%E7%9F%A5%E5%88%B0%E6%A1%88/ar-AA2kpczE",
    "title": "中山商圈男遭控故意靠近女性擦撞 警:已通知到案",
    "source": "華視新聞網",
    "published_at": "2026-12-29T20:17:02+08:00",
-   "event_key": "art:d8473c18ea8b3a582bde6706b05cb0e9dfe80e438cc3558c34204cb664b00439",
+   "event_key": "archive:493c7a5a2328f9a4",
    "primary": true,
    "summary": "「台灣版撞人族」出沒台北市中山商圈!昨(26)日下午三點多,有一名女子遭到另一名中年男子擦撞,然後又目擊他再擦撞另外兩名路人,看起來相當故意,警方調閱監視器後,發現即便一群人朝男子走過來,他卻選擇和人 ...",
    "date_only": true
@@ -369,16 +440,32 @@
    "title": "柏油路壓花!彰化市永樂商圈大改造 春節一定能去逛",
    "source": "Yahoo新聞",
    "published_at": "2026-12-29T20:09:00+08:00",
-   "event_key": "archive:980a1cf1f4570783",
-   "primary": false
+   "event_key": "art:a7db272111718b073cf9b83ddfbc34b0da53716040038f5d7a1f6af1a8155dc9",
+   "primary": false,
+   "summary": "曾經是彰化市最熱鬧的永樂商圈,改造工程進入最後收尾階段,預計明年1月下旬完工,市公所表示,敲掉路緣石與鋪面,改以柏油路面再壓花,改以曲線車道已達到減速效果,因為地下管線非常複雜,加上施作側溝,才會花費較多的時間!彰化市長陳文賓強調,一定會趕上春節市集。彰化市永樂街的永樂商圈曾經是彰化縣民最愛逛的街道,以前有服飾店、牛排",
+   "cities": [
+    "彰化縣"
+   ],
+   "districts": [
+    "永樂商圈"
+   ],
+   "date_only": true
   },
   {
    "url": "https://news.ltn.com.tw/news/life/breakingnews/5687245",
    "title": "柏油路壓花!彰化市永樂商圈大改造 春節一定能去逛",
    "source": "自由時報",
    "published_at": "2026-12-29T20:09:00+08:00",
-   "event_key": "archive:980a1cf1f4570783",
-   "primary": false
+   "event_key": "art:a7db272111718b073cf9b83ddfbc34b0da53716040038f5d7a1f6af1a8155dc9",
+   "primary": false,
+   "summary": "曾經是彰化市最熱鬧的永樂商圈,改造工程進入最後收尾階段,預計明年1月下旬完工,市公所表示,敲掉路緣石與鋪面,改以柏油路面再壓花,改以曲線車道已達到減速效果,因為地下管線非常複雜,加上施作側溝,才會花費較多的時間!彰化市長陳文賓強調,一定會趕上春節市集。彰化市永樂街的永樂商圈曾經是彰化縣民最愛逛的街道,以前有服飾店、牛排",
+   "cities": [
+    "彰化縣"
+   ],
+   "districts": [
+    "永樂商圈"
+   ],
+   "date_only": true
   },
   {
    "url": "https://sunmedia.tw/news/Industry-information/%E7%94%B7%E4%B8%BB%E8%A7%92%E4%BE%86%E8%BF%8E%E8%A6%AA%E4%BA%86%EF%BC%81%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E4%B8%8A%E6%BC%94%E5%8F%A6%E9%A1%9E%E5%A9%9A%E7%A6%AE%E5%B7%A1%E9%81%8A%EF%BC%8C%E6%8A%8A%E5%B0%88%E5%B1%AC%E6%96%BC%E7%8E%A9%E5%AE%B6%E7%9A%84%E6%B5%AA%E6%BC%AB%E5%B8%B6%E9%80%B2%E7%8F%BE%E5%AF%A6-1798542303996",
@@ -395,19 +482,6 @@
    "published_at": "2026-12-29T17:09:00+08:00",
    "event_key": "archive:c57911390843c77a",
    "primary": true
-  },
-  {
-   "url": "https://news.tvbs.com.tw/entertainment/4072315",
-   "title": "獨家影音/張凌赫29歲生日台粉砸重金應援 台北各大商圈「整排都是他」",
-   "source": "TVBS新聞",
-   "published_at": "2026-12-29T16:51:00+08:00",
-   "event_key": "art:0251ccec3fed5a9c6dcb887fbf823dd56418dcc04d9f0df7e7881b70226d49b1",
-   "primary": false,
-   "summary": "中國大陸演員張凌赫人氣持續攀升,12月30日即將迎來29歲生日,除了家鄉無錫市出現大量應援活動外,台灣也有粉絲在台北各大商圈投放生日影片,規模相當盛大。活動發起人Amy表示,所有費用由她一人獨資負擔,金額並未細算,因為這些都是心意的展現。",
-   "cities": [
-    "台北市"
-   ],
-   "date_only": true
   },
   {
    "url": "https://n.yam.com/Article/20261229988807",
@@ -427,11 +501,16 @@
   },
   {
    "url": "https://money.udn.com/money/story/11799/9968431",
-   "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票 | 產業動態 | 商情",
+   "title": "2027台灣燈會在苗栗 逛八大商圈集章抽iPhone、送機票",
    "source": "經濟日報",
-   "published_at": "2026-12-29T16:02:00+08:00",
-   "event_key": "archive:b01367bb4eb4002",
-   "primary": true
+   "published_at": "2026-12-29T16:03:00+08:00",
+   "event_key": "art:1f358c11761653c0cb42f31d6d93aa39b9e57680f44ad286a176931ac75f60c6",
+   "primary": true,
+   "summary": "睽違16年,台灣燈會將於2027年再次回到苗栗。為迎接這場重要活動,苗栗縣政府特別推出「集章遊苗栗」活動,串聯全縣八大商圈、約200家合作店家,自2027年1月16日至3月7日,民眾只要消費集章,就有機會抽中iPhone 18、萬元機票及住宿券等好禮,還能收藏九款限定磁鐵,拼出完整的苗栗縣地圖。 為協助合作店家掌握活動",
+   "cities": [
+    "苗栗縣"
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.facebook.com/ETtoday/videos/%E5%8F%B0%E4%B8%AD%E5%85%AC%E5%9C%92%E5%AE%85%E5%A4%9A%E5%A4%A7%E9%87%8C%E5%BA%B7%E6%A9%8B%E6%B0%B4%E5%B2%B8%E5%AE%85%E6%9B%B4%E5%8B%9D%E4%B8%80%E7%B1%8C-%E4%BA%9E%E6%98%95%E5%BA%B7%E6%A9%8B%E5%A4%A7%E9%81%93%E6%93%98%E5%8A%83%E9%A3%AF%E5%BA%97%E7%B4%9A%E5%9C%B0%E6%A8%99/1562746426066771/",
@@ -462,7 +541,7 @@
    "title": "串聯近20家中原商圈店家共襄盛舉!凱洛斯智慧科技楊智凱執行長讓12/5盛典從校園暖到街角",
    "source": "索引新聞",
    "published_at": "2026-12-29T13:10:00+08:00",
-   "event_key": "art:261a87a3e58c53fb31d2c8d28a1c63c8c976dfc0bac57cf5606d27b035b61911",
+   "event_key": "archive:4f8ee715164d2bee",
    "primary": false
   },
   {
@@ -478,8 +557,16 @@
    "title": "柏油路壓花!彰化市永樂商圈大改造 春節一定能去逛",
    "source": "自由時報電子報",
    "published_at": "2026-12-29T12:09:00+08:00",
-   "event_key": "archive:980a1cf1f4570783",
-   "primary": false
+   "event_key": "art:a7db272111718b073cf9b83ddfbc34b0da53716040038f5d7a1f6af1a8155dc9",
+   "primary": true,
+   "summary": "曾經是彰化市最熱鬧的永樂商圈,改造工程進入最後收尾階段,預計明年1月下旬完工,市公所表示,敲掉路緣石與鋪面,改以柏油路面再壓花,改以曲線車道已達到減速效果,因為地下管線非常複雜,加上施作側溝,才會花費較多的時間!彰化市長陳文賓強調,一定會趕上春節市集。彰化市永樂街的永樂商圈曾經是彰化縣民最愛逛的街道,以前有服飾店、牛排",
+   "cities": [
+    "彰化縣"
+   ],
+   "districts": [
+    "永樂商圈"
+   ],
+   "date_only": true
   },
   {
    "url": "https://www.yesmedia.com.tw/%E9%B9%BD%E6%B0%B4%E8%80%81%E8%A1%97%E8%97%8F%E5%A5%B3%E5%8A%9B%E6%95%85%E4%BA%8B%EF%BC%81%E5%8F%B0%E5%8D%97%E6%89%93%E9%80%A0%E3%80%8C%E5%BE%AE%E5%85%89%E5%A5%B3%E5%BE%91%E3%80%8D%E3%80%80%E8%B5%B0/",
@@ -554,8 +641,8 @@
    "title": "獨家影音/張凌赫29歲生日台粉砸重金應援 台北各大商圈「整排都是他」",
    "source": "TVBS新聞網",
    "published_at": "2026-12-29T08:52:50+08:00",
-   "event_key": "art:0251ccec3fed5a9c6dcb887fbf823dd56418dcc04d9f0df7e7881b70226d49b1",
-   "primary": true,
+   "event_key": "art:249fbda010737be940db260bbf4c6328d99f7e8340e08debcab2e0269c94bdb5",
+   "primary": false,
    "summary": "中國大陸演員張凌赫人氣持續攀升,12月30日即將迎來29歲生日,除了家鄉無錫市出現大量應援活動外,台灣也有粉絲在台北各大商圈投放生日影片,規模相當盛大。活動發起人Amy表示,所有費用由她一人獨資負擔,金額並未細算,因為這些都是心意的展現。",
    "cities": [
     "台北市"
@@ -567,7 +654,7 @@
    "title": "張凌赫29歲生日台粉砸重金應援 台北各大商圈「整排都是他」",
    "source": "TVBS新聞網",
    "published_at": "2026-12-29T08:52:50+08:00",
-   "event_key": "art:0251ccec3fed5a9c6dcb887fbf823dd56418dcc04d9f0df7e7881b70226d49b1",
+   "event_key": "art:249fbda010737be940db260bbf4c6328d99f7e8340e08debcab2e0269c94bdb5",
    "primary": false,
    "summary": "中國大陸演員張凌赫人氣持續攀升,12月30日即將迎來29歲生日,除了家鄉無錫市出現大量應援活動外,台灣也有粉絲在台北各大商圈投放生日影片,規模相當盛大。活動發起人Amy表示,所有費用由她一人獨資負擔,金額並未細算,因為這些都是心意的展現。",
    "cities": [
@@ -653,9 +740,15 @@
    "title": "白牌車違規喊價載客!中壢中平商圈查獲10輛、最重罰2500萬",
    "source": "Yahoo新聞",
    "published_at": "2026-12-28T20:35:00+08:00",
-   "event_key": "archive:db1d1a889ed97c36",
-   "primary": true,
+   "event_key": "art:7957ff25baa2301234c95489e0b9b2009a5e84a2a527438ac4f8a939a3f1fa47",
+   "primary": false,
    "summary": "桃園市中壢火車站前方中平商圈劃設行人徒步區,素有「桃園西門町」之稱,假日吸引民眾、各地移工逛街消費,卻常有汽機車違規闖入徒步區,甚至有白牌車違法載客。中壢警分局12月加強商圈交通違規取締,累計查獲違規駛入及違停近200件,另查獲10件白牌車違規載客案件,全數函請市府交通局依法裁罰展現警方整頓商圈交通安全的決心。依《公路",
+   "cities": [
+    "桃園市"
+   ],
+   "districts": [
+    "中平商圈"
+   ],
    "date_only": true
   },
   {
@@ -663,9 +756,15 @@
    "title": "白牌車違規喊價載客!中壢中平商圈查獲10輛、最重罰2500萬",
    "source": "自由時報",
    "published_at": "2026-12-28T20:35:00+08:00",
-   "event_key": "archive:db1d1a889ed97c36",
+   "event_key": "art:7957ff25baa2301234c95489e0b9b2009a5e84a2a527438ac4f8a939a3f1fa47",
    "primary": false,
    "summary": "桃園市中壢火車站前方中平商圈劃設行人徒步區,素有「桃園西門町」之稱,假日吸引民眾、各地移工逛街消費,卻常有汽機車違規闖入徒步區,甚至有白牌車違法載客。中壢警分局12月加強商圈交通違規取締,累計查獲違規駛入及違停近200件,另查獲10件白牌車違規載客案件,全數函請市府交通局依法裁罰展現警方整頓商圈交通安全的決心。依《公路",
+   "cities": [
+    "桃園市"
+   ],
+   "districts": [
+    "中平商圈"
+   ],
    "date_only": true
   },
   {
@@ -727,8 +826,8 @@
    "title": "杭州商圈轎車衝撞過馬路行人 8人搶救中",
    "source": "自由時報",
    "published_at": "2026-12-28T17:06:00+08:00",
-   "event_key": "art:c3455e595d2ad768bb6830f432a23880cffe9ab9e9edce08b998bad7c571debf",
-   "primary": false,
+   "event_key": "archive:fe4116a89659b1ac",
+   "primary": true,
    "summary": "(中央社記者張淑伶北京28日電)杭州商圈今天發生轎車衝撞正在過馬路行人的事故,警方通報,2人傷勢較重,肇事司機被拘,已排除酒駕嫌疑。媒體報導至少8人正在搶救。網友議論,這是否又是一起「報復社會」的案件。",
    "date_only": true
   },
@@ -757,7 +856,7 @@
    "title": "中壢中平商圈徒步區違規取締近200件 警查獲10件白牌車",
    "source": "報新聞",
    "published_at": "2026-12-28T13:34:00+08:00",
-   "event_key": "art:0b30beb6785e34f8fc22dde918e77eb2848427288f3d5a3f18f23823721e36f7",
+   "event_key": "archive:b6f413d183ce2a51",
    "primary": true,
    "summary": "為維護中平商圈交通秩序及行人安全,中壢警分局12月份針對假日徒步區不遵標誌違規駛入及停放車輛加強取締近200件,並於執勤過程中查獲10件白牌車違規載客案件,全數函請桃園市政府交通局依法裁罰,展現警方整頓商圈交通安全的決心。",
    "date_only": true
@@ -823,9 +922,15 @@
    "title": "白牌車違規喊價載客!中壢中平商圈查獲10輛、最重罰2500萬",
    "source": "自由時報電子報",
    "published_at": "2026-12-28T12:35:00+08:00",
-   "event_key": "archive:db1d1a889ed97c36",
-   "primary": false,
+   "event_key": "art:7957ff25baa2301234c95489e0b9b2009a5e84a2a527438ac4f8a939a3f1fa47",
+   "primary": true,
    "summary": "桃園市中壢火車站前方中平商圈劃設行人徒步區,素有「桃園西門町」之稱,假日吸引民眾、各地移工逛街消費,卻常有汽機車違規闖入徒步區,甚至有白牌車違法載客。中壢警分局12月加強商圈交通違規取締,累計查獲違規駛入及違停近200件,另查獲10件白牌車違規載客案件,全數函請市府交通局依法裁罰展現警方整頓商圈交通安全的決心。依《公路",
+   "cities": [
+    "桃園市"
+   ],
+   "districts": [
+    "中平商圈"
+   ],
    "date_only": true
   },
   {
@@ -883,9 +988,18 @@
    "title": "2027全台年貨大街懶人包!台北迪化街、台南新化老街、左營眷村春節市集時間總整理",
    "source": "城市學",
    "published_at": "2026-12-28T10:20:00+08:00",
-   "event_key": "archive:da599850cd162800",
+   "event_key": "art:faff5277bc5bd8cb72f21ffbf999d277b69550d7885f2eaa01b02bc282fe1bbf",
    "primary": true,
    "summary": "2027年農曆春節將於2月6日登場,隨著年節將近,全台年貨大街活動資訊陸續公布,部分市集從1月上旬就開始營業。除了傳統年貨商圈,全台各地的春節市集也結合老街、眷村文化、文創市集及演出活動。《城市學》一次整理全台15場年貨大街及新春市集的活動日期、地點與亮點特色。",
+   "cities": [
+    "台北市",
+    "台南市"
+   ],
+   "districts": [
+    "台北大橋頭延三商圈",
+    "永樂商圈",
+    "迪化街商圈"
+   ],
    "date_only": true
   },
   {
@@ -943,8 +1057,8 @@
    "title": "杭州商圈轎車衝撞過馬路行人 8人搶救中",
    "source": "中央社",
    "published_at": "2026-12-28T08:57:17+08:00",
-   "event_key": "art:c3455e595d2ad768bb6830f432a23880cffe9ab9e9edce08b998bad7c571debf",
-   "primary": true,
+   "event_key": "archive:fe4116a89659b1ac",
+   "primary": false,
    "summary": "(中央社記者張淑伶北京28日電)杭州商圈今天發生轎車衝撞正在過馬路行人的事故,警方通報,2人傷勢較重,肇事司機被拘,已排除酒駕嫌疑。媒體報導至少8人正在搶救。網友議論,這是否又是一起「報復社會」的案件。",
    "date_only": true
   },
@@ -1042,8 +1156,8 @@
    "title": "中山商圈男遭控故意靠近女性擦撞 警:已通知到案 | 華視新聞",
    "source": "LINE TODAY",
    "published_at": "2026-12-27T19:21:00+08:00",
-   "event_key": "art:5aa774024a409ac3ab1b2b7efc984a37cd0c8b49f8f08efaec14bd02978f8af5",
-   "primary": false,
+   "event_key": "archive:6d834609cbe34d11",
+   "primary": true,
    "summary": "「台灣版撞人族」出沒台北市中山商圈!昨 (26)日下午三點多,有一名女子遭到另一名中年男子擦撞,然後又目擊他再擦撞另外兩名路人,看起來相當故意,警方調閱監視器後,發現即便一群人朝男子走過來,他卻選擇和人相撞,同天受害的就至少四人。而影片PO上網後,有人說曾經在東門商圈遇到他,也是同樣狀況,轄區警方表示已經掌握男子身分,",
    "date_only": true
   },
@@ -1052,8 +1166,8 @@
    "title": "中山商圈男遭控故意靠近女性擦撞 警:已通知到案",
    "source": "華視新聞網",
    "published_at": "2026-12-27T18:50:00+08:00",
-   "event_key": "art:5aa774024a409ac3ab1b2b7efc984a37cd0c8b49f8f08efaec14bd02978f8af5",
-   "primary": true,
+   "event_key": "archive:6d834609cbe34d11",
+   "primary": false,
    "summary": "「台灣版撞人族」出沒台北市中山商圈!昨 (26)日下午三點多,有一名女子遭到另一名中年男子擦撞,然後又目擊他再擦撞另外兩名路人,看起來相當故意,警方調閱監視器後,發現即便一群人朝男子走過來,他卻選擇和人相撞,同天受害的就至少四人。而影片PO上網後,有人說曾經在東門商圈遇到他,也是同樣狀況,轄區警方表示已經掌握男子身分,",
    "date_only": true
   },
@@ -1302,116 +1416,6 @@
    "source": "鏡新聞",
    "published_at": "2026-12-26T00:00:00+08:00",
    "event_key": "archive:17037909af03cea",
-   "primary": true
-  },
-  {
-   "url": "https://ssno1.net/rssnews_detail.php?ProdNum=50155",
-   "title": "中壢商圈連假午後車流湧現 警加派人力並調控號誌疏導",
-   "source": "南部最大聲",
-   "published_at": "2026-12-25T21:31:00+08:00",
-   "event_key": "art:2254912f71166288eca27f7cadd6b81dc195759200a2d3b785b9e0cd5db4d0d3",
-   "primary": false,
-   "summary": "適逢行憲紀念日連假且天候不佳,中壢地區各交通樞紐及大型購物商圈今(25)日陸續湧入車潮,截至下午4時,華泰名品城及大江購物中心周邊道路仍有嚴重回堵情形。中壢警分局自中午12時起加派逾10名員警,並協請桃園市交通控制中心調整周邊路口號誌秒數,加強交通指揮與車流疏導。",
-   "date_only": true
-  },
-  {
-   "url": "https://tw.news.yahoo.com/%E9%80%A2%E7%94%B2%E5%95%86%E5%9C%88%E7%86%B1%E8%88%9E%E7%86%8A%E8%B2%93%E7%AA%81-%E6%BC%8F%E6%B0%A3%E6%B6%88%E9%A2%A8-%E7%AC%91%E7%BF%BB%E5%85%A8%E5%A0%B4-%E8%88%9E%E8%80%85%E9%83%BD%E6%98%AF%E5%BA%97%E5%AE%B6%E5%AD%A9%E5%AD%90-121203497.html",
-   "title": "逢甲商圈熱舞熊貓突「漏氣消風」笑翻全場 舞者都是店家孩子",
-   "source": "Yahoo新聞",
-   "published_at": "2026-12-25T20:12:00+08:00",
-   "event_key": "archive:7bcca67078376404",
-   "primary": true
-  },
-  {
-   "url": "https://tw.news.yahoo.com/4%E8%99%95%E7%89%B9%E8%89%B2%E5%95%86%E5%9C%88-%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E7%8D%8E-110742273.html",
-   "title": "4處特色商圈 榮獲全國卓越獎",
-   "source": "Yahoo奇摩新聞",
-   "published_at": "2026-12-25T19:07:42+08:00",
-   "event_key": "art:db3adefc0f81974b9e67d6a4adfe077246faf892ffdc7d5e5a085715574a091f",
-   "primary": false,
-   "summary": "記者陳佳伶∕新營報導 經濟部商業發展署「2026全國卓越商圈獎」,台南有鹽水等四處商圈獲「魅力特色獎」等獎項,且溪北、溪南都有商圈拿獎,展現台南商圈多元樣貌和城市商業魅力。 經發局說,這次獲獎的四個商圈分別是海安觀光商圈榮獲「友善環境獎」、鹽水商圈獲「魅力特色獎」、赤嵌朋派商圈及國華友愛新商圈獲選優選商圈,溪北和溪南都",
-   "date_only": true
-  },
-  {
-   "url": "https://www.cmoney.tw/forum/article/192492106",
-   "title": "8436 大江 - 中壢商圈連假午後車流湧現警加派人力並調控號誌疏導- 股市爆料同學會",
-   "source": "CMoney",
-   "published_at": "2026-12-25T18:06:00+08:00",
-   "event_key": "art:2254912f71166288eca27f7cadd6b81dc195759200a2d3b785b9e0cd5db4d0d3",
-   "primary": false,
-   "summary": "適逢行憲紀念日連假且天候不佳,中壢地區各交通樞紐及大型購物商圈今(25)日陸續湧入車潮,截至下午4時,華泰名品城及大江購物中心周邊道路仍有嚴重回堵情形。中壢警分局自中午12時起加派逾10名員警,並協請桃園市交通控制中心調整周邊路口號誌秒數,加強交通指揮與車流疏導。",
-   "date_only": true
-  },
-  {
-   "url": "https://news.ttv.com.tw/news/11512250029600L",
-   "title": "逢甲商圈熱舞熊貓突「漏氣消風」笑翻全場 舞者都是店家孩子",
-   "source": "台視新聞網",
-   "published_at": "2026-12-25T18:05:00+08:00",
-   "event_key": "archive:7bcca67078376404",
-   "primary": false
-  },
-  {
-   "url": "https://udn.com/news/story/7324/9962501",
-   "title": "中壢商圈連假午後車流湧現 警加派人力並調控號誌疏導",
-   "source": "聯合新聞網",
-   "published_at": "2026-12-25T17:51:00+08:00",
-   "event_key": "art:2254912f71166288eca27f7cadd6b81dc195759200a2d3b785b9e0cd5db4d0d3",
-   "primary": true,
-   "summary": "適逢行憲紀念日連假且天候不佳,中壢地區各交通樞紐及大型購物商圈今(25)日陸續湧入車潮,截至下午4時,華泰名品城及大江購物中心周邊道路仍有嚴重回堵情形。中壢警分局自中午12時起加派逾10名員警,並協請桃園市交通控制中心調整周邊路口號誌秒數,加強交通指揮與車流疏導。",
-   "date_only": true
-  },
-  {
-   "url": "https://tyenews.com/2026/12/1444831/",
-   "title": "中壢商圈連假午後車流湧現 警加派人力並調控號誌疏導",
-   "source": "桃園電子報",
-   "published_at": "2026-12-25T16:56:00+08:00",
-   "event_key": "art:2254912f71166288eca27f7cadd6b81dc195759200a2d3b785b9e0cd5db4d0d3",
-   "primary": false,
-   "summary": "適逢行憲紀念日連假且天候不佳,中壢地區各交通樞紐及大型購物商圈今(25)日陸續湧入車潮,截至下午4時,華泰名品城及大江購物中心周邊道路仍有嚴重回堵情形。中壢警分局自中午12時起加派逾10名員警,並協請桃園市交通控制中心調整周邊路口號誌秒數,加強交通指揮與車流疏導。",
-   "date_only": true
-  },
-  {
-   "url": "https://tw.news.yahoo.com/2027%E5%8F%B0%E7%81%A3%E7%87%88%E6%9C%83%E5%9C%A8%E8%8B%97%E6%A0%97-%E9%80%9B%E5%95%86%E5%9C%88%E9%9B%86%E7%AB%A0%E6%8A%BDiphone-%E9%80%81%E6%A9%9F%E7%A5%A8-124034513.html",
-   "title": "2027台灣燈會在苗栗 逛商圈集章抽iPhone、送機票",
-   "source": "Yahoo奇摩新聞",
-   "published_at": "2026-12-25T12:39:00+08:00",
-   "event_key": "archive:bee76eae9d6a0a75",
-   "primary": true,
-   "summary": "睽違十六年,台灣燈會將於二○二七年再次回到苗栗,苗栗縣政府特別推出「集章遊苗栗」活動,串聯全縣八大商圈、約二百家合作店家,自二○二七年一月十六日至三月七日,民眾只要消費集章,就有機會抽中iPhone18、萬元機票及住宿券等好禮,還能收藏九款限定磁鐵,拼出完整的苗栗縣地圖。為協助合作店家掌握活動內容,縣府日昨舉辦合作店家",
-   "date_only": true
-  },
-  {
-   "url": "https://www.contentplatform.info/articles/639475/%E9%9D%92%E6%A3%AE%E5%8D%81%E5%92%8C%E7%94%B0%E8%80%81%E8%A1%97%E7%A9%BA%E5%BA%97%E8%AE%8A%E8%A7%80%E5%85%89%E6%93%9A%E9%BB%9E%E3%80%801%E6%9C%8810%E6%97%A5%E8%A9%A6%E7%87%9F%E9%81%8B%EF%BC%8C/",
-   "title": "青森十和田老街空店變觀光據點 1月10日試營運,晴天有大宮Ellie彩虹光灑進店裡",
-   "source": "報新聞 Mega News",
-   "published_at": "2026-12-25T11:42:00+08:00",
-   "event_key": "archive:3a03404a8e85ba6d",
-   "primary": true
-  },
-  {
-   "url": "https://n.yam.com/Article/20261225911665",
-   "title": "青森十和田老街空店變觀光據點 1月10日試營運,晴天有大宮Ellie彩虹光灑進店裡",
-   "source": "蕃新聞",
-   "published_at": "2026-12-25T11:42:00+08:00",
-   "event_key": "archive:3a03404a8e85ba6d",
-   "primary": false
-  },
-  {
-   "url": "https://www.cdns.com.tw/articles/1511067",
-   "title": "4處特色商圈 榮獲全國卓越獎",
-   "source": "中華新聞雲",
-   "published_at": "2026-12-25T11:07:00+08:00",
-   "event_key": "art:db3adefc0f81974b9e67d6a4adfe077246faf892ffdc7d5e5a085715574a091f",
-   "primary": true,
-   "summary": "記者陳佳伶∕新營報導 經濟部商業發展署「2026全國卓越商圈獎」,台南有鹽水等四處商圈獲「魅力特色獎」等獎項,且溪北、溪南都有商圈拿獎,展現台南商圈多元樣貌和城市商業魅力。 經發局說,這次獲獎的四個商圈分別是海安觀光商圈榮獲「友善環境獎」、鹽水商圈獲「魅力特色獎」、赤嵌朋派商圈及國華友愛新商圈獲選優選商圈,溪北和溪南都",
-   "date_only": true
-  },
-  {
-   "url": "https://www.wenweipo.com/a/202612/25/AP6b2d85a6e4b0ab208cdd814a.html",
-   "title": "從「拖箱掃貨」到「商圈消閒」",
-   "source": "香港文匯報",
-   "published_at": "2026-12-25T04:50:00+08:00",
-   "event_key": "archive:9b958cced403abb2",
    "primary": true
   }
  ]

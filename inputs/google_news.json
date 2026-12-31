@@ -1,17 +1,40 @@
 {
- "fetched_at": "2026-12-31T23:30:36+08:00",
+ "fetched_at": "2027-01-01T07:17:27+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 124,
-  "kept": 38,
-  "resolved": 38,
-  "items": 38,
+  "raw": 133,
+  "kept": 41,
+  "resolved": 41,
+  "items": 40,
   "resolve_this_run": {
-   "online": 4
-  }
+   "online": 6
+  },
+  "dropped_old": [
+   "台北商圈空置率走低！劉佩真：遠東Garden City將考驗東區消費力（原文日期 2026-10-14）"
+  ]
  },
  "items": [
+  {
+   "title": "阿里山太平雲梯元旦首推「光雕夜遊」限量300張夜遊券帶你吃遍老街",
+   "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVSnU5dy1oRVNoRjlxVklwalJMVk5BeHA0ZzY5aVNIV2lXVXFoaTYtclFJcG05QzRBdTd4WU44bFlrYWpYMzZfVmZ4cjR5TTRJUmFLWEVUY29wd9IBT0FVX3lxTE5aeWxFemxMYkpVV3JDTDVRdGUwT3hCZHF0RFZVNmZtYk83MHlRUFB4aFN6NUliX3pCNmJhTmltcGRjcFVCRzJOU1lrVVZnWnM?oc=5",
+   "source": "ETtoday旅遊雲",
+   "source_site": "https://travel.ettoday.net",
+   "published_at": "2027-01-01T00:25+08:00",
+   "query": "老街",
+   "url": "https://travel.ettoday.net/article/3298024.htm",
+   "resolved": true
+  },
+  {
+   "title": "一中商圈、五分埔 百家韓服飾「地下匯兌2.3億」",
+   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55WTFVZWd3cmlEdnN3bzhwS3RoV09wM3ZjZWk4MzVNbzcteTRjOE9sMjUtSTRnNFphSjBfTHl4cmh3elRuZGpFRnlZREh3UUY3VnRMUDhR?oc=5",
+   "source": "東森新聞",
+   "source_site": "https://news.ebc.net.tw",
+   "published_at": "2026-12-31T21:51+08:00",
+   "query": "商圈",
+   "url": "https://news.ebc.net.tw/news/society/588561",
+   "resolved": true
+  },
   {
    "title": "日本南九州之旅26——《宮崎商店街新的一日》",
    "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xUFVCcXNPbXBzbXpDNklrSmFfWDJIaTNJT2p5SDRNUXZ2azJIcnlQck1WcWphb3Z0ZzRIUXRTenc4T3FMR1RSeWp2XzIxWDZTZlM5QjQzaVRVWHVHc0HSAWNBVV95cUxOelpvM2FUYlJUTmNPQVdTSEYtVkdVbVk4M0s3WmM3TEM2VGRHTzlKYmlaRWlVWjlUdTFrMmQ3a0hwVUFiNGZHMGt1bXZ0ZWV6bXVmLTFHYThNbDdzYVdjR2RFRlU?oc=5",
@@ -73,16 +96,6 @@
    "resolved": true
   },
   {
-   "title": "阿里山太平山城夜遊新亮點 太平雲梯點燈串聯老街夜間觀光",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yXzNKQmZ1S3haQmloMVh4SGo1YUhQa0puVUlVX1dSa0RtOGhOMFpUYjl3UVJhVFN3SkNGY2ZlY0VVQzFESXNuNmFHLU5ucy1UZnc?oc=5",
-   "source": "蕃新聞",
-   "source_site": "https://n.yam.com",
-   "published_at": "2026-12-31T15:16+08:00",
-   "query": "老街",
-   "url": "https://n.yam.com/Article/20261231562606",
-   "resolved": true
-  },
-  {
    "title": "高雄別只會去愛河、旗山老街！內行都去1景點「交通方便風景美、小店多很好逛」：適合全家出遊| 黃慈語 | 風生活",
    "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVQlN2NHlnZVAzSjRSRHVuOUZSS1JQaXZ5bzN6N2NhckFzZlNHOXJuZlBhQWswZXRld2VZOVlHTHlXbjV5dXViakZEUFFoRVZB?oc=5",
    "source": "風傳媒",
@@ -90,6 +103,16 @@
    "published_at": "2026-12-31T15:00+08:00",
    "query": "老街",
    "url": "https://www.storm.mg/lifestyle/11195869",
+   "resolved": true
+  },
+  {
+   "title": "阿里山太平山城夜遊新亮點 太平雲梯點燈串聯老街夜間觀光",
+   "google_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPejNQZEpacWRGWHRuWnZPaFRjS1doeEJfOWtZei05MzBVMjVNRTV4WlNYMjlRcm1iejdBdHVwSHZiYTFNWF9DMmxibUR0YXhRdC1vWEt0OXg3OUVqZnJxQUV0U2lFV2dkSmoyUkxhLUlIb0VJSVVOQ19nZlZTcDR4MFhNOTJtOE5vZFdUcA?oc=5",
+   "source": "PChome Online 新聞",
+   "source_site": "https://news.pchome.com.tw",
+   "published_at": "2026-12-31T14:49+08:00",
+   "query": "商圈",
+   "url": "https://news.pchome.com.tw/expense/hoomedia/20261231/index-79869978373057344013.html",
    "resolved": true
   },
   {
@@ -105,7 +128,7 @@
   {
    "title": "嘉義太平雲梯推夜遊新玩法 新春連假延長老街營業時間再送折價券",
    "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BcEtUeFhLUzBOS1JXX2tqY2FKSUZaN2FGUFJsamV4UWZ6V0V3b3lJUC1yS09zV1I5YU0tcG9aeWNqanluekF2dVM4OXRXRWdC0gFWQVVfeXFMTjVTbEoyeGZiMk1BZW5ZWlZ6TlRMcE1sNFBaZVFoM0lDNE0zWEtOLUtkc2ZzcTE5a3FsTVdXVVlGRmRaNkI5ZGRlSlpBbkR5X21obnJ1Z3c?oc=5",
-   "source": "udn",
+   "source": "UDN",
    "source_site": "https://udn.com",
    "published_at": "2026-12-31T13:58+08:00",
    "query": "老街",
@@ -143,13 +166,13 @@
    "resolved": true
   },
   {
-   "title": "HTC VIVEE麻吉快閃店台北中山商圈登場！ 3款限量毛毛新衣明起接力開賣",
-   "google_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjQ0xqNFllUWR6ci1FNmd0Y2lSenlVWndqVEo0LXA0ZWl2bDhUekJWOTVpTE51UGtpeVM4RGxTc3pGNzRJNU16QUNzeEZLOWVrTUlFcHVCOTVaVHEtZVpTakNB?oc=5",
-   "source": "udnSTYLE",
-   "source_site": "https://style.udn.com",
-   "published_at": "2026-12-31T09:39+08:00",
+   "title": "HTC 隨身AI 夥伴 VIVEE 再推出全新限量毛絨娃包，限定快閃店 12/31 正式進駐台北中山商圈！",
+   "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuYlNISXBTX3o0ZE1ZUjVRbzBrck5vZEt5TUlya1RDRHRFTWRSVWxiRzZwRkc0NTRxaGlERVpnNDdGdl9fNklfc010dWFRQQ?oc=5",
+   "source": "潮癮CHILLING",
+   "source_site": "https://www.chilling.tw",
+   "published_at": "2026-12-31T12:13+08:00",
    "query": "商圈",
-   "url": "https://style.udn.com/style/gallery/9971586/35659963",
+   "url": "https://www.chilling.tw/article/90550",
    "resolved": true
   },
   {
@@ -203,9 +226,19 @@
    "resolved": true
   },
   {
+   "title": "HTC VIVEE麻吉快閃店台北中山商圈登場！ 3款限量毛毛新衣明起接力開賣",
+   "google_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzRvRkRqZ1UwQnN0emk4cDg3WlhadTFmZnd4OGJtU3MtVE1RNWxCZlhEc2Y2VUVWSzhoa01vTFVzSVNYbEppQmZGcENfRmpNSV8yZjNLR1U4NVdHcGR0UzJBWWt1QVdpeVRxQWQyVFRyLXV4Tm52elk1cXdNRzFCetIBYEFVX3lxTE4tdjljcDE0U091RXh0UFRYLTQzMnBGdnpaTU9RcnNsLUFhLVZLUUZLT0gwcG9qVWpna0ZZS3JKOVdKNDdPNklvaFREU0tmM0p6ZHRyWkxsTWJqcF9OSkdDdw?oc=5",
+   "source": "udnSTYLE",
+   "source_site": "https://style.udn.com",
+   "published_at": "2026-12-30T19:01+08:00",
+   "query": "商圈",
+   "url": "https://style.udn.com/style/story/11350/9971586?from=udn-catenewnews_ch2002",
+   "resolved": true
+  },
+  {
    "title": "LOPIA竹北店明年2月開幕？網猜進駐喜來登商圈「豐采520」 業者回應了",
    "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yaDJ1ZVV3SWV1OVMxLXk0dDBzWFc1cDBLYW53VkM4bUtSTWVXb25uOENkTmtYblA1dThOTkFDeVZ1dUY2UnZEY1EtN0c0enQ50gFWQVVfeXFMT1RJYjliSFpjWGt1Skh2VzhWbVR6WUQtLWhkZ1RtYkpETmQza1dLSnZLTnBWNVVwVkxTV05jVkhldmQtTTJhR2k1RmpDYzZUOGhBNEFGdEE?oc=5",
-   "source": "udn",
+   "source": "UDN",
    "source_site": "https://udn.com",
    "published_at": "2026-12-30T18:58+08:00",
    "query": "商圈",
@@ -344,12 +377,12 @@
   },
   {
    "title": "男主角來迎親了！信義商圈上演另類婚禮巡遊，把專屬於玩家的浪漫帶進現實",
-   "google_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55b25QdDVuRDVzZ2lYbHVhR2c5MGMtdENFdzZEVXpfeVlRX21IbTd1SDVyemptZ296VDJnWExRNFlESWFPbElGZldIOHo?oc=5",
-   "source": "桃園電子報",
-   "source_site": "https://tyenews.com",
-   "published_at": "2026-12-30T10:40+08:00",
+   "google_url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxPRUdEeTFFVkxyNDlSdlZlZy1aQW5PcVNFZGhKZW9PYm9mMWktQnJLMGFMQVdWaC1kbi0xbUZRZVIwM3hUVU94ZEtUc0JvWHBjdmF5bXAzSGk3S2dqbmJxRERmZzZCRzFpWHEwelRGMGVMZW9MYUl1ekplWTBvZ2JCMDlTdkpBdE1mQ081MnNNY1ZKazJwdy1ORVYyT2VJdGVUWG0tOHZCMHFqZHdpTE5EVThoZTZxZkdjbWtHcmF5LU9NMGhXMG5QRWpFd3BNSzBGVmtoNGZudy1EcmZrbk02Vi1FMWlZaHJhM19WN2xEeUttcmNHeVUwVlg2TXhTbzJvZFBhN2dXSDNMVTZqNEhlb2ZLZEFMUXlhVDR4eWZoNlAxQnlqSjZFNEZmTzRpS3hNX1llbFg2VXgtSGZiNVJGZHQydUtTRTN4NVI1NVIxeTFWOVVYUzZtcEpBbHJDT2dhc3F3YXg1Sk1ya1FyOUpFR1YtUkM5RWN0VkNiSl9WMmo5M1pXQ0JOQmxJYmJiR3g5LU9FbGVaUE1pT0RiUW9rRElUTXNkdGFkMHFSTFJaUUZyaDVLcTlTYlpCcWJNN1Z6SlN2WlQzM3JWT2ZzSUhfNEY4LU9iUQ?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2026-12-30T10:41+08:00",
    "query": "商圈",
-   "url": "https://tyenews.com/2026/12/1446227/",
+   "url": "https://tw.news.yahoo.com/%E7%94%B7%E4%B8%BB%E8%A7%92%E4%BE%86%E8%BF%8E%E8%A6%AA%E4%BA%86-%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E4%B8%8A%E6%BC%94%E5%8F%A6%E9%A1%9E%E5%A9%9A%E7%A6%AE%E5%B7%A1%E9%81%8A-%E6%8A%8A%E5%B0%88%E5%B1%AC%E6%96%BC%E7%8E%A9%E5%AE%B6%E7%9A%84%E6%B5%AA%E6%BC%AB%E5%B8%B6%E9%80%B2%E7%8F%BE%E5%AF%A6-024006981.html",
    "resolved": true
   },
   {
@@ -363,33 +396,23 @@
    "resolved": true
   },
   {
+   "title": "男主角來迎親 信義商圈上演另類婚禮巡遊 把專屬於玩家浪漫帶進現實",
+   "google_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQlFFOEZkaTJLdk4ybjZfREdMV3RUaXlHc1RvMF9hX1RJSE5wNTlFZEVxamhObnM2dVNYZWpLTlNUNjVMQU9faWRJUUcxTlhMamRtQm1ENk53WEhQeVFMZ3M4bGowZEVydVJjZVBSVGxCWkJsT1lXamtzVzFFcTNVUzJCT3NzMmRTbEttdXBUNDE?oc=5",
+   "source": "PChome Online 新聞",
+   "source_site": "https://news.pchome.com.tw",
+   "published_at": "2026-12-30T10:03+08:00",
+   "query": "商圈",
+   "url": "https://news.pchome.com.tw/expense/lifetoutiao/20261230/index-79859621991619315013.html",
+   "resolved": true
+  },
+  {
    "title": "中國多地宣布不辦跨年活動！ 廣州、西安、泉州與開封商圈景區同步管控",
    "google_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WSHNqSUlfdk44WE5KUmlqZnFKU3lQdGpON0xJTndWNkR0WWdYakZvejF6dHg2UmVDV09HZG44UGlHbmZ0VlducmF2NGk0aXk2WlQyc3lBVkxmWTFtMTZqOU95OTFVaGhBMlFHQ2RSQnowZHFHSDZB?oc=5",
    "source": "VOCO News",
    "source_site": "https://news.vocofm.com",
    "published_at": "2026-12-30T09:47+08:00",
-   "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
+   "query": "商圈",
    "url": "https://news.vocofm.com/%E4%B8%AD%E5%9C%8B%E6%96%B0%E8%81%9E/225632/",
-   "resolved": true
-  },
-  {
-   "title": "彰市永樂商圈改造將完工 趕上春節市集",
-   "google_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNaWl3N2otUWROVXFFYllCYUlGdnZ3cmZ1bjFFQ2NHZVNVRlRMY3VTcXRwdUE2aEgyeDFrbGMxQ2t5ZzFTeVhONWFjRWFQOXRXSmZ6SHZiWjdLN1Z5Q1NLRGEzZWRXTC1IY3otczA3WU8yYnFOYTZuN0tFazEwWkpIbWZYNVFMSmprYnBscGJNVDRXRkVBRHBoTDRhOWJ6NHBmM1gyWEhlRGl4dUdnbGdtYU82NE9mM2lZU2o5LVZHTHYxZ1BXdUZiSzUyc1NVSE5JSkxDMG9pUUl3aXoyQkdZMEctdEI1ZUJRNW5BNzIxTm5lUWhFOUozRzhHSHNEMXdTVGlKT05KZ1FiQUw0ME9lUTBNSWJqdjk0TXg2c3NuVTg?oc=5",
-   "source": "Yahoo新聞",
-   "source_site": "https://tw.news.yahoo.com",
-   "published_at": "2026-12-30T05:30+08:00",
-   "query": "商圈",
-   "url": "https://tw.news.yahoo.com/%E5%BD%B0%E5%B8%82%E6%B0%B8%E6%A8%82%E5%95%86%E5%9C%88%E6%94%B9%E9%80%A0%E5%B0%87%E5%AE%8C%E5%B7%A5-%E8%B6%95%E4%B8%8A%E6%98%A5%E7%AF%80%E5%B8%82%E9%9B%86-213000776.html",
-   "resolved": true
-  },
-  {
-   "title": "車撞人群事件後 杭州湖濱商圈跨年夜臨時管控",
-   "google_url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOSWNINzJtUWZiczhhU3BpeTRzRFV2bjRHT09Ib2ZVeUlRVG5FRHpCX0tKYXBkcTRCcDRTZXZaZHdDWkJtckJXdVk4YXg1bGl2aTRNQlVBa2xVdU5Jd3liZ1VwWEdpeGQ4MkJoempOOXJyZjBDdzgtUTF5WmhPVXRsMzFsdmJVblByeGcyTk1EbVFGbnlxQXpGSjQxdWlLLXk4dDR0U2hrZ19xM1RQQS1mZDNWS2hhZjUxZXdhTExyOTROY2t5bng0QjVSbVU2QlZSQ1BDVThabWdTbkUtOWh0ZENVbDAya1lBSFZjU3ZWeTBWMlVrSWRoT01nTm1YdTU5NFpDZ05LNmtfWUNicm9QX0VTc2FqcnJ5WlVrajlHaFFqeVhESElLOTVXa3hHZGdTeVYzdEdsVnJJemhIT2VrRjNMZlloZ1lSZk5n?oc=5",
-   "source": "星島頭條",
-   "source_site": "https://www.stheadline.com",
-   "published_at": "2026-12-30T03:00+08:00",
-   "query": "商圈",
-   "url": "https://www.stheadline.com/daily-china/3653193/%E8%BB%8A%E6%92%9E%E4%BA%BA%E7%BE%A4%E4%BA%8B%E4%BB%B6%E5%BE%8C%E6%9D%AD%E5%B7%9E%E6%B9%96%E6%BF%B1%E5%95%86%E5%9C%88%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%87%A8%E6%99%82%E7%AE%A1%E6%8E%A7",
    "resolved": true
   }
  ]
