@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T14:56:44+08:00",
+ "fetched_at": "2026-12-31T20:50:33+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-31T14:56+08:00",
@@ -215,21 +215,6 @@
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
-  "https://news.housefun.com.tw/news/article/188590492336.html": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 403,
-   "error": "HTTP Error 403: Forbidden"
-  },
-  "https://news.housefun.com.tw/news/article/293599492383.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 403,
-   "error": "HTTP Error 403: Forbidden"
-  },
-  "https://news.housefun.com.tw/news/article/141572492436.html": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 403,
-   "error": "HTTP Error 403: Forbidden"
-  },
   "https://newstaiwan.net/2026/12/22/513648/": {
    "checked_at": "2026-12-31T14:56+08:00",
    "status": 403,
@@ -329,1330 +314,6 @@
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
-  "https://www.supermoto8.com/articles/17394": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "Supermoto8",
-   "description": "台灣馬自達2026年戰略布局揭開序幕，全台首座MAZDA全新品牌識別據點正式進駐北台中洲際商圈，由日本GK設計集團操刀打造，展現品牌對卓越造車工藝與服務體驗的承諾。",
-   "cities": {
-    "台中市": 9
-   },
-   "districts": [],
-   "body_chars": 1358,
-   "image": "https://img.supermoto8.com/images/article/7f7eaa15832dc0533bedccc54cf3a0d52.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.msn.com/zh-tw/news/other/%E5%AE%88%E8%AD%B7%E4%B8%AD%E5%B9%B3%E5%95%86%E5%9C%88%E8%A1%8C%E4%BA%BA%E5%AE%89%E5%85%A8-%E4%B8%AD%E5%A3%A2%E8%AD%A6%E5%8F%96%E7%B7%A0%E9%81%95%E8%A6%8F%E8%BB%8A%E8%BC%9B/ar-AA2krWir": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.stheadline.com/zh-hans/loadnext/0/3652589": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 585,
-   "image": "https://image.hkhl.hk/f/1024p0/0x0/100/none/ab41d132a84090732f4c24a2f83249cb/2026-12/KF_ANQI_-_2026-12-28T114948_787.png",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://udn.com/news/story/7323/9966092": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T12:45+08:00",
-   "site_name": "聯合新聞網",
-   "description": "迎接2027年，新北市「閃耀新北1314跨河煙火」將於31日在淡水金色水岸廣場登場，晚間8時27分施放長達13分14秒的跨河煙火。今年活動場地移至淡水金色水岸，當天下午4時至晚間11時，淡水老街、公明街及環河道路將實施行人徒步區管制，汽機車禁止進入；捷運淡水站也將於晚間8時20分起實施進出站分流，提醒民眾多利用大眾運輸",
-   "cities": {
-    "新北市": 20,
-    "台北市": 4,
-    "台中市": 1
-   },
-   "districts": [
-    "淡水老街商圈（新北市）"
-   ],
-   "body_chars": 2310,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/28/35651383.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://house.chinatimes.com/20261228001863-264401": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T14:15+08:00",
-   "site_name": "中時新聞網",
-   "description": "高雄市116年公告土地現值出爐，平均微幅上漲0.79％，其中最高地價區段仍由三多商圈大遠百百貨公司連續第14年蟬聯，每平方公尺公告土地現值達59萬元，換算每坪約195萬元；第二高則為巨蛋商圈博愛二路，每平方公尺56.5萬元、每坪約186.8萬元。地政局指出，受房市交易量縮影響，今年地價調整相對平穩，主要漲幅集中於新開發",
-   "cities": {
-    "高雄市": 7
-   },
-   "districts": [
-    "三多商圈（高雄市）"
-   ],
-   "body_chars": 687,
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-28/1024/20261228001868.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.tvbs.com.tw/local/4071550": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T13:14+08:00",
-   "site_name": "TVBS新聞網",
-   "description": "幾聲喇叭，竟然吵到路邊動手！台中東海商圈27日晚間發生行車糾紛，一名機車騎士指控，當時經過沒有號誌的Y字路口，轎車突然從巷口加速衝出，他趕緊按喇叭示警，沒想到對方疑似不滿被按喇叭，還搖下車窗出言辱罵，雙方一路吵到路邊，最後直接推擠互毆，女友上前勸架也攔不住，嚇得附近民眾趕緊報警。",
-   "cities": {
-    "台南市": 7,
-    "台北市": 5,
-    "高雄市": 4,
-    "台中市": 2,
-    "新北市": 1
-   },
-   "districts": [
-    "中央公園商圈（高雄市）"
-   ],
-   "body_chars": 2704,
-   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a2bb04-a2ea-77ae-901d-d2c6d74643f4.jpg?t=16x9&wp=r,t&c=0,202,780,641&w=1200&h=675",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.worldnews-tw.com/page/news/show.aspx?num=56166&kind=8": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "115年嘉義縣商圈聯合購物節今（22）日舉辦大獎領獎記者會，為本屆活動畫下圓滿句點。今年串聯全縣19處商圈、17家觀光工廠，集結近千家在地業者共襄盛舉，活動期間累計登錄筆數高達6.2萬筆，成功締造突破8億元的亮眼消費總額。",
-   "cities": {
-    "嘉義縣": 8
-   },
-   "districts": [],
-   "body_chars": 186,
-   "image": "https://www.worldnews-tw.com/upload/news/202612231038440.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://news.vocofm.com/%E4%BA%9E%E6%B4%B2%E6%96%B0%E8%81%9E/226453/": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": "2026-12-27T18:43+08:00",
-   "site_name": "VOCO News 全球即時新聞",
-   "description": "日本北海道岩內町萬代地區商店街週日（12月27日）凌晨發生住宅火警，火勢延燒6棟建物，其中5棟全毀。消防單位在火場尋獲4具遺體，另有1人下落不明，警消正持續搜救並確認死者身分。這起火警發生在日本時間27日凌晨1時左右，地點位於岩內町公所東北方約400公尺處的住商混合區。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 619,
-   "image": "https://news.vocofm.com/wp-content/uploads/2025/01/110867-1024x683.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-12-27",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7323/9966092?from=udn-relatednews_ch2": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T12:45+08:00",
-   "site_name": "聯合新聞網",
-   "description": "迎接2027年，新北市「閃耀新北1314跨河煙火」將於31日在淡水金色水岸廣場登場，晚間8時27分施放長達13分14秒的跨河煙火。今年活動場地移至淡水金色水岸，當天下午4時至晚間11時，淡水老街、公明街及環河道路將實施行人徒步區管制，汽機車禁止進入；捷運淡水站也將於晚間8時20分起實施進出站分流，提醒民眾多利用大眾運輸",
-   "cities": {
-    "新北市": 20,
-    "台北市": 4,
-    "台中市": 1
-   },
-   "districts": [
-    "淡水老街商圈（新北市）"
-   ],
-   "body_chars": 2310,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/28/35651383.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cna.com.tw/news/aloc/202612280081.aspx": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T12:36+08:00",
-   "site_name": "中央社 CNA",
-   "description": "今年新北跨年煙火場域移至淡水金色水岸廣場，31日下午4時至晚間11時淡水老街等路段將實施交通管制，建議民眾搭大眾運輸，捷運「淡水站」出站後步行3分鐘就可抵達會場。",
-   "cities": {
-    "新北市": 13
-   },
-   "districts": [
-    "淡水老街商圈（新北市）"
-   ],
-   "body_chars": 1111,
-   "image": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.singtao.ca/7723610/2026-12-27/news-%E5%8C%97%E6%B5%B7%E9%81%93%E5%95%86%E5%BA%97%E8%A1%97%E5%A4%A7%E7%81%AB+%7C+%E7%87%92%E6%AF%806%E6%A3%9F%E6%B0%91%E6%88%BF+%E9%87%804%E6%AD%BB1%E5%82%B71%E5%A4%B1%E8%B9%A4/": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T11:33+08:00",
-   "site_name": "Sing Tao Canada 星島加拿大",
-   "description": "事發於27日凌晨1時左右，岩內町磐梯一棟兩層高木屋兼報紙販售店起火，居民連忙撥打119報警電話，表示發生火警，6人受困。據北海道警察署岩內分局和消防部門消息，包括疑似起火點報紙販售店及周邊房屋在內的六棟建築被大火燒毀，4具遇難者遺體在廢墟中被發現。起火單位住有一家6口，目前已發4具遺體，1人受傷獲救。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 884,
-   "image": "https://media.singtao.ca/wp-content/uploads/master_sandbox/2026/12/c2_0.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.gotrip.hk/%E6%97%85%E9%81%8A%E8%A9%B1%E9%A1%8C/%E8%81%96%E8%AA%95%E6%A8%B9-%E6%8B%86%E8%81%96%E8%AA%95%E6%A8%B9-%E5%85%A7%E5%9C%B0-%E8%B7%A8%E5%B9%B4-%E5%80%92%E6%95%B8-%E8%81%96%E8%AA%95%E8%A3%9D%E7%BD%AE-1927199/": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T09:55+08:00",
-   "site_name": "GOtrip.hk",
-   "description": "聖誕節北上 跨年倒數｜很多港人趁著聖誕及元旦假期北上旅遊，不過內地多個城市收緊大型節慶安排，官方倒數、燈光秀及祈福活動相繼取消。與此同時，上海、深圳及重慶多間商場突然撤走聖誕裝置，連20米高水晶聖誕樹亦被拆除。不少原本準備到場拍照打卡的市民最終撲空。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1418,
-   "image": "https://imgs.gotrip.hk/wp-content/uploads/2026/12/179817639489896665_19261541706b2dfe8c53ebc_2385566696b2e0f1719f7d.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cmoney.tw/forum/article/192547136": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T13:07+08:00",
-   "site_name": "股市爆料同學會",
-   "description": "迎接2027年，新北市「閃耀新北1314跨河煙火」將於31日在淡水金色水岸廣場登場，晚間8時27分施放長達13分14秒的跨河煙火。今年活動場地移至淡水金色水岸，",
-   "cities": {
-    "新北市": 4
-   },
-   "districts": [
-    "淡水老街商圈（新北市）"
-   ],
-   "body_chars": 270,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/28/35651384.jpg&M=1&s=Y&x=0&y=0&sw=1200&sh=1200&sl=W&fw=800&exp=3600&w=800",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E5%AE%88%E8%AD%B7%E4%B8%AD%E5%B9%B3%E5%95%86%E5%9C%88%E8%A1%8C%E4%BA%BA%E5%AE%89%E5%85%A8-%E4%B8%AD%E5%A3%A2%E8%AD%A6%E5%8F%96%E7%B7%A0%E9%81%95%E8%A6%8F%E8%BB%8A%E8%BC%9B-035900612.html": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T11:59+08:00",
-   "site_name": "Yahoo News",
-   "description": "記者鄧榮坤、劉宏梁／桃園報導",
-   "cities": {
-    "桃園市": 5,
-    "台南市": 3,
-    "台北市": 2,
-    "新北市": 2,
-    "台中市": 1
-   },
-   "districts": [
-    "西門町商圈（台北市）",
-    "中平商圈（桃園市）"
-   ],
-   "body_chars": 3963,
-   "image": "https://media.zenfs.com/ko/youthdailynews_517/1124ce4339de14f8adbb43cea2ab3651.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.nownews.com/news/6904215": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T12:48+08:00",
-   "site_name": "NOWnews今日新聞",
-   "description": "本文重點：搶攻2027跨年台北最HIGH新年城「節奏派對夜」商機與人潮，王品集團集結大巨蛋商圈7大品牌迎客，青花驕、石二鍋延長營業時間；莆田9折、夏慕尼升級龍蝦，西堤...",
-   "cities": {
-    "台北市": 8,
-    "高雄市": 1
-   },
-   "districts": [],
-   "body_chars": 915,
-   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1798432884836-7398d5e3a5cd42b2b47725800929f836-1200x900.webp?unShow=false",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ltn.com.tw/news/society/breakingnews/5685719": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T12:45+08:00",
-   "site_name": "自由時報電子報",
-   "description": "今年新北跨年煙火場域移至淡水金色水岸廣場，31日下午4時至晚間11時淡水老街等路段將實施交通管制，建議民眾搭大眾運輸，捷運「淡水站」出站後步行3分鐘就可抵達會場。「閃耀新北1314跨河煙火」12月31日下午4時起在淡水金色水岸廣場舉行，晚間8時27分將施放長達13分14秒、範圍逾2公里的超廣角煙火。",
-   "cities": {
-    "新北市": 13,
-    "屏東縣": 1
-   },
-   "districts": [
-    "淡水老街商圈（新北市）"
-   ],
-   "body_chars": 1093,
-   "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.setn.com/news/401273": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "三立新聞網",
-   "description": "高雄三多商圈百貨林立，日前卻有媒體指出當地商家爆出走潮！只不過，昔日有「北西門、南三多」之稱的三多商圈，怎麼會沒落呢？就有一名網友精闢分析，讓不少鄉民都推爆了。",
-   "cities": {
-    "高雄市": 6
-   },
-   "districts": [
-    "三多商圈（高雄市）"
-   ],
-   "body_chars": 1373,
-   "image": "https://attach.setn.com/newsimages/2018/07/08/1435535-PH.jpg",
-   "image_checked": true,
-   "date_hint": "2018-07-08",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://udn.com/news/story/7321/9930218?from=udn-relatednews_ch2": {
-   "checked_at": "2026-12-28T15:02+08:00",
-   "status": 200,
-   "published_at": "2026-12-09T18:01+08:00",
-   "site_name": "聯合新聞網",
-   "description": "國內沙拉油供應受油品食安事件衝擊，18公升桶裝沙拉油傳出缺貨、價格飆漲，甚至每桶喊價1450元，桃園地檢署今啟動查緝民生犯罪聯繫平台，會同跨部會稽查小組前往新屋第一公有零售市場，追查供貨來源、進貨價格及有無囤積哄抬情事，尚未發現異常。",
-   "cities": {
-    "桃園市": 9,
-    "新竹市": 4,
-    "台北市": 3,
-    "嘉義縣": 3,
-    "高雄市": 1
-   },
-   "districts": [],
-   "body_chars": 2285,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35596898.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-09",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.chinatimes.com/realtimenews/20261222001407-260405": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T09:11+08:00",
-   "site_name": "中時新聞網",
-   "description": "新北市板橋府中商圈知名宵夜「阿國麻辣麵線」宣布將暫停營業，店家表示，由於長期遭檢舉及開罰，遲遲無法恢復內用服務，經過慎重考量後，決定於明年1月30日暫停營業，未來將另尋新址重新出發。消息曝光後，讓不少老",
-   "cities": {
-    "新北市": 2
-   },
-   "districts": [
-    "板橋府中商圈（新北市）"
-   ],
-   "body_chars": 808,
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-22/1600/20261222001409.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.setn.com/news/1959541": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T15:48+08:00",
-   "site_name": "三立新聞網",
-   "description": "位於新北市板橋府中商圈知名深夜美食「阿國麻辣麵線」宣布暫停營業！店家20日透過社群平台發布公告，透露長期受到檢舉及開罰影響，始終無法恢復內用服務，經過多番考量，決定於明年1月30日暫停營運，並透露未來將另覓新址，期待有朝一日能再與顧客見面。",
-   "cities": {
-    "新北市": 2
-   },
-   "districts": [
-    "板橋府中商圈（新北市）"
-   ],
-   "body_chars": 1420,
-   "image": "https://attach.setn.com/newsimages/2026/12/22/5834186-PH.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7324/9962501": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-25T17:51+08:00",
-   "site_name": "聯合新聞網",
-   "description": "適逢行憲紀念日連假且天候不佳，中壢地區各交通樞紐及大型購物商圈今（25）日陸續湧入車潮，截至下午4時，華泰名品城及大江購物中心周邊道路仍有嚴重回堵情形。中壢警分局自中午12時起加派逾10名員警，並協請桃園市交通控制中心調整周邊路口號誌秒數，加強交通指揮與車流疏導。",
-   "cities": {
-    "新竹市": 10,
-    "桃園市": 8,
-    "苗栗縣": 2,
-    "屏東縣": 1,
-    "台東縣": 1
-   },
-   "districts": [
-    "中平商圈（桃園市）"
-   ],
-   "body_chars": 1714,
-   "image": "https://udn.com/static/img/UDN_BABY.png",
-   "image_checked": true,
-   "date_hint": "2026-12-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/4%E8%99%95%E7%89%B9%E8%89%B2%E5%95%86%E5%9C%88-%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E7%8D%8E-110742273.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-25T19:07+08:00",
-   "site_name": "Yahoo News",
-   "description": "記者陳佳伶∕新營報導 經濟部商業發展署「２０２６全國卓越商圈獎」，台南有鹽水等四處商…",
-   "cities": {
-    "台南市": 10,
-    "台北市": 5,
-    "新北市": 1,
-    "台中市": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）",
-    "國華友愛新商圈（台南市）",
-    "鹽水商圈（台南市）",
-    "花蓮市 百年老街商圈（花蓮縣）"
-   ],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/cdns.com.tw/334d0cefc3435d8f3e1938a1f5790ac6.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E9%80%A2%E7%94%B2%E5%95%86%E5%9C%88%E7%86%B1%E8%88%9E%E7%86%8A%E8%B2%93%E7%AA%81-%E6%BC%8F%E6%B0%A3%E6%B6%88%E9%A2%A8-%E7%AC%91%E7%BF%BB%E5%85%A8%E5%A0%B4-%E8%88%9E%E8%80%85%E9%83%BD%E6%98%AF%E5%BA%97%E5%AE%B6%E5%AD%A9%E5%AD%90-121203497.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-25T20:12+08:00",
-   "site_name": "Yahoo News",
-   "description": "平安夜台中逢甲商圈舉辦慶祝活動，有店家派人穿著充氣熊貓裝上台勁歌熱舞，沒想到跳到一半，三隻熊貓竟然一個接一個「漏氣消風」、瞬間扁塌。但裡頭的舞者依舊跟著音樂賣力狂跳，超萌反差的爆笑畫面逗得台下觀眾哈哈",
-   "cities": {
-    "台北市": 8,
-    "台中市": 4,
-    "新北市": 3,
-    "新竹": 2,
-    "台南市": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）",
-    "逢甲商圈（台中市）"
-   ],
-   "body_chars": 3474,
-   "image": "https://media.zenfs.com/ko/news_ttv_com_tw_433/5afd81f37f5f45ee7df24974bb6bad3c.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.tvbs.com.tw/life/4068724": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T13:15+08:00",
-   "site_name": "TVBS新聞網",
-   "description": "位於新北市板橋府中商圈的「阿國麻辣麵線」是許多嗜辣民眾的宵夜熱門選擇，不過店家兩日前突在Instagram宣布將於明年1月30日暫停營業，消息一出讓不少老饕崩潰。店家表示，由於長期遭檢舉及開罰，導致遲遲無法恢復內用服務，經審慎考量後決定暫停營業，未來將另覓新址重新出發。不少老顧客紛紛不捨留言：「阿國不能亡！你是板橋麵線",
-   "cities": {
-    "台北市": 8,
-    "台南市": 4,
-    "連江縣": 4,
-    "澎湖縣": 3,
-    "金門縣": 3
-   },
-   "districts": [
-    "板橋府中商圈（新北市）"
-   ],
-   "body_chars": 3023,
-   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a29b96-9978-7c31-a414-286f9bc9d673.png?t=16x9&c=0,25,648,390&w=1200&h=675",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.mirrormedia.mg/story/20261222edi005": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T11:27+08:00",
-   "site_name": "鏡週刊 Mirror Media",
-   "description": "位於新北市板橋府中商圈的深夜美食「阿國麵線」，是不少人的宵夜選擇，不過業者近日在社群媒體公告「最後登入倒數」，坦言即將暫別顧客。業者透露，因長期遭受檢舉，導致「內用功能」遲遲無法解鎖，經長時間慎重考量後，決定於2027年1月30日暫停營運。",
-   "cities": {
-    "新北市": 2,
-    "花蓮縣": 1
-   },
-   "districts": [
-    "板橋府中商圈（新北市）"
-   ],
-   "body_chars": 1010,
-   "image": "https://v3-statics.mirrormedia.mg/images/42abfb3f-f118-4646-a0a2-0b3edd6d008d-w1600.png",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://life.tw/article/8%E5%84%84%E5%85%83%E6%B6%88%E8%B2%BB%E6%88%90%E6%9E%9C%E8%A6%8B%E8%AD%89%E5%95%86%E5%9C%88%E6%B4%BB%E5%8A%9B-%E5%98%89%E7%BE%A9%E7%B8%A3%E8%B3%BC%E7%89%A9%E7%AF%80%E5%A4%A7%E7%8D%8E%E5%BE%97%E4%B8%BB%E9%BD%8A%E8%81%9A%E9%A0%98%E7%8D%8E-3278098": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T18:29+08:00",
-   "site_name": "LIFE 生活網",
-   "description": "嘉義縣商圈聯合購物節締造8億元消費總額，吸引近千家在地業者參與。",
-   "cities": {
-    "嘉義縣": 27,
-    "台南市": 1,
-    "高雄市": 1
-   },
-   "districts": [
-    "縣府太子商圈（嘉義縣）",
-    "朴子市魅力商圈（嘉義縣）",
-    "義竹商圈（嘉義縣）"
-   ],
-   "body_chars": 1849,
-   "image": "https://www.bo6s.com.tw/images/newsimg/small/20261222182916.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://tyenews.com/2026/12/1444831/": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-25T16:56+08:00",
-   "site_name": "桃園電子報",
-   "description": "中壢分局指出，考量連假降雨易導致車流壅塞，今日中午12時起即指示各派出所針對高鐵桃園站、交流道及大江購物中心、華泰名品城、宜家家居（IKEA）等周邊易壅塞路段，加強交通指揮、路口淨空及車流疏導作業。",
-   "cities": {
-    "桃園市": 7
-   },
-   "districts": [],
-   "body_chars": 847,
-   "image": "https://tyenews.com/wp-content/uploads/2026/12/S__29818997.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cdns.com.tw/articles/1511067": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-25T19:07+08:00",
-   "site_name": "中華新聞雲 / China Daily News",
-   "description": "記者陳佳伶∕新營報導 經濟部商業發展署「２０２６全國卓越商圈獎」，台南有鹽水等四處商圈獲「魅力特色獎」等獎項，且溪北、溪南都有商圈拿獎，展現台南商圈多元樣貌和城市商業魅力。 經發局說，這次獲獎的四個商圈分別是海安觀光商圈榮獲「友善環境獎」、鹽水商圈獲「魅力特色獎」、赤嵌朋派商圈及國華友愛新商圈獲選優選商圈，溪北和溪南都",
-   "cities": {
-    "台南市": 6
-   },
-   "districts": [
-    "國華友愛新商圈（台南市）",
-    "鹽水商圈（台南市）",
-    "花蓮市 百年老街商圈（花蓮縣）"
-   ],
-   "body_chars": 605,
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/25190734/U91017a-20261225155940207-0-1024x800.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.right-media.news/archives/252307": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T18:19+08:00",
-   "site_name": "睿傳媒 Rightmedia - 睿智新聞深得你心! 我們自許為獨立客觀的新媒體",
-   "description": "記者蔡佳坊/嘉義報導 115年嘉義縣商圈聯合購物節今（22）日舉辦大獎領獎記者會，為活動畫下圓滿句點。今年串聯",
-   "cities": {
-    "嘉義縣": 15,
-    "台南市": 1,
-    "高雄市": 1
-   },
-   "districts": [
-    "縣府太子商圈（嘉義縣）",
-    "朴子市魅力商圈（嘉義縣）",
-    "義竹商圈（嘉義縣）"
-   ],
-   "body_chars": 1159,
-   "image": "https://www.right-media.news/wp-content/uploads/2026/12/de9f5cf38250cbef8b122e93b56c926b.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7326/9955206": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T12:30+08:00",
-   "site_name": "聯合新聞網",
-   "description": "2026年嘉義縣商圈聯合購物節今天舉辦大獎領獎記者會，本屆串聯全縣19處商圈、17家觀光工廠及近千家在地業者，累計登錄達6.2萬筆，消費總額突破8億元。嘉義縣長翁章梁表示，透過購物節能活絡各鄉鎮地方經濟，讓在地商圈做出特色並隨著嘉義發展共同成長。",
-   "cities": {
-    "嘉義縣": 33,
-    "台南市": 3,
-    "雲林縣": 3,
-    "高雄市": 2,
-    "彰化縣": 2
-   },
-   "districts": [
-    "在地商圈（南投縣）",
-    "雲林縣北港鎮形象商圈（雲林縣）",
-    "縣府太子商圈（嘉義縣）",
-    "朴子市魅力商圈（嘉義縣）",
-    "義竹商圈（嘉義縣）"
-   ],
-   "body_chars": 2271,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35634638.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.nownews.com/news/6902790": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T14:15+08:00",
-   "site_name": "NOWnews今日新聞",
-   "description": "本文重點：板橋府中商圈宵夜名店阿國麻辣麵線宣布，因長期遭檢舉及開罰，內用服務無法恢復，將於2027年1月30日暫停營業。店家預告未來另尋新址，盼重新與顧客見面。消...",
-   "cities": {
-    "台北市": 1,
-    "台南市": 1
-   },
-   "districts": [
-    "板橋府中商圈（新北市）"
-   ],
-   "body_chars": 681,
-   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1797920002827-2cd005403fb44c33a11969bc917f35e2-1200x731.webp?unShow=false",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E5%98%89%E7%BE%A9%E8%B3%BC%E7%89%A9%E7%AF%80%E5%89%B58%E5%84%84%E5%85%83%E6%B6%88%E8%B2%BB%E4%BD%B3%E7%B8%BE-%E4%B8%B2%E8%81%AF19%E5%95%86%E5%9C%88%E5%B1%95%E7%8F%BE%E5%9C%B0%E6%96%B9%E6%B4%BB%E5%8A%9B-101917057.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T18:19+08:00",
-   "site_name": "Yahoo News",
-   "description": "▲115年嘉義縣商圈聯合購物節舉辦大獎領獎記者會。（圖/嘉義縣政府提供） 記者蔡佳坊/嘉義報導 115年嘉義縣 […]",
-   "cities": {
-    "嘉義縣": 35,
-    "台北市": 4,
-    "台南市": 3,
-    "新竹": 2,
-    "新北市": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）",
-    "縣府太子商圈（嘉義縣）",
-    "朴子市魅力商圈（嘉義縣）",
-    "義竹商圈（嘉義縣）"
-   ],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/scoop_tw_461/558538a2e56867ab83f838d577729f69.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/120912/9955098": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T15:33+08:00",
-   "site_name": "聯合新聞網",
-   "description": "網友走訪衡陽路、西門町、南陽街感嘆人潮減少、店面招租增加；其他網友指出人潮已轉往中山站與信義區等地。",
-   "cities": {
-    "台北市": 12,
-    "屏東縣": 1
-   },
-   "districts": [
-    "中山商圈（台北市）",
-    "西門町商圈（台北市）"
-   ],
-   "body_chars": 1737,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35634466.png&M=1&s=Y&x=0&y=0&sw=1264&sh=843&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://travel.udn.com/travel/story/7205/9955098": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T15:33+08:00",
-   "site_name": "旅遊",
-   "description": "網友走訪衡陽路、西門町、南陽街感嘆人潮減少、店面招租增加；其他網友指出人潮已轉往中山站與信義區等地。",
-   "cities": {
-    "台北市": 19,
-    "新北市": 10
-   },
-   "districts": [
-    "南機場商圈（台北市）",
-    "中山商圈（台北市）",
-    "西門町商圈（台北市）"
-   ],
-   "body_chars": 2535,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35634466.png&M=1&s=Y&x=0&y=0&sw=1264&sh=843&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://taichung-estate.com.tw/articles/detail.php?id=11498": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-23T00:00+08:00",
-   "site_name": "富比士地產王｜Taichung",
-   "description": "逢甲回春了！台中指標性觀光商圈逢甲迎接年底聖誕消費旺季，將於12月23日至24日舉辦「逢甲瘋狂辣翻天」聖誕系列活動，集結在地人氣美食、特色店家、旅宿業者及娛樂消費資源，打造吃喝玩樂的城市嘉年華，透過跨產業聯合行銷，盼為商圈重新聚集人潮、帶動消費。本次活動集結數十家人氣美食及特色店家，並串聯逢甲日佃寓",
-   "cities": {
-    "台中市": 3,
-    "台北市": 2
-   },
-   "districts": [
-    "逢甲商圈（台中市）"
-   ],
-   "body_chars": 1208,
-   "image": "https://taichung-estate.com.tw/images/11498/cover_IMG_2228_1798020363.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-23",
-   "date_hint_from": "原文時間"
-  },
-  "https://cnews.com.tw/%e6%b0%b8%e6%85%b6%e6%88%bf%e5%b1%8b%e3%80%8c%e7%94%a8%e5%98%bb%e5%93%88%e5%94%b1%e8%aa%a0%e5%af%a6%e3%80%8d%e5%97%a8%e7%bf%bb%e6%9d%b1%e5%8d%80%e3%80%80%e9%a6%96%e5%b9%b472%e8%90%ac%e4%bf%9d%e9%9a%9c/": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T13:41+08:00",
-   "site_name": "匯流新聞網",
-   "description": "CNEWS匯流新聞網記者許哲綱／台北報導 台北市東區商圈發展協會攜手《大嘻哈時代3》，將嘻哈能量注入混東區，推出一系列「大嘻哈Fun東區」活動。重頭戲大嘻哈攏來首映派對日前在台北東區頂好廣場盛大登場，30位節目選手輪番登台炸場，吸引大批民眾駐足圍觀，將東區街頭氣氛推向最高點。 在地好鄰居永慶房屋熱情響應這場音樂盛事，現",
-   "cities": {
-    "台北市": 6
-   },
-   "districts": [
-    "東區商圈（台北市）"
-   ],
-   "body_chars": 1336,
-   "image": "https://cnews.com.tw/wp-content/uploads/2026/12/2026-12-22_13-38-26_752606.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E5%98%89%E7%B8%A3%E8%B3%BC%E7%89%A9%E7%AF%80%E5%A4%A7%E7%8D%8E%E5%BE%97%E4%B8%BB%E9%BD%8A%E8%81%9A%E9%A0%98%E7%8D%8E-8%E5%84%84%E5%85%83%E6%B6%88%E8%B2%BB%E6%88%90%E6%9E%9C%E8%A6%8B%E8%AD%89%E5%95%86%E5%9C%88%E6%B4%BB%E5%8A%9B-120758535.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T20:07+08:00",
-   "site_name": "Yahoo News",
-   "description": "【記者 吳瑞興／嘉義縣 報導】115年嘉義縣商圈聯合購物節今（22）日舉辦大獎領獎記者會，為本屆活動畫下圓滿句",
-   "cities": {
-    "嘉義縣": 20,
-    "台北市": 5,
-    "新竹": 2,
-    "新北市": 1,
-    "台南市": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）",
-    "縣府太子商圈（嘉義縣）",
-    "朴子市魅力商圈（嘉義縣）",
-    "義竹商圈（嘉義縣）"
-   ],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/newstaiwandigi_com_938/43e0a20b90c7d8fb4a15aa2c07e5f9d6.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261222589505": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T18:04+08:00",
-   "site_name": "蕃新聞",
-   "description": "【記者 朱郡儀／臺南報導】台南市政府持續提升市政服務，各項施政成果再度獲得肯定。原住民文化會館及其館",
-   "cities": {
-    "台南市": 10
-   },
-   "districts": [
-    "海安商圈（台南市）",
-    "國華友愛新商圈（台南市）",
-    "鹽水商圈（台南市）"
-   ],
-   "body_chars": 1120,
-   "image": "https://ni.yam.com/20261222/tainan-8852887-1-d01b0fd4b421d284.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/amp/story/7326/9955206": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T12:30+08:00",
-   "site_name": "聯合新聞網",
-   "description": "2026年嘉義縣商圈聯合購物節今天舉辦大獎領獎記者會，本屆串聯全縣19處商圈、17家觀光工廠及近千家在地業者，累計登錄達6.2萬筆，消費總額突破8億元。嘉義縣長翁章梁表示，透過購物節能活絡各鄉鎮地方經濟，讓在地商圈做出特色並隨著嘉義發展共同成長。",
-   "cities": {
-    "嘉義縣": 19,
-    "台南市": 1,
-    "高雄市": 1
-   },
-   "districts": [
-    "在地商圈（南投縣）",
-    "縣府太子商圈（嘉義縣）",
-    "朴子市魅力商圈（嘉義縣）",
-    "義竹商圈（嘉義縣）"
-   ],
-   "body_chars": 747,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35634638.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=960&sl=W&fw=800&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.nextapple.com/entertainment/20261219/B5D9019D31FA394E3F4CC8602EF38420": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T15:42+08:00",
-   "site_name": "壹蘋新聞網",
-   "description": "選秀節目《大嘻哈時代3》今天攜手東區商圈發展協會舉辦「大嘻哈FUN東區」活動，導師熊仔與兩位主持人KIRE、派翠克也到場分享節目幕後點滴；談到近期羅大佑針對音樂補助提出「沒料的人才拿補助」的言論，曾獲文化部補助的熊仔也分享自身看法。",
-   "cities": {
-    "台北市": 24
-   },
-   "districts": [
-    "東區商圈（台北市）"
-   ],
-   "body_chars": 3565,
-   "image": "https://static-cdn.nextapple.tw/prod/2026-12/B5D9019D31FA394E3F4CC8602EF38420/4dbc944153303266eb38414c29f242b2_1280.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://ent.ltn.com.tw/news/breakingnews/5677806": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T14:41+08:00",
-   "site_name": "自由時報電子報",
-   "description": "〔記者林欣穎／台北報導〕嘻哈選秀節目《大嘻哈時代3》將於今（19）日晚間10點在三立都會台首播，節目導師熊仔、主持人派翠克及KIRE今出席東區商圈發展協會舉辦的「大嘻哈FUN東區」活動。升格人父的熊仔難得大談爸爸經，今恰巧是老婆李優的生日，他也大方公開寵妻招數，還特地設計大地遊戲替愛妻慶生。熊仔出席",
-   "cities": {
-    "台北市": 3
-   },
-   "districts": [
-    "東區商圈（台北市）"
-   ],
-   "body_chars": 715,
-   "image": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/19/phpbY0voc.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.nownews.com/news/6902749": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T12:08+08:00",
-   "site_name": "NOWnews今日新聞",
-   "description": "貴族世家於去（2025）年7月選在板橋開設首家旗艦店「板橋板新店」，餐價親民每人只要430元，就能吃到牛排主菜，另還有包含海鮮、肉類熟食、炸物等百道料理吃到飽，也可...",
-   "cities": {
-    "台北市": 1
-   },
-   "districts": [],
-   "body_chars": 669,
-   "image": "https://media.nownews.com/nn_media/thumbnail/2025/07/1752898058189-165984280c354b7caeca134a0dfd5f26-1200x800.webp?unShow=false",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.chinatimes.com/realtimenews/20261219001575-260405": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T11:19+08:00",
-   "site_name": "中時新聞網",
-   "description": "睽違16年，台灣燈會2027年將重返苗栗，苗栗縣政府除規畫夜間賞燈，也推出「集章遊苗栗」活動，串聯全縣八大商圈、約200家合作店家，明年1月16日至3月7日，民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券，另",
-   "cities": {
-    "苗栗縣": 10
-   },
-   "districts": [
-    "桂花巷商圈（苗栗縣）"
-   ],
-   "body_chars": 830,
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-19/1600/20261219001588.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.msn.com/zh-tw/travel/%E4%B8%80%E8%88%AC/%E5%8F%B0%E7%81%A3%E7%87%88%E6%9C%83%E9%87%8D%E8%BF%94%E8%8B%97%E6%A0%97-%E9%9B%86%E9%BD%8A8%E5%A4%A7%E5%95%86%E5%9C%88%E9%99%90%E5%AE%9A%E5%B0%8F%E7%89%A9-%E6%8B%BC%E5%87%BA%E9%9A%B1%E8%97%8F%E9%A9%9A%E5%96%9C/ar-AA2jTO5U": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.bo6s.com.tw/news_detail.php?NewsID=120129": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T13:59+08:00",
-   "site_name": "波新聞",
-   "description": "波新聞─李至文／高雄\n由大高雄市觀光商圈總會主辦、高雄市政府經濟發展局指導的「2026秋收高雄・雄好逛」系列活動圓滿落幕。主辦單位日前在林皇宮舉辦頒獎感恩餐會，除表揚優秀商圈店家，也藉由交流活動感謝主管機關、商圈夥伴及幕後工作團隊的付出，展現高雄各大商圈攜手合作、共同拚經濟的成果。\n大高雄市觀光商圈總會總會長陳慧玟表示",
-   "cities": {
-    "高雄市": 24
-   },
-   "districts": [],
-   "body_chars": 1241,
-   "image": "https://www.bo6s.com.tw/images/newsimg/small/20261219135938.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8852887": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "臺南市政府全球資訊網",
-   "description": null,
-   "cities": {
-    "台南市": 8
-   },
-   "districts": [
-    "海安商圈（台南市）",
-    "國華友愛新商圈（台南市）",
-    "鹽水商圈（台南市）"
-   ],
-   "body_chars": 1102,
-   "image": "https://w3fs.tainan.gov.tw/002/FS01/1/relpic/9748/8852887/221c52df-f369-4bac-924a-da75cb029573@710x470.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://star.ettoday.net/news/3291575": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T15:14+08:00",
-   "site_name": "ETtoday星光雲",
-   "description": "嘻哈選秀節目《大嘻哈時代3》將於今（19）日晚間10點在三立都會台首播，節目導師熊仔與主持人派翠克等人今出席東區商圈發展協會舉辦的「大嘻哈FUN東區」活動。升格人父的熊仔難得大談爸爸經，今恰巧是老婆李優的生日，他也大方公開寵妻招數，還特地設計大地遊戲替愛妻慶生。",
-   "cities": {
-    "台北市": 3
-   },
-   "districts": [
-    "東區商圈（台北市）"
-   ],
-   "body_chars": 988,
-   "image": "https://cdn2.ettoday.net/images/9066/e9066687.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E4%B8%B2%E8%81%AF30%E5%A4%A7%E5%95%86%E5%9C%88-2026%E7%A7%8B%E6%94%B6%E9%AB%98%E9%9B%84-%E9%9B%84%E5%A5%BD%E9%80%9B-%E9%A0%92%E7%8D%8E%E8%A1%A8%E6%8F%9A%E6%98%9F%E5%BA%97-%E5%85%B1%E5%89%B5%E5%9C%B0%E6%96%B9%E7%B6%93%E6%BF%9F%E6%A6%AE%E6%99%AF-115101016.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T19:51+08:00",
-   "site_name": "Yahoo News",
-   "description": "【記者 王雯玲／高雄 報導】由大高雄市觀光商圈總會主辦、高雄市政府經濟發展局指導的「2026秋收高雄・雄好逛」",
-   "cities": {
-    "高雄市": 21,
-    "台北市": 6,
-    "雲林縣": 4,
-    "新竹": 2,
-    "新北市": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）"
-   ],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/newstaiwandigi_com_938/6ad96e444e75dec74e9b17109a9e8cd8.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://g10.village.tw/uninews_view.php?new_sn=153538&lang=TS": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "崗山社區發展協會",
-   "cities": {
-    "苗栗縣": 15
-   },
-   "districts": [
-    "桂花巷商圈（苗栗縣）"
-   ],
-   "body_chars": 1080,
-   "image": "https://uploads.posu.tw/1/1/202210311317303534.png",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://g18.village.tw/uninews_view.php?new_sn=153538&lang=TS": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "茄萣區萬福社區發展協會",
-   "cities": {
-    "苗栗縣": 15
-   },
-   "districts": [
-    "桂花巷商圈（苗栗縣）"
-   ],
-   "body_chars": 1080,
-   "image": "https://uploads.posu.tw/73/738/1797655566_1.png",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://n.yam.com/Article/20261219449720": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T09:48+08:00",
-   "site_name": "蕃新聞",
-   "description": "【記者 潘靖茹／臺北報導】為了迎接臺北冬季節慶及促進商圈消費，臺北市商業處與台北市東區商圈發展協會於",
-   "cities": {
-    "台北市": 17,
-    "花蓮縣": 2
-   },
-   "districts": [
-    "東區商圈（台北市）"
-   ],
-   "body_chars": 1758,
-   "image": "https://ni.yam.com/20261219/taipei-90997798F3F30C61-1-aafc3e5e22df0eef.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://life.tw/article/%E6%9D%B1%E5%8D%80%E5%A5%87%E5%B9%BB%E5%B0%8B%E7%BE%8A%E5%A4%9C%E9%BB%9E%E7%87%88-%E8%94%A3%E8%90%AC%E5%AE%89%E6%8E%A8%E5%8B%95%E7%91%A0%E5%85%AC%E7%B6%A0%E5%BB%8A%E4%B8%B2%E8%81%AF%E5%95%86%E5%9C%88-3272881": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T09:07+08:00",
-   "site_name": "LIFE 生活網",
-   "description": "臺北市長蔣萬安出席「東區奇幻尋羊夜」點燈儀式，推動瑠公綠廊串聯東區商圈。",
-   "cities": {
-    "台北市": 8
-   },
-   "districts": [
-    "東區商圈（台北市）"
-   ],
-   "body_chars": 1054,
-   "image": "https://img.talknews.app/2026/12/taipei-49B29CC32A513B16-1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261219930406": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T09:15+08:00",
-   "site_name": "蕃新聞",
-   "description": "【記者 潘靖茹／臺北報導】臺北市長蔣萬安昨(18)日出席「東區奇幻尋羊夜」點燈儀式記者會，指出市府在",
-   "cities": {
-    "台北市": 6
-   },
-   "districts": [
-    "東區商圈（台北市）"
-   ],
-   "body_chars": 784,
-   "image": "https://ni.yam.com/20261219/taipei-49B29CC32A513B16-1-82b161d003ed0571.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.pts.org.tw/article/840721": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T13:20+08:00",
-   "site_name": "公視新聞 PNN",
-   "description": "宜蘭縣神農商圈是宜蘭市核心區域，知名店家林立，但部分店家選擇在騎樓擺攤，近期更頻繁被檢舉。有民代就建議縣府，應透過修法及制定相關法規，將騎樓攤販納管；縣政府則回應，會在保障行人通行權益的前提下，完成修法。",
-   "cities": {
-    "宜蘭縣": 12
-   },
-   "districts": [
-    "神農商圈（宜蘭縣）"
-   ],
-   "body_chars": 794,
-   "image": "https://news-data.pts.org.tw/media/305405/conversions/aQCex1B1PhkD0iKH9MTIgajhOQisaHcEIAAzamCu-og_jpg.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://edbkcg.kcg.gov.tw/News_Content.aspx?n=FA86438944BB37E5&sms=4773608F226124D4&s=DC1FC0BB5FE6924C": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-21T00:00+08:00",
-   "site_name": "高雄市政府經濟發展局",
-   "description": null,
-   "cities": {
-    "高雄市": 12
-   },
-   "districts": [
-    "新堀江商圈（高雄市）",
-    "中央公園商圈（高雄市）",
-    "旗山商圈（高雄市）"
-   ],
-   "body_chars": 1622,
-   "image": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/334/RelPic/69492/547687/1db7c8f8-376f-4502-bcff-94a8dce70aa8@710x470.jpg?rt=1151228203045",
-   "image_checked": true,
-   "date_hint": "2026-12-21",
-   "date_hint_from": "原文時間"
-  },
-  "https://n.yam.com/Article/20261219193797": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T10:50+08:00",
-   "site_name": "蕃新聞",
-   "description": "生活中心／綜合報導年度餐飲盛事「2026深坑多福宴」於12月18日晚間在深坑老街盛大登場。今(202",
-   "cities": {
-    "新北市": 4,
-    "台南市": 1
-   },
-   "districts": [
-    "深坑老街商圈（新北市）"
-   ],
-   "body_chars": 1221,
-   "image": "https://ni.yam.com/20261219/img_01-7-425904f52da88011.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://life.tw/article/%E5%8F%B0%E5%8D%97%E6%96%B0%E5%8C%96%E5%B9%B4%E8%B2%A8%E5%A4%A7%E8%A1%971%E6%9C%8829%E6%97%A5%E7%99%BB%E5%A0%B4-%E5%B8%82%E9%95%B7%E9%BB%83%E5%81%89%E5%93%B2%E9%82%80%E6%B0%91%E7%9C%BE%E9%80%9B%E8%80%81%E8%A1%97%E8%BF%8E%E6%96%B0%E6%98%A5-3267860": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T16:23+08:00",
-   "site_name": "LIFE 生活網",
-   "description": "台南新化年貨大街將於2027年1月29日至2月4日登場，市長黃偉哲邀請民眾逛老街迎新春。",
-   "cities": {
-    "台南市": 11
-   },
-   "districts": [],
-   "body_chars": 1455,
-   "image": "https://static.life.tw/photo/origin/11HFCB5G5HKM8G4WS00C8.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.upmedia.mg/tw/focus/comprehensive/277341": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-18T22:21+08:00",
-   "site_name": "上報",
-   "description": "迎接耶誕佳節，台北市大安區瑠公公園今（18日）晚間亮起特色燈飾，為「東區奇幻尋羊夜」活動正式揭幕。台北市長蔣萬安也親自到場參與點燈儀式，並致詞邀...",
-   "cities": {
-    "台北市": 6,
-    "新北市": 2
-   },
-   "districts": [],
-   "body_chars": 653,
-   "image": "https://cdn.upmedia.mg/upfile/img/2026/1218/202612182143173720.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-18",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ltn.com.tw/news/Yilan/breakingnews/5677865": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T15:06+08:00",
-   "site_name": "自由時報電子報",
-   "description": "宜蘭市神農商圈緊鄰學區，攤販林立，但因佔用騎樓擺攤頻遭民眾檢舉。議長張勝德接獲陳情，盼藉由修訂「宜蘭縣攤販管理自治條例」、增訂「宜蘭縣騎樓自治條例」，讓騎樓擺攤合法納管，也兼顧行人通行權益。縣府表示，希望在凝聚共識後，於116年5月縣議會定期會將相關條例送議會審議為目標。神農商圈緊鄰宜蘭大學、蘭陽女中、復興國中、宜蘭高",
-   "cities": {
-    "宜蘭縣": 15
-   },
-   "districts": [
-    "神農商圈（宜蘭縣）"
-   ],
-   "body_chars": 863,
-   "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.contentplatform.info/articles/628334/%E6%9D%B1%E5%8D%80%E5%A5%87%E5%B9%BB%E5%B0%8B%E7%BE%8A%E5%A4%9C%E9%BB%9E%E7%87%88%E3%80%80%E4%BA%94%E5%A4%A7%E6%BD%AE%E7%BE%8A%E7%87%88%E9%A3%BE%E5%B1%95%E8%87%B32%E6%9C%8821%E6%97%A5/": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-19T14:22+08:00",
-   "site_name": "報新聞 Mega News",
-   "description": "為迎接臺北冬日節慶氛圍及活絡商圈消費動能，臺北市商業處攜手台北市東區商圈發展協會，12月18日於瑠公公園舉行「東區奇幻尋羊夜」點燈儀式記者會，宣告年度東區冬季主題燈飾華麗登場。本次活動運用來年生肖「羊」的吉祥寓意，結合東區獨有的時尚潮流、人氣美食與生活美學，將東區街頭化身為充滿驚喜的「尋羊探索地圖…",
-   "cities": {
-    "台北市": 14,
-    "花蓮縣": 2
-   },
-   "districts": [
-    "東區商圈（台北市）"
-   ],
-   "body_chars": 2136,
-   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/19121802/taipei-cover-261219041759378.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-12-19",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.idn.com.tw/news/news_content.aspx?artid=20261218carey100011": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": "https://www.idn.com.tw/productimage_s/2026/20261218carey100011_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-18",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://www.taiwanhot.net/news/1157289/2027%E5%8F%B0%E5%8D%97%E6%96%B0%E5%8C%96%E5%B9%B4%E8%B2%A8%E5%A4%A7%E8%A1%971-29%E7%99%BB%E5%A0%B4+%E9%BB%83%E5%81%89%E5%93%B2%E9%82%80%E5%85%A8%E6%B0%91%E9%80%9B%E8%80%81%E8%A1%97%E8%BF%8E%E6%96%B0%E6%98%A5": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "台灣好新聞",
-   "description": "邁入第16屆的「新化年貨大街」將於明（2027）年1月29日至2月4日在新化老街熱鬧登場。本屆以「新化GO好運 新年Young樣來」為主題，結合羊年意象與新化老街特色，規劃百家攤商、祈福隧道、趣味闖關及摸彩活動，邀請全國民眾走訪新化、採買年貨，感受台南濃厚的年節氛圍。市長黃偉哲表示，新化年貨大街已成",
-   "cities": {
-    "台南市": 6
-   },
-   "districts": [],
-   "body_chars": 1204,
-   "image": "https://www.taiwanhot.net/cache/1324386/lg/medias-20261216-6b223f121d60a.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8851858": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "臺南市政府全球資訊網",
-   "description": null,
-   "cities": {
-    "台南市": 8
-   },
-   "districts": [],
-   "body_chars": 1289,
-   "image": "https://w3fs.tainan.gov.tw/002/FS01/1/relpic/9748/8851858/82008531-bc61-4912-8860-de9600d2f120@710x470.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://n.yam.com/Article/20261216103017": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T15:41+08:00",
-   "site_name": "蕃新聞",
-   "description": "記者莊漢昌／台南報導邁入第16屆的「新化年貨大街」將於明（2027）年1月29日至2月4日在新化老",
-   "cities": {
-    "台南市": 9
-   },
-   "districts": [],
-   "body_chars": 941,
-   "image": "https://ni.yam.com/20261216/medias-20261216-6b223f121d60a-9b09b6f90746995e.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://nvns.net/news_view.php?new_sn=153538&new_csn=1467": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "視傳媒-新興網路媒體，目前各縣市均有記者發稿，有多位資深也有很多充滿活力的記者，一起拿起筆桿來為民眾出聲。",
-   "cities": {
-    "苗栗縣": 15
-   },
-   "districts": [
-    "桂花巷商圈（苗栗縣）"
-   ],
-   "body_chars": 1042,
-   "image": "https://uploads.posu.tw/73/738/b2026121912500190.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://tw.news.yahoo.com/%E7%8E%89%E6%BE%A4%E6%BC%94%E4%B9%9F%E4%BE%86%E5%90%83-%E9%BA%BB%E5%B0%87%E8%8C%B6%E6%A8%93-%E4%BA%94%E9%80%A3%E8%8E%8A-%E6%8F%92%E6%97%97%E5%8F%B0%E5%8C%97%E4%B8%AD%E5%B1%B1-%E6%91%B8%E4%B8%AD%E7%B4%85%E4%B8%AD-084300581.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T16:43+08:00",
-   "site_name": "Yahoo News",
-   "description": "台北中山商圈全新開幕主題式港式茶樓「五連莊」，結合1950年代老香港風情與牌桌文化，由米其林入選餐廳主廚監製，推出以麻將為靈感的創意港點與經典粵菜。開幕首三日祭出摸牌享整桌免單優惠。同檔期還有日本東京平價鰻魚飯名店台灣首店插旗東區，提供99元鰻魚丼限量優惠，吸引美食老饕嘗鮮。",
-   "cities": {
-    "台北市": 15,
-    "新北市": 2,
-    "新竹": 2
-   },
-   "districts": [
-    "南機場商圈（台北市）",
-    "中山商圈（台北市）"
-   ],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/zh-tw/setn.com.tw/c7a49a4f027db442041fbe3ee670705a.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://life.tw/article/%E5%8F%B0%E4%B8%AD%E8%A5%BF%E5%8D%8012%E6%9C%8820%E6%97%A5%E8%8D%89%E6%82%9F%E9%81%93%E8%88%89%E8%BE%A6%E5%95%86%E5%9C%88%E5%98%89%E5%B9%B4%E8%8F%AF-%E5%B0%87%E6%8A%BD%E5%87%BA%E7%99%BE%E8%90%AC%E7%8F%BE%E9%87%91%E5%BE%97%E4%B8%BB-3267805": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T16:04+08:00",
-   "site_name": "LIFE 生活網",
-   "description": "台中市政府將於12月20日在草悟道舉辦「2026台中商圈嘉年華」，集結全市商圈共度耶誕。",
-   "cities": {
-    "台中市": 11
-   },
-   "districts": [],
-   "body_chars": 770,
-   "image": "https://static.life.tw/photo/origin/11HFCB4UFOIO00WCCOG8K.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.xinmedia.com/article/306998": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T16:59+08:00",
-   "site_name": "XINMEDIA欣傳媒",
-   "description": "台北中山商圈巷弄中有一座高 5 層樓的港式飲茶「五連莊」，由香港團隊加上香港出身、擁有多年中菜資歷的米其林入選餐廳主廚「雷啟裕」參與監製，帶來親民價格的飯店級手工港點；同時，下飯的熱炒料理也相當美味。",
-   "cities": {
-    "台北市": 9
-   },
-   "districts": [
-    "中山商圈（台北市）"
-   ],
-   "body_chars": 2618,
-   "image": "https://icrvb3jy2.xinmedia.com/solomo/article/306998/3662ef86-935b-4679-a54e-c5a812d0ee04.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.msn.com/zh-tw/news/other/%E5%B9%B4%E8%B2%A8%E5%A4%A7%E8%A1%97%E6%89%93%E5%B7%A5%E7%AB%9F%E9%96%8B%E5%87%BA-%E6%97%A5%E8%96%AA5000%E5%85%83-%E5%95%86%E5%9C%88%E7%B8%BD%E5%B9%B9%E4%BA%8B%E6%8F%AD%E7%9C%9F%E5%AF%A6%E8%A1%8C%E6%83%85/ar-AA2jzSw7": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.mirrormedia.mg/external/setn_1956690": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T16:38+08:00",
-   "site_name": "鏡週刊 Mirror Media",
-   "description": "台北中山商圈全新開幕主題式港式茶樓「五連莊」，結合1950年代老香港風情與牌桌文化，由米其林入選餐廳主廚監製，推出以麻將為靈感的創意港點與經典粵菜。開幕首三日祭出摸牌享整桌免單優惠。同檔期還有日本東京平價鰻魚飯名店台灣首店插旗東區，提供99元鰻魚丼限量優惠，吸引美食老饕嘗鮮。",
-   "cities": {
-    "台北市": 8
-   },
-   "districts": [
-    "中山商圈（台北市）"
-   ],
-   "body_chars": 1880,
-   "image": "https://attach.setn.com/newsimages/2026/12/16/5828220-PH.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E5%B1%8F%E6%9D%B1-%E9%87%8C%E6%B8%AF%E8%80%81%E8%A1%97-%E6%8B%9A%E4%B8%B2%E8%81%AF%E5%96%AE%E8%BB%8A%E9%81%93%E6%95%91%E8%A7%80%E5%85%89-201000545.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T04:10+08:00",
-   "site_name": "Yahoo News",
-   "description": "屏東縣「里港老街」昔日因水運商貿繁華一時，後來隨商圈外移而沒落，如今遊客多半吃完扁食就離去，即便屏東縣政府修復日據時期「里港郵便局」，不過帶動人潮仍有限。立委鍾佳濱日前邀集文化部與運動部考察，並與由議員轉戰里港鄉長成功的陳明達研商，盼能結合老街文化與自行車路線，為地方注入觀光活水。",
-   "cities": {
-    "嘉義縣": 10,
-    "台北市": 8,
-    "屏東縣": 7,
-    "雲林縣": 4,
-    "台南市": 3
-   },
-   "districts": [
-    "南機場商圈（台北市）"
-   ],
-   "body_chars": 3692,
-   "image": "https://media.zenfs.com/zh-tw/chinatimes.com.tw/d964e199f5b51e91c166c0abbfb6b91e.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
   "https://city.gvm.com.tw/article/140284": {
    "checked_at": "2026-12-31T14:56+08:00",
    "status": 202,
@@ -1667,1092 +328,20 @@
    "date_hint": null,
    "date_hint_from": null
   },
-  "https://www.epochtimes.com/b5/26/12/11/n14905199.htm": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-12T04:18+08:00",
-   "site_name": "大紀元 www.epochtimes.com",
-   "description": "2026嘉義市國際管樂節以「全嘉一起飛 Let's Play in Chiayi」為主題，除規劃國際團隊、室內外音樂會及踩街嘉年華，更將管樂帶進城市日常，透過街區巡演串聯在地店家與外縣市優秀表演團隊，讓音樂走入商圈、街道與生活場域。首波街區巡演已於12月7日登場，由在地合作店家「起風」、「玉津咖啡－嘉義中山店」，攜手貝",
-   "cities": {
-    "嘉義市": 25
-   },
-   "districts": [],
-   "body_chars": 1338,
-   "image": "https://i.epochtimes.com/assets/uploads/2026/12/id14905200-890377-1200x675.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-12",
-   "date_hint_from": "原文時間"
-  },
   "https://www.rti.org.tw/news?uid=3&pid=1060074": {
    "checked_at": "2026-12-31T14:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
-  },
-  "https://www.ttv.com.tw/videocity/video_play.asp?id=962664&sid=222": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "TTV",
-   "description": "台視影音：提供台視最新的綜藝、專題、節目預告及新聞影音，並有數個完整影音節目，供網友選擇收看。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 48,
-   "image": "https://www.ttv.com.tw/group/15/images/TOUCHTTV.png",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.ctwant.com/article/511593/": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T11:48+08:00",
-   "site_name": "CTWANT",
-   "description": "位於台中逢甲大學商圈的平價義式餐廳「養機場」，已在地深耕25年，但逢甲創始店在今年1月熄燈後，僅剩一中店仍在營業。然而，業者11日發出公告，證實創辦人「機老闆」意外離世，因此一中店將營業至明年1月10...",
-   "cities": {
-    "台中市": 4
-   },
-   "districts": [],
-   "body_chars": 737,
-   "image": "https://static.ctwant.com/images/cover/93/511593/lg-9ad22cfbf764422d8927e67e689237de.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://fnc.ebc.net.tw/fncnews/headline/224836": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T13:52+08:00",
-   "site_name": "東森財經新聞",
-   "description": "位於台中逢甲大學商圈的平價義式餐廳「養機場」，已在地深耕25年，但逢甲創始店在今年1月熄燈後，僅剩一中店仍在營業。然而，業者11日發出公告，證實創辦人「機老闆」意外離世，因此一中店將營業至明年1月10日（週日）後暫時歇業，「我們療傷完將會回來，再等我們一下。」",
-   "cities": {
-    "台中市": 5,
-    "台北市": 1
-   },
-   "districts": [],
-   "body_chars": 869,
-   "image": "https://img-fnc.ebc.net.tw/EbcFnc/news/2026/12/16/1797430430_70379.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.msn.com/zh-tw/news/other/%E9%BE%8D%E5%B1%B1%E5%AF%BA%E5%95%86%E5%9C%88-%E6%B6%88%E9%98%B2%E6%B0%B4%E7%AE%B1%E8%BB%8A%E5%8A%A0%E6%BB%BF%E6%B2%B9%E8%BF%94%E9%9A%8A-%E9%81%8E%E5%BD%8E%E7%AA%81%E7%BF%BB%E8%BB%8A-newsebc/vi-AA2k88cW": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://ec.ltn.com.tw/article/breakingnews/5686182": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T19:13+08:00",
-   "site_name": "自由時報電子報",
-   "description": "〔記者王憶紅／台北報導〕宏達電（HTC）隨身 AI 夥伴 VIVEE 12 月 3 日在台正式開賣，宏達電HTC今（28）日宣布，將於 12 月 31 日推出「VIVEE 麻吉快閃店」，正式進駐",
-   "cities": {
-    "台北市": 3
-   },
-   "districts": [
-    "中山商圈（台北市）"
-   ],
-   "body_chars": 805,
-   "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/28/5686182_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/ZajZxQr": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 北市信義商圈妝點耶誕氛圍(圖)",
-   "cities": {},
-   "districts": [],
-   "body_chars": 109,
-   "image": "https://today-obs.line-scdn.net/0htrg2UXzhK11aSzYaqXxUCmIdJyxpLTFUeCxiaXdCfW90Z2Veb3p4Pn0ZfHF_cmsNenpjbn8fIW0nLmReMQ/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://nvns.net/news_view.php?new_sn=153181&new_csn=1467": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "視傳媒-新興網路媒體，目前各縣市均有記者發稿，有多位資深也有很多充滿活力的記者，一起拿起筆桿來為民眾出聲。",
-   "cities": {
-    "台南市": 6
-   },
-   "districts": [],
-   "body_chars": 1028,
-   "image": "https://uploads.posu.tw/73/738/b2026121615552360.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.msn.com/zh-tw/money/%E4%B8%80%E8%88%AC/%E6%9D%BF%E6%A9%8B%E5%90%8D%E5%BA%97-%E7%AA%81%E5%AE%A3%E5%B8%83%E5%81%9C%E6%A5%AD-%E6%9C%80%E5%BE%8C%E7%87%9F%E6%A5%AD%E6%99%82%E9%96%93%E6%9B%9D%E5%85%89/ar-AA2k5vsO": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.contentplatform.info/articles/639475/%E9%9D%92%E6%A3%AE%E5%8D%81%E5%92%8C%E7%94%B0%E8%80%81%E8%A1%97%E7%A9%BA%E5%BA%97%E8%AE%8A%E8%A7%80%E5%85%89%E6%93%9A%E9%BB%9E%E3%80%801%E6%9C%8810%E6%97%A5%E8%A9%A6%E7%87%9F%E9%81%8B%EF%BC%8C/": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-25T11:42+08:00",
-   "site_name": "報新聞 Mega News",
-   "description": "十和田「街中Commons」1月10日試營運10點至16點，每月10日到19點青森縣十和田市商店街的空店面改成觀光據點「街中Commons」（まちなかコモンズ），2027年1月10日試營運，4月1日正式開幕。店面原本是「吉田屋」，賣過種苗、茶葉，也當過紅白機遊戲店，舊招牌保留下來。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 741,
-   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/25112812/jp-prt-67262-270-1-261225032810545.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-12-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cdns.com.tw/articles/1509279": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T16:55+08:00",
-   "site_name": "中華新聞雲 / China Daily News",
-   "description": "記者陳建興／台北報導 隨著2026年進入歲末倒數，從年末尾牙聚餐、聖誕派對到跨年倒數，各式節慶活動接連登場，緊接著迎接2027年，元旦1月1日至1月3日還有三天連假，民眾出遊及歡慶行程接連不斷，派對分享美食、飲品及穿搭小物當然也不能少！ 萊爾富推薦義大利經典節慶麵包「潘那朵尼麵包」（售價59元），擁有迷人的黃金切面，結",
-   "cities": {
-    "台北市": 8,
-    "嘉義市": 2
-   },
-   "districts": [],
-   "body_chars": 1242,
-   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/22165507/15-16-1024x855.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cna.com.tw/postwrite/chi/453780": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T05:05+08:00",
-   "site_name": null,
-   "description": "115年嘉義縣商圈聯合購物節今（22）日舉辦大獎領獎記者會，為本屆活動畫下圓滿句點。今年串聯全縣19處商圈、17家觀光工廠，集結近千家在地業者共襄盛舉，活動期間累計登錄筆數高達6.2萬筆，成功締造突破8億元的亮眼消費總額。",
-   "cities": {
-    "嘉義縣": 26,
-    "台南市": 1,
-    "高雄市": 1
-   },
-   "districts": [
-    "縣府太子商圈（嘉義縣）",
-    "朴子市魅力商圈（嘉義縣）",
-    "義竹商圈（嘉義縣）"
-   ],
-   "body_chars": 1865,
-   "image": "https://imgcdn.cna.com.tw/www/postwrite/2026/20261222/00453779.202612221239574030M.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cna.com.tw/postwrite/chi/454182": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T03:28+08:00",
-   "site_name": null,
-   "description": "「2026新竹FUN聖誕」假日聖誕市集於昨（27）日圓滿落幕，連續4週、共計9天的活動，累計吸引約14.3萬人次造訪、逾260攤次特色品牌參與展售，攤商營業額達851萬元，創造約1,084.5萬元整體經濟效益。適逢3天連假，壓軸場次更匯集超過70個特色品牌，結合古蹟光雕、節慶燈飾及藝文演出，讓東門城及護城河畔成為民眾歡",
-   "cities": {
-    "新竹市": 13
-   },
-   "districts": [
-    "舊城商圈（高雄市）"
-   ],
-   "body_chars": 1606,
-   "image": "https://imgcdn.cna.com.tw/www/postwrite/2026/20261228/00454181.202612282074103141M.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.tdm.com.mo/zh-hant/news-detail/1275669?category=all&isvideo=false": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://tw.news.yahoo.com/2027%E5%85%A8%E5%8F%B010%E5%A4%A7%E5%B9%B4%E8%B2%A8%E5%A4%A7%E8%A1%97%E7%B8%BD%E6%95%B4%E7%90%86%EF%BC%81%E5%8F%B0%E5%8C%97%E8%BF%AA%E5%8C%96%E8%A1%97%E3%80%81%E9%AB%98%E9%9B%84%E4%B8%89%E9%B3%B3%E4%B8%AD%E8%A1%97%E6%98%A5%E7%AF%80%E5%B8%82%E9%9B%86%E6%99%82%E9%96%93%E3%80%81%E5%9C%B0%E9%BB%9E%E4%B8%80%E6%AC%A1%E7%9C%8B-045440196.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T12:54+08:00",
-   "site_name": "Yahoo News",
-   "description": "2027農曆春節連假為2/4至2/10，為了迎接新年到來，全台各縣市年貨大街與春節市集陸續開跑，不僅匯集南北乾貨、伴手禮、開運年菜與各式年節美食，街道更掛滿喜氣紅燈籠與春聯，充滿濃濃過年氛圍。無論想一次採買齊年貨，還是趁著年假出門走春湊熱鬧，來看看全台10大必逛年貨大街與春節市集的活動資訊！",
-   "cities": {
-    "台南市": 16,
-    "台北市": 13,
-    "桃園市": 7,
-    "高雄市": 6,
-    "屏東縣": 6
-   },
-   "districts": [
-    "南機場商圈（台北市）",
-    "迪化街商圈（台北市）",
-    "天津路服飾商圈（台中市）",
-    "三鳳中街（高雄市）"
-   ],
-   "body_chars": 4000,
-   "image": "https://s.yimg.com/os/creatr-uploaded-images/2024-11/5d7a9d00-aa35-11ef-b9ff-4193ced0e696",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
   },
   "https://news.cts.com.tw/cts/society/202612/202612283116701.html": {
    "checked_at": "2026-12-30T14:54+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
-  "https://leho.com.tw/archives/464568": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T19:57+08:00",
-   "site_name": "樂聯網",
-   "description": "HTC「VIVEE麻吉快閃店」2026年的最後一天(1231)進駐台北中山商圈誠品生活南西1樓騎樓快閃區，營業 […]",
-   "cities": {
-    "台北市": 5
-   },
-   "districts": [
-    "中山商圈（台北市）"
-   ],
-   "body_chars": 1256,
-   "image": "https://leho.com.tw/wp-content/uploads/2024/05/51321666_1130212570489228_3047363104208846848_n-150x150.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.taiwanhot.net/news/1158346/%E9%9D%92%E5%9F%94%E8%81%96%E8%AA%95%E5%A4%9A%E9%BB%9E%E4%B8%B2%E8%81%AF+%E5%95%86%E5%9C%88%E8%88%87%E7%A4%BE%E5%8D%80%E6%94%9C%E6%89%8B%E6%89%93%E9%80%A0%E5%9F%8E%E5%B8%82%E8%81%96%E8%AA%95%E7%9B%9B%E6%9C%83": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "台灣好新聞",
-   "description": "「2026 青埔聖誕」日前於桃園青埔盛大登場！今年活動以「讓城市相聚、讓美好發生」為核心精神，徹底跳脫過往單一場地的活動框架，首度大規模串聯環球購物中心桃園 A19、IKEA 桃園店、大全聯青埔店等三大指標商場，並結合在地七個社區、藝文團體、教會與青年創意團隊，透過多點同步舉辦的方式，將交響樂演出、",
-   "cities": {
-    "桃園市": 9
-   },
-   "districts": [
-    "青埔商圈（桃園市）",
-    "在地商圈（南投縣）"
-   ],
-   "body_chars": 1642,
-   "image": "https://www.taiwanhot.net/cache/1326451/lgnw/medias-20261228-6b323f61f3192.jpeg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "圖片路徑"
-  },
-  "https://tw.news.yahoo.com/htc-vivee%E9%BA%BB%E5%90%89%E5%BF%AB%E9%96%83%E5%BA%97-%E6%8F%92%E6%97%97%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88-%E8%B7%A8%E5%B9%B4%E9%99%90%E5%AE%9A1%E5%85%83%E5%8A%A0%E8%B3%BC%E6%96%B0%E8%A1%A3-102200048.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T18:22+08:00",
-   "site_name": "Yahoo News",
-   "description": "VIVEE 是一款可掛在包包上的隨身 AI 夥伴，結合潮流穿搭、AI 對話與個性養成。每一隻 VIVEE 都擁有獨特的初始個性，能透過語音、觸碰及生動的螢幕表情互動，並透過長期記憶逐漸熟悉使用者的喜好與生活習慣，成為獨一無二的隨身麻吉。VIVEE「你說我翻」功能支援七種語言雙向即時翻譯，搭配可自由替換的造型新衣 VIV",
-   "cities": {
-    "台北市": 5,
-    "新竹": 2
-   },
-   "districts": [
-    "南機場商圈（台北市）",
-    "中山商圈（台北市）"
-   ],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/setn.com.tw/922ad32f0994e78e1e34fb6885e90fd3.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.storm.mg/article/11195263": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T18:05+08:00",
-   "site_name": null,
-   "description": "杭州商圈今（28）日下午發生轎車衝撞正在過馬路行人的事故，警方通報2人傷勢較重，25歲高姓肇事駕駛已被公安機關控制，排除酒駕嫌疑，媒體報導至少8人正在搶救。",
-   "cities": {
-    "台中市": 1
-   },
-   "districts": [],
-   "body_chars": 622,
-   "image": "https://images.storm.mg/i/w_1600,h_900,g_sm,s_jpeg/gallery/2213714/LVetEixapuuEqnjQoyAH41hGgzb2x1q0GIxDctp6.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.qq.com/rain/a/20261225A06P3W00": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-25T09:55+08:00",
-   "site_name": "腾讯新闻",
-   "description": "繁忙的淮海中路商圈内，楼宇白领长期承受工作压力，作息不规律，健康管理常常被搁置，宝贵的午休碎片化时间得不到有效利用。为破解职场人群的健康难题，把专业健康服务送到上班族身边，12月23日中午，淮海中路街道社区卫生服务中心打造 “淮・海尚医” 白领健康午校项目，落地上海市总工会夜校平台线下课程，【淮食记】药食...",
-   "cities": {},
-   "districts": [
-    "中路商圈（桃園市）"
-   ],
-   "body_chars": 1195,
-   "image": "https://inews.gtimg.com/om_ls/OA6p6AVAE6-i0BD9Gx0L5dzCyaylNL3rDUZfXRYFoNCkAAA_330330/0",
-   "image_checked": true,
-   "date_hint": "2026-12-25",
-   "date_hint_from": "原文時間"
-  },
-  "https://autos.yahoo.com.tw/%E5%BE%9E%E5%8C%97%E5%8F%B0%E4%B8%AD%E6%B4%B2%E9%9A%9B%E5%95%86%E5%9C%88%E5%88%B0%E5%8F%B0%E5%8C%97%E7%A7%91%E6%8A%80%E5%95%86%E6%A5%AD%E9%87%8D%E9%8E%AE-%E5%8F%B0%E7%81%A3%E9%A6%AC%E8%87%AA%E9%81%94%E6%B7%B1%E5%8C%96%E9%83%BD%E6%9C%83%E5%B8%82%E5%A0%B4%E5%B8%83%E5%B1%80-%E5%85%A8%E5%8F%B0%E9%A6%96%E5%BA%A7%E5%B0%8E%E5%85%A5%E6%96%B0%E4%B8%96%E4%BB%A3%E6%93%9A%E9%BB%9E%E8%A8%AD%E8%A8%88%E8%AA%9E%E5%BD%99-mazda-%E5%85%A7%E6%B9%96%E5%B1%95%E7%A4%BA%E6%9A%A8%E6%9C%8D%E5%8B%99%E4%B8%AD%E5%BF%83%E6%AD%A3%E5%BC%8F%E5%95%9F%E7%94%A8-093337062.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T17:33+08:00",
-   "site_name": "Go車誌 Video",
-   "description": "從北台中洲際商圈到台北科技商業重鎮  台灣馬自達深化都會市場布局\n全台首座導入新世代據點設計語彙  MAZDA 內湖展示暨服務中心正式啟用",
-   "cities": {
-    "台北市": 11,
-    "台中市": 8
-   },
-   "districts": [],
-   "body_chars": 2703,
-   "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/upload_8445.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
   "https://www.sinchew.com.my/news/20261228/entertainment/8239477?variant=zh-hant": {
    "checked_at": "2026-12-30T07:17+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
-  },
-  "https://news.ebc.net.tw/news/living/587937": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T15:55+08:00",
-   "site_name": "東森新聞",
-   "description": "台北市中山區今（28）日上午驚傳大停電！長安東路二段、松江路及伊通街一帶無預警停電，造成約309戶受到影響，不少店家被迫暫停營業。",
-   "cities": {
-    "台北市": 3
-   },
-   "districts": [],
-   "body_chars": 487,
-   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/28/1798472230_82582.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7324/9966530?from=udn-catelistnews_ch2": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T15:48+08:00",
-   "site_name": "聯合新聞網",
-   "description": "新竹市地王換人當！新竹市政府今天公布2027年公告土地現值，全市平均調漲2.32%，其中Big City遠東巨城購物中心以每坪約152萬元，取代城隍廟旁中山路角地，成為新竹市新地王，也反映新竹市商業重心及民眾消費型態的轉變。",
-   "cities": {
-    "新竹市": 41,
-    "桃園市": 3,
-    "苗栗縣": 2,
-    "屏東縣": 1,
-    "台東縣": 1
-   },
-   "districts": [
-    "中平商圈（桃園市）"
-   ],
-   "body_chars": 1734,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/28/35652127.jpg&M=1&s=Y&x=217&y=1&sw=897&sh=598&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://tyenews.com/2026/12/1445431/": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T09:23+08:00",
-   "site_name": "桃園電子報",
-   "description": "中壢分局指出，依《公路法》第77條第2項規定，未經核准經營汽車運輸業，可處10萬元以上、2500萬元以下罰鍰，並勒令歇業，另得吊扣或吊銷車輛牌照及駕駛執照，呼籲駕駛人切勿心存僥倖、以身試法。",
-   "cities": {
-    "桃園市": 6,
-    "新北市": 1
-   },
-   "districts": [
-    "西門町商圈（台北市）",
-    "中平商圈（桃園市）"
-   ],
-   "body_chars": 1148,
-   "image": "https://tyenews.com/wp-content/uploads/2026/12/vlcsnap-2026-12-28-09h20m36s956_result.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ltn.com.tw/news/life/breakingnews/5686251": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T20:35+08:00",
-   "site_name": "自由時報電子報",
-   "description": "桃園市中壢火車站前方中平商圈劃設行人徒步區，素有「桃園西門町」之稱，假日吸引民眾、各地移工逛街消費，卻常有汽機車違規闖入徒步區，甚至有白牌車違法載客。中壢警分局12月加強商圈交通違規取締，累計查獲違規駛入及違停近200件，另查獲10件白牌車違規載客案件，全數函請市府交通局依法裁罰展現警方整頓商圈交通安全的決心。依《公路",
-   "cities": {
-    "桃園市": 5,
-    "新北市": 1
-   },
-   "districts": [
-    "西門町商圈（台北市）",
-    "中平商圈（桃園市）"
-   ],
-   "body_chars": 991,
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/28/5686251_2_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ltn.com.tw/news/society/breakingnews/5686023": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T17:06+08:00",
-   "site_name": "自由時報電子報",
-   "description": "杭州商圈今天發生轎車衝撞正在過馬路行人的事故，警方通報，2人傷勢較重，肇事司機被拘，已排除酒駕嫌疑。媒體報導至少8人正在搶救。網友議論，這是否又是一起「報復社會」的案件。杭州市公安局交通管理支隊發布警情通報，下午1時17分許，杭州市延安路發生一起交通事故，造成多人受傷。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 697,
-   "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://wantrich.chinatimes.com/news/20261222900469-420501": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T20:02+08:00",
-   "site_name": "旺得富理財網",
-   "description": "針對先前中聯油脂停工影響國內沙拉油供應，導致部分業者反映缺油及價格波動情形，經濟部表示，政府已從國內增產、擴大進口、通路鋪貨及需求媒合等面向啟動多元調度措施。其中，台糖除了提高18公升桶裝沙拉油產量，也積極拓展2公升及1公升小包裝油品於超商門市鋪貨，並協調合作廠商全力支援各產業用油需求。目前國內沙拉...",
-   "cities": {
-    "台北市": 1,
-    "桃園市": 1,
-    "台中市": 1,
-    "高雄市": 1,
-    "雲林縣": 1
-   },
-   "districts": [],
-   "body_chars": 869,
-   "image": "https://wr-images.chinatimes.com/newsphoto/2026-12-22/1024/20261222900470.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/zNmxKE7": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 守護中平商圈行人安全 中壢警取締違規車輛",
-   "cities": {},
-   "districts": [
-    "中平商圈（桃園市）"
-   ],
-   "body_chars": 114,
-   "image": "https://today-obs.line-scdn.net/0h6WadymZFaXhcHXQus8EWL2RLZQlve3NxfngvFitJP0hyMSd9NXs6G3xIZVQieX0ofCwvHH5JY0hxKCkqYA/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://money.udn.com/money/amp/story/5612/9956121": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T18:45+08:00",
-   "site_name": "經濟日報",
-   "description": "針對先前中聯油脂停工影響國內沙拉油供應，導致部分業者反映缺油及價格波動情形。經濟部今天表示，已會同法務部在5縣市聯合稽查...",
-   "cities": {
-    "台北市": 1,
-    "桃園市": 1,
-    "台中市": 1,
-    "高雄市": 1,
-    "雲林縣": 1
-   },
-   "districts": [],
-   "body_chars": 756,
-   "image": null,
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/j79WKWa": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 荷莫茲海峽危機引爆石腦油荒 日本釋歷史級戰備油加速去石化",
-   "cities": {},
-   "districts": [],
-   "body_chars": 122,
-   "image": "https://today-obs.line-scdn.net/0h-8jn-XirchdXF29a97YNQG9BfmZkcWgedXZucCEeLiYvO2JHaHQhdHcffDtydTxFd3M-cCUUf3AqIjUUaQ/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://news.ltn.com.tw/news/society/breakingnews/5685906": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T15:45+08:00",
-   "site_name": "自由時報電子報",
-   "description": "杭州商圈今天發生一起轎車衝撞斑馬線行人的事故，多人倒地，目前傷亡情況不明。浙報集團新媒體「潮新聞」報導，下午1時許，位於杭州湖濱商圈的延安路與學士路交會處，發生一起車禍，現場影片顯示，多人倒地受傷。",
-   "cities": {
-    "苗栗縣": 1
-   },
-   "districts": [],
-   "body_chars": 488,
-   "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E4%B8%AD%E8%81%AF%E6%B2%B9%E8%84%82%E5%81%9C%E5%B7%A5%E8%BF%91%E5%8D%8A%E5%B9%B4%E7%8D%B2%E5%87%86%E5%BE%A9%E5%B7%A5-%E9%A9%97%E8%AD%89%E6%9C%9F%E9%96%93%E6%B2%B9%E5%93%81%E5%85%A8%E6%95%B8%E4%B8%8D%E5%BE%97%E4%BE%9B%E9%A3%9F%E7%94%A8-104900786.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T18:49+08:00",
-   "site_name": "Yahoo News",
-   "description": "中聯油脂今年7月爆發大豆沙拉油苯駢芘（BaP）超標事件，遭台中市衛生局勒令全面停工，經歷近半年審查後，衛生局今天（22日）同意業者依核定計畫復工。不過，此次僅開放驗證性生產，期",
-   "cities": {
-    "台北市": 7,
-    "台中市": 4,
-    "新北市": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）"
-   ],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/upmedia.mg.tw/6ef780d24bfeb83c72908e42fdaa8010.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://life.tw/article/%E9%A3%9F%E7%94%A8%E6%B2%B9%E4%BE%9B%E6%87%89%E5%90%83%E7%B7%8A%E5%83%B9%E6%A0%BC%E6%B3%A2%E5%8B%95-%E6%B6%88%E5%9F%BA%E6%9C%83%E7%B1%B2%E6%98%A5%E7%AF%80%E5%89%8D%E5%BB%BA%E7%AB%8B%E5%82%99%E6%8F%B4%E6%A9%9F%E5%88%B6-3268012": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T17:26+08:00",
-   "site_name": "LIFE 生活網",
-   "description": "消費者文教基金會呼籲政府在春節前建立食用油供應備援機制，以應對市場吃緊與價格波動。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1254,
-   "image": "https://www.twcn.com.tw/uploads/2026/12/f5cf6d4e9dcca6705ea7db059565288f.webp",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ebc.net.tw/news/society/587001": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-22T17:52+08:00",
-   "site_name": "東森新聞",
-   "description": "先前因油品「苯(a)芘」檢驗不符規定而遭勒令停工的中聯油脂（1246），今（22）日下午發布重大訊息公告，已正式收到台中市政府同意復工函文。",
-   "cities": {
-    "台中市": 4
-   },
-   "districts": [],
-   "body_chars": 685,
-   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/22/1797960836_34387.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-22",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E5%82%B3%E9%A3%86%E6%BC%B2-%E4%B8%AD%E5%B8%82%E5%BA%9C%E6%93%B4%E7%B7%A8%E5%B1%B1%E7%B7%9A%E7%A8%BD%E6%9F%A5-%E6%9C%AA%E8%A6%8B%E5%9B%A4%E8%B2%A8%E5%93%84%E6%8A%AC-073756313.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T15:37+08:00",
-   "site_name": "Yahoo News",
-   "description": "市場近期傳出18公升以上桶裝沙拉油價格異常飆漲、每桶喊價高達1,300元，引發餐飲業者高度關注。台中市政府15日會同經發局、衛生局及消保官展開專案稽查，並首度將範圍擴大至大雅與神岡等山線區域；經實地清查中盤商帳冊與庫存後，確認市面並無傳聞高價及異常囤貨哄抬情事。",
-   "cities": {
-    "台北市": 6,
-    "台中市": 5,
-    "新北市": 3,
-    "新竹": 2,
-    "南投縣": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）"
-   ],
-   "body_chars": 3835,
-   "image": "https://media.zenfs.com/ko/mradio.com.tw/dca67fea321dde4bbaef3ddbd70d68a5.png",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7266/9943274": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T11:50+08:00",
-   "site_name": "聯合新聞網",
-   "description": "沙拉油供應吃緊自今年7月延燒至今，消基會今天發表聲明，呼籲政府啟動跨部會專案調查，嚴防春節前民生物資供應危機。消基會提醒政府記取過去蛋荒教訓，在農曆春節前超前建立備援供應與緊急調度制度；業者若涉違法，應依法追究，不能僅以行政協調或業者承諾結案。",
-   "cities": {
-    "高雄市": 2,
-    "連江縣": 1
-   },
-   "districts": [],
-   "body_chars": 3071,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/16/35617099.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.chinatimes.com/realtimenews/20261216001553-260405": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T10:02+08:00",
-   "site_name": "中時新聞網",
-   "description": "中聯油脂因致癌油事件被勒令停工，近期國內沙拉油供應吃緊，價格上漲，餐飲業者抱怨每桶漲到1200、1300元。消基會擔憂，小型餐飲業者沒有議價、大量採購能力，僅能接受廠商報價，最終勢必反映在餐飲及食品售價，全民",
-   "cities": {},
-   "districts": [],
-   "body_chars": 1048,
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-16/1600/20261216001554.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.ctee.com.tw/news/20261216700901-431401": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T10:02+08:00",
-   "site_name": "中時即時",
-   "description": "中聯油脂因致癌油事件被勒令停工，近期國內沙拉油供應吃緊，價格上漲，餐飲業者抱怨每桶漲到1,200、1,300元。消基會擔憂，小型餐飲業者沒有議價、大量採購能力，僅能接受廠商報價，最終勢必反映在餐飲及食品售價，全民承擔供應鏈失衡成本，呼籲政府啟動跨部會聯合專案，徹查供應鏈囤積惜售、不當加價情形，並在春...",
-   "cities": {},
-   "districts": [],
-   "body_chars": 980,
-   "image": "https://images.ctee.com.tw/newsphoto/2026-12-16/1024/20261216700902.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E4%BE%9B%E8%B2%A8%E5%90%83%E7%B7%8A%E5%BC%95%E9%97%9C%E6%B3%A8-%E9%9B%B2%E6%9E%97%E5%9C%B0%E6%AA%A2%E8%99%8E%E5%B0%BE%E7%A8%BD%E6%9F%A5%E6%89%B9%E7%99%BC%E9%9B%B6%E5%94%AE%E6%A5%AD%E8%80%85-154622851.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-15T23:46+08:00",
-   "site_name": "Yahoo News",
-   "description": "【創新聞記者 陳雅琪／雲林報導】營業用桶裝沙拉油近期傳出供貨吃緊、價格波動，引發餐飲業者及市場關注。為防範業者趁市場不安…",
-   "cities": {
-    "雲林縣": 9,
-    "台北市": 6,
-    "新竹市": 4,
-    "新北市": 3,
-    "台南市": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）"
-   ],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/pronews_tw_364/ae0821f669b22919d3e4f6947a329d8f.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-15",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.ettoday.net/news/20261216/3289783.htm": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T15:10+08:00",
-   "site_name": "ETtoday新聞雲",
-   "description": "為防止不肖業者趁勢囤積食用油、哄抬價格或刻意限制供貨，橋頭地檢署昨天（15日）下午會同調查局、高雄市政府經發局、消保官及警方，前往高雄岡山、路竹區2家食用油盤商進行聯合稽查，全面清查進貨、銷貨及庫存數量，追查有無異常囤貨或不合理漲價情形。",
-   "cities": {
-    "高雄市": 7,
-    "台北市": 1,
-    "嘉義": 1
-   },
-   "districts": [],
-   "body_chars": 1083,
-   "image": "https://cdn2.ettoday.net/images/9062/e9062856.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.crntt.com/zh-hk/articles/510000000000479": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T15:53+08:00",
-   "site_name": "中國評論新聞",
-   "description": "新竹市政府28日公布“地王”位置，由去年的城隍廟旁中山路角地移轉至Big City遠東巨城購物中心用地，每坪公告土地現值約新台幣152萬元，再次突破新竹地價天花板。",
-   "cities": {
-    "新竹市": 25
-   },
-   "districts": [],
-   "body_chars": 589,
-   "image": "https://res.crntt.com/pic/202612/16118da4a59a44369cbccbb6a3a8aebb_wm1.jpg?size=large",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.knews.com.tw/news/6B3C5E0AB17438F50F48A1577C986D6B": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T13:55+08:00",
-   "site_name": "知新聞",
-   "description": "【記者王勇超／高雄報導】為防範業者哄抬物價，橋頭地檢署繼日前稽查高雄市龍華市場後，昨天再度會同相關機關，前往岡山區及路竹區2家食用油盤商稽查，查核進銷貨、庫存及價格變動情形。檢方表示，目前未查獲哄抬物價情事。",
-   "cities": {
-    "高雄市": 8,
-    "台南市": 1
-   },
-   "districts": [],
-   "body_chars": 994,
-   "image": "https://static.kmedia.com.tw/prd/2026/1216/6B3C5E0AB17438F50F48A1577C986D6B/22e669e5e2d1b6ce6e38ca06929a2adf.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cna.com.tw/news/asoc/202612160154.aspx": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-16T14:01+08:00",
-   "site_name": "中央社 CNA",
-   "description": "橋檢繼9日配合法務部跨部會聯合稽查後，昨天再前往高雄岡山區及路竹區2間食用油盤商進行聯合稽查，以掌握食用油市場上下游供應及價格變動狀況，此次未發現違法情形。",
-   "cities": {
-    "高雄市": 6
-   },
-   "districts": [],
-   "body_chars": 826,
-   "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261216/1200x900_wmkn_0_C20261216000092.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-16",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ebc.net.tw/news/society/584918": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-10T16:06+08:00",
-   "site_name": "東森新聞",
-   "description": "營業用桶裝沙拉油近期供貨吃緊，新北檢今天前往中和賣場及批發商稽查，業者稱近兩個月進貨價漲約1成，目前供貨已逐漸穩定，尚未發現囤貨哄抬。",
-   "cities": {
-    "新北市": 13
-   },
-   "districts": [],
-   "body_chars": 725,
-   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/10/1796918631_67783.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-10",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B4%E5%8D%83%E5%85%83%E9%82%84%E7%BC%BA%E8%B2%A8-%E6%A1%83%E6%AA%A2%E8%B5%B4%E6%96%B0%E5%B1%8B%E5%B8%82%E5%A0%B4%E7%A8%BD%E6%9F%A5%E5%9B%A4%E8%B2%A8%E5%93%84%E6%8A%AC-061137331.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-10T14:11+08:00",
-   "site_name": "Yahoo News",
-   "description": "[Newtalk新聞] 國內桶裝沙拉油近期傳出缺貨、價格飆漲，18公升油桶從原本約600至800元，漲至1300元，甚至有通路喊價1450元，引發餐飲業者及攤商反彈。桃園地檢署昨(9)日啟動「查緝民生犯罪聯繫平台」，會同跨部會物價聯合稽查小組前往新屋第一公有零售市場，針對供貨來源、進貨價格及是否涉及囤積、哄抬物價等情形",
-   "cities": {
-    "台北市": 6,
-    "桃園市": 5,
-    "新北市": 3,
-    "新竹": 2,
-    "南投縣": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）"
-   ],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/newtalk.tw/76ec355c2f8320fa3a5ac963d11e9c8d.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-10",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E9%A3%9F%E7%94%A8%E6%B2%B9%E7%8B%82%E6%BC%B2%E6%94%A4%E5%95%86%E5%96%8A%E8%8B%A6-%E6%B3%95%E5%8B%99%E9%83%A8%E5%B8%B6%E9%9A%8A%E7%A8%BD%E6%9F%A55%E7%B8%A3%E5%B8%82-054056281.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-10T13:40+08:00",
-   "site_name": "Yahoo News",
-   "description": "因應近期有攤商及餐飲業者反映食用油品價格持續上漲，行政院卓榮泰院長高度重視，指示各部會嚴正對應民生物品價格異常變動情形。法務部為防堵不肖廠商趁機囤積食用油品、製品或哄抬價格，於115年12月8日由馮常務次長成召集跨部會「物價聯合稽查小組」會議研商相關情勢後，決議於9日執行聯合稽查行動，以穩定食用油品市場供需，力求民生物",
-   "cities": {
-    "台北市": 6,
-    "新竹市": 4,
-    "新北市": 2,
-    "台中市": 2,
-    "桃園市": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）"
-   ],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/ko/gotv_ctitv_com_tw_678/73c897a0ba38af54e0a9106d125addf9.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-10",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.ettoday.net/news/20261213/3287839.htm": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-13T08:45+08:00",
-   "site_name": "ETtoday新聞雲",
-   "description": "因應近期國內食用油品市場供需波動及價格變動受各界關注，為貫徹行政院穩定民生物價與維護市場交易秩序之政策指導，並落實法務部及台灣高等檢察署啟動「查緝民生犯罪聯繫平台」之督導指示，花蓮地檢署陳舒怡檢察長高度重視轄區民生物資供應情形，立即責成民生專組整合檢、警、調及地方行政主管機關量能，啟動跨機關聯合查訪與情資通報機制，防杜",
-   "cities": {
-    "花蓮縣": 11,
-    "台北市": 1
-   },
-   "districts": [],
-   "body_chars": 1308,
-   "image": "https://cdn2.ettoday.net/images/9056/e9056660.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-13",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E5%83%B9%E6%BC%B2-%E9%9B%84%E6%AA%A2%E5%95%9F%E5%8B%95%E9%98%B2%E5%88%B6%E5%9B%A4%E7%A9%8D%E5%93%84%E6%8A%AC%E8%81%AF%E7%B9%AB%E5%B9%B3%E5%8F%B0-045731392.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-10T12:57+08:00",
-   "site_name": "Yahoo News",
-   "description": "中聯油脂事件後，國內沙拉油出現缺貨及漲價，最近又有業者反映桶裝沙拉油供貨短缺且價格持續上揚，甚至傳出有鹹酥雞業者不但拿不到大品牌的沙拉油，還有配給，以前一個星期可以拿到5桶，現在只能拿2、3桶。高檢署",
-   "cities": {
-    "台北市": 6,
-    "新北市": 4,
-    "高雄市": 4,
-    "新竹": 2,
-    "台中市": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）"
-   ],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/zh-tw/bcc.com.tw/334d8493c1e5b373ab2ff2fddc3c132a.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-10",
-   "date_hint_from": "原文時間"
-  },
-  "https://udn.com/news/story/7321/9931842": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-10T12:36+08:00",
-   "site_name": "聯合新聞網",
-   "description": "為落實行政院穩定物價政策，掌握近期食用油品價漲料缺的情形，調查局配合法務部召集的跨部會「物價聯合稽查小組」，昨日上午至台北市、桃園市、雲林縣、高雄市4處傳統市場進行聯合稽查，晚間再聯合台中地檢署「打擊民生犯罪小組」檢察官，前往台中市夜市訪查基本民生物資價格異動與存貨現況，了解有無囤積原物料、異常囤貨、聯合漲價等情事。",
-   "cities": {
-    "台中市": 6,
-    "台北市": 4,
-    "桃園市": 4,
-    "高雄市": 4,
-    "雲林縣": 4
-   },
-   "districts": [],
-   "body_chars": 1540,
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/10/35599353.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
-   "image_checked": true,
-   "date_hint": "2026-12-10",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.ltn.com.tw/amp/news/Yilan/breakingnews/5668619": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-10T11:32+08:00",
-   "site_name": "自由時報電子報",
-   "description": "全台因中聯油脂停產引發營業用桶裝沙拉油短缺與飆漲，宜蘭地檢署為防範轄區不肖業者藉機囤積或哄抬物價，今天率物價聯合稽查小組訪查轄內食用油品供應商，全力維護市場秩序。因應食用油短缺致價格波動，法務部、公平會及各地檢署12月上旬啟動聯合稽查，嚴查中盤商囤積哄抬。宜檢9日依法務部及高檢署指示召開「查緝民生犯罪聯繫平台會議」，邀",
-   "cities": {
-    "宜蘭縣": 12,
-    "基隆市": 1
-   },
-   "districts": [],
-   "body_chars": 939,
-   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/10/5668619_1_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-10",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.pts.org.tw/article/839422": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-10T12:34+08:00",
-   "site_name": "公視新聞 PNN",
-   "description": "近期有不少餐飲業者和攤商都反映食用油價格上漲，還有供不應求的狀況。對此，中央跨部會組成聯合稽查小組，了解食用油的價格波動，昨（9）日已經查訪41家業者及盤商，也到上游的台糖小港廠實地訪查，掌握沙拉油出貨與價格流向，後續將釐清攤商購買的18公升以上大桶食用油零售價格是否合理，盤商有沒有異常囤貨、聯合漲價等違法行為。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 533,
-   "image": "https://news-data.pts.org.tw/media/304468/conversions/hrGdDlbLSZrsdseDuCBJCsmDpq7je6BxTquQTnHH-og_jpg.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-10",
-   "date_hint_from": "原文時間"
-  },
-  "https://songnews.com.tw/211231/": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-14T12:01+08:00",
-   "site_name": "暢NEWS - 新聞觀點，暢所欲言",
-   "description": "近期部分通路因供貨調度問題，出現雞蛋限購措施，全聯、大全聯等通路傳出每人限購4盒，也有零售店出現民眾排隊購買情況。記者這幾天分別前往傳統市場及雞蛋批發商詢價、購買，發現傳統市場蛋價每台斤比批發商店高出約4至5元，顯示即使批發價格暫時凍漲，消費者實際購買仍得付出更高成本。",
-   "cities": {
-    "台中市": 6
-   },
-   "districts": [],
-   "body_chars": 1515,
-   "image": "https://songnews.com.tw/wp-content/uploads/2026/12/519585_0.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-14",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.mjib.gov.tw/news/Details/1/1231": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "The description of my page",
-   "cities": {
-    "台中市": 2,
-    "台北市": 1,
-    "新北市": 1,
-    "桃園市": 1,
-    "高雄市": 1
-   },
-   "districts": [],
-   "body_chars": 720,
-   "image": "https://www.mjib.gov.tw/FileUploads/news/923853d9c7544485acb4c8dd3c11974b.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://today.line.me/tw/v3/posts/list/article/l2L1xmX": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 嚴防桶裝沙拉油漲價囤積　桃檢率隊赴新屋市場稽查",
-   "cities": {},
-   "districts": [],
-   "body_chars": 117,
-   "image": "https://today-obs.line-scdn.net/0hb3WWI6naPRxqLiBibtlCS1J4MW1ZSCcVSEl1f05-Y3tEAnNDBEBuf05-MDAUG3pJSkp2Lkl9YH9OTS5DBA/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.mjib.gov.tw/news/Details/1/1230": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "The description of my page",
-   "cities": {
-    "台北市": 1,
-    "新北市": 1,
-    "桃園市": 1,
-    "高雄市": 1,
-    "雲林縣": 1
-   },
-   "districts": [],
-   "body_chars": 834,
-   "image": "https://www.mjib.gov.tw/FileUploads/news/b93f6440bd5d445c9ec414efe8a1b172.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://today.line.me/tw/v3/posts/list/article/1DzGv28": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 掌握沙拉油出貨與價格流向　雄檢實地訪查台糖小港廠",
-   "cities": {},
-   "districts": [],
-   "body_chars": 118,
-   "image": "https://today-obs.line-scdn.net/0h0WJro0Xdb3h3C3IGKF8QL09dYwlEbXVxVWQpGwdbOExYJ38mGGk8GwBbOFQKPnwvVz4jFlUKOUEJOC8nHw/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://today.line.me/tw/v3/article/1DzGv28": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-09T20:24+08:00",
-   "site_name": "LINE TODAY",
-   "description": "為釐清國內桶裝沙拉油供貨短缺與價格上漲情形，高雄地檢署襄閱主任檢察官魏豪勇、主任檢察官任亭及檢察官陳志銘，今(12/9)日共同前往國營台灣糖...",
-   "cities": {
-    "高雄市": 5
-   },
-   "districts": [],
-   "body_chars": 707,
-   "image": "https://today-obs.line-scdn.net/0h0WJro0Xdb3h3C3IGKF8QL09dYwlEbXVxVWQpGwdbOExYJ38mGGk8GwBbOFQKPnwvVz4jFlUKOUEJOC8nHw/w1200",
-   "image_checked": true,
-   "date_hint": "2026-12-09",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E6%8E%8C%E6%8F%A1%E6%B2%99%E6%8B%89%E6%B2%B9%E5%87%BA%E8%B2%A8%E8%88%87%E5%83%B9%E6%A0%BC%E6%B5%81%E5%90%91-%E9%9B%84%E6%AA%A2%E5%AF%A6%E5%9C%B0%E8%A8%AA%E6%9F%A5%E5%8F%B0%E7%B3%96%E5%B0%8F%E6%B8%AF%E5%BB%A0-122401478.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-09T20:24+08:00",
-   "site_name": "Yahoo News",
-   "description": "為釐清國內桶裝沙拉油供貨短缺與價格上漲情形，高雄地檢署襄閱主任檢察官魏豪勇、主任檢察官任亭及檢察官陳志銘，今(12/9)日共同前往國營台灣糖業股份有限公司砂糖事業部小港廠，針對沙拉油生產庫存、出貨數量、各通路進貨與銷售價格及貨物流向進行深入了解。",
-   "cities": {
-    "高雄市": 5,
-    "台北市": 4,
-    "新竹市": 4,
-    "台南市": 3,
-    "新北市": 2
-   },
-   "districts": [
-    "南機場商圈（台北市）"
-   ],
-   "body_chars": 3747,
-   "image": "https://media.zenfs.com/ko/taisounds_com_380/b09bee3b62ab812af0ceb7f764b5fe63.jpg_up.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-09",
-   "date_hint_from": "原文時間"
-  },
-  "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6386689001&PU=0050": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "MONEY-LINK 富聯網首創「看懂財經、解讀資訊」，幫助投資人看懂、讀懂、聽懂全球股市/債市/匯市財經訊息，係台灣最大財經軟體資訊商精誠資訊旗下唯一開放式資訊平台。",
-   "cities": {
-    "台北市": 4,
-    "桃園市": 3,
-    "高雄市": 2,
-    "雲林縣": 2,
-    "台中市": 1
-   },
-   "districts": [],
-   "body_chars": 766,
-   "image": "https://ww2.money-link.com.tw/images/news/4/1.jpg",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://today.line.me/tw/v3/article/yzOQ1yz": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-09T16:56+08:00",
-   "site_name": "LINE TODAY",
-   "description": "因應近期國內食用油品價格波動與原料供應情形，法務部調查局為落實行政院穩定物價政策，12月7日通令全國各調查處站派員前往轄內店家及廠商，實地訪...",
-   "cities": {
-    "台北市": 1,
-    "桃園市": 1,
-    "高雄市": 1,
-    "雲林縣": 1
-   },
-   "districts": [],
-   "body_chars": 711,
-   "image": "https://today-obs.line-scdn.net/0h0dCVBWeFb0t-L3I1bu4QHEZ5YzpNSXVCXEknelx9Y3wDAyFOQBw8KAksZGcDSCEUXkF3KQgtMSlTTyoYEg/w1200",
-   "image_checked": true,
-   "date_hint": "2026-12-09",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E5%85%A8%E5%8F%B0%E6%AF%8F%E6%9C%88%E9%A3%9F%E7%94%A8%E6%B2%B9-%E5%B0%918%E5%8D%83%E5%99%B8-%E5%9F%BA%E6%9C%AC%E5%B7%A5%E8%B3%87%E8%AA%BF%E6%BC%B2-%E5%A4%BE%E6%AE%BA%E6%B0%91%E7%9C%BE%E8%8D%B7%E5%8C%85-%E9%8F%A1%E6%96%B0%E8%81%9E-052458919.html": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-07T13:24+08:00",
-   "site_name": "Yahoo News",
-   "description": "供應全台三成市場的中聯油脂從今年7月停工之後，營業用桶裝沙拉油價格逼近1500元，跟今年上半年相比直接翻倍。再加上包材、清運廚餘費用也大漲，明年基本工資還要調高，餐飲業成本全面失控，今年10月開始各大餐飲龍頭接力漲價，這讓外食族大喊吃不消，荷包大失血。",
-   "cities": {
-    "台北市": 6,
-    "新北市": 4,
-    "新竹": 2,
-    "嘉義縣": 2,
-    "南投縣": 1
-   },
-   "districts": [
-    "南機場商圈（台北市）"
-   ],
-   "body_chars": 3392,
-   "image": "https://media.zenfs.com/en/mnews_tw_258/d06396cfd6b9a546996e48359fc10895",
-   "image_checked": true,
-   "date_hint": "2026-12-07",
-   "date_hint_from": "原文時間"
   },
   "https://www.chinatimes.com/newspapers/20261125000563-260114": {
    "checked_at": "2026-12-28T20:51+08:00",
@@ -2769,34 +358,6 @@
    "image_checked": true,
    "date_hint": "2026-11-25",
    "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/WBOJVVv": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "2則貼文 | 快來參與LINE TODAY討論牆上的討論 | 食用油漲價風暴／苯駢芘癌油後遺症　食用油荒銅板美食回不去了",
-   "cities": {},
-   "districts": [],
-   "body_chars": 123,
-   "image": "https://today-obs.line-scdn.net/0hhd8WpGfYN0sFLio561VIHD14Ozo2SC1CJxh8LHItaH18AnMfOhtkKCMqYWcgHngZJUkoLnMpbXgpTSIfPg/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://today.line.me/tw/v3/posts/list/article/BE5nZZ6": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "78則貼文 | 快來參與LINE TODAY討論牆上的討論 | 食用油漲價風暴1／食用油一日三價有錢未必買得到　全校動員排隊才保住營養午餐",
-   "cities": {},
-   "districts": [],
-   "body_chars": 134,
-   "image": "https://today-obs.line-scdn.net/0hM0tuihLbEh9JDA9tujZtSHFaHm56aggWazheeD9eRSlmIAFIIGhBfDtcGTNtOlRKaTlVLj8FGy5sO1ceJw/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
   },
   "https://udn.com/news/story/7266/9887569": {
    "checked_at": "2026-12-28T20:51+08:00",
@@ -2845,38 +406,6 @@
    "image": "https://ni.yam.com/20261121/3f62b1f1-effc-42b6-a23f-a46e154a8b09-d0fe1620c304bd35.webp",
    "image_checked": true,
    "date_hint": "2026-11-21",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.mnews.tw/story/amp/20261207sot1240001": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-07T12:40+08:00",
-   "site_name": "鏡新聞",
-   "description": "供應全台三成市場的中聯油脂從今年7月停工之後，營業用桶裝沙拉油價格逼近1500元，跟今年上半年相比直接翻倍。再加上包材、清運廚餘費用也大漲，明年基本工資還要調高，餐飲業成本全面失控，今年10月開始各大餐飲龍頭接力漲價，這讓外食族大喊吃不消，荷包大失血。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 299,
-   "image": "https://statics.mnews.tw/images/0347ed3e-d34b-4be0-b260-5c074d41cf36-w1600.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-07",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/article/gzWGM62": {
-   "checked_at": "2026-12-28T20:50+08:00",
-   "status": 200,
-   "published_at": "2026-12-08T17:01+08:00",
-   "site_name": "LINE TODAY",
-   "description": "財經中心／綜合報導 漲價消息一波接一波！受到問題油影響，全台沙拉油供應吃緊，餐飲用桶裝油價格翻倍漲，北北基計程車新運價也拍板定案，明年4月起...",
-   "cities": {
-    "台北市": 1,
-    "台中市": 1,
-    "新竹": 1
-   },
-   "districts": [],
-   "body_chars": 882,
-   "image": "https://today-obs.line-scdn.net/0hAlacr4QmHkNcGgMzu-lhFGRMEjJvfARKfnoGJCwcFSQiNg4cY3xNICxPR28heAtCfHRZLH4SQyZ3L15CMg/w1200",
-   "image_checked": true,
-   "date_hint": "2026-12-08",
    "date_hint_from": "原文時間"
   },
   "https://tw.news.yahoo.com/%E5%B8%82%E5%BA%9C%E8%BF%BD%E6%9F%A5%E9%A3%9F%E7%94%A8%E6%B2%B9%E6%A5%AD%E8%80%85-120232745.html": {
@@ -15068,9 +12597,18 @@
    "date_hint_from": "原文時間"
   },
   "https://today.line.me/tw/v3/posts/list/article/60m8Wk1": {
-   "checked_at": "2026-12-31T12:17+08:00",
-   "status": 404,
-   "error": "HTTP Error 404: Not Found"
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 傳大桶沙拉油漲到1400元政院喊查 經濟部：未發現聯合漲價或囤貨",
+   "cities": {},
+   "districts": [],
+   "body_chars": 126,
+   "image": "https://today-obs.line-scdn.net/0h2CF1mWL8bWx7SHAgQv8SO0MeYR1ILndlWSckDF1PZFwBZCloRSw-D19JZkBffyI8WyYqDglMZl9RLSg4Qg/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
   },
   "https://udn.com/news/story/7270/9971567": {
    "checked_at": "2026-12-31T12:17+08:00",
@@ -15156,9 +12694,18 @@
    "date_hint_from": null
   },
   "https://today.line.me/tw/v3/posts/list/article/kE19DKw": {
-   "checked_at": "2026-12-31T12:17+08:00",
-   "status": 404,
-   "error": "HTTP Error 404: Not Found"
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 法務部召集跨部會小組　稽查食用油價格(圖)",
+   "cities": {},
+   "districts": [],
+   "body_chars": 115,
+   "image": "https://today-obs.line-scdn.net/0hvu5jzxrMKVoIEzQkNyhWDTBFJSs7dTNTKiU1PygTJWskPz0EYXx6OX8bJHYtdjtfKCI1biQTcj4kd2oLNg/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
   },
   "https://www.chinatimes.com/newspapers/20261210000583-260106": {
    "checked_at": "2026-12-31T12:17+08:00",
@@ -15316,9 +12863,18 @@
    "date_hint_from": "原文時間"
   },
   "https://today.line.me/tw/v3/posts/list/article/2DqyO9P": {
-   "checked_at": "2026-12-31T12:17+08:00",
-   "status": 404,
-   "error": "HTTP Error 404: Not Found"
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 中聯油脂案第三方獨立調查結果　食藥署揭「3大關鍵缺失」",
+   "cities": {},
+   "districts": [],
+   "body_chars": 121,
+   "image": "https://today-obs.line-scdn.net/0hZzEFJ3f1BVV4PxlVXLx6AkBpCSRLWR9cWlsaOlxvWzEAE0FQFFpWNl88U3kFCRALWFgdMQ83WDVXWkADTQ/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
   },
   "https://www.mirrormedia.mg/story/20261204fin003": {
    "checked_at": "2026-12-31T12:17+08:00",
@@ -15612,9 +13168,18 @@
    "date_hint_from": "原文時間"
   },
   "https://today.line.me/tw/v3/posts/list/article/3N1PXeE": {
-   "checked_at": "2026-12-31T12:17+08:00",
-   "status": 404,
-   "error": "HTTP Error 404: Not Found"
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "116則貼文 | 快來參與LINE TODAY討論牆上的討論 | 食用油缺貨「暴漲破千元」店家喊苦！　南市嚴查囤貨",
+   "cities": {},
+   "districts": [],
+   "body_chars": 124,
+   "image": "https://today-obs.line-scdn.net/0hzVpdmuQAJXlNHTnuU5NaLnVLKQh-ez9wbytpSmxJeBxiMWorIih2GmpIKFVoejAqbX5vHm4UL00weTZ7eQ/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
   },
   "https://n.yam.com/Article/20261108273505": {
    "checked_at": "2026-12-31T12:17+08:00",
@@ -15719,9 +13284,26 @@
    "date_hint_from": "原文時間"
   },
   "https://udn.com/news/story/7324/9949767": {
-   "checked_at": "2026-12-31T12:17+08:00",
-   "status": "error",
-   "error": "The read operation timed out"
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T08:21+08:00",
+   "site_name": "聯合新聞網",
+   "description": "新竹市中正市場BOT案由市府收回產權後，宣布啟動綜合大樓整體活化，市府開放委託經營招商，原本1樓攤商則移往北門市場。不過，地方民眾坦言，中正市場長期面臨人潮不足的窘境，而市區另一座商場「晶品城」雖有特力屋進駐，低樓層大部分櫃位仍空蕩蕩、缺乏買氣，也讓外界關注竹市市中心商圈的振興成效。",
+   "cities": {
+    "新竹市": 23,
+    "桃園市": 2,
+    "台中市": 2,
+    "苗栗縣": 2,
+    "新北市": 1
+   },
+   "districts": [
+    "舊城商圈（高雄市）"
+   ],
+   "body_chars": 2021,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/19/35626699.jpg&M=1&s=Y&x=0&y=0&sw=1062&sh=708&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
   },
   "https://www.ettoday.net/news/20261231/3297555.htm": {
    "checked_at": "2026-12-31T12:17+08:00",
@@ -15913,6 +13495,2137 @@
   },
   "https://udn.com/news/story/7326/9973080": {
    "checked_at": "2026-12-31T14:56+08:00",
+   "status": "error",
+   "error": "The read operation timed out"
+  },
+  "https://udn.com/news/story/7323/9966092": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T12:45+08:00",
+   "site_name": "聯合新聞網",
+   "description": "迎接2027年，新北市「閃耀新北1314跨河煙火」將於31日在淡水金色水岸廣場登場，晚間8時27分施放長達13分14秒的跨河煙火。今年活動場地移至淡水金色水岸，當天下午4時至晚間11時，淡水老街、公明街及環河道路將實施行人徒步區管制，汽機車禁止進入；捷運淡水站也將於晚間8時20分起實施進出站分流，提醒民眾多利用大眾運輸",
+   "cities": {
+    "新北市": 23,
+    "台北市": 7,
+    "台中市": 1,
+    "高雄市": 1
+   },
+   "districts": [
+    "淡水老街商圈（新北市）"
+   ],
+   "body_chars": 2337,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/28/35651383.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://leho.com.tw/archives/464568": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T19:57+08:00",
+   "site_name": "樂聯網",
+   "description": "HTC「VIVEE麻吉快閃店」2026年的最後一天(1231)進駐台北中山商圈誠品生活南西1樓騎樓快閃區，營業 […]",
+   "cities": {
+    "台北市": 5
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 1256,
+   "image": "https://leho.com.tw/wp-content/uploads/2024/05/51321666_1130212570489228_3047363104208846848_n-150x150.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/htc-vivee%E9%BA%BB%E5%90%89%E5%BF%AB%E9%96%83%E5%BA%97-%E6%8F%92%E6%97%97%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88-%E8%B7%A8%E5%B9%B4%E9%99%90%E5%AE%9A1%E5%85%83%E5%8A%A0%E8%B3%BC%E6%96%B0%E8%A1%A3-102200048.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T18:22+08:00",
+   "site_name": "Yahoo News",
+   "description": "VIVEE 是一款可掛在包包上的隨身 AI 夥伴，結合潮流穿搭、AI 對話與個性養成。每一隻 VIVEE 都擁有獨特的初始個性，能透過語音、觸碰及生動的螢幕表情互動，並透過長期記憶逐漸熟悉使用者的喜好與生活習慣，成為獨一無二的隨身麻吉。VIVEE「你說我翻」功能支援七種語言雙向即時翻譯，搭配可自由替換的造型新衣 VIV",
+   "cities": {
+    "台中市": 8,
+    "台北市": 3,
+    "連江縣": 3,
+    "高雄市": 1,
+    "彰化縣": 1
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/ko/setn.com.tw/922ad32f0994e78e1e34fb6885e90fd3.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://tyenews.com/2026/12/1445431/": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T09:23+08:00",
+   "site_name": "桃園電子報",
+   "description": "中壢分局指出，依《公路法》第77條第2項規定，未經核准經營汽車運輸業，可處10萬元以上、2500萬元以下罰鍰，並勒令歇業，另得吊扣或吊銷車輛牌照及駕駛執照，呼籲駕駛人切勿心存僥倖、以身試法。",
+   "cities": {
+    "桃園市": 6,
+    "新北市": 1
+   },
+   "districts": [
+    "西門町商圈（台北市）",
+    "中平商圈（桃園市）"
+   ],
+   "body_chars": 1147,
+   "image": "https://tyenews.com/wp-content/uploads/2026/12/vlcsnap-2026-12-28-09h20m36s956_result.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/society/breakingnews/5685719": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T12:45+08:00",
+   "site_name": "自由時報電子報",
+   "description": "今年新北跨年煙火場域移至淡水金色水岸廣場，31日下午4時至晚間11時淡水老街等路段將實施交通管制，建議民眾搭大眾運輸，捷運「淡水站」出站後步行3分鐘就可抵達會場。「閃耀新北1314跨河煙火」12月31日下午4時起在淡水金色水岸廣場舉行，晚間8時27分將施放長達13分14秒、範圍逾2公里的超廣角煙火。",
+   "cities": {
+    "新北市": 13
+   },
+   "districts": [
+    "淡水老街商圈（新北市）"
+   ],
+   "body_chars": 1036,
+   "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://ec.ltn.com.tw/article/breakingnews/5686182": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T19:13+08:00",
+   "site_name": "自由時報電子報",
+   "description": "〔記者王憶紅／台北報導〕宏達電（HTC）隨身 AI 夥伴 VIVEE 12 月 3 日在台正式開賣，宏達電HTC今（28）日宣布，將於 12 月 31 日推出「VIVEE 麻吉快閃店」，正式進駐",
+   "cities": {
+    "台北市": 3
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 805,
+   "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/28/5686182_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cmoney.tw/forum/article/192547136": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T13:07+08:00",
+   "site_name": "股市爆料同學會",
+   "description": "迎接2027年，新北市「閃耀新北1314跨河煙火」將於31日在淡水金色水岸廣場登場，晚間8時27分施放長達13分14秒的跨河煙火。今年活動場地移至淡水金色水岸，",
+   "cities": {
+    "新北市": 4
+   },
+   "districts": [
+    "淡水老街商圈（新北市）"
+   ],
+   "body_chars": 267,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/28/35651384.jpg&M=1&s=Y&x=0&y=0&sw=1200&sh=1200&sl=W&fw=800&exp=3600&w=800",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/life/breakingnews/5686251": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T20:35+08:00",
+   "site_name": "自由時報電子報",
+   "description": "桃園市中壢火車站前方中平商圈劃設行人徒步區，素有「桃園西門町」之稱，假日吸引民眾、各地移工逛街消費，卻常有汽機車違規闖入徒步區，甚至有白牌車違法載客。中壢警分局12月加強商圈交通違規取締，累計查獲違規駛入及違停近200件，另查獲10件白牌車違規載客案件，全數函請市府交通局依法裁罰展現警方整頓商圈交通安全的決心。依《公路",
+   "cities": {
+    "桃園市": 5,
+    "新北市": 1
+   },
+   "districts": [
+    "西門町商圈（台北市）",
+    "中平商圈（桃園市）"
+   ],
+   "body_chars": 991,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/28/5686251_2_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E9%80%A2%E7%94%B2%E5%95%86%E5%9C%88%E7%86%B1%E8%88%9E%E7%86%8A%E8%B2%93%E7%AA%81-%E6%BC%8F%E6%B0%A3%E6%B6%88%E9%A2%A8-%E7%AC%91%E7%BF%BB%E5%85%A8%E5%A0%B4-%E8%88%9E%E8%80%85%E9%83%BD%E6%98%AF%E5%BA%97%E5%AE%B6%E5%AD%A9%E5%AD%90-121203497.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-25T20:12+08:00",
+   "site_name": "Yahoo News",
+   "description": "平安夜台中逢甲商圈舉辦慶祝活動，有店家派人穿著充氣熊貓裝上台勁歌熱舞，沒想到跳到一半，三隻熊貓竟然一個接一個「漏氣消風」、瞬間扁塌。但裡頭的舞者依舊跟著音樂賣力狂跳，超萌反差的爆笑畫面逗得台下觀眾哈哈",
+   "cities": {
+    "台中市": 13,
+    "嘉義縣": 5,
+    "台北市": 4,
+    "連江縣": 3,
+    "新竹": 2
+   },
+   "districts": [
+    "逢甲商圈（台中市）"
+   ],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/ko/news_ttv_com_tw_433/5afd81f37f5f45ee7df24974bb6bad3c.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.setn.com/news/1959541": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T15:48+08:00",
+   "site_name": "三立新聞網",
+   "description": "位於新北市板橋府中商圈知名深夜美食「阿國麻辣麵線」宣布暫停營業！店家20日透過社群平台發布公告，透露長期受到檢舉及開罰影響，始終無法恢復內用服務，經過多番考量，決定於明年1月30日暫停營運，並透露未來將另覓新址，期待有朝一日能再與顧客見面。",
+   "cities": {
+    "新北市": 2,
+    "宜蘭縣": 2,
+    "台中市": 1
+   },
+   "districts": [
+    "板橋府中商圈（新北市）"
+   ],
+   "body_chars": 1429,
+   "image": "https://attach.setn.com/newsimages/2026/12/22/5834186-PH.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.taiwanhot.net/news/1158346/%E9%9D%92%E5%9F%94%E8%81%96%E8%AA%95%E5%A4%9A%E9%BB%9E%E4%B8%B2%E8%81%AF+%E5%95%86%E5%9C%88%E8%88%87%E7%A4%BE%E5%8D%80%E6%94%9C%E6%89%8B%E6%89%93%E9%80%A0%E5%9F%8E%E5%B8%82%E8%81%96%E8%AA%95%E7%9B%9B%E6%9C%83": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "台灣好新聞",
+   "description": "「2026 青埔聖誕」日前於桃園青埔盛大登場！今年活動以「讓城市相聚、讓美好發生」為核心精神，徹底跳脫過往單一場地的活動框架，首度大規模串聯環球購物中心桃園 A19、IKEA 桃園店、大全聯青埔店等三大指標商場，並結合在地七個社區、藝文團體、教會與青年創意團隊，透過多點同步舉辦的方式，將交響樂演出、",
+   "cities": {
+    "桃園市": 9
+   },
+   "districts": [
+    "青埔商圈（桃園市）",
+    "在地商圈（南投縣）"
+   ],
+   "body_chars": 1642,
+   "image": "https://www.taiwanhot.net/cache/1326451/lgnw/medias-20261228-6b323f61f3192.jpeg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "圖片路徑"
+  },
+  "https://news.ebc.net.tw/news/living/587937": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T15:55+08:00",
+   "site_name": "東森新聞",
+   "description": "台北市中山區今（28）日上午驚傳大停電！長安東路二段、松江路及伊通街一帶無預警停電，造成約309戶受到影響，不少店家被迫暫停營業。",
+   "cities": {
+    "台北市": 3
+   },
+   "districts": [],
+   "body_chars": 493,
+   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/28/1798472230_82582.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.nownews.com/news/6904215": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T12:48+08:00",
+   "site_name": "NOWnews今日新聞",
+   "description": "本文重點：搶攻2027跨年台北最HIGH新年城「節奏派對夜」商機與人潮，王品集團集結大巨蛋商圈7大品牌迎客，青花驕、石二鍋延長營業時間；莆田9折、夏慕尼升級龍蝦，西堤...",
+   "cities": {
+    "台北市": 8
+   },
+   "districts": [],
+   "body_chars": 928,
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1798432884836-7398d5e3a5cd42b2b47725800929f836-1200x900.webp?unShow=false",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.chinatimes.com/realtimenews/20261222001407-260405": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T09:11+08:00",
+   "site_name": "中時新聞網",
+   "description": "新北市板橋府中商圈知名宵夜「阿國麻辣麵線」宣布將暫停營業，店家表示，由於長期遭檢舉及開罰，遲遲無法恢復內用服務，經過慎重考量後，決定於明年1月30日暫停營業，未來將另尋新址重新出發。消息曝光後，讓不少老",
+   "cities": {
+    "新北市": 2
+   },
+   "districts": [
+    "板橋府中商圈（新北市）"
+   ],
+   "body_chars": 808,
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-22/1600/20261222001409.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cna.com.tw/news/aloc/202612280081.aspx": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T12:36+08:00",
+   "site_name": "中央社 CNA",
+   "description": "今年新北跨年煙火場域移至淡水金色水岸廣場，31日下午4時至晚間11時淡水老街等路段將實施交通管制，建議民眾搭大眾運輸，捷運「淡水站」出站後步行3分鐘就可抵達會場。",
+   "cities": {
+    "新北市": 13
+   },
+   "districts": [
+    "淡水老街商圈（新北市）"
+   ],
+   "body_chars": 1135,
+   "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261228/1200x1200_wmkn_0_C20261228003005.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/4%E8%99%95%E7%89%B9%E8%89%B2%E5%95%86%E5%9C%88-%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E7%8D%8E-110742273.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-25T19:07+08:00",
+   "site_name": "Yahoo News",
+   "description": "記者陳佳伶∕新營報導 經濟部商業發展署「２０２６全國卓越商圈獎」，台南有鹽水等四處商…",
+   "cities": {
+    "台中市": 10,
+    "嘉義縣": 9,
+    "台南市": 5,
+    "連江縣": 3,
+    "台北市": 2
+   },
+   "districts": [
+    "國華友愛新商圈（台南市）",
+    "鹽水商圈（台南市）",
+    "花蓮市 百年老街商圈（花蓮縣）"
+   ],
+   "body_chars": 3650,
+   "image": "https://media.zenfs.com/ko/cdns.com.tw/334d0cefc3435d8f3e1938a1f5790ac6.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://tyenews.com/2026/12/1444831/": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-25T16:56+08:00",
+   "site_name": "桃園電子報",
+   "description": "中壢分局指出，考量連假降雨易導致車流壅塞，今日中午12時起即指示各派出所針對高鐵桃園站、交流道及大江購物中心、華泰名品城、宜家家居（IKEA）等周邊易壅塞路段，加強交通指揮、路口淨空及車流疏導作業。",
+   "cities": {
+    "桃園市": 7
+   },
+   "districts": [],
+   "body_chars": 846,
+   "image": "https://tyenews.com/wp-content/uploads/2026/12/S__29818997.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/story/7324/9962501": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-25T17:51+08:00",
+   "site_name": "聯合新聞網",
+   "description": "適逢行憲紀念日連假且天候不佳，中壢地區各交通樞紐及大型購物商圈今（25）日陸續湧入車潮，截至下午4時，華泰名品城及大江購物中心周邊道路仍有嚴重回堵情形。中壢警分局自中午12時起加派逾10名員警，並協請桃園市交通控制中心調整周邊路口號誌秒數，加強交通指揮與車流疏導。",
+   "cities": {
+    "新竹縣": 9,
+    "桃園市": 7,
+    "苗栗縣": 2,
+    "高雄市": 1,
+    "屏東縣": 1
+   },
+   "districts": [],
+   "body_chars": 1697,
+   "image": "https://udn.com/static/img/UDN_BABY.png",
+   "image_checked": true,
+   "date_hint": "2026-12-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.nownews.com/news/6902790": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T14:15+08:00",
+   "site_name": "NOWnews今日新聞",
+   "description": "本文重點：板橋府中商圈宵夜名店阿國麻辣麵線宣布，因長期遭檢舉及開罰，內用服務無法恢復，將於2027年1月30日暫停營業。店家預告未來另尋新址，盼重新與顧客見面。消...",
+   "cities": {
+    "台南市": 1
+   },
+   "districts": [
+    "板橋府中商圈（新北市）"
+   ],
+   "body_chars": 702,
+   "image": "https://media.nownews.com/nn_media/thumbnail/2026/12/1797920002827-2cd005403fb44c33a11969bc917f35e2-1200x731.webp?unShow=false",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://life.tw/article/8%E5%84%84%E5%85%83%E6%B6%88%E8%B2%BB%E6%88%90%E6%9E%9C%E8%A6%8B%E8%AD%89%E5%95%86%E5%9C%88%E6%B4%BB%E5%8A%9B-%E5%98%89%E7%BE%A9%E7%B8%A3%E8%B3%BC%E7%89%A9%E7%AF%80%E5%A4%A7%E7%8D%8E%E5%BE%97%E4%B8%BB%E9%BD%8A%E8%81%9A%E9%A0%98%E7%8D%8E-3278098": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T18:29+08:00",
+   "site_name": "LIFE 生活網",
+   "description": "嘉義縣商圈聯合購物節締造8億元消費總額，吸引近千家在地業者參與。",
+   "cities": {
+    "嘉義縣": 27,
+    "台南市": 1,
+    "高雄市": 1
+   },
+   "districts": [
+    "縣府太子商圈（嘉義縣）",
+    "朴子市魅力商圈（嘉義縣）",
+    "義竹商圈（嘉義縣）"
+   ],
+   "body_chars": 1849,
+   "image": "https://www.bo6s.com.tw/images/newsimg/small/20261222182916.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.tvbs.com.tw/life/4068724": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T13:15+08:00",
+   "site_name": "TVBS新聞網",
+   "description": "位於新北市板橋府中商圈的「阿國麻辣麵線」是許多嗜辣民眾的宵夜熱門選擇，不過店家兩日前突在Instagram宣布將於明年1月30日暫停營業，消息一出讓不少老饕崩潰。店家表示，由於長期遭檢舉及開罰，導致遲遲無法恢復內用服務，經審慎考量後決定暫停營業，未來將另覓新址重新出發。不少老顧客紛紛不捨留言：「阿國不能亡！你是板橋麵線",
+   "cities": {
+    "台北市": 8,
+    "台南市": 4,
+    "連江縣": 4,
+    "澎湖縣": 3,
+    "金門縣": 3
+   },
+   "districts": [
+    "板橋府中商圈（新北市）"
+   ],
+   "body_chars": 3023,
+   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a29b96-9978-7c31-a414-286f9bc9d673.png?t=16x9&c=0,25,648,390&w=1200&h=675",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E5%98%89%E7%B8%A3%E8%B3%BC%E7%89%A9%E7%AF%80%E5%A4%A7%E7%8D%8E%E5%BE%97%E4%B8%BB%E9%BD%8A%E8%81%9A%E9%A0%98%E7%8D%8E-8%E5%84%84%E5%85%83%E6%B6%88%E8%B2%BB%E6%88%90%E6%9E%9C%E8%A6%8B%E8%AD%89%E5%95%86%E5%9C%88%E6%B4%BB%E5%8A%9B-120758535.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T20:07+08:00",
+   "site_name": "Yahoo News",
+   "description": "【記者 吳瑞興／嘉義縣 報導】115年嘉義縣商圈聯合購物節今（22）日舉辦大獎領獎記者會，為本屆活動畫下圓滿句",
+   "cities": {
+    "嘉義縣": 37,
+    "台中市": 9,
+    "高雄市": 3,
+    "連江縣": 3,
+    "台南市": 2
+   },
+   "districts": [
+    "縣府太子商圈（嘉義縣）",
+    "朴子市魅力商圈（嘉義縣）",
+    "義竹商圈（嘉義縣）"
+   ],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/ko/newstaiwandigi_com_938/43e0a20b90c7d8fb4a15aa2c07e5f9d6.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.right-media.news/archives/252307": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T18:19+08:00",
+   "site_name": "睿傳媒 Rightmedia - 睿智新聞深得你心! 我們自許為獨立客觀的新媒體",
+   "description": "記者蔡佳坊/嘉義報導 115年嘉義縣商圈聯合購物節今（22）日舉辦大獎領獎記者會，為活動畫下圓滿句點。今年串聯",
+   "cities": {
+    "嘉義縣": 15,
+    "台南市": 1,
+    "高雄市": 1
+   },
+   "districts": [
+    "縣府太子商圈（嘉義縣）",
+    "朴子市魅力商圈（嘉義縣）",
+    "義竹商圈（嘉義縣）"
+   ],
+   "body_chars": 1159,
+   "image": "https://www.right-media.news/wp-content/uploads/2026/12/de9f5cf38250cbef8b122e93b56c926b.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.mirrormedia.mg/story/20261222edi005": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T11:27+08:00",
+   "site_name": "鏡週刊 Mirror Media",
+   "description": "位於新北市板橋府中商圈的深夜美食「阿國麵線」，是不少人的宵夜選擇，不過業者近日在社群媒體公告「最後登入倒數」，坦言即將暫別顧客。業者透露，因長期遭受檢舉，導致「內用功能」遲遲無法解鎖，經長時間慎重考量後，決定於2027年1月30日暫停營運。",
+   "cities": {
+    "新北市": 2,
+    "花蓮縣": 1
+   },
+   "districts": [
+    "板橋府中商圈（新北市）"
+   ],
+   "body_chars": 1010,
+   "image": "https://v3-statics.mirrormedia.mg/images/42abfb3f-f118-4646-a0a2-0b3edd6d008d-w1600.png",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E5%98%89%E7%BE%A9%E8%B3%BC%E7%89%A9%E7%AF%80%E5%89%B58%E5%84%84%E5%85%83%E6%B6%88%E8%B2%BB%E4%BD%B3%E7%B8%BE-%E4%B8%B2%E8%81%AF19%E5%95%86%E5%9C%88%E5%B1%95%E7%8F%BE%E5%9C%B0%E6%96%B9%E6%B4%BB%E5%8A%9B-101917057.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T18:19+08:00",
+   "site_name": "Yahoo News",
+   "description": "▲115年嘉義縣商圈聯合購物節舉辦大獎領獎記者會。（圖/嘉義縣政府提供） 記者蔡佳坊/嘉義報導 115年嘉義縣 […]",
+   "cities": {
+    "嘉義縣": 46,
+    "台中市": 9,
+    "高雄市": 3,
+    "連江縣": 3,
+    "台南市": 2
+   },
+   "districts": [
+    "縣府太子商圈（嘉義縣）",
+    "朴子市魅力商圈（嘉義縣）",
+    "義竹商圈（嘉義縣）"
+   ],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/ko/scoop_tw_461/558538a2e56867ab83f838d577729f69.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cdns.com.tw/articles/1511067": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-25T19:07+08:00",
+   "site_name": "中華新聞雲 / China Daily News",
+   "description": "記者陳佳伶∕新營報導 經濟部商業發展署「２０２６全國卓越商圈獎」，台南有鹽水等四處商圈獲「魅力特色獎」等獎項，且溪北、溪南都有商圈拿獎，展現台南商圈多元樣貌和城市商業魅力。 經發局說，這次獲獎的四個商圈分別是海安觀光商圈榮獲「友善環境獎」、鹽水商圈獲「魅力特色獎」、赤嵌朋派商圈及國華友愛新商圈獲選優選商圈，溪北和溪南都",
+   "cities": {
+    "台南市": 6
+   },
+   "districts": [
+    "國華友愛新商圈（台南市）",
+    "鹽水商圈（台南市）",
+    "花蓮市 百年老街商圈（花蓮縣）"
+   ],
+   "body_chars": 605,
+   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/25190734/U91017a-20261225155940207-0-1024x800.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/story/7326/9955206": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T12:30+08:00",
+   "site_name": "聯合新聞網",
+   "description": "2026年嘉義縣商圈聯合購物節今天舉辦大獎領獎記者會，本屆串聯全縣19處商圈、17家觀光工廠及近千家在地業者，累計登錄達6.2萬筆，消費總額突破8億元。嘉義縣長翁章梁表示，透過購物節能活絡各鄉鎮地方經濟，讓在地商圈做出特色並隨著嘉義發展共同成長。",
+   "cities": {
+    "嘉義縣": 33,
+    "台南市": 5,
+    "高雄市": 3,
+    "彰化縣": 2,
+    "雲林縣": 2
+   },
+   "districts": [
+    "在地商圈（南投縣）",
+    "縣府太子商圈（嘉義縣）",
+    "朴子市魅力商圈（嘉義縣）",
+    "義竹商圈（嘉義縣）"
+   ],
+   "body_chars": 2260,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35634638.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://travel.udn.com/travel/story/7205/9955098": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T15:33+08:00",
+   "site_name": "旅遊",
+   "description": "網友走訪衡陽路、西門町、南陽街感嘆人潮減少、店面招租增加；其他網友指出人潮已轉往中山站與信義區等地。",
+   "cities": {
+    "台北市": 17,
+    "新北市": 11,
+    "高雄市": 1
+   },
+   "districts": [
+    "中山商圈（台北市）",
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 2434,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35634466.png&M=1&s=Y&x=0&y=0&sw=1264&sh=843&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261222589505": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T18:04+08:00",
+   "site_name": "蕃新聞",
+   "description": "【記者 朱郡儀／臺南報導】台南市政府持續提升市政服務，各項施政成果再度獲得肯定。原住民文化會館及其館",
+   "cities": {
+    "台南市": 10,
+    "嘉義": 4,
+    "台中市": 1,
+    "高雄市": 1,
+    "彰化縣": 1
+   },
+   "districts": [
+    "海安商圈（台南市）",
+    "國華友愛新商圈（台南市）",
+    "鹽水商圈（台南市）"
+   ],
+   "body_chars": 1128,
+   "image": "https://ni.yam.com/20261222/tainan-8852887-1-d01b0fd4b421d284.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://taichung-estate.com.tw/articles/detail.php?id=11498": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-23T00:00+08:00",
+   "site_name": "富比士地產王｜Taichung",
+   "description": "逢甲回春了！台中指標性觀光商圈逢甲迎接年底聖誕消費旺季，將於12月23日至24日舉辦「逢甲瘋狂辣翻天」聖誕系列活動，集結在地人氣美食、特色店家、旅宿業者及娛樂消費資源，打造吃喝玩樂的城市嘉年華，透過跨產業聯合行銷，盼為商圈重新聚集人潮、帶動消費。本次活動集結數十家人氣美食及特色店家，並串聯逢甲日佃寓",
+   "cities": {
+    "台中市": 3,
+    "台北市": 2
+   },
+   "districts": [
+    "逢甲商圈（台中市）"
+   ],
+   "body_chars": 1208,
+   "image": "https://taichung-estate.com.tw/images/11498/cover_IMG_2228_1798020363.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-23",
+   "date_hint_from": "原文時間"
+  },
+  "https://cnews.com.tw/%e6%b0%b8%e6%85%b6%e6%88%bf%e5%b1%8b%e3%80%8c%e7%94%a8%e5%98%bb%e5%93%88%e5%94%b1%e8%aa%a0%e5%af%a6%e3%80%8d%e5%97%a8%e7%bf%bb%e6%9d%b1%e5%8d%80%e3%80%80%e9%a6%96%e5%b9%b472%e8%90%ac%e4%bf%9d%e9%9a%9c/": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T13:41+08:00",
+   "site_name": "匯流新聞網",
+   "description": "CNEWS匯流新聞網記者許哲綱／台北報導 台北市東區商圈發展協會攜手《大嘻哈時代3》，將嘻哈能量注入混東區，推出一系列「大嘻哈Fun東區」活動。重頭戲大嘻哈攏來首映派對日前在台北東區頂好廣場盛大登場，30位節目選手輪番登台炸場，吸引大批民眾駐足圍觀，將東區街頭氣氛推向最高點。 在地好鄰居永慶房屋熱情響應這場音樂盛事，現",
+   "cities": {
+    "台北市": 6
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 1336,
+   "image": "https://cnews.com.tw/wp-content/uploads/2026/12/2026-12-22_13-38-26_752606.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/amp/story/7326/9955206": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T12:30+08:00",
+   "site_name": "聯合新聞網",
+   "description": "2026年嘉義縣商圈聯合購物節今天舉辦大獎領獎記者會，本屆串聯全縣19處商圈、17家觀光工廠及近千家在地業者，累計登錄達6.2萬筆，消費總額突破8億元。嘉義縣長翁章梁表示，透過購物節能活絡各鄉鎮地方經濟，讓在地商圈做出特色並隨著嘉義發展共同成長。",
+   "cities": {
+    "嘉義縣": 19,
+    "台南市": 1,
+    "高雄市": 1
+   },
+   "districts": [
+    "在地商圈（南投縣）",
+    "縣府太子商圈（嘉義縣）",
+    "朴子市魅力商圈（嘉義縣）",
+    "義竹商圈（嘉義縣）"
+   ],
+   "body_chars": 747,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35634638.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=960&sl=W&fw=800&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://ent.ltn.com.tw/news/breakingnews/5677806": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T14:41+08:00",
+   "site_name": "自由時報電子報",
+   "description": "〔記者林欣穎／台北報導〕嘻哈選秀節目《大嘻哈時代3》將於今（19）日晚間10點在三立都會台首播，節目導師熊仔、主持人派翠克及KIRE今出席東區商圈發展協會舉辦的「大嘻哈FUN東區」活動。升格人父的熊仔難得大談爸爸經，今恰巧是老婆李優的生日，他也大方公開寵妻招數，還特地設計大地遊戲替愛妻慶生。熊仔出席",
+   "cities": {
+    "台北市": 3
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 715,
+   "image": "https://img.ltn.com.tw/Upload/ent/page/800/2026/12/19/phpbY0voc.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.worldnews-tw.com/page/news/show.aspx?num=56166&kind=8": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "115年嘉義縣商圈聯合購物節今（22）日舉辦大獎領獎記者會，為本屆活動畫下圓滿句點。今年串聯全縣19處商圈、17家觀光工廠，集結近千家在地業者共襄盛舉，活動期間累計登錄筆數高達6.2萬筆，成功締造突破8億元的亮眼消費總額。",
+   "cities": {
+    "嘉義縣": 8
+   },
+   "districts": [],
+   "body_chars": 186,
+   "image": "https://www.worldnews-tw.com/upload/news/202612231038440.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.nextapple.com/entertainment/20261219/B5D9019D31FA394E3F4CC8602EF38420": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T15:42+08:00",
+   "site_name": "壹蘋新聞網",
+   "description": "選秀節目《大嘻哈時代3》今天攜手東區商圈發展協會舉辦「大嘻哈FUN東區」活動，導師熊仔與兩位主持人KIRE、派翠克也到場分享節目幕後點滴；談到近期羅大佑針對音樂補助提出「沒料的人才拿補助」的言論，曾獲文化部補助的熊仔也分享自身看法。",
+   "cities": {
+    "台北市": 15,
+    "台中市": 5,
+    "新北市": 4,
+    "台東縣": 3,
+    "桃園市": 2
+   },
+   "districts": [
+    "東區商圈（台北市）",
+    "中央公園商圈（高雄市）"
+   ],
+   "body_chars": 3464,
+   "image": "https://static-cdn.nextapple.tw/prod/2026-12/B5D9019D31FA394E3F4CC8602EF38420/4dbc944153303266eb38414c29f242b2_1280.jpeg",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8852887": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "臺南市政府全球資訊網",
+   "description": null,
+   "cities": {
+    "台南市": 8
+   },
+   "districts": [
+    "海安商圈（台南市）",
+    "國華友愛新商圈（台南市）",
+    "鹽水商圈（台南市）"
+   ],
+   "body_chars": 1102,
+   "image": "https://w3fs.tainan.gov.tw/002/FS01/1/relpic/9748/8852887/221c52df-f369-4bac-924a-da75cb029573@710x470.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.chinatimes.com/realtimenews/20261219001575-260405": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T11:19+08:00",
+   "site_name": "中時新聞網",
+   "description": "睽違16年，台灣燈會2027年將重返苗栗，苗栗縣政府除規畫夜間賞燈，也推出「集章遊苗栗」活動，串聯全縣八大商圈、約200家合作店家，明年1月16日至3月7日，民眾消費集章就有機會抽中iPhone 18、萬元機票及住宿券，另",
+   "cities": {
+    "苗栗縣": 10
+   },
+   "districts": [
+    "桂花巷商圈（苗栗縣）"
+   ],
+   "body_chars": 830,
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-19/1600/20261219001588.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.msn.com/zh-tw/travel/%E4%B8%80%E8%88%AC/%E5%8F%B0%E7%81%A3%E7%87%88%E6%9C%83%E9%87%8D%E8%BF%94%E8%8B%97%E6%A0%97-%E9%9B%86%E9%BD%8A8%E5%A4%A7%E5%95%86%E5%9C%88%E9%99%90%E5%AE%9A%E5%B0%8F%E7%89%A9-%E6%8B%BC%E5%87%BA%E9%9A%B1%E8%97%8F%E9%A9%9A%E5%96%9C/ar-AA2jTO5U": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.nownews.com/news/6902749": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T12:08+08:00",
+   "site_name": "NOWnews今日新聞",
+   "description": "貴族世家於去（2025）年7月選在板橋開設首家旗艦店「板橋板新店」，餐價親民每人只要430元，就能吃到牛排主菜，另還有包含海鮮、肉類熟食、炸物等百道料理吃到飽，也可...",
+   "cities": {},
+   "districts": [],
+   "body_chars": 690,
+   "image": "https://media.nownews.com/nn_media/thumbnail/2025/07/1752898058189-165984280c354b7caeca134a0dfd5f26-1200x800.webp?unShow=false",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://star.ettoday.net/news/3291575": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T15:14+08:00",
+   "site_name": "ETtoday星光雲",
+   "description": "嘻哈選秀節目《大嘻哈時代3》將於今（19）日晚間10點在三立都會台首播，節目導師熊仔與主持人派翠克等人今出席東區商圈發展協會舉辦的「大嘻哈FUN東區」活動。升格人父的熊仔難得大談爸爸經，今恰巧是老婆李優的生日，他也大方公開寵妻招數，還特地設計大地遊戲替愛妻慶生。",
+   "cities": {
+    "台北市": 3
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 1052,
+   "image": "https://cdn2.ettoday.net/images/9066/e9066687.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.bo6s.com.tw/news_detail.php?NewsID=120129": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T13:59+08:00",
+   "site_name": "波新聞",
+   "description": "波新聞─李至文／高雄\n由大高雄市觀光商圈總會主辦、高雄市政府經濟發展局指導的「2026秋收高雄・雄好逛」系列活動圓滿落幕。主辦單位日前在林皇宮舉辦頒獎感恩餐會，除表揚優秀商圈店家，也藉由交流活動感謝主管機關、商圈夥伴及幕後工作團隊的付出，展現高雄各大商圈攜手合作、共同拚經濟的成果。\n大高雄市觀光商圈總會總會長陳慧玟表示",
+   "cities": {
+    "高雄市": 24
+   },
+   "districts": [],
+   "body_chars": 1241,
+   "image": "https://www.bo6s.com.tw/images/newsimg/small/20261219135938.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E4%B8%B2%E8%81%AF30%E5%A4%A7%E5%95%86%E5%9C%88-2026%E7%A7%8B%E6%94%B6%E9%AB%98%E9%9B%84-%E9%9B%84%E5%A5%BD%E9%80%9B-%E9%A0%92%E7%8D%8E%E8%A1%A8%E6%8F%9A%E6%98%9F%E5%BA%97-%E5%85%B1%E5%89%B5%E5%9C%B0%E6%96%B9%E7%B6%93%E6%BF%9F%E6%A6%AE%E6%99%AF-115101016.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T19:51+08:00",
+   "site_name": "Yahoo News",
+   "description": "【記者 王雯玲／高雄 報導】由大高雄市觀光商圈總會主辦、高雄市政府經濟發展局指導的「2026秋收高雄・雄好逛」",
+   "cities": {
+    "高雄市": 22,
+    "台中市": 10,
+    "台北市": 6,
+    "嘉義縣": 5,
+    "新竹": 2
+   },
+   "districts": [],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/ko/newstaiwandigi_com_938/6ad96e444e75dec74e9b17109a9e8cd8.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://g18.village.tw/uninews_view.php?new_sn=153538&lang=TS": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "茄萣區萬福社區發展協會",
+   "cities": {
+    "苗栗縣": 15
+   },
+   "districts": [
+    "桂花巷商圈（苗栗縣）"
+   ],
+   "body_chars": 1080,
+   "image": "https://uploads.posu.tw/73/738/1797655566_1.png",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://g10.village.tw/uninews_view.php?new_sn=153538&lang=TS": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "崗山社區發展協會",
+   "cities": {
+    "苗栗縣": 15
+   },
+   "districts": [
+    "桂花巷商圈（苗栗縣）"
+   ],
+   "body_chars": 1080,
+   "image": "https://uploads.posu.tw/1/1/202210311317303534.png",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.ltn.com.tw/news/Yilan/breakingnews/5677865": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T15:06+08:00",
+   "site_name": "自由時報電子報",
+   "description": "宜蘭市神農商圈緊鄰學區，攤販林立，但因佔用騎樓擺攤頻遭民眾檢舉。議長張勝德接獲陳情，盼藉由修訂「宜蘭縣攤販管理自治條例」、增訂「宜蘭縣騎樓自治條例」，讓騎樓擺攤合法納管，也兼顧行人通行權益。縣府表示，希望在凝聚共識後，於116年5月縣議會定期會將相關條例送議會審議為目標。神農商圈緊鄰宜蘭大學、蘭陽女中、復興國中、宜蘭高",
+   "cities": {
+    "宜蘭縣": 15
+   },
+   "districts": [
+    "神農商圈（宜蘭縣）"
+   ],
+   "body_chars": 863,
+   "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261219449720": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T09:48+08:00",
+   "site_name": "蕃新聞",
+   "description": "【記者 潘靖茹／臺北報導】為了迎接臺北冬季節慶及促進商圈消費，臺北市商業處與台北市東區商圈發展協會於",
+   "cities": {
+    "台北市": 17,
+    "花蓮縣": 2
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 1752,
+   "image": "https://ni.yam.com/20261219/taipei-90997798F3F30C61-1-aafc3e5e22df0eef.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261219930406": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T09:15+08:00",
+   "site_name": "蕃新聞",
+   "description": "【記者 潘靖茹／臺北報導】臺北市長蔣萬安昨(18)日出席「東區奇幻尋羊夜」點燈儀式記者會，指出市府在",
+   "cities": {
+    "台北市": 6
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 785,
+   "image": "https://ni.yam.com/20261219/taipei-49B29CC32A513B16-1-82b161d003ed0571.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://life.tw/article/%E6%9D%B1%E5%8D%80%E5%A5%87%E5%B9%BB%E5%B0%8B%E7%BE%8A%E5%A4%9C%E9%BB%9E%E7%87%88-%E8%94%A3%E8%90%AC%E5%AE%89%E6%8E%A8%E5%8B%95%E7%91%A0%E5%85%AC%E7%B6%A0%E5%BB%8A%E4%B8%B2%E8%81%AF%E5%95%86%E5%9C%88-3272881": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T09:07+08:00",
+   "site_name": "LIFE 生活網",
+   "description": "臺北市長蔣萬安出席「東區奇幻尋羊夜」點燈儀式，推動瑠公綠廊串聯東區商圈。",
+   "cities": {
+    "台北市": 8
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 1054,
+   "image": "https://img.talknews.app/2026/12/taipei-49B29CC32A513B16-1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/story/120912/9955098": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T15:33+08:00",
+   "site_name": "聯合新聞網",
+   "description": "網友走訪衡陽路、西門町、南陽街感嘆人潮減少、店面招租增加；其他網友指出人潮已轉往中山站與信義區等地。",
+   "cities": {
+    "台北市": 13,
+    "新竹": 2,
+    "高雄市": 1
+   },
+   "districts": [
+    "中山商圈（台北市）",
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 1812,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35634466.png&M=1&s=Y&x=0&y=0&sw=1264&sh=843&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.contentplatform.info/articles/628334/%E6%9D%B1%E5%8D%80%E5%A5%87%E5%B9%BB%E5%B0%8B%E7%BE%8A%E5%A4%9C%E9%BB%9E%E7%87%88%E3%80%80%E4%BA%94%E5%A4%A7%E6%BD%AE%E7%BE%8A%E7%87%88%E9%A3%BE%E5%B1%95%E8%87%B32%E6%9C%8821%E6%97%A5/": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T14:22+08:00",
+   "site_name": "報新聞 Mega News",
+   "description": "為迎接臺北冬日節慶氛圍及活絡商圈消費動能，臺北市商業處攜手台北市東區商圈發展協會，12月18日於瑠公公園舉行「東區奇幻尋羊夜」點燈儀式記者會，宣告年度東區冬季主題燈飾華麗登場。本次活動運用來年生肖「羊」的吉祥寓意，結合東區獨有的時尚潮流、人氣美食與生活美學，將東區街頭化身為充滿驚喜的「尋羊探索地圖…",
+   "cities": {
+    "台北市": 14,
+    "花蓮縣": 2
+   },
+   "districts": [
+    "東區商圈（台北市）"
+   ],
+   "body_chars": 2136,
+   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/19121802/taipei-cover-261219041759378.jpeg",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://n.yam.com/Article/20261219193797": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T10:50+08:00",
+   "site_name": "蕃新聞",
+   "description": "生活中心／綜合報導年度餐飲盛事「2026深坑多福宴」於12月18日晚間在深坑老街盛大登場。今(202",
+   "cities": {
+    "新北市": 4
+   },
+   "districts": [
+    "深坑老街商圈（新北市）"
+   ],
+   "body_chars": 1209,
+   "image": "https://ni.yam.com/20261219/img_01-7-425904f52da88011.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.upmedia.mg/tw/focus/comprehensive/277341": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-18T22:21+08:00",
+   "site_name": "上報",
+   "description": "迎接耶誕佳節，台北市大安區瑠公公園今（18日）晚間亮起特色燈飾，為「東區奇幻尋羊夜」活動正式揭幕。台北市長蔣萬安也親自到場參與點燈儀式，並致詞邀...",
+   "cities": {
+    "台北市": 6,
+    "新北市": 2
+   },
+   "districts": [],
+   "body_chars": 656,
+   "image": "https://cdn.upmedia.mg/upfile/img/2026/1218/202612182143173720.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-18",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.msn.com/zh-tw/video/news/%E6%9C%80%E6%96%B0%E3%80%8B%E7%86%B1%E9%AC%A7-%E6%96%B0%E5%8C%97%E8%B7%A8%E6%B2%B3%E7%85%99%E7%81%AB%E5%80%92%E6%95%B8-%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97%E6%B9%A7%E4%BA%BA%E6%BD%AEnewsebc/vi-AA2kFdnf": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.pts.org.tw/article/840721": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-19T13:20+08:00",
+   "site_name": "公視新聞 PNN",
+   "description": "宜蘭縣神農商圈是宜蘭市核心區域，知名店家林立，但部分店家選擇在騎樓擺攤，近期更頻繁被檢舉。有民代就建議縣府，應透過修法及制定相關法規，將騎樓攤販納管；縣政府則回應，會在保障行人通行權益的前提下，完成修法。",
+   "cities": {
+    "宜蘭縣": 12
+   },
+   "districts": [
+    "神農商圈（宜蘭縣）"
+   ],
+   "body_chars": 794,
+   "image": "https://news-data.pts.org.tw/media/305405/conversions/aQCex1B1PhkD0iKH9MTIgajhOQisaHcEIAAzamCu-og_jpg.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-19",
+   "date_hint_from": "原文時間"
+  },
+  "https://nvns.net/news_view.php?new_sn=153538&new_csn=1467": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "視傳媒-新興網路媒體，目前各縣市均有記者發稿，有多位資深也有很多充滿活力的記者，一起拿起筆桿來為民眾出聲。",
+   "cities": {
+    "苗栗縣": 15
+   },
+   "districts": [
+    "桂花巷商圈（苗栗縣）"
+   ],
+   "body_chars": 1042,
+   "image": "https://uploads.posu.tw/73/738/b2026121912500190.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.ltn.com.tw/news/society/breakingnews/5685906": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T15:45+08:00",
+   "site_name": "自由時報電子報",
+   "description": "杭州商圈今天發生一起轎車衝撞斑馬線行人的事故，多人倒地，目前傷亡情況不明。浙報集團新媒體「潮新聞」報導，下午1時許，位於杭州湖濱商圈的延安路與學士路交會處，發生一起車禍，現場影片顯示，多人倒地受傷。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 425,
+   "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.idn.com.tw/news/news_content.aspx?artid=20261218carey100011": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": "https://www.idn.com.tw/productimage_s/2026/20261218carey100011_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-18",
+   "date_hint_from": "圖片路徑"
+  },
+  "https://news.ltn.com.tw/news/Taichung/breakingnews/5689303": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T20:44+08:00",
+   "site_name": "自由時報電子報",
+   "description": "台中市跨年晚會今晚在西屯區中央公園登場，不少民眾選擇先逛逢甲夜市、吃美食，再步行前往會場卡位倒數，讓逢甲商圈從傍晚起人潮、車潮一路湧現，店家忙翻天，熱鬧程度成為另類跨年熱點。台中市府今年規劃水湳線、市府線及松竹線3條免費接駁路線，下午5時30分首班車尚未發車，已有大批民眾提早到站排隊，準備搭車前往中央公園；不過，也有不",
+   "cities": {
+    "台中市": 9
+   },
+   "districts": [
+    "逢甲商圈（台中市）",
+    "中央公園商圈（高雄市）"
+   ],
+   "body_chars": 779,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/31/5689303_1_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.msn.com/zh-tw/news/other/%E5%AE%88%E8%AD%B7%E4%B8%AD%E5%B9%B3%E5%95%86%E5%9C%88%E8%A1%8C%E4%BA%BA%E5%AE%89%E5%85%A8-%E4%B8%AD%E5%A3%A2%E8%AD%A6%E5%8F%96%E7%B7%A0%E9%81%95%E8%A6%8F%E8%BB%8A%E8%BC%9B/ar-AA2krWir": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.vocofm.com/%E4%BA%9E%E6%B4%B2%E6%96%B0%E8%81%9E/226453/": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-27T18:43+08:00",
+   "site_name": "VOCO News 全球即時新聞",
+   "description": "日本北海道岩內町萬代地區商店街週日（12月27日）凌晨發生住宅火警，火勢延燒6棟建物，其中5棟全毀。消防單位在火場尋獲4具遺體，另有1人下落不明，警消正持續搜救並確認死者身分。這起火警發生在日本時間27日凌晨1時左右，地點位於岩內町公所東北方約400公尺處的住商混合區。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 590,
+   "image": "https://news.vocofm.com/wp-content/uploads/2025/01/110867-1024x683.jpeg",
+   "image_checked": true,
+   "date_hint": "2026-12-27",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.stheadline.com/zh-hans/loadnext/0/3652589": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 585,
+   "image": "https://image.hkhl.hk/f/1024p0/0x0/100/none/ab41d132a84090732f4c24a2f83249cb/2026-12/KF_ANQI_-_2026-12-28T114948_787.png",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "圖片路徑"
+  },
+  "https://feng.ifeng.com/c/8zIxQfYY9MF": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T14:48+08:00",
+   "site_name": "凤凰网",
+   "description": "别跑空！今晚东中街商圈22:00闭店，无聚集性跨年活动",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1070,
+   "image": "https://x0.ifengimg.com/res/2026/F4952EBE7C5A7484D92150C58ED31ED1E5AF1986_size24_w900_h382.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.vogue.com.tw/article/%E4%B8%AD%E5%B1%B1-%E6%89%80-suo": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T14:16+08:00",
+   "site_name": "Vogue Taiwan",
+   "description": "繼「嵩 sung」之後，台中知名尊鴻餐飲集團再度插旗台北！旗下現代義大利麵品牌「所 SUO」台北首店選在 2026 年 12 月 31 日於中山商圈正式開幕。空間延續藝廊留白美學，更首創低社交壓力的「社交紅綠燈」與情緒垃圾袋體驗。菜單同步推出台北限定新菜，巧妙將刺蔥、青花椒、草仔粿、麵茶與仙草冬瓜融入義式料理、Gela",
+   "cities": {
+    "台北市": 9,
+    "台中市": 3
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 1324,
+   "image": "https://media.vogue.com.tw/photos/6b35ef69496e6388554a8805/16:9/w_1280,c_limit/FXII3997.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.pchome.com.tw/travel/funnews/20261231/index-79870292007871359015.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://www.storm.mg/article/11195263": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T18:05+08:00",
+   "site_name": null,
+   "description": "杭州商圈今（28）日下午發生轎車衝撞正在過馬路行人的事故，警方通報2人傷勢較重，25歲高姓肇事駕駛已被公安機關控制，排除酒駕嫌疑，媒體報導至少8人正在搶救。",
+   "cities": {
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 622,
+   "image": "https://images.storm.mg/i/w_1600,h_900,g_sm,s_jpeg/gallery/2213714/LVetEixapuuEqnjQoyAH41hGgzb2x1q0GIxDctp6.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://house.chinatimes.com/20261228001863-264401": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T14:15+08:00",
+   "site_name": "中時新聞網",
+   "description": "高雄市116年公告土地現值出爐，平均微幅上漲0.79％，其中最高地價區段仍由三多商圈大遠百百貨公司連續第14年蟬聯，每平方公尺公告土地現值達59萬元，換算每坪約195萬元；第二高則為巨蛋商圈博愛二路，每平方公尺56.5萬元、每坪約186.8萬元。地政局指出，受房市交易量縮影響，今年地價調整相對平穩，主要漲幅集中於新開發",
+   "cities": {
+    "高雄市": 7
+   },
+   "districts": [
+    "三多商圈（高雄市）"
+   ],
+   "body_chars": 687,
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-28/1024/20261228001868.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.contentplatform.info/articles/639475/%E9%9D%92%E6%A3%AE%E5%8D%81%E5%92%8C%E7%94%B0%E8%80%81%E8%A1%97%E7%A9%BA%E5%BA%97%E8%AE%8A%E8%A7%80%E5%85%89%E6%93%9A%E9%BB%9E%E3%80%801%E6%9C%8810%E6%97%A5%E8%A9%A6%E7%87%9F%E9%81%8B%EF%BC%8C/": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-25T11:42+08:00",
+   "site_name": "報新聞 Mega News",
+   "description": "十和田「街中Commons」1月10日試營運10點至16點，每月10日到19點青森縣十和田市商店街的空店面改成觀光據點「街中Commons」（まちなかコモンズ），2027年1月10日試營運，4月1日正式開幕。店面原本是「吉田屋」，賣過種苗、茶葉，也當過紅白機遊戲店，舊招牌保留下來。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 741,
+   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/25112812/jp-prt-67262-270-1-261225032810545.jpeg",
+   "image_checked": true,
+   "date_hint": "2026-12-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/society/breakingnews/5686023": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T17:06+08:00",
+   "site_name": "自由時報電子報",
+   "description": "杭州商圈今天發生轎車衝撞正在過馬路行人的事故，警方通報，2人傷勢較重，肇事司機被拘，已排除酒駕嫌疑。媒體報導至少8人正在搶救。網友議論，這是否又是一起「報復社會」的案件。杭州市公安局交通管理支隊發布警情通報，下午1時17分許，杭州市延安路發生一起交通事故，造成多人受傷。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 697,
+   "image": "https://news.ltn.com.tw/assets/images/all/250_ltn.png",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cna.com.tw/postwrite/chi/454182": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T03:28+08:00",
+   "site_name": null,
+   "description": "「2026新竹FUN聖誕」假日聖誕市集於昨（27）日圓滿落幕，連續4週、共計9天的活動，累計吸引約14.3萬人次造訪、逾260攤次特色品牌參與展售，攤商營業額達851萬元，創造約1,084.5萬元整體經濟效益。適逢3天連假，壓軸場次更匯集超過70個特色品牌，結合古蹟光雕、節慶燈飾及藝文演出，讓東門城及護城河畔成為民眾歡",
+   "cities": {
+    "新竹市": 13
+   },
+   "districts": [
+    "舊城商圈（高雄市）"
+   ],
+   "body_chars": 1606,
+   "image": "https://imgcdn.cna.com.tw/www/postwrite/2026/20261228/00454181.202612282074103141M.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.tvbs.com.tw/world/4073477": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T16:20+08:00",
+   "site_name": "TVBS新聞網",
+   "description": "「除了幾位來體驗韓式料理的外國觀光客外，晚上幾乎沒有其他客人」。",
+   "cities": {
+    "台北市": 1
+   },
+   "districts": [],
+   "body_chars": 4000,
+   "image": "https://news-images.tvbs.com.tw/api/v1/image/01a2cb25-497e-72ed-bf2c-4124b8413608.jpg?t=16x9&wp=l,t&c=0,708,6093,4135&w=1200&h=675",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cdns.com.tw/articles/1513634": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T20:14+08:00",
+   "site_name": "中華新聞雲 / China Daily News",
+   "description": "記者張淑娟∕左鎮報導 左鎮老街有ＹｏｕＢｉｋｅ了，元旦連假到左鎮可以由左鎮化石館單車遊景觀特別的左鎮過溪路，騎至左鎮老街區後，可以欣賞獨特的蔗埕公園和左鎮老街，品嘗左鎮新開發的「米粿」和在地味的粽子，讓遊客深入旅行小山城。 左鎮原本只在化石館設置有ＹｏｕＢｉｋｅ，考驗著到左鎮想單車遊的遊客體力，再加上山城道路難免有坡度",
+   "cities": {
+    "台南市": 2
+   },
+   "districts": [],
+   "body_chars": 514,
+   "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/31201413/U91003a-20261231150031994-0-1024x768.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ttv.com.tw/videocity/video_play.asp?id=962664&sid=222": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "TTV",
+   "description": "台視影音：提供台視最新的綜藝、專題、節目預告及新聞影音，並有數個完整影音節目，供網友選擇收看。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 48,
+   "image": "https://www.ttv.com.tw/group/15/images/TOUCHTTV.png",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.ltn.com.tw/news/Taoyuan/breakingnews/5686251": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T20:35+08:00",
+   "site_name": "自由時報電子報",
+   "description": "桃園市中壢火車站前方中平商圈劃設行人徒步區，素有「桃園西門町」之稱，假日吸引民眾、各地移工逛街消費，卻常有汽機車違規闖入徒步區，甚至有白牌車違法載客。中壢警分局12月加強商圈交通違規取締，累計查獲違規駛入及違停近200件，另查獲10件白牌車違規載客案件，全數函請市府交通局依法裁罰展現警方整頓商圈交通安全的決心。依《公路",
+   "cities": {
+    "桃園市": 6,
+    "新北市": 1
+   },
+   "districts": [
+    "西門町商圈（台北市）",
+    "中平商圈（桃園市）"
+   ],
+   "body_chars": 991,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/28/5686251_2_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/life/breakingnews/5689303": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T20:44+08:00",
+   "site_name": "自由時報電子報",
+   "description": "台中市跨年晚會今晚在西屯區中央公園登場，不少民眾選擇先逛逢甲夜市、吃美食，再步行前往會場卡位倒數，讓逢甲商圈從傍晚起人潮、車潮一路湧現，店家忙翻天，熱鬧程度成為另類跨年熱點。台中市府今年規劃水湳線、市府線及松竹線3條免費接駁路線，下午5時30分首班車尚未發車，已有大批民眾提早到站排隊，準備搭車前往中央公園；不過，也有不",
+   "cities": {
+    "台中市": 8,
+    "彰化縣": 1
+   },
+   "districts": [
+    "逢甲商圈（台中市）",
+    "中央公園商圈（高雄市）"
+   ],
+   "body_chars": 812,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/31/5689303_1_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://style.udn.com/style/gallery/9971586/35659963": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "udnSTYLE",
+   "description": "udnSTYLE，集合時尚、美妝、鐘錶、珠寶等品牌，提供品牌故事、品牌新聞、當季流行時尚新品和影音內容，帶你穿梭品牌世界，走進流行時尚尖端。",
+   "cities": {
+    "台北市": 4
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 313,
+   "image": "https://style.udn.com/images/og.png",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://tyenews.com/2026/12/1446227/": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-30T10:40+08:00",
+   "site_name": "桃園電子報",
+   "description": "這次迎親隊伍巡遊就像是一場提前送出的邀請，先讓城市感受到婚禮的熱鬧，再將玩家的期待帶往接下來的三週年中式婚禮主題活動。從虛擬角色走上街頭，到玩家真正走進婚禮場景，女性向遊戲正用更多有趣的方式，讓原本只存在於遊戲裡的浪漫，成為現實生活中可以分享與紀念的時刻。",
+   "cities": {
+    "桃園市": 3,
+    "台北市": 1
+   },
+   "districts": [],
+   "body_chars": 1362,
+   "image": "https://tyenews.com/wp-content/uploads/2026/12/s__87048312_0_result.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.storm.mg/article/11195637": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-30T16:00+08:00",
+   "site_name": null,
+   "description": "歲末年終本是中國消費市場最關鍵的旺季，商家寄望耶誕、跨年與元旦人潮帶動內需，卻在2026年歲末迎來一波罕見的「降溫」。廣州、西安、開封、泉州、鄭州、長沙、東莞、廈門、徐州等地相繼公告，明確不組織官方跨年慶祝活動，核心商圈、古城、景區取消倒數、燈光秀、煙花與大型集會，並實施交通與人流管制。上海外灘更宣布不展演跨區光影秀、",
+   "cities": {},
+   "districts": [],
+   "body_chars": 2439,
+   "image": "https://images.storm.mg/i/w_1600,h_900,g_sm,s_jpg/gallery/2281967/2SsiSZUTAIR5U8nOI7rhvuPjkxjhN3XNRXb3rkVr.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.vocofm.com/%E4%B8%AD%E5%9C%8B%E6%96%B0%E8%81%9E/225632/": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-25T17:14+08:00",
+   "site_name": "VOCO News 全球即時新聞",
+   "description": "考量交通疏導與公共安全，中國多個城市陸續宣布今年不舉辦跨年慶祝活動，至少涵蓋廣東廣州、福建泉州、陝西西安及河南開封等地，管制範圍遍及主要城市商圈、步行街與熱門景區，部分地區更同步停止大型商業促銷與集會活動。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 962,
+   "image": "https://news.vocofm.com/wp-content/uploads/2026/12/xian-bell-tower-wikimedia-1024x769.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://wantrich.chinatimes.com/news/20261222900469-420501": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T20:02+08:00",
+   "site_name": "旺得富理財網",
+   "description": "針對先前中聯油脂停工影響國內沙拉油供應，導致部分業者反映缺油及價格波動情形，經濟部表示，政府已從國內增產、擴大進口、通路鋪貨及需求媒合等面向啟動多元調度措施。其中，台糖除了提高18公升桶裝沙拉油產量，也積極拓展2公升及1公升小包裝油品於超商門市鋪貨，並協調合作廠商全力支援各產業用油需求。目前國內沙拉...",
+   "cities": {
+    "台北市": 1,
+    "桃園市": 1,
+    "台中市": 1,
+    "高雄市": 1,
+    "雲林縣": 1
+   },
+   "districts": [],
+   "body_chars": 869,
+   "image": "https://wr-images.chinatimes.com/newsphoto/2026-12-22/1024/20261222900470.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E4%B8%AD%E8%81%AF%E6%B2%B9%E8%84%82%E5%81%9C%E5%B7%A5%E8%BF%91%E5%8D%8A%E5%B9%B4%E7%8D%B2%E5%87%86%E5%BE%A9%E5%B7%A5-%E9%A9%97%E8%AD%89%E6%9C%9F%E9%96%93%E6%B2%B9%E5%93%81%E5%85%A8%E6%95%B8%E4%B8%8D%E5%BE%97%E4%BE%9B%E9%A3%9F%E7%94%A8-104900786.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T18:49+08:00",
+   "site_name": "Yahoo News",
+   "description": "中聯油脂今年7月爆發大豆沙拉油苯駢芘（BaP）超標事件，遭台中市衛生局勒令全面停工，經歷近半年審查後，衛生局今天（22日）同意業者依核定計畫復工。不過，此次僅開放驗證性生產，期",
+   "cities": {
+    "台中市": 10,
+    "台北市": 3,
+    "桃園市": 1,
+    "高雄市": 1
+   },
+   "districts": [],
+   "body_chars": 3736,
+   "image": "https://media.zenfs.com/ko/upmedia.mg.tw/6ef780d24bfeb83c72908e42fdaa8010.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://money.udn.com/money/amp/story/5612/9956121": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T18:45+08:00",
+   "site_name": "經濟日報",
+   "description": "針對先前中聯油脂停工影響國內沙拉油供應，導致部分業者反映缺油及價格波動情形。經濟部今天表示，已會同法務部在5縣市聯合稽查...",
+   "cities": {
+    "台北市": 1,
+    "桃園市": 1,
+    "台中市": 1,
+    "高雄市": 1,
+    "雲林縣": 1
+   },
+   "districts": [],
+   "body_chars": 756,
+   "image": null,
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.bastillepost.com/hongkong/article/17500771-%E7%BE%85%E6%B7%91%E4%BD%A9%EF%BC%9A%E5%85%A8%E5%B9%B4%E6%97%85%E9%81%8A%E6%A5%AD%E5%A2%9E%E5%8A%A0%E5%80%BC%E6%96%99%E9%81%942380%E5%84%84%E5%85%83-%E7%9B%9B%E4%BA%8B%E7%B6%93%E6%BF%9F%E5%B8%B6": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T17:56+08:00",
+   "site_name": "Bastillepost 巴士的報",
+   "description": "(巴士的報綜合報道)元旦假期將至，香港繼續透過大型演藝活動帶動旅遊及消費市場，啟德體育園等大型場館接連舉辦演唱會，吸引本地市民及內地旅客入場，並將人流延伸至周邊商場及食肆，帶動區內消費。文化體育及旅遊",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1260,
+   "image": "https://image.bastillepost.com/640x/wp-content/uploads/hongkong/2026/12/FotoJet-3-12.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/j79WKWa": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 荷莫茲海峽危機引爆石腦油荒 日本釋歷史級戰備油加速去石化",
+   "cities": {},
+   "districts": [],
+   "body_chars": 122,
+   "image": "https://today-obs.line-scdn.net/0h-8jn-XirchdXF29a97YNQG9BfmZkcWgedXZucCEeLiYvO2JHaHQhdHcffDtydTxFd3M-cCUUf3AqIjUUaQ/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.storm.mg/lifestyle/11195869": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T15:00+08:00",
+   "site_name": null,
+   "description": "高雄除了擁有豐富的港灣景觀，也有不少結合藝文、歷史文化、自然風光與特色商圈的熱門景點，吸引國內外遊客造訪。根據觀光遊憩據點統計資料，2026年1月至10月高雄市觀光遊憩據點累計人次排名出爐，其中駁二藝術特區以超過927萬人次奪下冠軍，愛河、旗山老街則分居第2、3名，顯示高雄除了港都特色，也有多元的觀光魅力。2026年1",
+   "cities": {
+    "高雄市": 19,
+    "新竹": 1
+   },
+   "districts": [
+    "蓮池潭商圈（高雄市）"
+   ],
+   "body_chars": 2000,
+   "image": "https://images.storm.mg/i/w_1600,h_900,g_sm,s_jpg/gallery/2142937/WL5FLDyJxUMIoMA4ngsxYny0r9CjDVsD7exgPqih.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://life.tw/article/%E9%A3%9F%E7%94%A8%E6%B2%B9%E4%BE%9B%E6%87%89%E5%90%83%E7%B7%8A%E5%83%B9%E6%A0%BC%E6%B3%A2%E5%8B%95-%E6%B6%88%E5%9F%BA%E6%9C%83%E7%B1%B2%E6%98%A5%E7%AF%80%E5%89%8D%E5%BB%BA%E7%AB%8B%E5%82%99%E6%8F%B4%E6%A9%9F%E5%88%B6-3268012": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T17:26+08:00",
+   "site_name": "LIFE 生活網",
+   "description": "消費者文教基金會呼籲政府在春節前建立食用油供應備援機制，以應對市場吃緊與價格波動。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1254,
+   "image": "https://www.twcn.com.tw/uploads/2026/12/f5cf6d4e9dcca6705ea7db059565288f.webp",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ebc.net.tw/news/society/587001": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-22T17:52+08:00",
+   "site_name": "東森新聞",
+   "description": "先前因油品「苯(a)芘」檢驗不符規定而遭勒令停工的中聯油脂（1246），今（22）日下午發布重大訊息公告，已正式收到台中市政府同意復工函文。",
+   "cities": {
+    "台中市": 4
+   },
+   "districts": [],
+   "body_chars": 691,
+   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/22/1797960836_34387.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-22",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E5%82%B3%E9%A3%86%E6%BC%B2-%E4%B8%AD%E5%B8%82%E5%BA%9C%E6%93%B4%E7%B7%A8%E5%B1%B1%E7%B7%9A%E7%A8%BD%E6%9F%A5-%E6%9C%AA%E8%A6%8B%E5%9B%A4%E8%B2%A8%E5%93%84%E6%8A%AC-073756313.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T15:37+08:00",
+   "site_name": "Yahoo News",
+   "description": "市場近期傳出18公升以上桶裝沙拉油價格異常飆漲、每桶喊價高達1,300元，引發餐飲業者高度關注。台中市政府15日會同經發局、衛生局及消保官展開專案稽查，並首度將範圍擴大至大雅與神岡等山線區域；經實地清查中盤商帳冊與庫存後，確認市面並無傳聞高價及異常囤貨哄抬情事。",
+   "cities": {
+    "台中市": 17,
+    "嘉義縣": 5,
+    "台北市": 3,
+    "新北市": 2,
+    "桃園市": 1
+   },
+   "districts": [],
+   "body_chars": 3526,
+   "image": "https://media.zenfs.com/ko/mradio.com.tw/dca67fea321dde4bbaef3ddbd70d68a5.png",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.chinatimes.com/realtimenews/20261216001553-260405": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T10:02+08:00",
+   "site_name": "中時新聞網",
+   "description": "中聯油脂因致癌油事件被勒令停工，近期國內沙拉油供應吃緊，價格上漲，餐飲業者抱怨每桶漲到1200、1300元。消基會擔憂，小型餐飲業者沒有議價、大量採購能力，僅能接受廠商報價，最終勢必反映在餐飲及食品售價，全民",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1048,
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-16/1600/20261216001554.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.knews.com.tw/news/6B3C5E0AB17438F50F48A1577C986D6B": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T13:55+08:00",
+   "site_name": "知新聞",
+   "description": "【記者王勇超／高雄報導】為防範業者哄抬物價，橋頭地檢署繼日前稽查高雄市龍華市場後，昨天再度會同相關機關，前往岡山區及路竹區2家食用油盤商稽查，查核進銷貨、庫存及價格變動情形。檢方表示，目前未查獲哄抬物價情事。",
+   "cities": {
+    "高雄市": 8,
+    "台南市": 1
+   },
+   "districts": [],
+   "body_chars": 994,
+   "image": "https://static.kmedia.com.tw/prd/2026/1216/6B3C5E0AB17438F50F48A1577C986D6B/22e669e5e2d1b6ce6e38ca06929a2adf.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ctee.com.tw/news/20261216700901-431401": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T10:02+08:00",
+   "site_name": "中時即時",
+   "description": "中聯油脂因致癌油事件被勒令停工，近期國內沙拉油供應吃緊，價格上漲，餐飲業者抱怨每桶漲到1,200、1,300元。消基會擔憂，小型餐飲業者沒有議價、大量採購能力，僅能接受廠商報價，最終勢必反映在餐飲及食品售價，全民承擔供應鏈失衡成本，呼籲政府啟動跨部會聯合專案，徹查供應鏈囤積惜售、不當加價情形，並在春...",
+   "cities": {},
+   "districts": [],
+   "body_chars": 980,
+   "image": "https://images.ctee.com.tw/newsphoto/2026-12-16/1024/20261216700902.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/story/7266/9943274": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T11:50+08:00",
+   "site_name": "聯合新聞網",
+   "description": "沙拉油供應吃緊自今年7月延燒至今，消基會今天發表聲明，呼籲政府啟動跨部會專案調查，嚴防春節前民生物資供應危機。消基會提醒政府記取過去蛋荒教訓，在農曆春節前超前建立備援供應與緊急調度制度；業者若涉違法，應依法追究，不能僅以行政協調或業者承諾結案。",
+   "cities": {
+    "基隆市": 2,
+    "台北市": 1,
+    "高雄市": 1,
+    "連江縣": 1
+   },
+   "districts": [],
+   "body_chars": 2782,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/16/35617099.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://edbkcg.kcg.gov.tw/News_Content.aspx?n=FA86438944BB37E5&sms=4773608F226124D4&s=DC1FC0BB5FE6924C": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": "error",
+   "error": "<urlopen error timed out>"
+  },
+  "https://www.ettoday.net/news/20261216/3289783.htm": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T15:10+08:00",
+   "site_name": "ETtoday新聞雲",
+   "description": "為防止不肖業者趁勢囤積食用油、哄抬價格或刻意限制供貨，橋頭地檢署昨天（15日）下午會同調查局、高雄市政府經發局、消保官及警方，前往高雄岡山、路竹區2家食用油盤商進行聯合稽查，全面清查進貨、銷貨及庫存數量，追查有無異常囤貨或不合理漲價情形。",
+   "cities": {
+    "高雄市": 7,
+    "台北市": 1,
+    "嘉義": 1
+   },
+   "districts": [],
+   "body_chars": 1125,
+   "image": "https://cdn2.ettoday.net/images/9062/e9062856.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E4%BE%9B%E8%B2%A8%E5%90%83%E7%B7%8A%E5%BC%95%E9%97%9C%E6%B3%A8-%E9%9B%B2%E6%9E%97%E5%9C%B0%E6%AA%A2%E8%99%8E%E5%B0%BE%E7%A8%BD%E6%9F%A5%E6%89%B9%E7%99%BC%E9%9B%B6%E5%94%AE%E6%A5%AD%E8%80%85-154622851.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-15T23:46+08:00",
+   "site_name": "Yahoo News",
+   "description": "【創新聞記者 陳雅琪／雲林報導】營業用桶裝沙拉油近期傳出供貨吃緊、價格波動，引發餐飲業者及市場關注。為防範業者趁市場不安…",
+   "cities": {
+    "台中市": 12,
+    "雲林縣": 9,
+    "嘉義縣": 5,
+    "台北市": 3,
+    "高雄市": 1
+   },
+   "districts": [],
+   "body_chars": 3729,
+   "image": "https://media.zenfs.com/ko/pronews_tw_364/ae0821f669b22919d3e4f6947a329d8f.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-15",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cna.com.tw/news/asoc/202612160154.aspx": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-16T14:01+08:00",
+   "site_name": "中央社 CNA",
+   "description": "橋檢繼9日配合法務部跨部會聯合稽查後，昨天再前往高雄岡山區及路竹區2間食用油盤商進行聯合稽查，以掌握食用油市場上下游供應及價格變動狀況，此次未發現違法情形。",
+   "cities": {
+    "高雄市": 6
+   },
+   "districts": [],
+   "body_chars": 841,
+   "image": "https://imgcdn.cna.com.tw/www/WebPhotos/1024/20261216/1200x900_wmkn_0_C20261216000092.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-16",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.qq.com/rain/a/20261225A06P3W00": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-25T09:55+08:00",
+   "site_name": "腾讯新闻",
+   "description": "繁忙的淮海中路商圈内，楼宇白领长期承受工作压力，作息不规律，健康管理常常被搁置，宝贵的午休碎片化时间得不到有效利用。为破解职场人群的健康难题，把专业健康服务送到上班族身边，12月23日中午，淮海中路街道社区卫生服务中心打造 “淮・海尚医” 白领健康午校项目，落地上海市总工会夜校平台线下课程，【淮食记】药食...",
+   "cities": {},
+   "districts": [
+    "中路商圈（桃園市）"
+   ],
+   "body_chars": 1195,
+   "image": "https://inews.gtimg.com/om_ls/OA6p6AVAE6-i0BD9Gx0L5dzCyaylNL3rDUZfXRYFoNCkAAA_330330/0",
+   "image_checked": true,
+   "date_hint": "2026-12-25",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E9%A3%9F%E7%94%A8%E6%B2%B9%E7%8B%82%E6%BC%B2%E6%94%A4%E5%95%86%E5%96%8A%E8%8B%A6-%E6%B3%95%E5%8B%99%E9%83%A8%E5%B8%B6%E9%9A%8A%E7%A8%BD%E6%9F%A55%E7%B8%A3%E5%B8%82-054056281.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-10T13:40+08:00",
+   "site_name": "Yahoo News",
+   "description": "因應近期有攤商及餐飲業者反映食用油品價格持續上漲，行政院卓榮泰院長高度重視，指示各部會嚴正對應民生物品價格異常變動情形。法務部為防堵不肖廠商趁機囤積食用油品、製品或哄抬價格，於115年12月8日由馮常務次長成召集跨部會「物價聯合稽查小組」會議研商相關情勢後，決議於9日執行聯合稽查行動，以穩定食用油品市場供需，力求民生物",
+   "cities": {
+    "台中市": 12,
+    "嘉義縣": 11,
+    "台北市": 5,
+    "高雄市": 3,
+    "金門縣": 2
+   },
+   "districts": [],
+   "body_chars": 4000,
+   "image": "https://media.zenfs.com/ko/gotv_ctitv_com_tw_678/73c897a0ba38af54e0a9106d125addf9.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-10",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E6%A1%B6%E8%A3%9D%E6%B2%99%E6%8B%89%E6%B2%B9%E6%BC%B2%E7%A0%B4%E5%8D%83%E5%85%83%E9%82%84%E7%BC%BA%E8%B2%A8-%E6%A1%83%E6%AA%A2%E8%B5%B4%E6%96%B0%E5%B1%8B%E5%B8%82%E5%A0%B4%E7%A8%BD%E6%9F%A5%E5%9B%A4%E8%B2%A8%E5%93%84%E6%8A%AC-061137331.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-10T14:11+08:00",
+   "site_name": "Yahoo News",
+   "description": "[Newtalk新聞] 國內桶裝沙拉油近期傳出缺貨、價格飆漲，18公升油桶從原本約600至800元，漲至1300元，甚至有通路喊價1450元，引發餐飲業者及攤商反彈。桃園地檢署昨(9)日啟動「查緝民生犯罪聯繫平台」，會同跨部會物價聯合稽查小組前往新屋第一公有零售市場，針對供貨來源、進貨價格及是否涉及囤積、哄抬物價等情形",
+   "cities": {
+    "桃園市": 5,
+    "台中市": 5,
+    "台北市": 4,
+    "新北市": 3,
+    "高雄市": 2
+   },
+   "districts": [],
+   "body_chars": 3952,
+   "image": "https://media.zenfs.com/ko/newtalk.tw/76ec355c2f8320fa3a5ac963d11e9c8d.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-10",
+   "date_hint_from": "原文時間"
+  },
+  "https://tw.news.yahoo.com/%E6%B2%99%E6%8B%89%E6%B2%B9%E7%BC%BA%E8%B2%A8%E5%83%B9%E6%BC%B2-%E9%9B%84%E6%AA%A2%E5%95%9F%E5%8B%95%E9%98%B2%E5%88%B6%E5%9B%A4%E7%A9%8D%E5%93%84%E6%8A%AC%E8%81%AF%E7%B9%AB%E5%B9%B3%E5%8F%B0-045731392.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-10T12:57+08:00",
+   "site_name": "Yahoo News",
+   "description": "中聯油脂事件後，國內沙拉油出現缺貨及漲價，最近又有業者反映桶裝沙拉油供貨短缺且價格持續上揚，甚至傳出有鹹酥雞業者不但拿不到大品牌的沙拉油，還有配給，以前一個星期可以拿到5桶，現在只能拿2、3桶。高檢署",
+   "cities": {
+    "台中市": 6,
+    "高雄市": 6,
+    "台北市": 4,
+    "新北市": 4,
+    "南投縣": 1
+   },
+   "districts": [],
+   "body_chars": 3580,
+   "image": "https://media.zenfs.com/zh-tw/bcc.com.tw/334d8493c1e5b373ab2ff2fddc3c132a.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-10",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ettoday.net/news/20261213/3287839.htm": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-13T08:45+08:00",
+   "site_name": "ETtoday新聞雲",
+   "description": "因應近期國內食用油品市場供需波動及價格變動受各界關注，為貫徹行政院穩定民生物價與維護市場交易秩序之政策指導，並落實法務部及台灣高等檢察署啟動「查緝民生犯罪聯繫平台」之督導指示，花蓮地檢署陳舒怡檢察長高度重視轄區民生物資供應情形，立即責成民生專組整合檢、警、調及地方行政主管機關量能，啟動跨機關聯合查訪與情資通報機制，防杜",
+   "cities": {
+    "花蓮縣": 11,
+    "台北市": 1
+   },
+   "districts": [],
+   "body_chars": 1350,
+   "image": "https://cdn2.ettoday.net/images/9056/e9056660.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-13",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.pts.org.tw/article/839422": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-10T12:34+08:00",
+   "site_name": "公視新聞 PNN",
+   "description": "近期有不少餐飲業者和攤商都反映食用油價格上漲，還有供不應求的狀況。對此，中央跨部會組成聯合稽查小組，了解食用油的價格波動，昨（9）日已經查訪41家業者及盤商，也到上游的台糖小港廠實地訪查，掌握沙拉油出貨與價格流向，後續將釐清攤商購買的18公升以上大桶食用油零售價格是否合理，盤商有沒有異常囤貨、聯合漲價等違法行為。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 533,
+   "image": "https://news-data.pts.org.tw/media/304468/conversions/hrGdDlbLSZrsdseDuCBJCsmDpq7je6BxTquQTnHH-og_jpg.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-10",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/story/7321/9931842": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-10T12:36+08:00",
+   "site_name": "聯合新聞網",
+   "description": "為落實行政院穩定物價政策，掌握近期食用油品價漲料缺的情形，調查局配合法務部召集的跨部會「物價聯合稽查小組」，昨日上午至台北市、桃園市、雲林縣、高雄市4處傳統市場進行聯合稽查，晚間再聯合台中地檢署「打擊民生犯罪小組」檢察官，前往台中市夜市訪查基本民生物資價格異動與存貨現況，了解有無囤積原物料、異常囤貨、聯合漲價等情事。",
+   "cities": {
+    "台北市": 11,
+    "台中市": 6,
+    "高雄市": 5,
+    "桃園市": 4,
+    "雲林縣": 4
+   },
+   "districts": [],
+   "body_chars": 1537,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/10/35599353.jpg&M=1&s=Y&x=0&y=0&sw=1279&sh=853&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-10",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/amp/news/Yilan/breakingnews/5668619": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-10T11:32+08:00",
+   "site_name": "自由時報電子報",
+   "description": "全台因中聯油脂停產引發營業用桶裝沙拉油短缺與飆漲，宜蘭地檢署為防範轄區不肖業者藉機囤積或哄抬物價，今天率物價聯合稽查小組訪查轄內食用油品供應商，全力維護市場秩序。因應食用油短缺致價格波動，法務部、公平會及各地檢署12月上旬啟動聯合稽查，嚴查中盤商囤積哄抬。宜檢9日依法務部及高檢署指示召開「查緝民生犯罪聯繫平台會議」，邀",
+   "cities": {
+    "宜蘭縣": 7,
+    "基隆市": 1
+   },
+   "districts": [],
+   "body_chars": 934,
+   "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/10/5668619_1_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-10",
+   "date_hint_from": "原文時間"
+  },
+  "https://songnews.com.tw/211231/": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-14T12:01+08:00",
+   "site_name": "暢NEWS - 新聞觀點，暢所欲言",
+   "description": "近期部分通路因供貨調度問題，出現雞蛋限購措施，全聯、大全聯等通路傳出每人限購4盒，也有零售店出現民眾排隊購買情況。記者這幾天分別前往傳統市場及雞蛋批發商詢價、購買，發現傳統市場蛋價每台斤比批發商店高出約4至5元，顯示即使批發價格暫時凍漲，消費者實際購買仍得付出更高成本。",
+   "cities": {
+    "台中市": 6,
+    "台南市": 2
+   },
+   "districts": [
+    "南機場商圈（台北市）"
+   ],
+   "body_chars": 1542,
+   "image": "https://songnews.com.tw/wp-content/uploads/2026/12/519585_0.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-14",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/1DzGv28": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 掌握沙拉油出貨與價格流向　雄檢實地訪查台糖小港廠",
+   "cities": {},
+   "districts": [],
+   "body_chars": 118,
+   "image": "https://today-obs.line-scdn.net/0h0WJro0Xdb3h3C3IGKF8QL09dYwlEbXVxVWQpGwdbOExYJ38mGGk8GwBbOFQKPnwvVz4jFlUKOUEJOC8nHw/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://today.line.me/tw/v3/article/1DzGv28": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-09T20:24+08:00",
+   "site_name": "LINE TODAY",
+   "description": "為釐清國內桶裝沙拉油供貨短缺與價格上漲情形，高雄地檢署襄閱主任檢察官魏豪勇、主任檢察官任亭及檢察官陳志銘，今(12/9)日共同前往國營台灣糖...",
+   "cities": {
+    "高雄市": 5
+   },
+   "districts": [],
+   "body_chars": 707,
+   "image": "https://today-obs.line-scdn.net/0h0WJro0Xdb3h3C3IGKF8QL09dYwlEbXVxVWQpGwdbOExYJ38mGGk8GwBbOFQKPnwvVz4jFlUKOUEJOC8nHw/w1200",
+   "image_checked": true,
+   "date_hint": "2026-12-09",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.mjib.gov.tw/news/Details/1/1231": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "The description of my page",
+   "cities": {
+    "台中市": 2,
+    "台北市": 1,
+    "新北市": 1,
+    "桃園市": 1,
+    "高雄市": 1
+   },
+   "districts": [],
+   "body_chars": 720,
+   "image": "https://www.mjib.gov.tw/FileUploads/news/923853d9c7544485acb4c8dd3c11974b.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.mjib.gov.tw/news/Details/1/1230": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "The description of my page",
+   "cities": {
+    "台北市": 1,
+    "新北市": 1,
+    "桃園市": 1,
+    "高雄市": 1,
+    "雲林縣": 1
+   },
+   "districts": [],
+   "body_chars": 834,
+   "image": "https://www.mjib.gov.tw/FileUploads/news/b93f6440bd5d445c9ec414efe8a1b172.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://today.line.me/tw/v3/posts/list/article/l2L1xmX": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 嚴防桶裝沙拉油漲價囤積　桃檢率隊赴新屋市場稽查",
+   "cities": {},
+   "districts": [],
+   "body_chars": 117,
+   "image": "https://today-obs.line-scdn.net/0hb3WWI6naPRxqLiBibtlCS1J4MW1ZSCcVSEl1f05-Y3tEAnNDBEBuf05-MDAUG3pJSkp2Lkl9YH9OTS5DBA/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://tw.news.yahoo.com/%E6%8E%8C%E6%8F%A1%E6%B2%99%E6%8B%89%E6%B2%B9%E5%87%BA%E8%B2%A8%E8%88%87%E5%83%B9%E6%A0%BC%E6%B5%81%E5%90%91-%E9%9B%84%E6%AA%A2%E5%AF%A6%E5%9C%B0%E8%A8%AA%E6%9F%A5%E5%8F%B0%E7%B3%96%E5%B0%8F%E6%B8%AF%E5%BB%A0-122401478.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-09T20:24+08:00",
+   "site_name": "Yahoo News",
+   "description": "為釐清國內桶裝沙拉油供貨短缺與價格上漲情形，高雄地檢署襄閱主任檢察官魏豪勇、主任檢察官任亭及檢察官陳志銘，今(12/9)日共同前往國營台灣糖業股份有限公司砂糖事業部小港廠，針對沙拉油生產庫存、出貨數量、各通路進貨與銷售價格及貨物流向進行深入了解。",
+   "cities": {
+    "台中市": 9,
+    "高雄市": 6,
+    "台北市": 4,
+    "台南市": 1,
+    "新竹": 1
+   },
+   "districts": [],
+   "body_chars": 3509,
+   "image": "https://media.zenfs.com/ko/taisounds_com_380/b09bee3b62ab812af0ceb7f764b5fe63.jpg_up.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-09",
+   "date_hint_from": "原文時間"
+  },
+  "https://udn.com/news/story/7321/9930218?from=udn-relatednews_ch2": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-09T18:01+08:00",
+   "site_name": "聯合新聞網",
+   "description": "國內沙拉油供應受油品食安事件衝擊，18公升桶裝沙拉油傳出缺貨、價格飆漲，甚至每桶喊價1450元，桃園地檢署今啟動查緝民生犯罪聯繫平台，會同跨部會稽查小組前往新屋第一公有零售市場，追查供貨來源、進貨價格及有無囤積哄抬情事，尚未發現異常。",
+   "cities": {
+    "桃園市": 9,
+    "台北市": 7,
+    "新北市": 1,
+    "高雄市": 1
+   },
+   "districts": [],
+   "body_chars": 2108,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/09/35596898.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=854&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-09",
+   "date_hint_from": "原文時間"
+  },
+  "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?SN=6386689001&PU=0050": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "MONEY-LINK 富聯網首創「看懂財經、解讀資訊」，幫助投資人看懂、讀懂、聽懂全球股市/債市/匯市財經訊息，係台灣最大財經軟體資訊商精誠資訊旗下唯一開放式資訊平台。",
+   "cities": {
+    "台北市": 4,
+    "桃園市": 3,
+    "高雄市": 2,
+    "雲林縣": 2,
+    "台中市": 1
+   },
+   "districts": [],
+   "body_chars": 766,
+   "image": "https://ww2.money-link.com.tw/images/news/4/1.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://today.line.me/tw/v3/article/gzWGM62": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-08T17:01+08:00",
+   "site_name": "LINE TODAY",
+   "description": "財經中心／綜合報導 漲價消息一波接一波！受到問題油影響，全台沙拉油供應吃緊，餐飲用桶裝油價格翻倍漲，北北基計程車新運價也拍板定案，明年4月起...",
+   "cities": {
+    "台北市": 1,
+    "台中市": 1,
+    "新竹": 1
+   },
+   "districts": [],
+   "body_chars": 882,
+   "image": "https://today-obs.line-scdn.net/0hAlacr4QmHkNcGgMzu-lhFGRMEjJvfARKfnoGJCwcFSQiNg4cY3xNICxPR28heAtCfHRZLH4SQyZ3L15CMg/w1200",
+   "image_checked": true,
+   "date_hint": "2026-12-08",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/article/yzOQ1yz": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-09T16:56+08:00",
+   "site_name": "LINE TODAY",
+   "description": "因應近期國內食用油品價格波動與原料供應情形，法務部調查局為落實行政院穩定物價政策，12月7日通令全國各調查處站派員前往轄內店家及廠商，實地訪...",
+   "cities": {
+    "台北市": 1,
+    "桃園市": 1,
+    "高雄市": 1,
+    "雲林縣": 1
+   },
+   "districts": [],
+   "body_chars": 711,
+   "image": "https://today-obs.line-scdn.net/0h0dCVBWeFb0t-L3I1bu4QHEZ5YzpNSXVCXEknelx9Y3wDAyFOQBw8KAksZGcDSCEUXkF3KQgtMSlTTyoYEg/w1200",
+   "image_checked": true,
+   "date_hint": "2026-12-09",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/WBOJVVv": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "2則貼文 | 快來參與LINE TODAY討論牆上的討論 | 食用油漲價風暴／苯駢芘癌油後遺症　食用油荒銅板美食回不去了",
+   "cities": {},
+   "districts": [],
+   "body_chars": 123,
+   "image": "https://today-obs.line-scdn.net/0hhd8WpGfYN0sFLio561VIHD14Ozo2SC1CJxh8LHItaH18AnMfOhtkKCMqYWcgHngZJUkoLnMpbXgpTSIfPg/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://tw.news.yahoo.com/%E5%85%A8%E5%8F%B0%E6%AF%8F%E6%9C%88%E9%A3%9F%E7%94%A8%E6%B2%B9-%E5%B0%918%E5%8D%83%E5%99%B8-%E5%9F%BA%E6%9C%AC%E5%B7%A5%E8%B3%87%E8%AA%BF%E6%BC%B2-%E5%A4%BE%E6%AE%BA%E6%B0%91%E7%9C%BE%E8%8D%B7%E5%8C%85-%E9%8F%A1%E6%96%B0%E8%81%9E-052458919.html": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-07T13:24+08:00",
+   "site_name": "Yahoo News",
+   "description": "供應全台三成市場的中聯油脂從今年7月停工之後，營業用桶裝沙拉油價格逼近1500元，跟今年上半年相比直接翻倍。再加上包材、清運廚餘費用也大漲，明年基本工資還要調高，餐飲業成本全面失控，今年10月開始各大餐飲龍頭接力漲價，這讓外食族大喊吃不消，荷包大失血。",
+   "cities": {
+    "嘉義縣": 5,
+    "台中市": 4,
+    "台北市": 2,
+    "桃園市": 2,
+    "高雄市": 1
+   },
+   "districts": [],
+   "body_chars": 2974,
+   "image": "https://media.zenfs.com/en/mnews_tw_258/d06396cfd6b9a546996e48359fc10895",
+   "image_checked": true,
+   "date_hint": "2026-12-07",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/BE5nZZ6": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "78則貼文 | 快來參與LINE TODAY討論牆上的討論 | 食用油漲價風暴1／食用油一日三價有錢未必買得到　全校動員排隊才保住營養午餐",
+   "cities": {},
+   "districts": [],
+   "body_chars": 134,
+   "image": "https://today-obs.line-scdn.net/0hM0tuihLbEh9JDA9tujZtSHFaHm56aggWazheeD9eRSlmIAFIIGhBfDtcGTNtOlRKaTlVLj8FGy5sO1ceJw/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.pts.org.tw/article/842595": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T19:44+08:00",
+   "site_name": "公視新聞 PNN",
+   "description": "2026年進入最後倒數，全球各國都歡天喜地的準備迎接新年。紐約時報廣場的水晶球，完成最終測試；香港維多利亞港則是創紀錄出動5000架無人機，在空中排列出各種文化圖案；巴西里約還有海灘派對，準備倒數跨年。但美國西岸卻遭大氣長河與冬季風暴重創，加州灣區淹水停電，新年的玫瑰花車大遊行，也因此延期。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 775,
+   "image": "https://news-data.pts.org.tw/media/306622/conversions/t4kGCRlaGnXVZN7z3EAuR68RBFmeFHmgmAE5m3rt-og_jpg.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.mnews.tw/story/amp/20261207sot1240001": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-07T12:40+08:00",
+   "site_name": "鏡新聞",
+   "description": "供應全台三成市場的中聯油脂從今年7月停工之後，營業用桶裝沙拉油價格逼近1500元，跟今年上半年相比直接翻倍。再加上包材、清運廚餘費用也大漲，明年基本工資還要調高，餐飲業成本全面失控，今年10月開始各大餐飲龍頭接力漲價，這讓外食族大喊吃不消，荷包大失血。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 299,
+   "image": "https://statics.mnews.tw/images/0347ed3e-d34b-4be0-b260-5c074d41cf36-w1600.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-07",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cna.com.tw/news/ahel/202612310152.aspx": {
+   "checked_at": "2026-12-31T20:50+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T14:20+08:00",
+   "site_name": "中央社 CNA",
+   "description": "原訂元旦實施科技執法的澎湖縣道204線與縣道201線岔路口興仁圓環路段，澎湖縣政府警察局今天決定，為確保交通動線明確、執法條件完善，將順延2個月，自明年3月1日零時起正式啟用取締。",
+   "cities": {
+    "澎湖縣": 11
+   },
+   "districts": [],
+   "body_chars": 777,
+   "image": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ebc.net.tw/news/society/584918": {
+   "checked_at": "2026-12-31T20:50+08:00",
    "status": "error",
    "error": "The read operation timed out"
   }
