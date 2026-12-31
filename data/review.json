@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-31T20:51:43+08:00",
+ "updated_at": "2027-01-01T07:18:50+08:00",
  "reviewed": {
   "http://ah.people.com.cn/BIG5/n2/2026/1216/c374164-41780967.html": {
    "decision": "hidden",
@@ -122,11 +122,6 @@
    "reason": "業配遊記",
    "at": "2026-12-18"
   },
-  "https://life.tw/article/%E9%A3%AF%E5%BA%97%E5%88%80%E5%B7%A5%E8%B5%B0%E5%85%A5%E5%B7%B7%E5%BC%84%E6%97%A5%E5%B8%B8-%E5%8F%B0%E4%B8%AD%E7%B2%BE%E8%AA%A0%E5%95%86%E5%9C%88%E5%8D%81%E5%B9%B4%E6%97%A5%E6%96%99%E4%BB%A5%E7%94%A2%E5%9C%B0%E6%BC%81%E7%8D%B2%E8%88%87%E5%A4%9A%E5%85%83%E9%A4%90-3265999": {
-   "decision": "hidden",
-   "reason": "業配遊記",
-   "at": "2026-12-17"
-  },
   "https://life.tw/article/%E9%AB%98%E9%9B%84%E8%81%96%E8%AA%95%E7%86%B1%E6%BD%AE%E5%BC%95%E7%88%86%E9%A6%96%E9%80%B1%E6%9C%AB-%E9%80%BE16%E8%90%AC%E4%BA%BA%E6%BD%AE%E6%8C%B9%E6%B3%A8%E5%95%86%E5%9C%88%E8%A7%80%E5%85%89%E5%95%86%E6%A9%9F-3276426": {
    "decision": "kept",
    "item": "20261221-kaohsiung-xmas-districts",
@@ -237,6 +232,11 @@
    "reason": "治安車禍",
    "at": "2026-12-23"
   },
+  "https://news.ebc.net.tw/news/society/588561": {
+   "decision": "hidden",
+   "reason": "治安車禍",
+   "at": "2027-01-01"
+  },
   "https://news.gamebase.com.tw/news/detail/99442299": {
    "decision": "hidden",
    "reason": "國外",
@@ -286,6 +286,11 @@
    "decision": "kept",
    "item": "20261229-changhua-yongle-revamp",
    "at": "2026-12-30"
+  },
+  "https://news.ltn.com.tw/news/life/breakingnews/5689303": {
+   "decision": "kept",
+   "item": "20261231-fengjia-newyear-crowd",
+   "at": "2027-01-01"
   },
   "https://news.ltn.com.tw/news/society/breakingnews/5676238": {
    "decision": "hidden",
@@ -341,6 +346,11 @@
    "decision": "hidden",
    "reason": "業配遊記",
    "at": "2026-12-29"
+  },
+  "https://news.tvbs.com.tw/world/4073477": {
+   "decision": "hidden",
+   "reason": "國外",
+   "at": "2027-01-01"
   },
   "https://news.twhg.com.tw/re_news_details.php?ojb=61489": {
    "decision": "hidden",
@@ -487,6 +497,11 @@
    "reason": "治安車禍",
    "at": "2026-12-23"
   },
+  "https://tyenews.com/2026/12/1446227/": {
+   "decision": "hidden",
+   "reason": "業配遊記",
+   "at": "2027-01-01"
+  },
   "https://udn.com/news/story/7241/9953719": {
    "decision": "hidden",
    "reason": "房地產",
@@ -541,6 +556,11 @@
    "decision": "hidden",
    "reason": "非商圈",
    "at": "2026-12-24"
+  },
+  "https://www.bastillepost.com/hongkong/article/17500771-%E7%BE%85%E6%B7%91%E4%BD%A9%EF%BC%9A%E5%85%A8%E5%B9%B4%E6%97%85%E9%81%8A%E6%A5%AD%E5%A2%9E%E5%8A%A0%E5%80%BC%E6%96%99%E9%81%942380%E5%84%84%E5%85%83-%E7%9B%9B%E4%BA%8B%E7%B6%93%E6%BF%9F%E5%B8%B6": {
+   "decision": "hidden",
+   "reason": "國外",
+   "at": "2027-01-01"
   },
   "https://www.bnext.com.tw/article/93275/3coins-business-strategy": {
    "decision": "hidden",
@@ -782,10 +802,15 @@
    "reason": "國外",
    "at": "2026-12-23"
   },
-  "https://www.msn.cn/zh-cn/news/other/%E5%86%B0%E9%9B%AA%E4%B8%BA%E5%AA%92%E4%BF%83%E6%B6%88%E8%B4%B9-%E5%95%86%E5%9C%88%E7%A6%8F%E5%88%A9%E5%86%8D-%E5%8A%A0%E7%A0%81/ar-AA2jqXZ6": {
+  "https://www.msn.cn/zh-cn/news/other/%E5%85%AD%E5%A4%A7%E4%B8%BB%E9%A2%98%E8%BF%9B%E5%95%86%E5%9C%88-%E4%B8%B0%E5%8F%B0%E5%B9%B4%E5%91%B3%E8%8A%82-%E6%89%BF%E5%8C%85-%E4%BD%A0%E7%9A%84%E6%96%B0%E6%98%A5%E6%B6%88%E8%B2%BB%E6%B8%85%E5%96%AE/ar-AA2kG6zR": {
    "decision": "hidden",
    "reason": "國外",
-   "at": "2026-12-17"
+   "at": "2027-01-01"
+  },
+  "https://www.msn.cn/zh-cn/news/other/%E5%85%AD%E5%A4%A7%E4%B8%BB%E9%A2%98%E8%BF%9B%E5%95%86%E5%9C%88-%E4%B8%B0%E5%8F%B0%E5%B9%B4%E5%91%B3%E8%8A%82-%E6%89%BF%E5%8C%85-%E4%BD%A0%E7%9A%84%E6%96%B0%E6%98%A5%E6%B6%88%E8%B4%B9%E6%B8%85%E5%8D%95/ar-AA2kG6zR": {
+   "decision": "hidden",
+   "reason": "國外",
+   "at": "2027-01-01"
   },
   "https://www.msn.cn/zh-cn/news/other/%E6%8F%90%E9%86%92%E4%BA%94%E4%B8%80%E5%95%86%E5%9C%88%E8%B7%A8%E5%B9%B4%E5%A4%9C%E6%B2%A1%E6%9C%89%E5%AE%98%E6%96%B9%E5%92%8C%E5%95%86%E5%AE%B6%E7%BB%84%E7%BB%87%E7%9A%84%E8%B7%A8%E5%B9%B4%E5%80%92%E8%AE%A1%E6%97%B6%E6%B4%BB%E5%8A%A8/ar-AA2kmpBe": {
    "decision": "hidden",
@@ -837,6 +862,11 @@
    "item": "20261228-zhongping-traffic",
    "at": "2026-12-30"
   },
+  "https://www.msn.com/zh-tw/news/other/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88%E4%BA%94%E5%88%86%E5%9F%94-%E7%99%BE%E5%AE%B6%E9%9F%93%E6%9C%8D%E9%A3%BE-%E5%9C%B0%E4%B8%8B%E5%8C%AF%E5%85%8C23%E5%84%84-newsebc/vi-AA2kG1i2": {
+   "decision": "hidden",
+   "reason": "治安車禍",
+   "at": "2027-01-01"
+  },
   "https://www.msn.com/zh-tw/news/other/%E4%B8%AD%E5%A3%A2%E4%B8%AD%E5%B9%B3%E5%95%86%E5%9C%88%E4%BA%A4%E9%80%9A%E4%BA%82%E8%B1%A1-%E8%AD%A6%E9%96%8B%E7%BD%B0%E8%BF%91200%E4%BB%B6%E6%8F%AA10%E8%BC%9B%E7%99%BD%E7%89%8C%E8%BB%8A/ar-AA2krYU6": {
    "decision": "kept",
    "item": "20261228-zhongping-traffic",
@@ -871,6 +901,11 @@
    "decision": "hidden",
    "reason": "房地產",
    "at": "2026-12-30"
+  },
+  "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6%E5%BD%B1%E9%9F%B3-%E5%BC%B5%E5%87%8C%E8%B5%AB29%E6%AD%B2%E7%94%9F%E6%97%A5%E5%8F%B0%E7%B2%89%E7%A0%B8%E9%87%8D%E9%87%91%E6%87%89%E6%8F%B4-%E5%8F%B0%E5%8C%97%E5%90%84%E5%A4%A7%E5%95%86%E5%9C%88-%E6%95%B4%E6%8E%92%E9%83%BD%E6%98%AF%E4%BB%96/ar-AA2kwCbM": {
+   "decision": "hidden",
+   "reason": "業配遊記",
+   "at": "2027-01-01"
   },
   "https://www.msn.com/zh-tw/news/other/%E7%8D%A8%E5%AE%B6-%E8%90%8C%E7%8B%97%E6%88%90%E6%B4%BB%E6%8B%9B%E7%89%8C%E6%88%BF%E6%9D%B1%E6%BC%B2%E7%A7%9F-%E4%B9%9D%E9%BE%8D%E5%86%B0%E5%AE%A4%E5%AE%A3%E5%B8%83%E7%86%84%E7%87%88-newsebc/vi-AA2jMc7s": {
    "decision": "hidden",
@@ -912,11 +947,6 @@
    "reason": "國外",
    "at": "2026-12-31"
   },
-  "https://www.msn.com/zh-tw/video/news/%E6%9C%80%E6%96%B0%E3%80%8B%E7%86%B1%E9%AC%A7-%E6%96%B0%E5%8C%97%E8%B7%A8%E6%B2%B3%E7%85%99%E7%81%AB%E5%80%92%E6%95%B8-%E6%B7%A1%E6%B0%B4%E8%80%81%E8%A1%97%E6%B9%A7%E4%BA%BA%E6%BD%AEnewsebc/vi-AA2kFdnf": {
-   "decision": "kept",
-   "item": "20261228-tamsui-fireworks",
-   "at": "2026-12-31"
-  },
   "https://www.msn.com/zh-tw/weather/%E4%B8%80%E8%88%AC/%E5%98%89%E7%BE%A9%E5%B8%82%E4%BD%8E%E6%BA%AB7-8%E5%BA%A6-%E8%A1%97%E5%8F%8B%E9%9C%B2%E5%AE%BF%E5%95%86%E5%9C%88%E7%99%BC%E6%8A%96-%E7%A4%BE%E6%9C%83%E8%99%95%E5%95%9F%E5%8B%95%E9%97%9C%E6%87%B7%E6%A9%9F%E5%88%B6/ar-AA2koLDb": {
    "decision": "hidden",
    "reason": "非商圈",
@@ -952,10 +982,10 @@
    "reason": "國外",
    "at": "2026-12-31"
   },
-  "https://www.sohu.com/a/1115792825_122546696": {
+  "https://www.singtao.ca/7726676/2026-12-31/news-%E6%96%B0%E5%9C%B0%E3%80%8C%E5%A4%A9%E7%92%B0%C2%B7%E5%BB%A3%E5%B7%9E%E5%8D%97%E3%80%8D%E9%96%8B%E5%B9%95+%E5%9D%90%E8%90%BD%E5%BB%A3%E5%B7%9E%E5%8D%97%E7%AB%99ICC+%E9%83%AD%E5%9F%BA%E7%85%87%EF%BC%9A%E8%AE%93%E3%80%8C%E6%A8%9E%E7%B4%90%E3%80%8D%E8%AE%8A%E6%88%90%E3%80%8C%E5%95%86%E5%9C%88%E3%80%8D/": {
    "decision": "hidden",
    "reason": "國外",
-   "at": "2026-12-17"
+   "at": "2027-01-01"
   },
   "https://www.sohu.com/a/1115957797_122921843": {
    "decision": "hidden",
@@ -966,6 +996,11 @@
    "decision": "hidden",
    "reason": "國外",
    "at": "2026-12-31"
+  },
+  "https://www.sohu.com/a/1122373337_121123871": {
+   "decision": "hidden",
+   "reason": "國外",
+   "at": "2027-01-01"
   },
   "https://www.stheadline.com/daily-china/3653193/%E8%BB%8A%E6%92%9E%E4%BA%BA%E7%BE%A4%E4%BA%8B%E4%BB%B6%E5%BE%8C%E6%9D%AD%E5%B7%9E%E6%B9%96%E6%BF%B1%E5%95%86%E5%9C%88%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%87%A8%E6%99%82%E7%AE%A1%E6%8E%A7": {
    "decision": "hidden",
