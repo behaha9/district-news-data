@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T20:50:32+08:00",
+ "fetched_at": "2027-01-01T23:56:51+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-31T23:30+08:00",
@@ -181,7 +181,7 @@
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.pchome.com.tw/public/taipei/20261218/index-79755308011228126016.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -206,27 +206,27 @@
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.pchome.com.tw/society/thehubnews/20261219/index-79764864148396306009.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://newstaiwan.net/2026/12/19/512850/": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://newstaiwan.net/2026/12/22/513648/": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://www.taiwannews.com.tw/zh/news/6492346": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.pchome.com.tw/society/thehubnews/20261222/index-79793475742665306009.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -250,12 +250,12 @@
    "date_hint_from": "原文時間"
   },
   "https://www.ftvnews.com.tw/news/detail/2026C24W0552": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://finance.ftvnews.com.tw/news/detail/2026C24W0552": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -270,51 +270,42 @@
    "error": "HTTP Error 403: Forbidden"
   },
   "https://sunmedia.tw/news/collaborative/5j1fwDoLlsQb3gFzs3nNbMttg8nKsKOgwkKqNKjQnNTYFCPDmTV3Q9Qg": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 404,
    "error": "HTTP Error 404: Not Found"
   },
   "https://news.pchome.com.tw/finance/nownews/20261226/index-79826100948282207003.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.ebc.net.tw/search/tags/竊盜/": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": "error",
    "error": "'ascii' codec can't encode characters in position 17-18: ordinal not in range(128)"
   },
   "https://news.twhg.com.tw/re_news_details.php?ojb=61489": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.housefun.com.tw/news/article/203965492555.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
-   "status": 202,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
   },
   "https://news.pchome.com.tw/living/m00363/20261228/index-79844498052969363009.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://zeekmagazine.com/archives/272096": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://city.gvm.com.tw/article/140284": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 202,
    "published_at": null,
    "site_name": null,
@@ -352,17 +343,17 @@
    "error": "HTTP Error 403: Forbidden"
   },
   "https://www.contentplatform.info/articles/642574/%E4%B8%AD%E5%A3%A2%E4%B8%AD%E5%B9%B3%E5%95%86%E5%9C%88%E5%BE%92%E6%AD%A5%E5%8D%80%E9%81%95%E8%A6%8F%E5%8F%96%E7%B7%A0%E8%BF%91200%E4%BB%B6%E3%80%80%E8%AD%A6%E6%9F%A5%E7%8D%B210%E4%BB%B6%E7%99%BD/": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 404,
    "error": "HTTP Error 404: Not Found"
   },
   "https://news.pchome.com.tw/expense/leho/20261229/index-79848783324019356013.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.pchome.com.tw/society/tcpttw/20261226/index-79829798067808334002.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -383,37 +374,19 @@
    "date_hint_from": "原文時間"
   },
   "https://news.housefun.com.tw/news/article/164860492607.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
-   "status": 202,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
   },
   "https://news.fclnews.com/64756": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.housefun.com.tw/news/article/144607492605.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
-   "status": 202,
-   "published_at": null,
-   "site_name": null,
-   "description": null,
-   "cities": {},
-   "districts": [],
-   "body_chars": 1,
-   "image": null,
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
   },
   "https://news.pchome.com.tw/realestate/myhousing/20261223/index-79799137147222259101.html": {
    "checked_at": "2026-12-30T23:21+08:00",
@@ -440,7 +413,7 @@
    "date_hint_from": "原文時間"
   },
   "https://www.yesmedia.com.tw/%E9%B9%BD%E6%B0%B4%E8%80%81%E8%A1%97%E8%97%8F%E5%A5%B3%E5%8A%9B%E6%95%85%E4%BA%8B%EF%BC%81%E5%8F%B0%E5%8D%97%E6%89%93%E9%80%A0%E3%80%8C%E5%BE%AE%E5%85%89%E5%A5%B3%E5%BE%91%E3%80%8D%E3%80%80%E8%B5%B0/": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -525,7 +498,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/realestate/myhousing/20261229/index-79850840189547259101.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -1753,7 +1726,7 @@
    "date_hint_from": null
   },
   "https://news.st-media.com.tw/news/65587": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": "error",
    "error": "<urlopen error timed out>"
   },
@@ -4182,7 +4155,7 @@
    "date_hint_from": "原文時間"
   },
   "https://mknews.com.tw/2026/12/1061548/": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 404,
    "error": "HTTP Error 404: Not Found"
   },
@@ -4964,7 +4937,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/expense/leho/20261231/index-79865608005169356013.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -5950,7 +5923,7 @@
    "date_hint_from": "網址"
   },
   "https://city.gvm.com.tw/article/140387": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 202,
    "published_at": null,
    "site_name": null,
@@ -6639,7 +6612,7 @@
    "date_hint_from": "原文時間"
   },
   "https://zeekmagazine.com/archives/272353": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -8375,7 +8348,7 @@
    "date_hint_from": "原文時間"
   },
   "https://www.gvm.com.tw/article/140409": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 202,
    "published_at": null,
    "site_name": null,
@@ -9589,7 +9562,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/travel/funnews/20261231/index-79870292007871359015.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -10043,7 +10016,7 @@
    "date_hint_from": "原文時間"
   },
   "https://edbkcg.kcg.gov.tw/News_Content.aspx?n=FA86438944BB37E5&sms=4773608F226124D4&s=DC1FC0BB5FE6924C": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": "error",
    "error": "<urlopen error timed out>"
   },
@@ -11609,7 +11582,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/expense/hoomedia/20261231/index-79869978373057344013.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -12317,7 +12290,7 @@
    "date_hint_from": "原文時間"
   },
   "https://www.ftvnews.com.tw/shortvideo/detail/fZSv2KNLxPM": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -12370,7 +12343,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/travel/inews/20270101/index-79876161335631351015.html": {
-   "checked_at": "2027-01-01T15:20+08:00",
+   "checked_at": "2027-01-01T23:56+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -14015,6 +13988,171 @@
    "image": "https://cdn2.ettoday.net/images/9083/e9083034.jpg",
    "image_checked": true,
    "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.msn.com/zh-tw/news/other/%E5%8D%B0%E5%BA%A6%E7%A5%88%E7%A6%8F%E9%BB%A8%E5%86%8D%E7%8F%BE%E4%B8%AD%E5%B1%B1%E5%95%86%E5%9C%88-%E7%B6%B2%E7%B4%85cheap%E6%8F%AD-%E6%83%B1%E7%BE%9E%E8%A8%8E%E9%8C%A2%E8%A9%90%E8%A1%93/ar-AA2kJX5M": {
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.setn.com/news/1965278": {
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 200,
+   "published_at": "2027-01-02T07:39+08:00",
+   "site_name": "三立新聞網",
+   "description": "來看到台中市區，近期的行人號誌燈相當不一樣，出現了「神仙級」的小綠人，在百貨商圈附近號誌燈上會出現財神爺，如果是捷運或轉運站點，則會看見媽祖出現，而東區一處交通繁忙的路口，因為車潮人流交織，燈面上更是出現了關公揮舞著大刀，提醒民眾要小心的有趣號誌。這項由新市府團隊在2027年發起的創意號誌，會一路持續到農曆新年。",
+   "cities": {
+    "台中市": 11
+   },
+   "districts": [],
+   "body_chars": 1515,
+   "image": "https://attach.setn.com/newsimages/2027/01/01/5846372-PH.jpg",
+   "image_checked": true,
+   "date_hint": "2027-01-02",
+   "date_hint_from": "原文時間"
+  },
+  "https://money.udn.com/money/story/5612/9971581": {
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 200,
+   "published_at": "2026-12-30T19:06+08:00",
+   "site_name": "經濟日報",
+   "description": "日本人氣連鎖超市樂比亞（LOPIA）今年7月透露，若展店計畫順利，最快明年2月進駐竹北，不少網友猜測落腳地點可能是位於喜來登商圈的「豐采520」。隨著預估的開幕時間接近，豐邑集團對此回應，目前品牌招商仍在規畫與洽談階段，待相關資訊確認後將對外公布。",
+   "cities": {
+    "新竹市": 5
+   },
+   "districts": [],
+   "body_chars": 1103,
+   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/30/35659946.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=960&sl=W&fw=1050&exp=3600",
+   "image_checked": true,
+   "date_hint": "2026-12-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.mirrormedia.mg/external/setn_1965278": {
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T23:39+08:00",
+   "site_name": "鏡週刊 Mirror Media",
+   "description": "來看到台中市區，近期的行人號誌燈相當不一樣，出現了「神仙級」的小綠人，在百貨商圈附近號誌燈上會出現財神爺，如果是捷運或轉運站點，則會看見媽祖出現，而東區一處交通繁忙的路口，因為車潮人流交織，燈面上更是出現了關公揮舞著大刀，提醒民眾要小心的有趣號誌。這項由新市府團隊在2027年發起的創意號誌，會一路持續到農曆新年。",
+   "cities": {
+    "台中市": 11,
+    "台南市": 1
+   },
+   "districts": [],
+   "body_chars": 1236,
+   "image": "https://attach.setn.com/newsimages/2027/01/01/5846372-PH.jpg",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.thehubnews.net/archives/700890": {
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T22:52+08:00",
+   "site_name": "新頭條-TheHubNews",
+   "description": "▲高雄在地發跡的「鴨寮街烤鴨點心坊」，2027年元旦於鳳山原址擴編啟用全新宴會廳。(圖/達克餐飲提供) 記者陳立驌/高雄報導 晚婚、少子化及企業聚餐預算調整，正逐漸改變台灣宴飲市場的消費型態，過去動輒二、三十桌的大型婚宴模式，已不再是唯一選...",
+   "cities": {
+    "高雄市": 6,
+    "台南市": 1
+   },
+   "districts": [],
+   "body_chars": 1387,
+   "image": "https://www.thehubnews.net/wp-content/uploads/2027/01/26908fecce6c4b6c06e1fff6308b90fd.jpg",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ftvnews.com.tw/news/detail/2027101S10M1": {
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://tw.news.yahoo.com/%E8%B2%A1%E7%A5%9E%E7%88%BA%E9%A7%90%E5%95%86%E5%9C%88-%E5%8F%B0%E4%B8%AD%E8%B7%AF%E5%8F%A3%E7%8F%BE-%E7%A5%9E%E4%BB%99-%E8%A1%8C%E4%BA%BA%E8%99%9F%E8%AA%8C-154400933.html": {
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T23:44+08:00",
+   "site_name": "Yahoo News",
+   "description": "來看到台中市區，近期的行人號誌燈相當不一樣，出現了「神仙級」的小綠人，在百貨商圈附近號誌燈上會出現財神爺，如果是捷運或轉運站點，則會看見媽祖出現，而東區一處交通繁忙的路口，因為車潮人流交織，燈面上更是出現了關公揮舞著大刀，提醒民眾要小心的有趣號誌。這項由新市府團隊在2027年發起的創意號誌，會一路持續到農曆新年。",
+   "cities": {
+    "台中市": 18,
+    "台北市": 2,
+    "台南市": 2,
+    "高雄市": 1,
+    "基隆市": 1
+   },
+   "districts": [],
+   "body_chars": 3490,
+   "image": "https://media.zenfs.com/zh-tw/setn.com.tw/097ef8b93642da2e2d09ad249dbcef48.jpg",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.sohu.com/a/1122856683_121106832": {
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T22:43+08:00",
+   "site_name": "搜狐网",
+   "description": "“新的一年，我们将继续打造差异化体验场景，持续引入首店首发，把潮流活动、艺术美陈、城市文化与消费促进相融，为顾客提供更好的消费体验，也希望能吸引更多都市圈市民、外地游客来宁消费，为新街口商圈活力中心区建设、南…",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1560,
+   "image": "https://q5.itc.cn/q_70/images03/20270101/dd8dc81f835e4f108e7e0e5893101cfd.jpeg",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/posts/list/article/Zaj6gge": {
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "LINE TODAY",
+   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 淡海輕軌二期有進展！改走河岸不進老街　淡水這些地區將受惠",
+   "cities": {},
+   "districts": [],
+   "body_chars": 122,
+   "image": "https://today-obs.line-scdn.net/0hmHLzZy_rMmdxAy81RkZNMElVPhZCZShuUzB7CVUKP1ZZL3BlRWNhBFcGbEtUZ3IxUWUoVQNQZF5fOiAyGg/w1200",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.ttv.com.tw/news/11601010003100W": {
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T22:37+08:00",
+   "site_name": "台視新聞網",
+   "description": "元旦連假的台北信義商圈不平靜！今（1）天晚上9點半左右，在百貨的連通道，有名戴白色帽子、穿著格紋褲的男子疑似隨機撞路人，還潑撒不明液體，好多民眾在逛街嚇壞了，趕緊報警。警方到場後，這名男子還不配合、不斷掙扎，動員了3名警力才將他壓地制伏，目前警察已經將他上銬帶回，犯案動機釐清中。.....",
+   "cities": {
+    "台北市": 5
+   },
+   "districts": [],
+   "body_chars": 324,
+   "image": "https://cdn.ttv.com.tw/manasystem/FileData/News/92bf7179-a916-4038-aeb9-8935b6d4ba95.jpg",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://finance.sina.cn/2026-12-30/detail-inkfxrsa0727961.d.html?vt=4": {
+   "checked_at": "2027-01-01T23:56+08:00",
+   "status": 200,
+   "published_at": "2026-12-30T22:01+08:00",
+   "site_name": "手机新浪网",
+   "description": "（来源：上观新闻）新年临近， 位于市中心的新天地 及淮海中路商圈节日氛围日渐浓厚， 沿街商铺客流攀升， 勾勒出一幅热闹的节庆消费场景。 漫步街区， 许多门面已妆点迎新元素。 市民游客往来穿梭， 不少行人手提购物袋， 在熟食门店及服饰店外有序排队， 选购年货商品",
+   "cities": {},
+   "districts": [
+    "中路商圈（桃園市）"
+   ],
+   "body_chars": 298,
+   "image": "https://n.sinaimg.cn/spider20261230/0/w640h960/20261230/46c0-4ecd7444d5a766956a7acb17e6004489.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-30",
    "date_hint_from": "原文時間"
   }
  }

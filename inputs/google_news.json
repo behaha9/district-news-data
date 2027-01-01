@@ -1,17 +1,60 @@
 {
- "fetched_at": "2027-01-01T20:50:24+08:00",
+ "fetched_at": "2027-01-01T23:56:44+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 127,
-  "kept": 42,
-  "resolved": 42,
-  "items": 42,
+  "raw": 124,
+  "kept": 45,
+  "resolved": 45,
+  "items": 44,
   "resolve_this_run": {
-   "online": 10
-  }
+   "online": 5
+  },
+  "dropped_old": [
+   "台北商圈空置率走低！劉佩真：遠東Garden City將考驗東區消費力（原文日期 2026-10-14）"
+  ]
  },
  "items": [
+  {
+   "title": "財神爺駐商圈！台中路口現「神仙」行人號誌",
+   "google_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNU21jTFE2WmR2YjBIUWliVXoxZjBqVXpOTHoycDRfYmtGYnNDMDVwd3B2dXhoVjlvbVphdzFhWmJkbEJfcGNqU3FzdWstcmVFaVNSUXMzRjhmenJTbU9yd1U5OWlSSDdhVU5HX0VUSlpYakRJVlg2ekVadDdlczI1RzJPcm5HUVd1ckd1bWVtTHNhdWE1dDFNckx0MFFYWXVWYlRVbi05YkxHZkp6YXpTZExEbjIzSHctZHV3R2Rpd21rN2tOUndDaE45bGhNS1lSQ0R3cjBUbkwxdm1YOVV6eWFvSmo3UGdBNEliLW9JdldUbTRpdmhfY240M3BlTlVqUGhYRkpfdjVvNHFHb1NXVWh2dDdtenZCYXFlRG9pY1lwczA?oc=5",
+   "source": "Yahoo新聞",
+   "source_site": "https://tw.news.yahoo.com",
+   "published_at": "2027-01-01T23:44+08:00",
+   "query": "商圈",
+   "url": "https://tw.news.yahoo.com/%E8%B2%A1%E7%A5%9E%E7%88%BA%E9%A7%90%E5%95%86%E5%9C%88-%E5%8F%B0%E4%B8%AD%E8%B7%AF%E5%8F%A3%E7%8F%BE-%E7%A5%9E%E4%BB%99-%E8%A1%8C%E4%BA%BA%E8%99%9F%E8%AA%8C-154400933.html",
+   "resolved": true
+  },
+  {
+   "title": "鳳山餐飲市場再添生力軍！ 鴨寮街元旦啟用鳳山宴會廳搶攻商圈商機",
+   "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wdS11U1d4RE9PcGlUYVdHejl2X1FpdTFJbHppTmhCNzFYWVZvRlVkZGtnUGwxVlc1TXRaMHd6S2FoVk5JaW9hU2lMQ0pNeENlOW9sUA?oc=5",
+   "source": "新頭條",
+   "source_site": "https://www.thehubnews.net",
+   "published_at": "2027-01-01T22:52+08:00",
+   "query": "商圈",
+   "url": "https://www.thehubnews.net/archives/700890",
+   "resolved": true
+  },
+  {
+   "title": "台北信義商圈連通道有男子潑灑不明液體！ 遭警壓制上銬帶回",
+   "google_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jQTJ6djU1VWxfVHpMZktIWjVHcC1VSTVZTWRVOFhiaV9QSkQ4RUVlQU5tb29vd3VLMzVucGxjMGcxUG9TLWM4MDBfS3BFOXhrRmNzaUU2NA?oc=5",
+   "source": "台視新聞網",
+   "source_site": "https://news.ttv.com.tw",
+   "published_at": "2027-01-01T22:37+08:00",
+   "query": "商圈",
+   "url": "https://news.ttv.com.tw/news/11601010003100W",
+   "resolved": true
+  },
+  {
+   "title": "印度祈福黨再現中山商圈！ 網紅Cheap揭「惱羞討錢詐術」",
+   "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFV3lRMmZiUWJWcEtRQ3QyOFV6SFdkcVlZSDNuREdRaGYxZ1RNbzZhOFVmR2FEaDduRnRMZENVcktzQXBKckdwOS1fZEh3ZjZEanl1czlwTzNSNjBIdGlMYQ?oc=5",
+   "source": "民視新聞網",
+   "source_site": "https://www.ftvnews.com.tw",
+   "published_at": "2027-01-01T22:14+08:00",
+   "query": "商圈",
+   "url": "https://www.ftvnews.com.tw/news/detail/2027101S10M1",
+   "resolved": true
+  },
   {
    "title": "微型婚宴、小桌尾牙需求升溫！鴨寮街元旦啟用鳳山宴會廳搶攻LaLaport商圈商機| 徐炳文 | 地方新聞",
    "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwS05BYWU3SGFKZDgydmxyTFliczl3R0Q2cHpSM1VEal8yR3RVT3M3TDNJYllJR3ppU2paNXo5SjMxOEJhSFUtMEpTNkZCQQ?oc=5",
@@ -183,16 +226,6 @@
    "resolved": true
   },
   {
-   "title": "討論牆 | 漫遊日本三重縣吃松阪牛 著木棉和服逛老街",
-   "google_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xYXo4SmlpQmZSQmhBMllPZWtweXgtaGRfMEs4V2pubGlDdmF6ZTBYNUR6cFRFNjlfajFLZjZSQmZKMlhXRmpHTGdNX29YeEJURjA2cXZCQ3ZYeFRMNzNYVXV5SQ?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2027-01-01T03:07+08:00",
-   "query": "老街",
-   "url": "https://today.line.me/tw/v3/posts/list/article/YmG68L",
-   "resolved": true
-  },
-  {
    "title": "阿里山太平雲梯元旦首推「光雕夜遊」限量300張夜遊券帶你吃遍老街",
    "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVSnU5dy1oRVNoRjlxVklwalJMVk5BeHA0ZzY5aVNIV2lXVXFoaTYtclFJcG05QzRBdTd4WU44bFlrYWpYMzZfVmZ4cjR5TTRJUmFLWEVUY29wd9IBT0FVX3lxTE5aeWxFemxMYkpVV3JDTDVRdGUwT3hCZHF0RFZVNmZtYk83MHlRUFB4aFN6NUliX3pCNmJhTmltcGRjcFVCRzJOU1lrVVZnWnM?oc=5",
    "source": "ETtoday旅遊雲",
@@ -210,6 +243,16 @@
    "published_at": "2026-12-31T22:19+08:00",
    "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
    "url": "https://today.line.me/tw/v3/article/LXo9vj0",
+   "resolved": true
+  },
+  {
+   "title": "討論牆 | 左鎮老街好行 新增電動腳踏車站",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HZjlFMC1DVDRXQXlrVTF2WmE4a0w0WjZBSE1sRDRMUWVTMVNtSjl2NVF1WTBHdmMxaDJQWjc0NmxiVGtYNFNMYW5BbnVfRkdWUjVST2lxTTFpc3ZXZzJxV202Tl8?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-31T21:53+08:00",
+   "query": "老街",
+   "url": "https://today.line.me/tw/v3/posts/list/article/Zaj6n2j",
    "resolved": true
   },
   {
@@ -283,16 +326,6 @@
    "resolved": true
   },
   {
-   "title": "阿里山太平山城夜遊新亮點 太平雲梯點燈串聯老街夜間觀光",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yXzNKQmZ1S3haQmloMVh4SGo1YUhQa0puVUlVX1dSa0RtOGhOMFpUYjl3UVJhVFN3SkNGY2ZlY0VVQzFESXNuNmFHLU5ucy1UZnc?oc=5",
-   "source": "蕃新聞",
-   "source_site": "https://n.yam.com",
-   "published_at": "2026-12-31T15:16+08:00",
-   "query": "老街",
-   "url": "https://n.yam.com/Article/20261231562606",
-   "resolved": true
-  },
-  {
    "title": "高雄別只會去愛河、旗山老街！內行都去1景點「交通方便風景美、小店多很好逛」：適合全家出遊| 黃慈語 | 風生活",
    "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVQlN2NHlnZVAzSjRSRHVuOUZSS1JQaXZ5bzN6N2NhckFzZlNHOXJuZlBhQWswZXRld2VZOVlHTHlXbjV5dXViakZEUFFoRVZB?oc=5",
    "source": "風傳媒",
@@ -303,7 +336,7 @@
    "resolved": true
   },
   {
-   "title": "阿里山太平山城夜遊新亮點太平雲梯點燈串聯老街夜間觀光- 消費新聞",
+   "title": "阿里山太平山城夜遊新亮點 太平雲梯點燈串聯老街夜間觀光",
    "google_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPejNQZEpacWRGWHRuWnZPaFRjS1doeEJfOWtZei05MzBVMjVNRTV4WlNYMjlRcm1iejdBdHVwSHZiYTFNWF9DMmxibUR0YXhRdC1vWEt0OXg3OUVqZnJxQUV0U2lFV2dkSmoyUkxhLUlIb0VJSVVOQ19nZlZTcDR4MFhNOTJtOE5vZFdUcA?oc=5",
    "source": "PChome Online 新聞",
    "source_site": "https://news.pchome.com.tw",
@@ -344,12 +377,12 @@
   },
   {
    "title": "臺東警察分局元旦連假加強交管 鎖定市區商圈與觀光熱點",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hZnFvd3RzQmItMGNhVVFjbHFmY3dsd2xxakcybmNlQmxoLVN4RTNEU2RScXJLV1VnOTNoeDRleEF2VDFUalJCOFZtYlUxMlcyMWc?oc=5",
-   "source": "蕃新聞",
-   "source_site": "https://n.yam.com",
+   "google_url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNMEI3ZXB1OGVLMmxIODl4UXRHT3ZSbnBaWU4zb2kyUDhTNXh1ZEg5azUyNnJZREdLNTYyMmZnM3NfSnNSRkFIbWtkY3d5dE5jVGxrS1V6bmR3b25tSW9RWjRZaXRYeE1zQ3pKTlJLVGpTbDlXQ1lFWFdtRjd6RnZWSmVOUzJHbU56ZEZtQXA4akZNNHdoUmpka0Fta3pjX0Y0dWpWZ2hCeVF6YkpzeF9TeG5LOUFKSFpYZVozczdTcllGMXFlRFBlTkpka21sVUVyNG1iZ2o3ZFJ4dUJYd1k1dExjQWVzUnhqQkNkYVk5bGxhM2JZbUxLR1JiOHJld3dNcWd2OEhRdXBCa0xEOUNiU1J2NFhmTjZkbU9xV0RnMklmZERiSU54Z1VtX1dzRVFFdG1acVNHVHlsSE8xMUpZRHBxX3duS1h0VDJXeElaMnBxcV8zZFduOEUzZzRxTDVKdzJLS2ZZaw?oc=5",
+   "source": "報新聞 Mega News",
+   "source_site": "https://www.contentplatform.info",
    "published_at": "2026-12-31T13:39+08:00",
    "query": "商圈",
-   "url": "https://n.yam.com/Article/20261231941801",
+   "url": "https://www.contentplatform.info/articles/647443/%E8%87%BA%E6%9D%B1%E8%AD%A6%E5%AF%9F%E5%88%86%E5%B1%80%E5%85%83%E6%97%A6%E9%80%A3%E5%81%87%E5%8A%A0%E5%BC%B7%E4%BA%A4%E7%AE%A1%E3%80%80%E9%8E%96%E5%AE%9A%E5%B8%82%E5%8D%80%E5%95%86%E5%9C%88%E8%88%87/",
    "resolved": true
   },
   {
@@ -393,6 +426,16 @@
    "resolved": true
   },
   {
+   "title": "討論牆 | 淡海輕軌二期有進展！改走河岸不進老街 淡水這些地區將受惠",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPN19kcnE2NlNMSTdVdTljNWttUDJRZXE0VVl1b2p4N2dQVm5XYmFsM0lBQ0RDZmxiVmFhZVItSU1RZy1UU2p3TG5QQUlpVWhxeXFMNjdKWnBBQnc1N0hreDM3d20?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2026-12-31T06:53+08:00",
+   "query": "老街",
+   "url": "https://today.line.me/tw/v3/posts/list/article/Zaj6gge",
+   "resolved": true
+  },
+  {
    "title": "淡海輕軌二期有進展！改走河岸不進老街 淡水這些地區將受惠",
    "google_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpRFRPT0ZjUmpILU1VSlJKcEFQS2s5OThnb21zMU40OUdCOTZkY216VFFaRzcxaDB2S3MtbTFtdmJ6bHdfSzQtcEVQT0lYMnJyZ1VkS3JwTmtpTEQ1WllnVDNuSzh3WWlURk9kQmRhVklGOFp1c24wNmFlUzlLdw?oc=5",
    "source": "住展雜誌",
@@ -410,26 +453,6 @@
    "published_at": "2026-12-31T02:42+08:00",
    "query": "商圈",
    "url": "https://news.pchome.com.tw/expense/leho/20261231/index-79865608005169356013.html",
-   "resolved": true
-  },
-  {
-   "title": "HTC VIVEE 麻吉快閃店 12/31 中山商圈開幕：隱藏款黑嚕嚕貓首賣、開幕日 1 元加購經典款 Suit",
-   "google_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sdXVjR0tiS1RKNWExNF9VM0J6d0xxQmlkOTV5M2cybnVvbzdIb2ZYTTBtTjB5Wm5tOWtkZ2lJWmI3OHRoZ1E?oc=5",
-   "source": "IWAISHIN 愛威信3C科技生活",
-   "source_site": "https://www.iwaishin.com",
-   "published_at": "2026-12-30T22:10+08:00",
-   "query": "商圈",
-   "url": "https://www.iwaishin.com/29885/",
-   "resolved": true
-  },
-  {
-   "title": "松江南京商圈再啟百億都更案 味全重蓋總部看好明年回穩",
-   "google_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MWDZRcDcwNEtTdjRjRlVwTXBNTkNSWUxTb1RFSFBqMDA0QVp4MUsyU0ZweHdUVlVFZlZzNHYySmMydXNZWlRHTTJnNi1tTmozLXZTUEF5NnhSX0RfN2lMNzBn?oc=5",
-   "source": "鏡新聞",
-   "source_site": "https://www.mnews.tw",
-   "published_at": "2026-12-30T21:00+08:00",
-   "query": "商圈",
-   "url": "https://www.mnews.tw/story/mm-20261230-181fin-141248",
    "resolved": true
   }
  ]
