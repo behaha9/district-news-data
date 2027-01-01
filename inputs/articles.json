@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T12:17:16+08:00",
+ "fetched_at": "2027-01-01T15:20:20+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-31T23:30+08:00",
@@ -112,7 +112,7 @@
    "error": "HTTP Error 404: Not Found"
   },
   "https://www.gvm.com.tw/article/135340": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 202,
    "published_at": null,
    "site_name": null,
@@ -181,12 +181,12 @@
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.pchome.com.tw/public/taipei/20261218/index-79755308011228126016.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://www.cw.com.tw/article/5145721": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -206,17 +206,17 @@
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.pchome.com.tw/society/thehubnews/20261219/index-79764864148396306009.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://newstaiwan.net/2026/12/19/512850/": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://newstaiwan.net/2026/12/22/513648/": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -226,12 +226,12 @@
    "error": "<urlopen error timed out>"
   },
   "https://www.taiwannews.com.tw/zh/news/6492346": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.pchome.com.tw/society/thehubnews/20261222/index-79793475742665306009.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -255,12 +255,12 @@
    "date_hint_from": "原文時間"
   },
   "https://www.ftvnews.com.tw/news/detail/2026C24W0552": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://finance.ftvnews.com.tw/news/detail/2026C24W0552": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -275,12 +275,12 @@
    "error": "HTTP Error 403: Forbidden"
   },
   "https://sunmedia.tw/news/collaborative/5j1fwDoLlsQb3gFzs3nNbMttg8nKsKOgwkKqNKjQnNTYFCPDmTV3Q9Qg": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 404,
    "error": "HTTP Error 404: Not Found"
   },
   "https://news.pchome.com.tw/finance/nownews/20261226/index-79826100948282207003.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -304,32 +304,41 @@
    "date_hint_from": "原文時間"
   },
   "https://news.ebc.net.tw/search/tags/竊盜/": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": "error",
    "error": "'ascii' codec can't encode characters in position 17-18: ordinal not in range(128)"
   },
   "https://news.twhg.com.tw/re_news_details.php?ojb=61489": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.housefun.com.tw/news/article/203965492555.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
-   "status": 403,
-   "error": "HTTP Error 403: Forbidden"
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 202,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
   },
   "https://news.pchome.com.tw/living/m00363/20261228/index-79844498052969363009.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://zeekmagazine.com/archives/272096": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://city.gvm.com.tw/article/140284": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 202,
    "published_at": null,
    "site_name": null,
@@ -343,9 +352,18 @@
    "date_hint_from": null
   },
   "https://www.rti.org.tw/news?uid=3&pid=1060074": {
-   "checked_at": "2027-01-01T07:17+08:00",
-   "status": 403,
-   "error": "HTTP Error 403: Forbidden"
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T16:08+08:00",
+   "site_name": "Rti 中央廣播電臺",
+   "description": "[Rti央廣新聞]  中國浙江杭州商圈今天(28日)發生一起轎車衝撞斑馬線行人的事故，多人倒地，目前傷亡情況不明。   浙...",
+   "cities": {},
+   "districts": [],
+   "body_chars": 286,
+   "image": "https://d1qd3zoyy91a2c.cloudfront.net/image/rti/images/listimg/2026/12/large/8cd8265f-0d9b-484c-be3f-a42a03684b79.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
   },
   "https://news.cts.com.tw/cts/society/202612/202612283116701.html": {
    "checked_at": "2026-12-30T14:54+08:00",
@@ -358,17 +376,17 @@
    "error": "HTTP Error 403: Forbidden"
   },
   "https://www.contentplatform.info/articles/642574/%E4%B8%AD%E5%A3%A2%E4%B8%AD%E5%B9%B3%E5%95%86%E5%9C%88%E5%BE%92%E6%AD%A5%E5%8D%80%E9%81%95%E8%A6%8F%E5%8F%96%E7%B7%A0%E8%BF%91200%E4%BB%B6%E3%80%80%E8%AD%A6%E6%9F%A5%E7%8D%B210%E4%BB%B6%E7%99%BD/": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 404,
    "error": "HTTP Error 404: Not Found"
   },
   "https://news.pchome.com.tw/expense/leho/20261229/index-79848783324019356013.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.pchome.com.tw/society/tcpttw/20261226/index-79829798067808334002.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -389,19 +407,37 @@
    "date_hint_from": "原文時間"
   },
   "https://news.housefun.com.tw/news/article/164860492607.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
-   "status": 403,
-   "error": "HTTP Error 403: Forbidden"
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 202,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
   },
   "https://news.fclnews.com/64756": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
   "https://news.housefun.com.tw/news/article/144607492605.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
-   "status": 403,
-   "error": "HTTP Error 403: Forbidden"
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 202,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
   },
   "https://news.pchome.com.tw/realestate/myhousing/20261223/index-79799137147222259101.html": {
    "checked_at": "2026-12-30T23:21+08:00",
@@ -3040,7 +3076,7 @@
    "date_hint_from": "原文時間"
   },
   "https://www.yesmedia.com.tw/%E9%B9%BD%E6%B0%B4%E8%80%81%E8%A1%97%E8%97%8F%E5%A5%B3%E5%8A%9B%E6%95%85%E4%BA%8B%EF%BC%81%E5%8F%B0%E5%8D%97%E6%89%93%E9%80%A0%E3%80%8C%E5%BE%AE%E5%85%89%E5%A5%B3%E5%BE%91%E3%80%8D%E3%80%80%E8%B5%B0/": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -3525,7 +3561,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/realestate/myhousing/20261229/index-79850840189547259101.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -4753,7 +4789,7 @@
    "date_hint_from": null
   },
   "https://news.st-media.com.tw/news/65587": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": "error",
    "error": "<urlopen error timed out>"
   },
@@ -5334,9 +5370,22 @@
    "date_hint_from": "原文時間"
   },
   "https://www.sogi.com.tw/articles/htc-vivee/6270440": {
-   "checked_at": "2027-01-01T07:17+08:00",
-   "status": 405,
-   "error": "HTTP Error 405: Not Allowed"
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "SOGI 手機王",
+   "description": "HTC 預告將於 12 月 31 日在台北中山商圈的誠品生活南西，打造期間限定的「VIVEE 麻吉快閃店」，活動為期至 2027 年 2 月 28 日。配合開幕，HTC 推出 AI 互動裝置 VIVEE 跨年限定優惠，凡於開幕當天在店內消費，不限金額即可享 1 元加購經典款 VIVEE Suit，限",
+   "cities": {
+    "台北市": 1
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 271,
+   "image": "https://d3c6c8kv4if4l0.cloudfront.net/www/ProductionArticleCoverImage/39004/headline/0HTC%E6%96%B0%E8%81%9E%E5%9C%96-HTC%E5%85%A8%E6%96%B0_%E9%9A%A8%E8%BA%ABAI%E5%A4%A5%E4%BC%B4_VIVEE__2.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
   },
   "https://www.bo6s.com.tw/search_detail.php?NewsID=120129&SourceTable=newsmain": {
    "checked_at": "2026-12-30T12:17+08:00",
@@ -7169,9 +7218,9 @@
    "date_hint_from": "原文時間"
   },
   "https://mknews.com.tw/2026/12/1061548/": {
-   "checked_at": "2027-01-01T07:17+08:00",
-   "status": "error",
-   "error": "<urlopen error timed out>"
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 404,
+   "error": "HTTP Error 404: Not Found"
   },
   "https://www.setn.com/news/1959207": {
    "checked_at": "2026-12-30T20:50+08:00",
@@ -7951,7 +8000,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/expense/leho/20261231/index-79865608005169356013.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -9626,7 +9675,7 @@
    "date_hint_from": "原文時間"
   },
   "https://zeekmagazine.com/archives/272353": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -12576,7 +12625,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/travel/funnews/20261231/index-79870292007871359015.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -13030,7 +13079,7 @@
    "date_hint_from": "原文時間"
   },
   "https://edbkcg.kcg.gov.tw/News_Content.aspx?n=FA86438944BB37E5&sms=4773608F226124D4&s=DC1FC0BB5FE6924C": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": "error",
    "error": "<urlopen error timed out>"
   },
@@ -14596,7 +14645,7 @@
    "date_hint_from": "原文時間"
   },
   "https://news.pchome.com.tw/expense/hoomedia/20261231/index-79869978373057344013.html": {
-   "checked_at": "2027-01-01T07:17+08:00",
+   "checked_at": "2027-01-01T15:20+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -15265,6 +15314,265 @@
    "image": "https://MKnews.com.tw/wp-content/uploads/2026/12/pinnews-newyear-dinner-table-20261230-1024x683-1.jpg",
    "image_checked": true,
    "date_hint": "2026-12-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.msn.com/zh-tw/news/other/%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E8%B7%A8%E5%B9%B4%E9%9B%99%E5%B8%82%E9%9B%86%E7%88%86%E7%AB%8A%E6%A1%88-%E6%94%A4%E5%95%86%E6%8E%A7%E8%A2%AB%E5%81%B73%E8%90%AC-newsebc/vi-AA2kHWjo": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.storm.mg/lifestyle/11195005": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T09:00+08:00",
+   "site_name": null,
+   "description": "台南擁有豐富的歷史古蹟、宗教文化與在地小吃，從適合尋訪府城老味道的國華街、夜晚熱鬧的海安路，到香火鼎盛的媽祖廟，各有不同特色，每逢假日總是吸引大批國內外旅客造訪。  根據交通部觀光署最新公布的觀光遊憩據點統計，2026年1月至10月台南市31個觀光遊憩據點中，國華友愛商圈以2719萬5965人次穩居冠軍，海安商圈以11",
+   "cities": {
+    "台南市": 21,
+    "新竹": 2,
+    "台北市": 1
+   },
+   "districts": [
+    "西門町商圈（台北市）",
+    "海安商圈（台南市）",
+    "國華友愛新商圈（台南市）"
+   ],
+   "body_chars": 2610,
+   "image": "https://images.storm.mg/i/w_1600,h_900,g_sm,s_jpg/gallery/1192878/20231122-045829_U29143_M909506_844b.jpg",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ftvnews.com.tw/shortvideo/detail/fZSv2KNLxPM": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://www.facebook.com/ETtoday/posts/%E7%8F%BE%E5%AF%A6%E7%89%88gta%E9%86%89%E7%94%B7%E8%B7%A8%E5%B9%B4%E5%A4%9C%E5%A4%A7%E9%AC%A7%E6%B5%B7%E5%AE%89%E5%95%86%E5%9C%88%E9%82%84%E6%8F%AA%E8%AD%A6%E8%A1%A3%E9%A0%98-%E6%85%98%E8%A2%AB%E4%B8%8A%E9%8A%AC%E7%95%AB%E9%9D%A2%E6%9B%9D%E7%9C%8B%E4%BA%86%E7%9C%9F%E8%88%92%E6%9C%8D-%E8%B1%AC%E9%A0%AD%E7%9A%AE/1695153405977071/": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "【現實版GTA！醉男跨年夜大鬧海安商圈還揪警衣領 慘被上銬畫面曝】\n看了真舒服～～～  （#豬頭皮）",
+   "cities": {},
+   "districts": [
+    "海安商圈（台南市）"
+   ],
+   "body_chars": 51,
+   "image": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.99422-6/936719372_1220679240636458_2248329762202064346_n.png?stp=dst-jpg_tt6&cstp=mx1200x1200&ctp=s600x600&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=5H2uvz6a8aQQ7kNvwEU0FM0&_nc_oc=AdoMZCo0EveDpFzTf5ONjs8FltxZDGXcF92HG2mVZG38XS4IsedxdgcI2xX2lVN2sgs&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=tTAIbgd3Emykz30oi5usHg&_nc_ss=7b30f&oh=00_AQYWubUVRK7Hc_IpQtrLapvzrDiKATzqeRoNUZ3ycQUUqQ&oe=6B3D1C98",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.chinatimes.com/realtimenews/20270101001678-260402": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T11:34+08:00",
+   "site_name": "中時新聞網",
+   "description": "台南市海安路元旦凌晨4點多，上演GTA真人版！30歲劉姓男子獨自飲酒跨年，疑似喝ㄎ一ㄤ，先誤認路旁轎車為預約計程車，上錯車還碰撞另一輛車，當場引發糾紛。警方獲報到場，劉男跳針狂喊「我沒做錯事、我從不為難警察",
+   "cities": {
+    "台南市": 5
+   },
+   "districts": [
+    "海安商圈（台南市）"
+   ],
+   "body_chars": 678,
+   "image": "https://images.chinatimes.com/newsphoto/2027-01-01/1600/20270101001680.jpg",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.singtao.ca/7726676/2026-12-31/news-%E6%96%B0%E5%9C%B0%E3%80%8C%E5%A4%A9%E7%92%B0%C2%B7%E5%BB%A3%E5%B7%9E%E5%8D%97%E3%80%8D%E9%96%8B%E5%B9%95": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T21:36+08:00",
+   "site_name": "Sing Tao Canada 星島加拿大",
+   "description": "新鴻基地產旗下廣州南站ICC核心商業項目——「天環．廣州南」今日（31日）正式啟幕。「天環·廣州南」坐落於廣州南站ICC基座，坐擁12條軌道交通及5條快速公路，無縫銜接高鐵、城際與地鐵；由南站出發，自駕沿海珠灣隧道15分鐘可達海珠區，搭乘廣州東環城際28分鐘接駁廣州白雲機場，乘坐高鐵最快47分鐘直達香港西九龍。",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1624,
+   "image": "https://media.singtao.ca/wp-content/uploads/master_sandbox/2026/12/11234thumb.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.pchome.com.tw/travel/inews/20270101/index-79876161335631351015.html": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://today.line.me/tw/v3/article/LXo9vj0": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T21:51+08:00",
+   "site_name": "LINE TODAY",
+   "description": "韓國服飾在台灣相當流行，不少業者都會飛到韓國東大門批貨，不過，由於交易多半需要支付現金，竟意外衍生地下金流網絡！警方查出，近3年來，台中一中...",
+   "cities": {
+    "台北市": 2,
+    "台中市": 2
+   },
+   "districts": [],
+   "body_chars": 909,
+   "image": "https://today-obs.line-scdn.net/0hhZwAwtBvN3VKOCokzS5IInJuOwR5Xi18aAtwFWsxbBI0FHJxdQpkFms7bVk3Wngmagt_G2s7PEEwWyImIw/w1200",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ltn.com.tw/news/society/breakingnews/5689744": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 403,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://today.line.me/tw/v3/article/NvML0q1": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T10:32+08:00",
+   "site_name": "LINE TODAY",
+   "description": "【記者 辛澎祥/採訪報導】 迎接116年元旦與新年假期，阿里山太平山城有了全新玩法。交通部觀光署阿里山國家風景區管理處攜手嘉義縣梅山鄉太平社...",
+   "cities": {
+    "嘉義縣": 6
+   },
+   "districts": [
+    "太平老街商圈（嘉義縣）"
+   ],
+   "body_chars": 880,
+   "image": "https://today-obs.line-scdn.net/0hTXRtk0nUC3dvDRYndjt0IFdbBwZcaxF-TWtAEU0EVEFCIR8lAzhYFEwEVVtKPRskTztMQUkNAUFAPx8nBA/w1200",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.msn.com/zh-tw/news/other/%E8%B7%A8%E5%B9%B4%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88%E9%AC%A5%E6%AF%86-%E7%96%91%E7%A9%BA%E8%BD%89%E6%B2%B9%E9%96%80%E5%9A%87%E5%88%B0%E4%BA%BA-%E9%9B%99%E6%96%B9%E4%B8%8A%E6%BC%94-%E9%81%8E%E8%82%A9%E6%91%94-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2kInk4": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.nexttv.com.tw/NextTV/News/Home/Society/2027-01-01/2572496.html": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T14:51+08:00",
+   "site_name": "壹電視",
+   "description": "跨年夜衝突頻傳！台中一中商圈因重機催油門引發互毆，雙方掛彩互提告。雲林古坑則因擋電動門引發誤會，演變成流血衝突。",
+   "cities": {
+    "台中市": 4,
+    "雲林縣": 2
+   },
+   "districts": [],
+   "body_chars": 253,
+   "image": "https://image.nexttv.com.tw/material/news/img/2027/01/320037c8cc9cf79755ee58b162fe95e6.jpg",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.mnews.tw/story/mm-20261230-181fin-141248": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": "2026-12-30T14:20+08:00",
+   "site_name": "鏡新聞",
+   "description": "食品大廠味全今（30）日舉行股東臨時會，通過參與味全大樓都更案，也就是位於台北市中山區，松江南京金融商圈的味全營運總部位置，一樓是和泰車旗下國都汽車南松江營業所，房地產業者先前估算，完工後全案開發價值約120億至170億元。",
+   "cities": {
+    "台北市": 4
+   },
+   "districts": [],
+   "body_chars": 955,
+   "image": "https://statics.mnews.tw/images/1603a604-f964-47e0-a502-f7b4fe232186-w1600.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-30",
+   "date_hint_from": "原文時間"
+  },
+  "https://feng.ifeng.com/c/8zKDGsoZxW2": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T08:53+08:00",
+   "site_name": "凤凰网",
+   "description": "扬州商圈“火”力全开迎新年",
+   "cities": {},
+   "districts": [],
+   "body_chars": 1144,
+   "image": "https://x0.ifengimg.com/res/2027/BF56E61549898E3C94E5FC2371ADE61EBD347302_size59_w720_h380.webp",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.sohu.com/a/1122486676_100116740": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T17:37+08:00",
+   "site_name": "搜狐网",
+   "description": "同期，项目还将联动天河路天環参与新地“湾区跨年连线”消费活动，活动以“一站一味，味游印记”为主题，依托新地旗下多个香港及广州旗舰商场的TOD区位，一站一款地道小食作为打卡信物，串联起港穗跨境寻味路线；旅客可通…",
+   "cities": {},
+   "districts": [],
+   "body_chars": 2846,
+   "image": "https://q1.itc.cn/q_70/images03/20261231/d05d4dd0311b4accabc8c71ff9264af9.jpeg",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.contentplatform.info/articles/647443/%E8%87%BA%E6%9D%B1%E8%AD%A6%E5%AF%9F%E5%88%86%E5%B1%80%E5%85%83%E6%97%A6%E9%80%A3%E5%81%87%E5%8A%A0%E5%BC%B7%E4%BA%A4%E7%AE%A1%E3%80%80%E9%8E%96%E5%AE%9A%E5%B8%82%E5%8D%80%E5%95%86%E5%9C%88%E8%88%87/": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T13:39+08:00",
+   "site_name": "報新聞 Mega News",
+   "description": "迎接116年元旦連續假期（1月1日至1月3日），預期將有不少民眾返鄉及前往臺東旅遊，臺東警察分局已規劃交通疏導勤務，針對市區熱門商圈、車站周邊及觀光景點等易壅塞路段加強交通整理與巡邏。其中市區重點包括中央市場周邊道路、新生路、中華路及萬家福臺東店周邊，以及楊記地瓜酥、林家臭豆腐、榕樹下米苔目、藍蜻…",
+   "cities": {
+    "台東縣": 11
+   },
+   "districts": [],
+   "body_chars": 656,
+   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/31131543/taitung_local_20261231_13113701.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://finance.sina.cn/2027-01-01/detail-inkhamnw0729852.d.html?vt=4": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T04:33+08:00",
+   "site_name": "手机新浪网",
+   "description": "（来源：天津日报）转自：天津日报 昨日跨年夜，津城商圈灯火不熄。全市30余家商场将闭店时间延至零点之后，音乐会、灯光秀、抽奖赠礼等活动轮番上演，掀起了岁末年初的消费热潮。 在天津南站商圈的杉杉奥特莱斯，持续数小时的音乐演出让商场充满动感旋律。寒冷的天气也没有挡",
+   "cities": {},
+   "districts": [],
+   "body_chars": 754,
+   "image": null,
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://twline365.com/2027/01/1320055/": {
+   "checked_at": "2027-01-01T15:20+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T08:42+08:00",
+   "site_name": "台灣線報",
+   "description": "赤嵌朋派商圈在2026全國卓越商圈獎獲選為優選商圈。 臺南商圈再度在全國舞台發光！經濟部商業發展署舉辦「202 […]",
+   "cities": {
+    "台南市": 14
+   },
+   "districts": [
+    "國華友愛新商圈（台南市）",
+    "鹽水商圈（台南市）",
+    "花蓮市 百年老街商圈（花蓮縣）"
+   ],
+   "body_chars": 1079,
+   "image": "https://i0.wp.com/twline365.com/wp-content/uploads/img_1798764149_7556.jpg",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
    "date_hint_from": "原文時間"
   }
  }
