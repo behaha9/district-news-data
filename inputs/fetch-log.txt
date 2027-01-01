@@ -1,8 +1,9 @@
-01:57:18 attempt=1 code=200 url=https://business-district-monitor.behaha.chatgpt.site/api/public/v1/candidates?window=2d bytes=151001
-首頁清單：91 件事件／139 篇
-7 天累積清單：139 篇（本次新增 1）
-重點商圈查詢：第 239–338 處（共 281 處），新增 3 則，失敗 13 處；目前保留 73 則
-Google 新聞：查詢 5／5，原始 135 則，標題相關 43 則，保留 43 則，已還原原文網址 43 則；本次還原 {'online': 5}；錯誤 []
+04:17:03 attempt=1 code=200 url=https://business-district-monitor.behaha.chatgpt.site/api/public/v1/candidates?window=2d bytes=83704
+首頁清單：92 件事件／141 篇
+7 天累積清單：141 篇（本次新增 2）
+重點商圈查詢：第 58–157 處（共 281 處），新增 6 則，失敗 0 處；目前保留 79 則
+Google 新聞：查詢 5／5，原始 131 則，標題相關 41 則，保留 41 則，已還原原文網址 40 則；本次還原 {'online': 5, 'error': 1, 'examples': ['error:429']}；錯誤 []
 關注議題：沒有進行中的議題
-原文預抓：新抓 13／13，成功 13；快取共 951 篇；縮圖 1051 張
-01:57:37 filter_candidates exit=0
+Google 新聞移除舊聞： 台北商圈空置率走低！劉佩真：遠東Garden City將考驗東區消費力（原文日期 2026-10-14）
+原文預抓：新抓 19／19，成功 18；快取共 955 篇；縮圖 1059 張
+04:17:21 filter_candidates exit=0

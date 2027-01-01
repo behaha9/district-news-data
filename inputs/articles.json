@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T09:57:31+08:00",
+ "fetched_at": "2027-01-01T12:17:16+08:00",
  "articles": {
   "https://news.pchome.com.tw/society/thehubnews/20261105/index-79384856854895306009.html": {
    "checked_at": "2026-12-31T23:30+08:00",
@@ -398,26 +398,6 @@
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
-  "https://sunmedia.tw/news/collaborative/1hodnDCBKe9F5tyeCRznFfAyXqVCR6hNq6pxkqDnali0wn063WfCQ4lH": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": "2026-12-29T10:56+08:00",
-   "site_name": "商傳媒",
-   "description": "防堵油脂造成污水管線阻塞　北市府聯合宣導餐飲業裝設油脂截留器",
-   "cities": {
-    "台北市": 2
-   },
-   "districts": [
-    "南機場商圈（台北市）",
-    "晴光商圈（台北市）",
-    "西門町商圈（台北市）"
-   ],
-   "body_chars": 991,
-   "image": "https://i-news.com.tw/wp-content/uploads/2026/12/4a95.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-29",
-   "date_hint_from": "原文時間"
-  },
   "https://news.housefun.com.tw/news/article/144607492605.html": {
    "checked_at": "2027-01-01T07:17+08:00",
    "status": 403,
@@ -427,215 +407,6 @@
    "checked_at": "2026-12-30T23:21+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
-  },
-  "https://fnc.ebc.net.tw/fncnews/stock/225449": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": "2026-12-29T10:06+08:00",
-   "site_name": "東森財經新聞",
-   "description": "從普羅大眾需求出發，致力把冰冷經濟數據，還原到你我「有感」的生活原貌。全天候提供觀眾國內外最新財經新聞資訊與節目。",
-   "cities": {
-    "台北市": 2
-   },
-   "districts": [
-    "中山商圈（台北市）"
-   ],
-   "body_chars": 1399,
-   "image": "https://fnc.ebc.net.tw/Images/yellow-left.png",
-   "image_checked": true,
-   "date_hint": "2026-12-29",
-   "date_hint_from": "原文時間"
-  },
-  "https://news.nextapple.com/tag/%E4%BC%81%E6%A5%AD%E8%81%9A%E9%A4%90/73607023296f160935e222c0d8054c6c": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": "2026-12-29T10:00+08:00",
-   "site_name": "壹蘋新聞網",
-   "description": "《壹蘋新聞網》收錄與企業聚餐相關的新聞、專題與深度內容。掌握企業聚餐的最新動態、人物故事、影音報導與網路熱門討論，一次看懂完整話題，立即掌握最新動態！",
-   "cities": {
-    "台北市": 11,
-    "新北市": 2,
-    "台南市": 1
-   },
-   "districts": [
-    "大直商圈（台北市）"
-   ],
-   "body_chars": 2306,
-   "image": "https://static.nextapple.tw/web/layout/img/index.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-29",
-   "date_hint_from": "原文時間"
-  },
-  "https://ec.ltn.com.tw/article/breakingnews/5686437": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": "2026-12-29T08:56+08:00",
-   "site_name": "自由時報電子報",
-   "description": "〔記者徐義平／台北報導〕北市市區辦公大樓高齡化且單價仍高，部分企業主乾脆到新興辦公大樓聚落掃貨，而多數新興辦公聚落，擁有不少新建辦公大樓、且完整大坪數，不論是包棟還是包層，選擇都比市區高齡辦公室",
-   "cities": {
-    "台北市": 6
-   },
-   "districts": [
-    "大直商圈（台北市）"
-   ],
-   "body_chars": 995,
-   "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/29/5686437_1.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-29",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.cna.com.tw/news/acn/202612280152.aspx": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T15:39+08:00",
-   "site_name": "中央社 CNA",
-   "description": "杭州商圈今天發生一起轎車衝撞斑馬線行人的事故，多人倒地，目前傷亡情況不明。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 507,
-   "image": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.chinatimes.com/realtimenews/20261229000021-260402": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": "2026-12-29T06:10+08:00",
-   "site_name": "中時新聞網",
-   "description": "大陸浙江省杭州市驚傳嚴重車禍！當地熱門商圈湖濱銀泰in77附近，昨天（28日）下午1時許發生一起汽車衝撞行人事故。一輛白色轎車行經延安路與學士路交會處，接近斑馬線時疑似未減速，直接撞上多名正在過馬路的行人，",
-   "cities": {},
-   "districts": [],
-   "body_chars": 761,
-   "image": "https://images.chinatimes.com/newsphoto/2026-12-28/1600/20261228003862.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-29",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.macaodaily.com/content/202612/29/c636567.html": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": null,
-   "description": "澳門日報—活化荔枝碗片區商圈",
-   "cities": {},
-   "districts": [],
-   "body_chars": 456,
-   "image": "https://www.macaodaily.com/resource/templateRes/pcbasic-new/images/btn-one.png",
-   "image_checked": true,
-   "date_hint": "2026-12-29",
-   "date_hint_from": "網址"
-  },
-  "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=acbcf78d-3f3c-4ab4-8c8e-0a71e49b937b": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": "2026-12-29T10:09+08:00",
-   "site_name": "MoneyDJ理財網",
-   "description": "宏達電(2498；HTC)宣布，將於今(2026)年12月31日推出「VIVEE 麻吉快閃店」，正式進駐台北中山商圈誠品生活南西，期間限定至2027年2月28日。公司指出，VIVEE是一款可掛在包包上的隨身AI夥伴，結合潮流穿...",
-   "cities": {
-    "台北市": 2
-   },
-   "districts": [
-    "中山商圈（台北市）"
-   ],
-   "body_chars": 915,
-   "image": "https://www.moneydj.com/infoSvc/thumbnail.aspx?id=acbcf78d-3f3c-4ab4-8c8e-0a71e49b937b",
-   "image_checked": true,
-   "date_hint": "2026-12-29",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E6%9D%AD%E5%B7%9E%E5%95%86%E5%9C%88%E8%BD%8E%E8%BB%8A%E8%A1%9D%E6%92%9E%E8%A1%8C%E4%BA%BA-%E5%A4%9A%E4%BA%BA%E5%80%92%E5%9C%B0%E9%80%81%E9%86%AB-080856145.html": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": "2026-12-28T16:08+08:00",
-   "site_name": "Yahoo News",
-   "description": "中國浙江杭州商圈今天(28日)發生一起轎車衝撞斑馬線行人的事故，多人倒地，目前傷亡情況不明。 浙報集團新媒體「潮新聞」報導，下午1時許，位於杭州湖濱商圈的延安路與學士路交會處，發生一起車禍，現場影片顯示多人倒地受傷。 據現場目擊者描述，當時行人正在過馬路，1輛白色轎車未減速，直接衝向正在過斑馬線的人群，導致多人倒地受傷",
-   "cities": {
-    "台北市": 10,
-    "新北市": 1
-   },
-   "districts": [],
-   "body_chars": 2734,
-   "image": "https://media.zenfs.com/zh-tw/rti.org.tw/286207263d74790af13715d1ff585f3f.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-28",
-   "date_hint_from": "原文時間"
-  },
-  "https://tw.news.yahoo.com/%E7%94%A8%E6%A9%84%E6%AC%96%E6%B2%B9%E7%82%B8%E9%B9%B9%E9%85%A5%E9%9B%9E%E6%AF%94%E8%BC%83%E5%81%A5%E5%BA%B7-%E9%86%AB%E6%9B%9D%E7%AD%94%E6%A1%88-%E9%80%993%E4%BB%B6%E4%BA%8B%E5%8D%83%E8%90%AC%E5%88%A5%E5%81%9A-013000731.html": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": "2026-12-29T09:30+08:00",
-   "site_name": "Yahoo News",
-   "description": "冷壓初榨橄欖油到底能不能拿來炸鹹酥雞？許多人認為，冷壓初榨橄欖油只適合涼拌，不適合高溫烹調。其實，冷壓初榨橄欖油也可以用於油炸，重點在於控制油溫、加熱時間，以及避免反覆使用炸油。 冷壓初榨橄欖油沒有想像中怕熱 高溫、長時間加熱才是油脂氧化關鍵 基因醫師張家銘指出，冷壓初榨橄欖油富含單元不飽和脂肪酸及橄欖多酚，本身具有不",
-   "cities": {
-    "台南市": 9,
-    "台中市": 6,
-    "台北市": 3
-   },
-   "districts": [],
-   "body_chars": 4000,
-   "image": "https://media.zenfs.com/en/evergreen.ttvc.com.tw/c9bea2d2854cb08e49921411dae3d4f9.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-29",
-   "date_hint_from": "原文時間"
-  },
-  "https://today.line.me/tw/v3/posts/list/article/0M2nX62": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "LINE TODAY",
-   "description": "0則貼文 | 快來參與LINE TODAY討論牆上的討論 | 青埔聖誕多點串聯　商圈與社區攜手打造城市聖誕盛會",
-   "cities": {},
-   "districts": [],
-   "body_chars": 118,
-   "image": "https://today-obs.line-scdn.net/0hle2FY5tJM0oPPy4fTHZMHTdpPzs8WSlDLV15KSo4bH8rE3NOMVpgKShobGZyXyRJL1F4fy02aSlwD3RPYw/w1200",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=882db0d8-e33f-49aa-9a0d-2c674f4efec6": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": "2026-12-27T12:18+08:00",
-   "site_name": "MoneyDJ理財網",
-   "description": "財經新聞讓您掌握國內外最新、最快的財經新聞，國際觀點橫掃財經新聞全貌、各種國際趨勢、金融商品趨勢、產業趨勢等財經新聞一應俱全。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 303,
-   "image": "https://www.moneydj.com/infoSvc/thumbnail.aspx?id=882db0d8-e33f-49aa-9a0d-2c674f4efec6",
-   "image_checked": true,
-   "date_hint": "2026-12-27",
-   "date_hint_from": "原文時間"
-  },
-  "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8853879": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": null,
-   "site_name": "臺南市政府全球資訊網",
-   "description": null,
-   "cities": {
-    "台南市": 6
-   },
-   "districts": [],
-   "body_chars": 1178,
-   "image": "https://w3fs.tainan.gov.tw/002/FS01/1/relpic/9748/8853879/a61bc587-fa71-4dff-98a5-41fe733edd39@710x470.png",
-   "image_checked": true,
-   "date_hint": null,
-   "date_hint_from": null
-  },
-  "https://news.pts.org.tw/article/842065": {
-   "checked_at": "2026-12-29T11:47+08:00",
-   "status": 200,
-   "published_at": "2026-12-29T08:47+08:00",
-   "site_name": "公視新聞 PNN",
-   "description": "德國西部城市的一棟公寓大樓，28日凌晨疑似爆炸後倒塌，已造成至少2人死亡、3人送醫、1人自行脫困，還有大約10人下落不明。當地出動約300名救援人員持續搜救，爆炸原因仍待調查。",
-   "cities": {},
-   "districts": [],
-   "body_chars": 548,
-   "image": "https://news-data.pts.org.tw/media/306278/conversions/cTeBa5z86hGCDNaXKsxo3P7lPo46EwgkDbaAyC7L-og_jpg.jpg",
-   "image_checked": true,
-   "date_hint": "2026-12-29",
-   "date_hint_from": "原文時間"
   },
   "https://vocus.cc/article/6b2e5371fd897800015e5f70": {
    "checked_at": "2026-12-29T15:28+08:00",
@@ -8313,7 +8084,7 @@
    "date_hint_from": "原文時間"
   },
   "https://www.myhousing.com.tw/l/l04/326301/": {
-   "checked_at": "2026-12-31T07:17+08:00",
+   "checked_at": "2027-01-01T12:17+08:00",
    "status": 403,
    "error": "HTTP Error 403: Forbidden"
   },
@@ -15176,6 +14947,325 @@
    "image_checked": true,
    "date_hint": "2017-12-27",
    "date_hint_from": "圖片路徑"
+  },
+  "https://sunmedia.tw/news/collaborative/1hodnDCBKe9F5tyeCRznFfAyXqVCR6hNq6pxkqDnali0wn063WfCQ4lH": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-29T10:56+08:00",
+   "site_name": "商傳媒",
+   "description": "防堵油脂造成污水管線阻塞　北市府聯合宣導餐飲業裝設油脂截留器",
+   "cities": {
+    "台北市": 2
+   },
+   "districts": [
+    "南機場商圈（台北市）",
+    "晴光商圈（台北市）",
+    "西門町商圈（台北市）"
+   ],
+   "body_chars": 991,
+   "image": "https://i-news.com.tw/wp-content/uploads/2026/12/4a95.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.chinatimes.com/realtimenews/20261229000021-260402": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-29T06:10+08:00",
+   "site_name": "中時新聞網",
+   "description": "大陸浙江省杭州市驚傳嚴重車禍！當地熱門商圈湖濱銀泰in77附近，昨天（28日）下午1時許發生一起汽車衝撞行人事故。一輛白色轎車行經延安路與學士路交會處，接近斑馬線時疑似未減速，直接撞上多名正在過馬路的行人，",
+   "cities": {},
+   "districts": [],
+   "body_chars": 761,
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-28/1600/20261228003862.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.msn.com/zh-tw/%E9%A3%9F%E7%89%A9%E8%88%87%E9%A3%B2%E6%96%99-/%E4%B8%80%E8%88%AC/%E8%A5%BF%E9%96%80%E5%95%86%E5%9C%88%E9%9B%9E%E6%8E%92-1%E7%89%87%E8%B3%A3120%E5%85%83-%E8%B2%B4%E5%88%B0%E7%AD%89%E5%90%8C1%E5%80%8B%E4%BE%BF%E7%95%B6%E5%83%B9-%E6%B0%91%E7%9C%BE%E5%AB%8C%E5%A4%AA%E8%B2%B4%E6%8B%92%E5%9C%A8%E5%8F%B0%E5%8C%97%E8%B2%B7-%E8%8A%B1%E8%93%AE%E9%82%84%E8%B3%A370%E5%85%83-%E8%96%AA%E9%85%B8%E5%85%A7%E5%B9%95/vi-AA2ksFWx": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {},
+   "districts": [],
+   "body_chars": 1,
+   "image": null,
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://fnc.ebc.net.tw/fncnews/stock/225449": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-29T10:06+08:00",
+   "site_name": "東森財經新聞",
+   "description": "從普羅大眾需求出發，致力把冰冷經濟數據，還原到你我「有感」的生活原貌。全天候提供觀眾國內外最新財經新聞資訊與節目。",
+   "cities": {
+    "台北市": 2
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 1399,
+   "image": "https://fnc.ebc.net.tw/Images/yellow-left.png",
+   "image_checked": true,
+   "date_hint": "2026-12-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://ec.ltn.com.tw/article/breakingnews/5686437": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-29T08:56+08:00",
+   "site_name": "自由時報電子報",
+   "description": "〔記者徐義平／台北報導〕北市市區辦公大樓高齡化且單價仍高，部分企業主乾脆到新興辦公大樓聚落掃貨，而多數新興辦公聚落，擁有不少新建辦公大樓、且完整大坪數，不論是包棟還是包層，選擇都比市區高齡辦公室",
+   "cities": {
+    "台北市": 6
+   },
+   "districts": [
+    "大直商圈（台北市）"
+   ],
+   "body_chars": 995,
+   "image": "https://img.ltn.com.tw/Upload/business/page/800/2026/12/29/5686437_1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=acbcf78d-3f3c-4ab4-8c8e-0a71e49b937b": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-29T10:09+08:00",
+   "site_name": "MoneyDJ理財網",
+   "description": "宏達電(2498；HTC)宣布，將於今(2026)年12月31日推出「VIVEE 麻吉快閃店」，正式進駐台北中山商圈誠品生活南西，期間限定至2027年2月28日。公司指出，VIVEE是一款可掛在包包上的隨身AI夥伴，結合潮流穿...",
+   "cities": {
+    "台北市": 2
+   },
+   "districts": [
+    "中山商圈（台北市）"
+   ],
+   "body_chars": 915,
+   "image": "https://www.moneydj.com/infoSvc/thumbnail.aspx?id=acbcf78d-3f3c-4ab4-8c8e-0a71e49b937b",
+   "image_checked": true,
+   "date_hint": "2026-12-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.ebc.net.tw/news/society/588573": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-31T21:04+08:00",
+   "site_name": "東森新聞",
+   "description": "新北1314跨河煙火今晚登場，淡水端吸引近10萬人、八里左岸約1.5萬人到場，金色水岸擠滿朝聖人潮，高空俯瞰畫面相當震撼。",
+   "cities": {
+    "新北市": 3
+   },
+   "districts": [
+    "淡水老街商圈（新北市）"
+   ],
+   "body_chars": 315,
+   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/31/1798750904_30290.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-31",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.twmarket.tw/2027-02-1902-21-%e5%8f%b0%e4%b8%ad%e5%b8%82-%e7%b9%bc%e5%85%89%e8%a1%97%e5%95%86%e5%9c%88-%e9%ac%a7%e5%85%83%e5%ae%b5%e5%b8%82%e9%9b%86/": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": null,
+   "cities": {
+    "台中市": 5
+   },
+   "districts": [
+    "在地商圈（南投縣）"
+   ],
+   "body_chars": 610,
+   "image": "https://www.twmarket.tw/wp-content/uploads/2023/09/LINE-PAY-100x500-1.jpg",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://www.macaodaily.com/content/202612/29/c636567.html": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": null,
+   "description": "澳門日報—活化荔枝碗片區商圈",
+   "cities": {},
+   "districts": [],
+   "body_chars": 456,
+   "image": "https://www.macaodaily.com/resource/templateRes/pcbasic-new/images/btn-one.png",
+   "image_checked": true,
+   "date_hint": "2026-12-29",
+   "date_hint_from": "網址"
+  },
+  "https://www.chinatimes.com/realtimenews/20261229003775-260410": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-29T17:07+08:00",
+   "site_name": "中時新聞網",
+   "description": "屋主讓利遇上央行政策放寬，台中西屯房市買氣大幅升溫。今年1至10月建物買賣移轉達5,598戶，年增57.6%，創近5年同期新高、居全市之冠，信義房屋觀察剛性買盤逾七成。信義房屋中一區執行協理陳進堂分析，成長有三大原",
+   "cities": {
+    "台中市": 4
+   },
+   "districts": [
+    "逢甲商圈（台中市）",
+    "中央公園商圈（高雄市）"
+   ],
+   "body_chars": 1202,
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-29/1600/20261229003779.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.ettoday.net/news/20270101/3298231.htm": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T11:17+08:00",
+   "site_name": "ETtoday新聞雲",
+   "description": "台南市海安商圈今（1日）凌晨4時許發生一起酒後糾紛，1名男子酒後將路旁自小客車誤認為自己預約的計程車，開啟車門時又不慎碰撞另一輛自小客車，雙方因為車門刮損引發糾紛。員警到場處理時，男子又因酒醉推擠員警、不聽勸阻，警方隨即依法將其上銬帶離，全案依社會秩序維護法第72條進行裁處，海安商圈現場充滿跨年完的人潮，整個過程全被民",
+   "cities": {
+    "台南市": 4,
+    "台北市": 1,
+    "彰化縣": 1
+   },
+   "districts": [
+    "海安商圈（台南市）"
+   ],
+   "body_chars": 959,
+   "image": "https://cdn2.ettoday.net/images/9082/e9082494.jpg",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://news.nextapple.com/local/20270101/203379ED7E4ECE81E80448DF4E88615D": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T11:10+08:00",
+   "site_name": "壹蘋新聞網",
+   "description": "台中市一中商圈跨年夜發生行車糾紛，1名陳姓男子疑因不滿另名陳姓騎士騎乘大型重機進入一中街，兩人爆發口角進而大打出手，吸大批逛街民眾圍觀。警方到場後，雙方都堅持提告，全案依傷害等罪函送法辦。",
+   "cities": {
+    "台北市": 11,
+    "桃園市": 8,
+    "台中市": 8,
+    "新竹縣": 8,
+    "嘉義": 5
+   },
+   "districts": [
+    "一中街商圈（台中市）"
+   ],
+   "body_chars": 3376,
+   "image": "https://static-cdn.nextapple.tw/prod/2027-01/203379ED7E4ECE81E80448DF4E88615D/bcc2eaad8fb1323744395eeb03d3e919_1280.jpeg",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.cna.com.tw/news/acn/202612280152.aspx": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T15:39+08:00",
+   "site_name": "中央社 CNA",
+   "description": "杭州商圈今天發生一起轎車衝撞斑馬線行人的事故，多人倒地，目前傷亡情況不明。",
+   "cities": {
+    "台北市": 1
+   },
+   "districts": [],
+   "body_chars": 523,
+   "image": "https://imgcdn.cna.com.tw/www/images/pic_fb.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://sunmedia.tw/news/collaborative/2xuYGIVnGFSDZepyhGJD4jpSKkWrspUb1darEDyg8fkQLimFbE2MqWIWB": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-28T16:03+08:00",
+   "site_name": "商傳媒",
+   "description": "淡水老味道搬進老街！文化阿給重新開店　油豆腐包冬粉搭魚丸湯延續經典",
+   "cities": {
+    "新北市": 2
+   },
+   "districts": [
+    "淡水老街商圈（新北市）"
+   ],
+   "body_chars": 1071,
+   "image": "https://chuyi-mmedia.s3.ap-southeast-1.amazonaws.com/uploads/elcitra/image/19989/article_1798434819216.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-28",
+   "date_hint_from": "原文時間"
+  },
+  "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8853879": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": null,
+   "site_name": "臺南市政府全球資訊網",
+   "description": null,
+   "cities": {
+    "台南市": 6
+   },
+   "districts": [],
+   "body_chars": 1178,
+   "image": "https://w3fs.tainan.gov.tw/002/FS01/1/relpic/9748/8853879/a61bc587-fa71-4dff-98a5-41fe733edd39@710x470.png",
+   "image_checked": true,
+   "date_hint": null,
+   "date_hint_from": null
+  },
+  "https://news.nextapple.com/tag/%E4%BC%81%E6%A5%AD%E8%81%9A%E9%A4%90/73607023296f160935e222c0d8054c6c": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-29T10:00+08:00",
+   "site_name": "壹蘋新聞網",
+   "description": "《壹蘋新聞網》收錄與企業聚餐相關的新聞、專題與深度內容。掌握企業聚餐的最新動態、人物故事、影音報導與網路熱門討論，一次看懂完整話題，立即掌握最新動態！",
+   "cities": {
+    "台北市": 15,
+    "台中市": 3,
+    "桃園市": 2,
+    "台南市": 1,
+    "澎湖縣": 1
+   },
+   "districts": [
+    "大直商圈（台北市）"
+   ],
+   "body_chars": 2274,
+   "image": "https://static.nextapple.tw/web/layout/img/index.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-29",
+   "date_hint_from": "原文時間"
+  },
+  "https://today.line.me/tw/v3/article/NvML0q1?referral=TOPIC-flowering": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2027-01-01T10:32+08:00",
+   "site_name": "LINE TODAY",
+   "description": "【記者 辛澎祥/採訪報導】 迎接116年元旦與新年假期，阿里山太平山城有了全新玩法。交通部觀光署阿里山國家風景區管理處攜手嘉義縣梅山鄉太平社...",
+   "cities": {
+    "嘉義縣": 6
+   },
+   "districts": [
+    "太平老街商圈（嘉義縣）"
+   ],
+   "body_chars": 880,
+   "image": "https://today-obs.line-scdn.net/0hTXRtk0nUC3dvDRYndjt0IFdbBwZcaxF-TWtAEU0EVEFCIR8lAzhYFEwEVVtKPRskTztMQUkNAUFAPx8nBA/w1200",
+   "image_checked": true,
+   "date_hint": "2027-01-01",
+   "date_hint_from": "原文時間"
+  },
+  "https://mknews.com.tw/2026/12/1131379/": {
+   "checked_at": "2027-01-01T12:17+08:00",
+   "status": 200,
+   "published_at": "2026-12-30T12:44+08:00",
+   "site_name": "天天上新聞",
+   "description": "本文原刊於品傳媒：王品大巨蛋商圈跨年優惠 莆田送麥片蝦 青花 … Read More",
+   "cities": {
+    "台北市": 2
+   },
+   "districts": [],
+   "body_chars": 808,
+   "image": "https://MKnews.com.tw/wp-content/uploads/2026/12/pinnews-newyear-dinner-table-20261230-1024x683-1.jpg",
+   "image_checked": true,
+   "date_hint": "2026-12-30",
+   "date_hint_from": "原文時間"
   }
  }
 }
