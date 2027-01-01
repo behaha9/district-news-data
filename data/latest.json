@@ -1,7 +1,93 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T07:18:46+08:00",
+ "generated_at": "2027-01-01T12:18:21+08:00",
  "items": [
+  {
+   "id": "20261230-taiping-skyladder-night",
+   "title": "嘉義太平雲梯元旦起推夜遊，延長開放並串聯太平老街夜間觀光",
+   "summary": "報導指太平雲梯自元旦起限定11天延長開放至晚上8點，並發放夜遊券引導遊客到太平老街消費。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2027-01-01T10:32:00+08:00",
+   "cities": [
+    "嘉義縣"
+   ],
+   "districts": [
+    {
+     "name": "太平老街商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "LINE TODAY",
+     "url": "https://today.line.me/tw/v3/article/NvML0q1?referral=TOPIC-flowering",
+     "published_at": "2027-01-01T10:32:00+08:00"
+    },
+    {
+     "outlet": "ETtoday旅遊雲",
+     "url": "https://travel.ettoday.net/article/3298024.htm",
+     "published_at": "2027-01-01T00:25:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261231562606",
+     "published_at": "2026-12-31T15:16:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E9%98%BF%E9%87%8C%E5%B1%B1%E5%A4%AA%E5%B9%B3%E5%B1%B1%E5%9F%8E%E5%A4%9C%E9%81%8A%E6%96%B0%E4%BA%AE%E9%BB%9E-%E5%A4%AA%E5%B9%B3%E9%9B%B2%E6%A2%AF%E9%BB%9E%E7%87%88%E4%B8%B2%E8%81%AF%E8%80%81%E8%A1%97%E5%A4%9C%E9%96%93%E8%A7%80%E5%85%89-064943394.html",
+     "published_at": "2026-12-31T14:49:00+08:00"
+    },
+    {
+     "outlet": "hoomedia",
+     "url": "https://hoomedia.com.tw/2026/12/31/189766/",
+     "published_at": "2026-12-31T14:49:00+08:00"
+    },
+    {
+     "outlet": "ETtoday旅遊雲",
+     "url": "https://travel.ettoday.net/article/3297767.htm",
+     "published_at": "2026-12-31T14:36:00+08:00"
+    },
+    {
+     "outlet": "ETtoday旅遊雲",
+     "url": "https://www.msn.com/zh-tw/news/other/%E9%98%BF%E9%87%8C%E5%B1%B1%E5%A4%AA%E5%B9%B3%E9%9B%B2%E6%A2%AF%E5%85%83%E6%97%A6%E9%A6%96%E6%8E%A8-%E5%85%89%E9%9B%95%E5%A4%9C%E9%81%8A-%E9%99%90%E9%87%8F300%E5%BC%B5%E5%A4%9C%E9%81%8A%E5%88%B8%E5%B8%B6%E4%BD%A0%E5%90%83%E9%81%8D%E8%80%81%E8%A1%97/ar-AA2kGH9A",
+     "published_at": "2026-12-31T00:00:00+08:00"
+    },
+    {
+     "outlet": "聯合新聞網",
+     "url": "https://udn.com/news/story/7326/9973080",
+     "published_at": "2026-12-30T00:00:00+08:00"
+    }
+   ],
+   "image": "https://today-obs.line-scdn.net/0hTXRtk0nUC3dvDRYndjt0IFdbBwZcaxF-TWtAEU0EVEFCIR8lAzhYFEwEVVtKPRskTztMQUkNAUFAPx8nBA/w1200"
+  },
+  {
+   "id": "20261231-tamsui-fireworks-crowd",
+   "title": "新北跨河煙火淡水端近10萬人到場，金色水岸擠滿人潮",
+   "summary": "新北跨河煙火31日晚間登場，報導指淡水端近10萬人、八里左岸約1.5萬人到場。",
+   "category": "活動與街區",
+   "alert": null,
+   "published_at": "2026-12-31T21:04:00+08:00",
+   "cities": [
+    "新北市"
+   ],
+   "districts": [
+    {
+     "name": "淡水老街商圈",
+     "priority": true
+    }
+   ],
+   "admin_note": "淡水老街商圈為115年補助名單，跨年煙火人潮可能帶動周邊商家買氣，可留意。",
+   "sources": [
+    {
+     "outlet": "東森新聞",
+     "url": "https://news.ebc.net.tw/news/society/588573",
+     "published_at": "2026-12-31T21:04:00+08:00"
+    }
+   ],
+   "image": "https://img.news.ebc.net.tw/EbcNews/news/2026/12/31/1798750904_30290.jpg"
+  },
   {
    "id": "20261231-fengjia-newyear-crowd",
    "title": "臺中跨年晚會前夕逢甲商圈人車湧現，店家生意忙碌",
@@ -57,56 +143,6 @@
     }
    ],
    "image": "https://d1j71ui15yt4f9.cloudfront.net/wp-content/uploads/2026/12/31201413/U91003a-20261231150031994-0-1024x768.jpg"
-  },
-  {
-   "id": "20261230-taiping-skyladder-night",
-   "title": "嘉義太平雲梯元旦起推夜遊，延長開放並串聯太平老街夜間觀光",
-   "summary": "報導指太平雲梯自元旦起限定11天延長開放至晚上8點，並發放夜遊券引導遊客到太平老街消費。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-31T15:16:00+08:00",
-   "cities": [
-    "嘉義縣"
-   ],
-   "districts": [
-    {
-     "name": "太平老街商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261231562606",
-     "published_at": "2026-12-31T15:16:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E9%98%BF%E9%87%8C%E5%B1%B1%E5%A4%AA%E5%B9%B3%E5%B1%B1%E5%9F%8E%E5%A4%9C%E9%81%8A%E6%96%B0%E4%BA%AE%E9%BB%9E-%E5%A4%AA%E5%B9%B3%E9%9B%B2%E6%A2%AF%E9%BB%9E%E7%87%88%E4%B8%B2%E8%81%AF%E8%80%81%E8%A1%97%E5%A4%9C%E9%96%93%E8%A7%80%E5%85%89-064943394.html",
-     "published_at": "2026-12-31T14:49:00+08:00"
-    },
-    {
-     "outlet": "hoomedia",
-     "url": "https://hoomedia.com.tw/2026/12/31/189766/",
-     "published_at": "2026-12-31T14:49:00+08:00"
-    },
-    {
-     "outlet": "ETtoday旅遊雲",
-     "url": "https://travel.ettoday.net/article/3297767.htm",
-     "published_at": "2026-12-31T14:36:00+08:00"
-    },
-    {
-     "outlet": "ETtoday旅遊雲",
-     "url": "https://www.msn.com/zh-tw/news/other/%E9%98%BF%E9%87%8C%E5%B1%B1%E5%A4%AA%E5%B9%B3%E9%9B%B2%E6%A2%AF%E5%85%83%E6%97%A6%E9%A6%96%E6%8E%A8-%E5%85%89%E9%9B%95%E5%A4%9C%E9%81%8A-%E9%99%90%E9%87%8F300%E5%BC%B5%E5%A4%9C%E9%81%8A%E5%88%B8%E5%B8%B6%E4%BD%A0%E5%90%83%E9%81%8D%E8%80%81%E8%A1%97/ar-AA2kGH9A",
-     "published_at": "2026-12-31T00:00:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7326/9973080",
-     "published_at": "2026-12-30T00:00:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261231/s-56508427-0-75caafacfe2f6501.webp"
   },
   {
    "id": "20261231-suo-pasta-open",
@@ -1677,7 +1713,7 @@
      "published_at": "2026-12-23T21:24:00+08:00"
     }
    ],
-   "image": "https://today-obs.line-scdn.net/0hN1r_v7upER5PJgxSjQBuSXdwHW98QAsXbUMOcWonGCtrClBJdkJCfW4nHTIxRgJBb0BfK2sgTSZkQQMfJg/w1200"
+   "image": "https://media.zenfs.com/ko/setn.com.tw/4535e9e832df13acc6bd3d314acdbbb2.jpg_up.jpg"
   },
   {
    "id": "20261223-moea-district-results",
@@ -1910,7 +1946,7 @@
     }
    ],
    "admin_note": "西門町商圈、中山商圈為115年補助名單，報導指人潮轉移，可留意商圈人流與活動成效。",
-   "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/22/35634466.png&M=1&s=Y&x=0&y=0&sw=1264&sh=843&exp=3600"
+   "image": "https://i01.ftnn.com.tw/a/26/356/26356152605083171791bf.png"
   },
   {
    "id": "20261223-tiaotong-twqr",
@@ -1985,7 +2021,7 @@
     }
    ],
    "admin_note": "海安、國華友愛新、鹽水商圈為115年補助名單，獲獎成果可作為商圈執行成效參考。",
-   "image": "https://ni.yam.com/20261222/tainan-8852887-1-d01b0fd4b421d284.webp"
+   "image": "https://d16ad5czovw3en.cloudfront.net/wp-content/uploads/2026/12/23131511/tainan-cover-261223051509628.jpeg"
   },
   {
    "id": "20261223-suo-pasta-zhongshan",
@@ -2876,173 +2912,6 @@
     }
    ],
    "image": "https://d3h0lptj307thd.cloudfront.net/tcpttw/imports/a57d1f49-1026-4b23-8675-b8348aa83659.jpg"
-  },
-  {
-   "id": "20261214-xinyi-sunflower",
-   "title": "信義商圈苗圃花徑換上金黃花海，400盆向日葵與黃金蒲桃同框台北101",
-   "summary": "報導指信義路5段南側至松德路間的公園苗圃花徑，近期有400盆多花性向日葵與黃金蒲桃盛開，可與台北101同框。",
-   "category": "活動與街區",
-   "published_at": "2026-12-18T12:13:00+08:00",
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    {
-     "name": "信義商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "住展雜誌",
-     "url": "https://www.myhousing.com.tw/l/l04/321146/",
-     "published_at": "2026-12-18T12:13:00+08:00"
-    },
-    {
-     "outlet": "台灣好新聞",
-     "url": "https://www.taiwanhot.net/news/1156997/%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E9%87%91%E9%BB%83%E8%8A%B1%E6%B5%B7%E7%A5%95%E5%A2%83%E7%8F%BE%E8%BA%AB+400%E7%9B%86%E5%A4%9A%E8%8A%B1%E6%80%A7%E5%90%91%E6%97%A5%E8%91%B5%E8%88%87%E9%BB%83%E9%87%91%E8%92%B2%E6%A1%83%E5%90%8C%E6%A1%86%E5%8F%B0%E5%8C%97101",
-     "published_at": "2026-12-14T12:30:00+08:00"
-    }
-   ],
-   "alert": null,
-   "image": "https://www.taiwanhot.net/cache/1323889/lgnw/medias-20261214-6b1f6e34b2124.jpeg"
-  },
-  {
-   "id": "20261203-shenkeng-duofu-banquet",
-   "title": "2026深坑多福宴12/18於深坑老街開桌，限量52桌",
-   "summary": "新北市深坑區公所舉行記者會公布菜色與伴手禮，多福宴12月18日晚間6時30分在深坑老街開桌，限量52桌。",
-   "category": "活動與街區",
-   "alert": null,
-   "cities": [
-    "新北市"
-   ],
-   "districts": [
-    {
-     "name": "深坑老街商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "深坑老街商圈為115年補助名單，活動辦理情形可能可作為執行佐證參考。",
-   "sources": [
-    {
-     "outlet": "新頭條",
-     "url": "https://www.thehubnews.net/archives/696859",
-     "published_at": "2026-12-18T11:43:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261218971967",
-     "published_at": "2026-12-18T11:43:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261218724658",
-     "published_at": "2026-12-18T00:00:00+08:00"
-    },
-    {
-     "outlet": "僑新聞",
-     "url": "https://ocacnews.net/articleRandom",
-     "published_at": "2026-12-05T06:29:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261203911680",
-     "published_at": "2026-12-03T17:24:00+08:00"
-    },
-    {
-     "outlet": "客新聞",
-     "url": "https://hakkanews.tw/2026/12/03/315923/",
-     "published_at": "2026-12-03T17:05:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7323/9917700",
-     "published_at": "2026-12-03T12:35:00+08:00"
-    },
-    {
-     "outlet": "中央社",
-     "url": "https://www.cna.com.tw/news/aloc/202612030113.aspx",
-     "published_at": "2026-12-03T12:22:00+08:00"
-    },
-    {
-     "outlet": "聯合新聞網",
-     "url": "https://udn.com/news/story/7270/9917618",
-     "published_at": "2026-12-03T12:05:00+08:00"
-    }
-   ],
-   "published_at": "2026-12-18T11:43:00+08:00",
-   "image": "https://www.thehubnews.net/wp-content/uploads/2026/12/GSliSpVjWRqTCbQ7fBiR.jpg"
-  },
-  {
-   "id": "20261217-yizhong-sidewalk-works",
-   "title": "中科大、一中商圈人行道改善工程進度達7成",
-   "summary": "台中市政府表示，中科大與一中商圈人行道改善工程進度已達7成，投入近8,000萬元打造友善步行網。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-12-18T10:58:00+08:00",
-   "cities": [
-    "台中市"
-   ],
-   "districts": [
-    {
-     "name": "一中街商圈",
-     "priority": true
-    }
-   ],
-   "admin_note": "一中街商圈為115年補助名單，周邊人行道施工中，可留意對活動動線與執行期程的可能影響。",
-   "sources": [
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261218602660",
-     "published_at": "2026-12-18T10:58:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261218673974",
-     "published_at": "2026-12-18T10:41:00+08:00"
-    },
-    {
-     "outlet": "商傳媒",
-     "url": "https://sunmedia.tw/news/collaborative/2xuYGIVnGFSDZepyhGJD4jpSKkWrspUb1darEDyg8fkQLimFbEYGBu9sD",
-     "published_at": "2026-12-18T03:54:00+08:00"
-    },
-    {
-     "outlet": "PChome Online新聞",
-     "url": "https://news.pchome.com.tw/living/m00363/20261218/index-79753724033781363009.html",
-     "published_at": "2026-12-18T03:52:00+08:00"
-    },
-    {
-     "outlet": "風傳媒",
-     "url": "https://www.storm.mg/article/11191967",
-     "published_at": "2026-12-17T16:57:00+08:00"
-    },
-    {
-     "outlet": "自由時報",
-     "url": "https://news.ltn.com.tw/news/life/breakingnews/5675900",
-     "published_at": "2026-12-17T16:34:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E4%B8%AD%E5%95%86%E5%9C%88%E4%BA%BA%E8%A1%8C%E9%81%93%E6%94%B9%E5%96%84%E9%80%B2%E5%BA%A6%E9%81%947%E6%88%90-%E4%B8%89%E6%B0%91%E8%B7%AF%E4%BA%94%E5%B2%94%E8%B7%AF%E5%8F%A3%E6%98%8E%E5%B9%B41%E6%9C%88%E5%8B%95%E5%B7%A5-073955305.html",
-     "published_at": "2026-12-17T15:39:00+08:00"
-    },
-    {
-     "outlet": "墨新聞",
-     "url": "https://more-news.tw/795528/",
-     "published_at": "2026-12-17T14:49:00+08:00"
-    },
-    {
-     "outlet": "LIFE 生活網",
-     "url": "https://life.tw/article/%E4%B8%AD%E7%A7%91%E5%A4%A7-%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88%E4%BA%BA%E8%A1%8C%E9%81%93%E6%94%B9%E5%96%84%E5%B7%A5%E7%A8%8B%E9%80%B2%E5%BA%A6%E9%81%947%E6%88%90-%E4%B8%AD%E5%B8%82%E6%96%A5%E8%B3%87%E8%BF%918000-3269581",
-     "published_at": "2026-12-17T14:49:00+08:00"
-    },
-    {
-     "outlet": "臺中市政府",
-     "url": "https://www.taichung.gov.tw/3433774/post",
-     "published_at": "2026-12-17T12:05:00+08:00"
-    }
-   ],
-   "image": "https://ni.yam.com/20261218/unname33d12-1024x576-efd411fa99c4844d.webp"
   }
  ],
  "discussions": []
