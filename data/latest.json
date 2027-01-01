@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T20:51:27+08:00",
+ "generated_at": "2027-01-02T07:18:27+08:00",
  "items": [
   {
    "id": "20270101-fengshan-banquet-lalaport",
@@ -86,6 +86,89 @@
     }
    ],
    "image": "https://today-obs.line-scdn.net/0hTXRtk0nUC3dvDRYndjt0IFdbBwZcaxF-TWtAEU0EVEFCIR8lAzhYFEwEVVtKPRskTztMQUkNAUFAPx8nBA/w1200"
+  },
+  {
+   "id": "20261224-tainan-excellent-district",
+   "title": "臺南4處商圈獲2026全國卓越商圈獎，海安、鹽水獲特色獎項",
+   "summary": "臺南市政府表示，海安觀光商圈獲友善環境獎、鹽水商圈獲魅力特色獎，赤嵌朋派與國華友愛新商圈獲選優選商圈。",
+   "category": "營運與政策",
+   "alert": null,
+   "published_at": "2027-01-01T08:42:00+08:00",
+   "cities": [
+    "台南市"
+   ],
+   "districts": [
+    {
+     "name": "海安商圈",
+     "priority": true
+    },
+    {
+     "name": "鹽水商圈",
+     "priority": true
+    },
+    {
+     "name": "國華友愛新商圈",
+     "priority": true
+    },
+    {
+     "name": "赤嵌朋派商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "台灣線報",
+     "url": "https://twline365.com/2027/01/1320055/",
+     "published_at": "2027-01-01T08:42:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20270101954279",
+     "published_at": "2027-01-01T08:00:00+08:00"
+    },
+    {
+     "outlet": "新頭條",
+     "url": "https://www.thehubnews.net/archives/700758",
+     "published_at": "2027-01-01T08:00:00+08:00"
+    },
+    {
+     "outlet": "Yahoo奇摩新聞",
+     "url": "https://tw.news.yahoo.com/4%E8%99%95%E7%89%B9%E8%89%B2%E5%95%86%E5%9C%88-%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E7%8D%8E-110742273.html",
+     "published_at": "2026-12-25T19:07:00+08:00"
+    },
+    {
+     "outlet": "中華新聞雲",
+     "url": "https://www.cdns.com.tw/articles/1511067",
+     "published_at": "2026-12-25T19:07:00+08:00"
+    },
+    {
+     "outlet": "Yahoo奇摩新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8D%97%E5%B8%82%E5%9B%9B%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E7%B6%93%E6%BF%9F%E9%83%A8%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E-%E5%B1%95%E7%8F%BE%E5%95%86%E5%9C%88%E8%B1%90%E5%AF%8C%E6%A8%A3%E8%B2%8C%E8%88%87%E5%9F%8E%E5%B8%82%E5%95%86%E6%A5%AD%E9%AD%85%E5%8A%9B-102015948.html",
+     "published_at": "2026-12-24T18:20:00+08:00"
+    },
+    {
+     "outlet": "報新聞",
+     "url": "https://www.contentplatform.info/articles/637510/%E6%B5%B7%E5%AE%89%E3%80%81%E9%B9%BD%E6%B0%B4%E7%AD%89%E5%8F%B0%E5%8D%974%E5%95%86%E5%9C%88%E3%80%80%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E%E8%82%AF%E5%AE%9A/",
+     "published_at": "2026-12-24T16:53:00+08:00"
+    },
+    {
+     "outlet": "台灣好新聞",
+     "url": "https://www.taiwanhot.net/news/1158081/%E5%BE%9E%E5%BA%9C%E5%9F%8E%E8%A1%97%E5%8D%80%E5%88%B0%E7%99%BE%E5%B9%B4%E5%8F%A4%E9%8E%AE+%E8%87%BA%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E",
+     "published_at": "2026-12-24T11:40:00+08:00"
+    },
+    {
+     "outlet": "蕃新聞",
+     "url": "https://n.yam.com/Article/20261224786906",
+     "published_at": "2026-12-24T11:18:00+08:00"
+    },
+    {
+     "outlet": "Yahoo新聞",
+     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E9%96%83%E8%80%80%E5%85%A8%E5%9C%8B%E7%8D%B2%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E%E8%82%AF%E5%AE%9A-022411881.html",
+     "published_at": "2026-12-24T10:24:00+08:00"
+    }
+   ],
+   "admin_note": "海安、鹽水、國華友愛新商圈為115年補助名單，獲全國卓越商圈獎，可作為成果亮點參考。",
+   "image": "https://i0.wp.com/twline365.com/wp-content/uploads/img_1798764149_7556.jpg"
   },
   {
    "id": "20261231-tamsui-fireworks-crowd",
@@ -1202,89 +1285,6 @@
    "image": "https://img.vocus.cc/Tw_zvwEoVETcXF6Vf3CCGH85kiq1Cu5mzXL8SgXagS0/w:1200/el:1/f:jpg/plain/https://images.vocus.cc/abfa9d58-b5cf-4190-84d5-a43d211b2e4b.jpg"
   },
   {
-   "id": "20261224-tainan-excellent-district",
-   "title": "臺南4處商圈獲2026全國卓越商圈獎，海安、鹽水獲特色獎項",
-   "summary": "臺南市政府表示，海安觀光商圈獲友善環境獎、鹽水商圈獲魅力特色獎，赤嵌朋派與國華友愛新商圈獲選優選商圈。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-12-25T19:07:00+08:00",
-   "cities": [
-    "台南市"
-   ],
-   "districts": [
-    {
-     "name": "海安商圈",
-     "priority": true
-    },
-    {
-     "name": "鹽水商圈",
-     "priority": true
-    },
-    {
-     "name": "國華友愛新商圈",
-     "priority": true
-    },
-    {
-     "name": "赤嵌朋派商圈",
-     "priority": false
-    }
-   ],
-   "sources": [
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/4%E8%99%95%E7%89%B9%E8%89%B2%E5%95%86%E5%9C%88-%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E7%8D%8E-110742273.html",
-     "published_at": "2026-12-25T19:07:00+08:00"
-    },
-    {
-     "outlet": "中華新聞雲",
-     "url": "https://www.cdns.com.tw/articles/1511067",
-     "published_at": "2026-12-25T19:07:00+08:00"
-    },
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8D%97%E5%B8%82%E5%9B%9B%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E7%B6%93%E6%BF%9F%E9%83%A8%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E-%E5%B1%95%E7%8F%BE%E5%95%86%E5%9C%88%E8%B1%90%E5%AF%8C%E6%A8%A3%E8%B2%8C%E8%88%87%E5%9F%8E%E5%B8%82%E5%95%86%E6%A5%AD%E9%AD%85%E5%8A%9B-102015948.html",
-     "published_at": "2026-12-24T18:20:00+08:00"
-    },
-    {
-     "outlet": "報新聞",
-     "url": "https://www.contentplatform.info/articles/637510/%E6%B5%B7%E5%AE%89%E3%80%81%E9%B9%BD%E6%B0%B4%E7%AD%89%E5%8F%B0%E5%8D%974%E5%95%86%E5%9C%88%E3%80%80%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E%E8%82%AF%E5%AE%9A/",
-     "published_at": "2026-12-24T16:53:00+08:00"
-    },
-    {
-     "outlet": "台灣好新聞",
-     "url": "https://www.taiwanhot.net/news/1158081/%E5%BE%9E%E5%BA%9C%E5%9F%8E%E8%A1%97%E5%8D%80%E5%88%B0%E7%99%BE%E5%B9%B4%E5%8F%A4%E9%8E%AE+%E8%87%BA%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E",
-     "published_at": "2026-12-24T11:40:00+08:00"
-    },
-    {
-     "outlet": "蕃新聞",
-     "url": "https://n.yam.com/Article/20261224786906",
-     "published_at": "2026-12-24T11:18:00+08:00"
-    },
-    {
-     "outlet": "Yahoo新聞",
-     "url": "https://tw.news.yahoo.com/%E5%8F%B0%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E9%96%83%E8%80%80%E5%85%A8%E5%9C%8B%E7%8D%B2%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E%E8%82%AF%E5%AE%9A-022411881.html",
-     "published_at": "2026-12-24T10:24:00+08:00"
-    },
-    {
-     "outlet": "臺南市政府",
-     "url": "https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8853310",
-     "published_at": "2026-12-24T10:22:00+08:00"
-    },
-    {
-     "outlet": "台灣好新聞",
-     "url": "https://www.taiwanhot.net/news/focus/1158081/%E5%BE%9E%E5%BA%9C%E5%9F%8E%E8%A1%97%E5%8D%80%E5%88%B0%E7%99%BE%E5%B9%B4%E5%8F%A4%E9%8E%AE+%E8%87%BA%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E/161/%E5%9C%B0%E6%96%B9",
-     "published_at": "2026-12-24T00:00:00+08:00"
-    },
-    {
-     "outlet": "台灣好新聞",
-     "url": "https://www.taiwanhot.net/news/focus/1158081/%E5%BE%9E%E5%BA%9C%E5%9F%8E%E8%A1%97%E5%8D%80%E5%88%B0%E7%99%BE%E5%B9%B4%E5%8F%A4%E9%8E%AE+%E8%87%BA%E5%8D%974%E8%99%95%E5%95%86%E5%9C%88%E6%A6%AE%E7%8D%B2%E5%85%A8%E5%9C%8B%E5%8D%93%E8%B6%8A%E5%95%86%E5%9C%88%E7%8D%8E/134/%E5%8F%B0%E5%8D%97",
-     "published_at": "2026-12-24T00:00:00+08:00"
-    }
-   ],
-   "admin_note": "海安、鹽水、國華友愛新商圈為115年補助名單，獲全國卓越商圈獎，可作為成果亮點參考。",
-   "image": "https://media.zenfs.com/ko/cdns.com.tw/334d0cefc3435d8f3e1938a1f5790ac6.jpg_up.jpg"
-  },
-  {
    "id": "20261225-zhongli-holiday-traffic",
    "title": "行憲紀念日連假中壢購物商圈車流湧現，警方加派人力並調控號誌",
    "summary": "連假且天候不佳，中壢大型購物商圈周邊道路出現回堵，中壢警分局從中午起加派警力並調控號誌疏導。",
@@ -1581,7 +1581,7 @@
      "published_at": "2026-12-23T09:02:00+08:00"
     }
    ],
-   "image": "https://ww2.money-link.com.tw/images/news/4/2.jpg",
+   "image": "https://images.chinatimes.com/newsphoto/2026-12-24/1600/BD0300_P_06_02.jpg",
    "admin_note": "中山商圈為115年補助名單，新店進駐可作為商圈消費動能參考。"
   },
   {
@@ -1632,7 +1632,7 @@
      "published_at": "2026-12-24T00:00:00+08:00"
     }
    ],
-   "image": "https://uploads.posu.tw/18/1894/s2026122408151680.webp"
+   "image": "https://pronews.tw/wp-content/uploads/2026/12/1798071256_0-1.jpg"
   },
   {
    "id": "20261223-fengjia-xmas-event",
@@ -1703,7 +1703,7 @@
      "published_at": "2026-12-23T00:00:00+08:00"
     }
    ],
-   "image": "https://greatnews.com.tw/P_L/202612/869556b2c1a1fbfceb.jpg"
+   "image": "https://taichung-estate.com.tw/images/11498/cover_IMG_2228_1798020363.jpg"
   },
   {
    "id": "20261223-kaohsiung-seafood-district",
