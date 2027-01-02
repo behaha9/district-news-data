@@ -1,17 +1,60 @@
 {
- "fetched_at": "2027-01-02T07:17:17+08:00",
+ "fetched_at": "2027-01-02T10:03:11+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 120,
-  "kept": 45,
-  "resolved": 45,
-  "items": 45,
+  "raw": 132,
+  "kept": 48,
+  "resolved": 48,
+  "items": 47,
   "resolve_this_run": {
-   "online": 5
-  }
+   "online": 6
+  },
+  "dropped_old": [
+   "中壢站前商圈轉型！「中壢嗨！南洋奶茶生活節」9/12熱鬧登場（原文日期 2026-09-10）"
+  ]
  },
  "items": [
+  {
+   "title": "信義商圈元旦驚現「撞人族」！男連環撞路人還潑水波及6人",
+   "google_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40dEdaVGk5eUc5OTYzNGlGRmk4NE9INE9qREFxSWtFRFF6VVRWN3BOYWZrWTZ5c0Y4MHBseVlTRWQ0X2Yzd0VneVRlS2FxQQ?oc=5",
+   "source": "TVBS新聞",
+   "source_site": "http://news.tvbs.com.tw",
+   "published_at": "2027-01-02T09:46+08:00",
+   "query": "商圈",
+   "url": "http://news.tvbs.com.tw/local/4074118",
+   "resolved": true
+  },
+  {
+   "title": "投書／桃園購物節41億元之後，商圈留下了什麼？",
+   "google_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NNDVvV0RZMktzUXBZOUQ1UWZyaEJQeFE0OHlHc1dXeGViMFZUeGp4cXlQUVh2OGZ5MHFaampnUWxHYWVvTkNaV29pMkI?oc=5",
+   "source": "桃園電子報",
+   "source_site": "https://tyenews.com",
+   "published_at": "2027-01-02T09:00+08:00",
+   "query": "商圈",
+   "url": "https://tyenews.com/2027/01/1447098/",
+   "resolved": true
+  },
+  {
+   "title": "專業樂團走進商圈 昌平新年親子音樂會讓優質文化“就在身邊”",
+   "google_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2S1N3QW5NSF9NWUVNemFtRWVOendnTnFLNkZOcFZHam5jR1BBSE5pdDVUWURkQXRzMUNSSHRKdElaTDQ4WS1uWmxxM3pMQlU5UW5LNktWaG1oR3dJa3JJTHpXTWV1azR6M1d3TmxaYw?oc=5",
+   "source": "人民网北京",
+   "source_site": "http://bj.people.com.cn",
+   "published_at": "2027-01-02T08:55+08:00",
+   "query": "商圈",
+   "url": "http://bj.people.com.cn/BIG5/n2/2027/0102/c14540-41796891.html",
+   "resolved": true
+  },
+  {
+   "title": "【新新聞】松江路大變身》南港有東區門戶計畫、松江路只能自救？蔣萬安的老商圈復興藍圖在哪裡？ | 張瀞文 | VIP",
+   "google_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LbWo2QllWUjFfcm1fUFp5c2NlcGdQR05ONEdWaVdpUWtJV0Qtem1sYU9uNHhBQU4tS0ZfVTdyMkZQRDUzazUyVkFGMGw?oc=5",
+   "source": "風傳媒",
+   "source_site": "https://www.storm.mg",
+   "published_at": "2027-01-02T08:40+08:00",
+   "query": "商圈",
+   "url": "https://www.storm.mg/article/5589629",
+   "resolved": true
+  },
   {
    "title": "桃園京站百貨的地理位置，對商圈發展有何影響？",
    "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkMyaXN3c3UxRm1CYjh5eTNnV0hmU2VMd1JpODFMc0pzNzFzMm1jRVlEWFozRHNRU0NEZmNncS1Za3RQSThQVGxfS3Y1bVRFNVljNnI0MUZnUmhNcUo4QzVqbUtJMjRnNkN1c0tmckp1dHN4akVHMDFWTVlUZEhIWEFWODdwQjM0d0Vaa1RoZ0h3YzYzbnlOVEQ2M09xVE9BWGdZUFI2RzQ?oc=5",
@@ -44,12 +87,12 @@
   },
   {
    "title": "財神爺駐商圈！台中路口現「神仙」行人號誌",
-   "google_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNU21jTFE2WmR2YjBIUWliVXoxZjBqVXpOTHoycDRfYmtGYnNDMDVwd3B2dXhoVjlvbVphdzFhWmJkbEJfcGNqU3FzdWstcmVFaVNSUXMzRjhmenJTbU9yd1U5OWlSSDdhVU5HX0VUSlpYakRJVlg2ekVadDdlczI1RzJPcm5HUVd1ckd1bWVtTHNhdWE1dDFNckx0MFFYWXVWYlRVbi05YkxHZkp6YXpTZExEbjIzSHctZHV3R2Rpd21rN2tOUndDaE45bGhNS1lSQ0R3cjBUbkwxdm1YOVV6eWFvSmo3UGdBNEliLW9JdldUbTRpdmhfY240M3BlTlVqUGhYRkpfdjVvNHFHb1NXVWh2dDdtenZCYXFlRG9pY1lwczA?oc=5",
-   "source": "Yahoo新聞",
-   "source_site": "https://tw.news.yahoo.com",
-   "published_at": "2027-01-01T23:44+08:00",
+   "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OT19JY09vcTRwd1hfTkNtMy1vTUNuN3hjRC1Mb291a3BUbm9nUmFoLXFIcmFLTE5STVoyaHJ0cDMyYzFCakRzbdIBTEFVX3lxTE1BanE5YzBTX2s5ZUh4eUJDYzFwSGRqN3FyV2FJMzR5WEZ2SkhEN1BTeUJCSm0yZkdqbk9QSC1Zb19jcXMteEFlLTYyT0U?oc=5",
+   "source": "三立新聞",
+   "source_site": "https://www.setn.com",
+   "published_at": "2027-01-01T23:39+08:00",
    "query": "商圈",
-   "url": "https://tw.news.yahoo.com/%E8%B2%A1%E7%A5%9E%E7%88%BA%E9%A7%90%E5%95%86%E5%9C%88-%E5%8F%B0%E4%B8%AD%E8%B7%AF%E5%8F%A3%E7%8F%BE-%E7%A5%9E%E4%BB%99-%E8%A1%8C%E4%BA%BA%E8%99%9F%E8%AA%8C-154400933.html",
+   "url": "https://www.setn.com/news/1965278",
    "resolved": true
   },
   {
@@ -440,26 +483,6 @@
    "published_at": "2026-12-31T12:13+08:00",
    "query": "商圈",
    "url": "https://www.chilling.tw/article/90550",
-   "resolved": true
-  },
-  {
-   "title": "HTC VIVEE麻吉快閃店台北中山商圈登場！ 3款限量毛毛新衣明起接力開賣",
-   "google_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjQ0xqNFllUWR6ci1FNmd0Y2lSenlVWndqVEo0LXA0ZWl2bDhUekJWOTVpTE51UGtpeVM4RGxTc3pGNzRJNU16QUNzeEZLOWVrTUlFcHVCOTVaVHEtZVpTakNB?oc=5",
-   "source": "udnSTYLE",
-   "source_site": "https://style.udn.com",
-   "published_at": "2026-12-31T09:39+08:00",
-   "query": "商圈",
-   "url": "https://style.udn.com/style/gallery/9971586/35659963",
-   "resolved": true
-  },
-  {
-   "title": "漫步老街尋訪女性故事！台南「Her鹽水・微光女徑」串聯地方故事與女力記憶",
-   "google_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9za3FDa05YNVhRSVliSy1jMVd4aWxLLU1FM2ZqZnBKOW83RFFjM1Z1SlBCUjQyTGFiWDlKT1ZoYlZveGRTdjVTcWZwb0R5WVlpNVAzTnJUMms?oc=5",
-   "source": "《旅奇傳媒》TR Omnimedia",
-   "source_site": "https://www.tromnimedia.com",
-   "published_at": "2026-12-31T09:07+08:00",
-   "query": "老街",
-   "url": "https://www.tromnimedia.com/Article/Info/8283",
    "resolved": true
   }
  ]
