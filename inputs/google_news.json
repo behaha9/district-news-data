@@ -1,30 +1,31 @@
 {
- "fetched_at": "2027-01-02T20:50:00+08:00",
+ "fetched_at": "2027-01-02T22:41:08+08:00",
  "stats": {
-  "queries": 5,
-  "query_errors": [],
-  "raw": 149,
-  "kept": 51,
-  "resolved": 50,
-  "items": 48,
+  "queries": 4,
+  "query_errors": [
+   "商圈: 429"
+  ],
+  "raw": 99,
+  "kept": 16,
+  "resolved": 15,
+  "items": 16,
   "resolve_this_run": {
-   "online": 9
-  },
-  "dropped_old": [
-   "「一粒」合體喔熊將現身2026觀光圈市集日　集18觀光商圈特色消費抽機票（原文日期 2026-10-01）",
-   "台北商圈空置率走低！劉佩真：遠東Garden City將考驗東區消費力（原文日期 2026-10-14）",
-   "中壢站前商圈轉型！「中壢嗨！南洋奶茶生活節」9/12熱鬧登場（原文日期 2026-09-10）"
-  ]
+   "online": 3,
+   "error": 1,
+   "examples": [
+    "error:429"
+   ]
+  }
  },
  "items": [
   {
-   "title": "「印度祈福黨」再現台北中山商圈 民眾被騙5千元 | 華視新聞",
-   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWWFVucGM5NEdGNVJxckp2S0tjeldLM3NCcjRkNVVkMUN3eW9pRUJTR0xoZjRYU1JJellKQlNVUDV5SC1TUEprWS1ZbHZNUDlheUhqYS1R?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2027-01-02T19:42+08:00",
-   "query": "商圈",
-   "url": "https://today.line.me/tw/v3/article/WBOwONE",
+   "title": "影/信義商圈男子惡意撞路人潑水 警壓制管束強制送醫",
+   "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVE10V2tpZngtQU1nSDhUYkpBaEJZTk9GTnVGM0toa0xZdDFpOW95OWRqY1dHdFJET0NsQnZyRHNiRTRVU2tZNnRyM0pKbW8xdWF3RE02c1hqZnZaQTZXajVRVlI2a2pFNjZuYi1IS3RhRDFuQnVCYWVITkFQdy1tVV9JNjAxVWFiT1Jr?oc=5",
+   "source": "PChome Online 新聞",
+   "source_site": "https://news.pchome.com.tw",
+   "published_at": "2027-01-02T20:51+08:00",
+   "query": "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業",
+   "url": "https://news.pchome.com.tw/society/ctinews/20270102/index-79889426099482309002.html",
    "resolved": true
   },
   {
@@ -33,29 +34,19 @@
    "source": "華視新聞網",
    "source_site": "https://news.cts.com.tw",
    "published_at": "2027-01-02T19:25+08:00",
-   "query": "商圈",
+   "query": "商圈 延期 OR 取消 OR 停辦 OR 改期 OR 順延",
    "url": "https://news.cts.com.tw/cts/society/202701/202701023118542.html",
    "resolved": true
   },
   {
-   "title": "信義商圈元旦驚見「撞人族」 男撞路人還潑水波及6人",
-   "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80WERHNm9hd0JkX2UtYk1QSHZOSDBDanBWNTI3bWNUVmtSZXgxZF9yM3lmSTM4NTRzYS1OUk1BVTAyQ0FVbkN4SU9XcDZYdWZyOWlNaG8yVXZQZGZPT0tZcw?oc=5",
-   "source": "民視新聞網",
-   "source_site": "https://www.ftvnews.com.tw",
-   "published_at": "2027-01-02T17:39+08:00",
-   "query": "商圈",
-   "url": "https://www.ftvnews.com.tw/news/detail/2027102S01M1",
-   "resolved": true
-  },
-  {
-   "title": "影音／信義商圈爆衝突！顧客控「撞人族」肉身撞人又潑水 警強壓帶回",
-   "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5QXJuMVdjQndBNjdvSnVKXzJ0YmdtdTU5SldjbDBVTUllTVAwYjRNSzM0RzJiRkhpYUo2aTN6QmFveVhTU0tqNXBkN1RNREU?oc=5",
-   "source": "TVBS新聞",
-   "source_site": "https://news.tvbs.com.tw",
-   "published_at": "2027-01-02T17:12+08:00",
-   "query": "商圈",
-   "url": "https://news.tvbs.com.tw/local/4074199",
-   "resolved": true
+   "title": "討論牆| 阿里山夜遊推陳出新阿里山管理處以雲霧點燈夜留山城為號召元旦起賞夕陽看光雕並登梯串遊太平老街",
+   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tdjZJNlhaUVZvVTdzMHNmQ0gtTHgtQUtlNFdrajh4N3dwam82VzA5ZDVqUFhxNlZfUFUwMVYzWjN2bFZjSkh0SExpdnJ5VjFtekp3Q2I0OGEwSi1zWWNnNlJtZFk?oc=5",
+   "source": "LINE TODAY",
+   "source_site": "https://today.line.me",
+   "published_at": "2027-01-02T19:02+08:00",
+   "query": "老街",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tdjZJNlhaUVZvVTdzMHNmQ0gtTHgtQUtlNFdrajh4N3dwam82VzA5ZDVqUFhxNlZfUFUwMVYzWjN2bFZjSkh0SExpdnJ5VjFtekp3Q2I0OGEwSi1zWWNnNlJtZFk?oc=5",
+   "resolved": false
   },
   {
    "title": "男怨信義商圈空橋「人多擋路」 連撞6人還潑水 | EBC 東森新聞",
@@ -68,73 +59,13 @@
    "resolved": true
   },
   {
-   "title": "男怨信義商圈空橋「人多擋路」 連撞6人還潑水",
-   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKdWxkVzVLVzMyaWxla095RjRBU2ZlQ0FyUFQtX0ZqUlZjdDRHcTJHdWxFVVpiR1NLMlREWmxuLUJyYlMzVXNsMFZzOTlkY2xickpEUHlB?oc=5",
-   "source": "東森新聞",
-   "source_site": "https://news.ebc.net.tw",
-   "published_at": "2027-01-02T16:47+08:00",
-   "query": "商圈",
-   "url": "https://news.ebc.net.tw/news/society/588778",
-   "resolved": true
-  },
-  {
-   "title": "台北也有「撞人族」！男逛信義商圈突狂撞路人還潑水　6人遭波及 | 社會 | CTWANT",
-   "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4cF93TzFhQlRYLVptd3NvWHlhR3lvSFhvbmJlUkVGWDVZeGRHMnNNeGFNa3lmN1ljaHh5TlVRNkFMMExSTXpVOHFHNE1fUm_SAVRBVV95cUxNcEJyaHVDdDlXT2FHUTZ5Y2xLa214UmtaZ1NTa3VTZEY0bDJmY0x1M0o1LTVUUEw0a3gwWDcyZjN1eVFQN1BUOGxrM2hSMW9Uc3A2UTE?oc=5",
-   "source": "CTWANT",
-   "source_site": "https://www.ctwant.com",
-   "published_at": "2027-01-02T14:50+08:00",
-   "query": "商圈",
-   "url": "https://www.ctwant.com/article/514003/",
-   "resolved": true
-  },
-  {
-   "title": "北市信義商圈「撞人族」出沒 被害人理論遭潑水、警到場逮人",
-   "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoQ0xHT0stcm5hRE5WUmw1WUlPZmxmTGJMRkV3TkNNcHQ0Q3NlT0NaYlkydGpaU2pkQWlCTVVXaXJTNjdsOHROeWtVSUhmRlpxS2NSN05mNkpkdkN1a0ozV1NkZDA0eVV1SGNqWlFGakxObE01c1BydmdnWVFVRVk?oc=5",
-   "source": "壹電視",
-   "source_site": "https://www.nexttv.com.tw",
-   "published_at": "2027-01-02T13:13+08:00",
-   "query": "商圈",
-   "url": "https://www.nexttv.com.tw/NextTV/News/Home/Society/2027-01-02/2573182.html",
-   "resolved": true
-  },
-  {
-   "title": "信義商圈元旦驚見\"撞人族\" 男撞路人還潑水波及6人－民視新聞- 民視新聞網",
-   "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FcEZmMUdDYWlXeTEwNEdvaTBYTUNOX19zQzVwRUgxbEh5QVZPUEU2c0tGb3dodW5BSDdHc0M5eF9YTjhWeThJVEc2Z0lpVThZdzlMZnpGSmJ3T2ZfbkdxeTBwQmJ6XzQ?oc=5",
-   "source": "民視新聞網",
-   "source_site": "https://www.ftvnews.com.tw",
-   "published_at": "2027-01-02T12:10+08:00",
-   "query": "商圈",
-   "url": "https://www.ftvnews.com.tw/shortvideo/detail/I5LyNQgS8t8",
-   "resolved": true
-  },
-  {
    "title": "定遠：老街煥彩出新 點亮煙火商圈",
    "google_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41Z0h0OEh0RXdzZmZWck5VTTJzUjhiVzlmLUNpWDQ0Tnh1MXJ1NVRwWWVPT3ZiOHp0c2xIa1VKNmJaY2dHU2lXR2Z1dTJlNjRvajlNUGdvRFg1Mm5KbW9RN3NHeWM1VU9JZmY5VFN2SnI?oc=5",
    "source": "人民网－安徽频道",
    "source_site": "http://ah.people.com.cn",
    "published_at": "2027-01-02T11:42+08:00",
-   "query": "商圈",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41Z0h0OEh0RXdzZmZWck5VTTJzUjhiVzlmLUNpWDQ0Tnh1MXJ1NVRwWWVPT3ZiOHp0c2xIa1VKNmJaY2dHU2lXR2Z1dTJlNjRvajlNUGdvRFg1Mm5KbW9RN3NHeWM1VU9JZmY5VFN2SnI?oc=5",
-   "resolved": false
-  },
-  {
-   "title": "警協助強制送醫！信義商圈連撞6人還潑水　怪男暴走原因曝光",
-   "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KRGJ4eUdkOEk4OUdIcW9BdXY1WVhuSnRraTNZNlEwS1RBSUNCTHZ5T0xFUUowdEZVNXotVTdsakxFRk54dDFxdNIBTEFVX3lxTFB0alYxeTVaeGpDS2EyUnk2MlprSXBaeE5yREtHMWxKYjF0LU11M3JhYklrbXhMQlhyQnp4cWdiM1ZtMjljVUhsQURHVks?oc=5",
-   "source": "三立新聞",
-   "source_site": "https://www.setn.com",
-   "published_at": "2027-01-02T11:00+08:00",
-   "query": "商圈",
-   "url": "https://www.setn.com/news/1965453",
-   "resolved": true
-  },
-  {
-   "title": "信義商圈驚現「撞人族」？ 男香堤大道天橋連撞6人還潑水",
-   "google_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sVlAzRWxnM0xTZkszemtpenNlOWpybVhMc0htTDJreklobDRGTENzUVI0V2Fjd3IwUzRTQWhMNkJxdFZpa0pMMFRLMjhxdERueTVubjhfTmpRaGZPcG14S3VmMFBiT1lG0gFuQVVfeXFMTUN3d2ZaMk1rMkxHQXB4NUl6czN2VnM5OTZuZWNsUHBtdjZuZEFwSnpXZnEwTUhkem45Mm5pcGpPQkNGZU9uOGpxYlRjbkJkTVNDNTJyMzBaZ294LXVNNUtuYzRmcHd1dzB0bzl1V3c?oc=5",
-   "source": "自由時報",
-   "source_site": "https://news.ltn.com.tw",
-   "published_at": "2027-01-02T10:57+08:00",
-   "query": "商圈",
-   "url": "https://news.ltn.com.tw/news/society/breakingnews/5690141",
+   "query": "老街",
+   "url": "http://ah.people.com.cn/BIG5/n2/2027/0102/c374164-41797021.html",
    "resolved": true
   },
   {
@@ -148,76 +79,6 @@
    "resolved": true
   },
   {
-   "title": "信義商圈元旦驚現「撞人族」！男連環撞路人還潑水波及6人",
-   "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KU0lWMWEtbWNPa3hSQ21VN0JicEc1X1loYmUwS3cxczdYSVZ6WE5zY0VsOVpyOFZpWXdvbGlyLUNMckY5QlFzVjRFR1oyZFE?oc=5",
-   "source": "TVBS新聞",
-   "source_site": "https://news.tvbs.com.tw",
-   "published_at": "2027-01-02T09:46+08:00",
-   "query": "商圈",
-   "url": "https://news.tvbs.com.tw/local/4074118",
-   "resolved": true
-  },
-  {
-   "title": "投書／桃園購物節41億元之後，商圈留下了什麼？",
-   "google_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NNDVvV0RZMktzUXBZOUQ1UWZyaEJQeFE0OHlHc1dXeGViMFZUeGp4cXlQUVh2OGZ5MHFaampnUWxHYWVvTkNaV29pMkI?oc=5",
-   "source": "桃園電子報",
-   "source_site": "https://tyenews.com",
-   "published_at": "2027-01-02T09:00+08:00",
-   "query": "商圈",
-   "url": "https://tyenews.com/2027/01/1447098/",
-   "resolved": true
-  },
-  {
-   "title": "專業樂團走進商圈 昌平新年親子音樂會讓優質文化“就在身邊”",
-   "google_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2S1N3QW5NSF9NWUVNemFtRWVOendnTnFLNkZOcFZHam5jR1BBSE5pdDVUWURkQXRzMUNSSHRKdElaTDQ4WS1uWmxxM3pMQlU5UW5LNktWaG1oR3dJa3JJTHpXTWV1azR6M1d3TmxaYw?oc=5",
-   "source": "人民网北京",
-   "source_site": "http://bj.people.com.cn",
-   "published_at": "2027-01-02T08:55+08:00",
-   "query": "商圈",
-   "url": "http://bj.people.com.cn/BIG5/n2/2027/0102/c14540-41796891.html",
-   "resolved": true
-  },
-  {
-   "title": "【新新聞】松江路大變身》南港有東區門戶計畫、松江路只能自救？蔣萬安的老商圈復興藍圖在哪裡？ | 張瀞文 | VIP",
-   "google_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5LbWo2QllWUjFfcm1fUFp5c2NlcGdQR05ONEdWaVdpUWtJV0Qtem1sYU9uNHhBQU4tS0ZfVTdyMkZQRDUzazUyVkFGMGw?oc=5",
-   "source": "風傳媒",
-   "source_site": "https://www.storm.mg",
-   "published_at": "2027-01-02T08:40+08:00",
-   "query": "商圈",
-   "url": "https://www.storm.mg/article/5589629",
-   "resolved": true
-  },
-  {
-   "title": "桃園京站百貨的地理位置，對商圈發展有何影響？",
-   "google_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkMyaXN3c3UxRm1CYjh5eTNnV0hmU2VMd1JpODFMc0pzNzFzMm1jRVlEWFozRHNRU0NEZmNncS1Za3RQSThQVGxfS3Y1bVRFNVljNnI0MUZnUmhNcUo4QzVqbUtJMjRnNkN1c0tmckp1dHN4akVHMDFWTVlUZEhIWEFWODdwQjM0d0Vaa1RoZ0h3YzYzbnlOVEQ2M09xVE9BWGdZUFI2RzQ?oc=5",
-   "source": "Bella.tw儂儂",
-   "source_site": "https://www.bella.tw",
-   "published_at": "2027-01-02T07:07+08:00",
-   "query": "商圈",
-   "url": "https://www.bella.tw/articles/aigc/answer/%E6%A1%83%E5%9C%92%E4%BA%AC%E7%AB%99%E7%99%BE%E8%B2%A8-61313092",
-   "resolved": true
-  },
-  {
-   "title": "討論牆 | 印度祈福黨再現中山商圈！ 網紅Cheap揭「惱羞討錢詐術」",
-   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYa3owajdIMmQwWGNjRHhJYVo3TzIwVW5uaHhLcHZHak8xMUhESjhiZnhqRDZpOU9kY0UxeVJLR1BWLVJQbnNmYlkxdW83Z0NlVHhSMGVFMVV0cVFob3hNb2RSa00?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2027-01-02T01:03+08:00",
-   "query": "商圈",
-   "url": "https://today.line.me/tw/v3/posts/list/article/1Dz7pW9",
-   "resolved": true
-  },
-  {
-   "title": "又見「撞人族」？北市信義商圈男子撞人潑水 6人遭殃",
-   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01UlhuOVVNU1gwdmFKNUNCNkd4UERsVUh6OC1xZHU3UUg5V0hQS1ltc25DdjU0dGpKMUt1NjcwNUpLRms0UFcwb0pUOWZCUGI10gFWQVVfeXFMTklOZEZzeXNKWXpfQjRLYmdBbVhvSnBwLVpfZExMdXNPaDQ1Ni1CVEIyaDdvZ004N2hkTHoyYWR3Uy1NQWVjVHpVX2VpQ0o5b3ZRel90eGc?oc=5",
-   "source": "UDN",
-   "source_site": "https://udn.com",
-   "published_at": "2027-01-02T00:41+08:00",
-   "query": "商圈",
-   "url": "https://udn.com/news/story/7320/9975595",
-   "resolved": true
-  },
-  {
    "title": "又見「撞人族」？北市信義商圈男子撞人潑水6人遭殃| 時事",
    "google_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0ZkJ4cmNnN0k1Qk5UVllZNFpEbWo3cnVVMkJ2emc5VWVRLXBvT1dMbEZLMHh1eXg1R3UxZG1pNzZfQ0dYOEllOElB?oc=5",
    "source": "聯合影音",
@@ -228,53 +89,13 @@
    "resolved": true
   },
   {
-   "title": "財神爺駐商圈！台中路口現「神仙」行人號誌",
-   "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OT19JY09vcTRwd1hfTkNtMy1vTUNuN3hjRC1Mb291a3BUbm9nUmFoLXFIcmFLTE5STVoyaHJ0cDMyYzFCakRzbdIBTEFVX3lxTE1BanE5YzBTX2s5ZUh4eUJDYzFwSGRqN3FyV2FJMzR5WEZ2SkhEN1BTeUJCSm0yZkdqbk9QSC1Zb19jcXMteEFlLTYyT0U?oc=5",
-   "source": "三立新聞",
-   "source_site": "https://www.setn.com",
-   "published_at": "2027-01-01T23:39+08:00",
-   "query": "商圈",
-   "url": "https://www.setn.com/news/1965278",
-   "resolved": true
-  },
-  {
    "title": "鳳山餐飲市場再添生力軍！ 鴨寮街元旦啟用鳳山宴會廳搶攻商圈商機",
-   "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wdS11U1d4RE9PcGlUYVdHejl2X1FpdTFJbHppTmhCNzFYWVZvRlVkZGtnUGwxVlc1TXRaMHd6S2FoVk5JaW9hU2lMQ0pNeENlOW9sUA?oc=5",
-   "source": "新頭條",
-   "source_site": "https://www.thehubnews.net",
-   "published_at": "2027-01-01T22:52+08:00",
-   "query": "商圈",
-   "url": "https://www.thehubnews.net/archives/700890",
-   "resolved": true
-  },
-  {
-   "title": "台北信義商圈連通道有男子潑灑不明液體！ 遭警壓制上銬帶回",
-   "google_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jQTJ6djU1VWxfVHpMZktIWjVHcC1VSTVZTWRVOFhiaV9QSkQ4RUVlQU5tb29vd3VLMzVucGxjMGcxUG9TLWM4MDBfS3BFOXhrRmNzaUU2NA?oc=5",
-   "source": "台視新聞網",
-   "source_site": "https://news.ttv.com.tw",
-   "published_at": "2027-01-01T22:37+08:00",
-   "query": "商圈",
-   "url": "https://news.ttv.com.tw/news/11601010003100W",
-   "resolved": true
-  },
-  {
-   "title": "印度祈福黨再現中山商圈！ 網紅Cheap揭「惱羞討錢詐術」",
-   "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFV3lRMmZiUWJWcEtRQ3QyOFV6SFdkcVlZSDNuREdRaGYxZ1RNbzZhOFVmR2FEaDduRnRMZENVcktzQXBKckdwOS1fZEh3ZjZEanl1czlwTzNSNjBIdGlMYQ?oc=5",
-   "source": "民視新聞網",
-   "source_site": "https://www.ftvnews.com.tw",
-   "published_at": "2027-01-01T22:14+08:00",
-   "query": "商圈",
-   "url": "https://www.ftvnews.com.tw/news/detail/2027101S10M1",
-   "resolved": true
-  },
-  {
-   "title": "討論牆 | 百貨商圈遇財神爺? 台中13處行人號誌變\"Q版神明\"",
-   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wMWxqSUVfWkFmekU4MERXemVIVUNVM0NaNVNOSUpDYlI4Y21yM2QwQzdBeTl3aXJDVElpMGdua0dMR0R2Wmw0bS1tY0tUTFFjdVZlbzU2S0xWVzVOZFZGMEJpT2s?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2027-01-01T19:51+08:00",
-   "query": "商圈",
-   "url": "https://today.line.me/tw/v3/posts/list/article/2DJ5yNP",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wUThRLW9rVGJKMmxHdnZwNldERlVRcUk0YTBaTkJuOU5WWnpfVHJmVWZvM3hZckNVUVZ6dy04bnpNdmplZDJ6NGxXRllBUTZKRUE?oc=5",
+   "source": "勢傳媒",
+   "source_site": "https://chinatrends.news",
+   "published_at": "2027-01-02T00:36+08:00",
+   "query": "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業",
+   "url": "https://chinatrends.news/archives/101710",
    "resolved": true
   },
   {
@@ -283,48 +104,8 @@
    "source": "風傳媒",
    "source_site": "https://www.storm.mg",
    "published_at": "2027-01-01T19:48+08:00",
-   "query": "商圈",
+   "query": "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業",
    "url": "https://www.storm.mg/article/11196688",
-   "resolved": true
-  },
-  {
-   "title": "印度祈福黨再現中山商圈! 網紅Cheap揭\"惱羞討錢詐術\"－民視新聞",
-   "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yN3Q0VzgyR0JTOW1NcUd5cEpjUjh5SjhXLWVSSXJzeDNELVNJTDNMT2RrNzUybjh0LUp6RWZHbWc5RXk1LVhmVlhFM1E3ckx0aFRwUHpCY1Fwb1h0UW43RDBTUEJzOTg?oc=5",
-   "source": "民視新聞網",
-   "source_site": "https://www.ftvnews.com.tw",
-   "published_at": "2027-01-01T19:19+08:00",
-   "query": "商圈",
-   "url": "https://www.ftvnews.com.tw/shortvideo/detail/9zsyiqrdKZw",
-   "resolved": true
-  },
-  {
-   "title": "百貨商圈遇財神爺? 台中13處行人號誌變\"Q版神明\"－民視新聞- 民視新聞網",
-   "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXLXNyNDJBb1lfXzNZY1VPd3k4UnEzQ2VGVnRyeWxxSHpPeW0wZkllYXpnNThpQmdHN0VJd3lSVzJIdDdvQy1lbDU0UnZuNUlERHBWZUhzanVfVks2blBFcE9ZRG45bVU?oc=5",
-   "source": "民視新聞網",
-   "source_site": "https://www.ftvnews.com.tw",
-   "published_at": "2027-01-01T18:14+08:00",
-   "query": "商圈",
-   "url": "https://www.ftvnews.com.tw/shortvideo/detail/ZLPJCuSyfdg",
-   "resolved": true
-  },
-  {
-   "title": "台中百貨商圈遇財神爺？ １３處行人號誌變「Q版神明」",
-   "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCN1gwSWdvMFJUTUhvWjNwcVFsTWVYa0hPMnhfS09HREZzYWh0M1MwVjhJSTRDUmpocy1jWTVyczdKcWtUMlU3N2lGbHJJSHMwbVRNM3lJcnFYODhjLXU3bA?oc=5",
-   "source": "民視新聞網",
-   "source_site": "https://www.ftvnews.com.tw",
-   "published_at": "2027-01-01T18:09+08:00",
-   "query": "商圈",
-   "url": "https://www.ftvnews.com.tw/news/detail/2027101C10M1",
-   "resolved": true
-  },
-  {
-   "title": "跨年夜「催油門」爆怒火 台中一中商圈2男「拳」武行",
-   "google_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kVG1yb3lWWnI0UTRYZENjWTh2NGZ2QTExWWh6emZNRDluU19maFlZeVVGcGlEb2Q4bXdXRk1HaEd6N3V4Vzd2SW1ROVVrUUFfZGNXb0xKb055REVOcFlkZzRLSjJGNXBleEo5c1FHSDV0dWJtVkVqU0dR?oc=5",
-   "source": "年代電視",
-   "source_site": "https://www.eracom.com.tw",
-   "published_at": "2027-01-01T14:53+08:00",
-   "query": "商圈",
-   "url": "https://www.eracom.com.tw/EraNews/Home/Society/2027-01-01/2572493.html",
    "resolved": true
   },
   {
@@ -338,26 +119,6 @@
    "resolved": true
   },
   {
-   "title": "【現實版GTA！醉男跨年夜大鬧海安商圈還揪警衣領 慘被上銬畫面曝】\n看了真舒服～～～  （#豬頭皮）",
-   "google_url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxNWlo0dDFnd2F4RHZtajRJYkUwLVFrejlVY2NScFl5SU5oWWMzR2sxQVYzcmxPR2kwSm5xdWFBS21xWXFWektmV2FISzFSNnJINGZ4UGQwTV8xUHlxZVoydzdjMTF6NW9qVll5XzJ2MjNtTExjeTVCbXUwclFqS3JMM3N3OFdmYW5oaWhyRFJFMjloeC01eWVqbWhmQlJEWGZaY0Nra0N4T3FxNzc5NnVCcHNKNnFURkN6UWN1cHQ2bEtMZklKS3dpRU5fSFlUMkxRVHIyMW9sb080a09jdGJYdFppVVo0ampSRHhTekN0ejVJTWFyNGxmLVlQaDNIV3Nta0hvNmc1SWRHS1F1Rmxta3ltaUJKa3BMQkVOckw0YjFBZFdMaFVYb3dfbGdsLS1UUUZ4eW9xT3VKSlJyWDFyckJiSmo2MS1HRnd5UVRQMkRqRTZWS3M1T3FKdXktUDJiZVVKQUpjSjFhYzEtbnBaQ3F3akE4bXZKY2lPWW5FRXVDZVBqUkp0SHJiMzVCUTdtdWRTWHdxUXhwRy1KaENMZVJFNGphTThYTXFKYm52aWs5QjlEbGJ5MGVhS2NRdnpoQk45OTlsTlpQSnhkS3NVMGJpa0dYcjN4TXVpRTduZ1RIa1hQU04xUXUyNzRqbS1HeW90VG8xdnU0d3lvWnZ0dDAyeXFmZjBt?oc=5",
-   "source": "Facebook",
-   "source_site": "https://www.facebook.com",
-   "published_at": "2027-01-01T13:05+08:00",
-   "query": "商圈",
-   "url": "https://www.facebook.com/ETtoday/posts/%E7%8F%BE%E5%AF%A6%E7%89%88gta%E9%86%89%E7%94%B7%E8%B7%A8%E5%B9%B4%E5%A4%9C%E5%A4%A7%E9%AC%A7%E6%B5%B7%E5%AE%89%E5%95%86%E5%9C%88%E9%82%84%E6%8F%AA%E8%AD%A6%E8%A1%A3%E9%A0%98-%E6%85%98%E8%A2%AB%E4%B8%8A%E9%8A%AC%E7%95%AB%E9%9D%A2%E6%9B%9D-%E7%9C%8B%E4%BA%86%E7%9C%9F%E8%88%92%E6%9C%8D-%E8%B1%AC%E9%A0%AD%E7%9A%AE/1695153405977071/",
-   "resolved": true
-  },
-  {
-   "title": "跨年一中商圈鬥毆! 疑空轉油門嚇到人雙方上演\"過肩摔\"－民視新聞- 民視新聞網",
-   "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWQThZdTUwVFVvQzBZMlRoeWFobGZIM2hwYzY5TWYtTmI3dEUzbzZpVjB3SzFpMGd1dkdGR2VfUmpIaS1xMC00V3FoeVFlNktlNmJ2UUk0a0NJcTZ0YUJRNmo5RkcyX3c?oc=5",
-   "source": "民視新聞網",
-   "source_site": "https://www.ftvnews.com.tw",
-   "published_at": "2027-01-01T12:49+08:00",
-   "query": "商圈",
-   "url": "https://www.ftvnews.com.tw/shortvideo/detail/fZSv2KNLxPM",
-   "resolved": true
-  },
-  {
    "title": "台南元旦連假白河怎麼玩？關子嶺水火同源、溫泉老街、嶺頂公園三站冬日散策",
    "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvT0xQUlktaE4zaExkR2hiSnhMbVo5X2NLVVE3R1E5MGNnUmVxZTlaeDRTSWtDZXoyZ2NfeTBwNmZES3RvMlRyTjhTZjFwd1NUSkdrNUNiUTJVYngxY2fSAWNBVV95cUxQelBKWnJ4RFVsZkJNV0dKakpwTGZNSV9SaUlPTmpCRlJ2NTNiWTBybmFRZnpIaGwwR3hra1ZxUFA2WDZNVHluNFM1WFhaNmZaUEctWHF1MmpZYW9xZUFLejExUDQ?oc=5",
    "source": "vocus.cc",
@@ -365,16 +126,6 @@
    "published_at": "2027-01-01T11:53+08:00",
    "query": "老街",
    "url": "https://vocus.cc/article/6b371f38fd89780001f4a335",
-   "resolved": true
-  },
-  {
-   "title": "元旦凌晨台南街頭GTA真人版！男獨自跨年喝茫 大鬧海安商圈下場慘了",
-   "google_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjalJhcWxXZFZFOU55M1JseFV1WmZPcHZobkR5SzNkek1DQ1F2b2tCMlpscjA0VXE4bzJYdlAyZHVOdFlOeGhvd0l5cHVqZmRJYWRGeDlncWxvOG9HSVJmNVc0VFRtM3doQ0FxY2Rn?oc=5",
-   "source": "中時新聞網",
-   "source_site": "https://www.chinatimes.com",
-   "published_at": "2027-01-01T11:34+08:00",
-   "query": "商圈",
-   "url": "https://www.chinatimes.com/realtimenews/20270101001678-260402",
    "resolved": true
   },
   {
@@ -388,63 +139,23 @@
    "resolved": true
   },
   {
-   "title": "現實版GTA！醉男跨年夜大鬧海安商圈還揪警衣領　慘被上銬畫面曝",
-   "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iTzRlb0JMTWF2cDh6Mm9NVkVVcWhTcWwta3lyWTBVa3h1MGhDNTFnbWdCSXFGc3RYVWdaZmVKR29KdngxaUluYjNLcWlfSTBuZkxEcEc2YW16U083U0HSAUtBVV95cUxNOFFJOWhmaUZaR1Y1RFhZTUJ6SnpENlVjVC1HdUY1X1dYaXVEU0JnQ2c5STRfZG14QldmX3I1bnhLYjZHMVZTR3V6MUk?oc=5",
-   "source": "ETtoday新聞雲",
-   "source_site": "https://www.ettoday.net",
-   "published_at": "2027-01-01T11:17+08:00",
-   "query": "商圈",
-   "url": "https://www.ettoday.net/news/20270101/3298231.htm",
-   "resolved": true
-  },
-  {
    "title": "重機跨年夜騎進一中商圈釀糾紛 騎士、行人扭打！民眾吃瓜圍觀",
    "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VNi1xQWR4c2xGTVI1dHM5eXgtNnhYNEt1NVVZRWtWbHVwMnEtV1k2MnROTzNRMzFaZThlUjI4cWlFNE9hS255WTROeXhpaGVMaE1GQll1c2ViQlR5Q2kzVTBCcUFoVlNmTVpEWF9iYzMtMEczNnVMM1JDaEw4am8?oc=5",
    "source": "壹蘋新聞網",
    "source_site": "https://news.nextapple.com",
    "published_at": "2027-01-01T11:10+08:00",
-   "query": "商圈",
+   "query": "商圈 淹水 OR 積水 OR 停電 OR 受損 OR 招牌 OR 停業",
    "url": "https://news.nextapple.com/local/20270101/203379ED7E4ECE81E80448DF4E88615D",
    "resolved": true
   },
   {
-   "title": "2027豐韻年味節跨年夜啟幕 六大主題進商圈點燃新春消費",
-   "google_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kUFlEdmk3N1E1bWRRVkd4NmJvSWdvVGg3cDBTTFNsdWhVR3hHX2pWT3FMdVlsaktPNlRxMmFBNEtnWElHT21icnFmdXh6SkZjbURkRnYwY2pmQ3JEVThWUkJnSGh1akttVjZCRHlfUQ?oc=5",
-   "source": "人民网北京",
-   "source_site": "http://bj.people.com.cn",
-   "published_at": "2027-01-01T09:55+08:00",
-   "query": "商圈",
-   "url": "http://bj.people.com.cn/BIG5/n2/2027/0101/c14540-41796514.html",
-   "resolved": true
-  },
-  {
-   "title": "不只美食還有文化底蘊！臺南4大特色商圈獲全國卓越商圈獎",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsaFAyaHZPYnFINXpUR3RxMnh0UVRpcGJHNDlWRnpXajhJZnFaejl6TExwanlHSklZR01jUXJ5eV92aUc2QjBqWGt2YVAzRTZycVE?oc=5",
-   "source": "蕃新聞",
-   "source_site": "https://n.yam.com",
-   "published_at": "2027-01-01T08:00+08:00",
-   "query": "商圈",
-   "url": "https://n.yam.com/Article/20270101954279",
-   "resolved": true
-  },
-  {
-   "title": "不只美食還有文化底蘊！臺南4大特色商圈獲全國卓越商圈獎- 旅遊新聞",
-   "google_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSVd1aC1UcjYybmRxRGphQnlXaDNVUkVCRHZsTGt0aDFacG9OYk42aDNxTmFFUVNtNVdNZDdjd0FFZTFPdlBENFpMRHJqREtyUjJOY0FoY0ZsS25jai1ob1FqQ3ZNcWFQc2pSYnRTYlJELVcwRl9SaVZhTC1SWldQckZTU3pyWkk?oc=5",
-   "source": "PChome Online 新聞",
-   "source_site": "https://news.pchome.com.tw",
-   "published_at": "2027-01-01T08:00+08:00",
-   "query": "商圈",
-   "url": "https://news.pchome.com.tw/travel/inews/20270101/index-79876161335631351015.html",
-   "resolved": true
-  },
-  {
-   "title": "討論牆 | 一中商圈、五分埔 百家韓服飾「地下匯兌2.3億」",
-   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QZ3VCR2p0REVvTXR5WmM5MGRRcmdra0ZRdGVnUzhxV3dVQXYxV0JQSl8xa21zUHJIVnQ0c0RkZFJMMDZlb0JLZDE5SUdETTIwZ042cGZrOEZlQzhRR0ZKZnFrY2w?oc=5",
+   "title": "討論牆 | 漫遊日本三重縣吃松阪牛 著木棉和服逛老街",
+   "google_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xYXo4SmlpQmZSQmhBMllPZWtweXgtaGRfMEs4V2pubGlDdmF6ZTBYNUR6cFRFNjlfajFLZjZSQmZKMlhXRmpHTGdNX29YeEJURjA2cXZCQ3ZYeFRMNzNYVXV5SQ?oc=5",
    "source": "LINE TODAY",
    "source_site": "https://today.line.me",
-   "published_at": "2027-01-01T05:27+08:00",
-   "query": "商圈",
-   "url": "https://today.line.me/tw/v3/posts/list/article/KwvPLPg",
+   "published_at": "2027-01-01T03:07+08:00",
+   "query": "老街",
+   "url": "https://today.line.me/tw/v3/posts/list/article/YmG68L",
    "resolved": true
   },
   {
@@ -465,36 +176,6 @@
    "published_at": "2027-01-01T00:25+08:00",
    "query": "老街",
    "url": "https://travel.ettoday.net/article/3298024.htm",
-   "resolved": true
-  },
-  {
-   "title": "討論牆 | 左鎮老街好行 新增電動腳踏車站",
-   "google_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HZjlFMC1DVDRXQXlrVTF2WmE4a0w0WjZBSE1sRDRMUWVTMVNtSjl2NVF1WTBHdmMxaDJQWjc0NmxiVGtYNFNMYW5BbnVfRkdWUjVST2lxTTFpc3ZXZzJxV202Tl8?oc=5",
-   "source": "LINE TODAY",
-   "source_site": "https://today.line.me",
-   "published_at": "2026-12-31T21:53+08:00",
-   "query": "老街",
-   "url": "https://today.line.me/tw/v3/posts/list/article/Zaj6n2j",
-   "resolved": true
-  },
-  {
-   "title": "一中商圈、五分埔 百家韓服飾「地下匯兌2.3億」",
-   "google_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55WTFVZWd3cmlEdnN3bzhwS3RoV09wM3ZjZWk4MzVNbzcteTRjOE9sMjUtSTRnNFphSjBfTHl4cmh3elRuZGpFRnlZREh3UUY3VnRMUDhR?oc=5",
-   "source": "東森新聞",
-   "source_site": "https://news.ebc.net.tw",
-   "published_at": "2026-12-31T21:51+08:00",
-   "query": "商圈",
-   "url": "https://news.ebc.net.tw/news/society/588561",
-   "resolved": true
-  },
-  {
-   "title": "日本南九州之旅26——《宮崎商店街新的一日》",
-   "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xUFVCcXNPbXBzbXpDNklrSmFfWDJIaTNJT2p5SDRNUXZ2azJIcnlQck1WcWphb3Z0ZzRIUXRTenc4T3FMR1RSeWp2XzIxWDZTZlM5QjQzaVRVWHVHc0HSAWNBVV95cUxOelpvM2FUYlJUTmNPQVdTSEYtVkdVbVk4M0s3WmM3TEM2VGRHTzlKYmlaRWlVWjlUdTFrMmQ3a0hwVUFiNGZHMGt1bXZ0ZWV6bXVmLTFHYThNbDdzYVdjR2RFRlU?oc=5",
-   "source": "vocus.cc",
-   "source_site": "https://vocus.cc",
-   "published_at": "2026-12-31T21:07+08:00",
-   "query": "商店街",
-   "url": "https://vocus.cc/article/6b33198dfd89780001e87a1d",
    "resolved": true
   }
  ]
