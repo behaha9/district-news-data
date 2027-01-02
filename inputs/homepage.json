@@ -1,21 +1,50 @@
 {
- "fetched_at": "2027-01-02T12:17:10+08:00",
- "generated_at": "2027-01-02T12:17:10+08:00",
+ "fetched_at": "2027-01-02T14:50:59+08:00",
+ "generated_at": "2027-01-02T14:50:59+08:00",
  "window": "7d",
- "event_count": 104,
- "article_count": 163,
+ "event_count": 105,
+ "article_count": 167,
  "items": [
+  {
+   "url": "https://news.pts.org.tw/article/842797",
+   "title": "信義商圈多人控行走空橋遭撞 涉案男子情緒不穩遭強制送醫",
+   "source": "公視新聞網",
+   "published_at": "2027-01-02T12:58:31+08:00",
+   "event_key": "art:76d219e1037bfa5c83b97635c0a544cb12823824acec3ab44b7aab918cc870d1",
+   "primary": true,
+   "summary": "元旦假期傳驚魂,昨(1)日晚間有多位民眾在台北的信義商圈逛街,步行在空橋時,控訴突然遭人故意撞擊,宛如日本的撞人族事件。警方到場後,將涉案男子上銬、實施保護管束,不過他的情緒不穩、動機未明,後續被強制送醫。受波及的6名男女則暫不提告。"
+  },
+  {
+   "url": "https://www.setn.com/news/1965453",
+   "title": "警協助強制送醫!信義商圈連撞6人還潑水 怪男暴走原因曝光",
+   "source": "三立新聞",
+   "published_at": "2027-01-02T11:00:00+08:00",
+   "event_key": "art:82ef9e6bd723c51796af149b4f03338322c884a98ee1f5054d42578123a5932f",
+   "primary": true
+  },
   {
    "url": "https://news.ltn.com.tw/news/Taipei/breakingnews/5690141",
    "title": "信義商圈驚現「撞人族」? 男香堤大道天橋連撞6人還潑水",
    "source": "自由時報・地方",
    "published_at": "2027-01-02T10:57:31+08:00",
    "event_key": "art:4e9ed6905292a92f38d27e0bf4f5cf09bdba2a0a175d4f2330376db5c2c7a4f3",
-   "primary": true,
-   "summary": "30多歲林姓男子昨(1)日晚間9時許在台北市信義商圈香堤大道天橋,疑似不滿路被人潮擋住,故意連撞6名路人,還朝他人潑水。信義分局三張犁派出所到場,將情緒不穩的林男合力壓制上銬並......",
-   "cities": [
-    "台北市"
-   ]
+   "primary": false
+  },
+  {
+   "url": "https://news.ltn.com.tw/news/society/breakingnews/5690141",
+   "title": "信義商圈驚現「撞人族」? 男香堤大道天橋連撞6人還潑水",
+   "source": "自由時報",
+   "published_at": "2027-01-02T10:57:00+08:00",
+   "event_key": "art:4e9ed6905292a92f38d27e0bf4f5cf09bdba2a0a175d4f2330376db5c2c7a4f3",
+   "primary": true
+  },
+  {
+   "url": "https://news.tvbs.com.tw/local/4074118",
+   "title": "信義商圈元旦驚現「撞人族」!男連環撞路人還潑水波及6人",
+   "source": "TVBS新聞",
+   "published_at": "2027-01-02T09:46:00+08:00",
+   "event_key": "art:0929d52282409f0861c03bb5cfd6aa3efbc57fa4299a8985a929d3aa0f26b7d1",
+   "primary": true
   },
   {
    "url": "https://tyenews.com/2027/01/1447098/",
@@ -29,22 +58,38 @@
    ]
   },
   {
+   "url": "https://new7.storm.mg/article/5589629",
+   "title": "【新新聞】松江路大變身》南港有東區門戶計畫、松江路只能自救?蔣萬安的老商圈復興藍圖在哪裡?",
+   "source": "新新聞",
+   "published_at": "2027-01-02T08:40:00+08:00",
+   "event_key": "art:329c99f603befb7f503544f5b4b9d3245b555857c1c455cd7f6f4774620b0acb",
+   "primary": true
+  },
+  {
    "url": "https://www.storm.mg/article/5589629",
    "title": "【新新聞】松江路大變身》南港有東區門戶計畫、松江路只能自救?蔣萬安的老商圈復興藍圖在哪裡? | 張瀞文 | VIP",
    "source": "風傳媒",
    "published_at": "2027-01-02T08:40:00+08:00",
-   "event_key": "art:cda612e33fb01f9a7412a05958c5e7020e68fb425e2e0ae0c9221caa93cb8296",
-   "primary": true
+   "event_key": "art:329c99f603befb7f503544f5b4b9d3245b555857c1c455cd7f6f4774620b0acb",
+   "primary": false
+  },
+  {
+   "url": "https://www.msn.com/zh-tw/news/other/%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E5%85%83%E6%97%A6%E9%A9%9A%E8%A6%8B-%E6%92%9E%E4%BA%BA%E6%97%8F-%E7%94%B7%E6%92%9E%E8%B7%AF%E4%BA%BA%E9%82%84%E6%BD%91%E6%B0%B4%E6%B3%A2%E5%8F%8A6%E4%BA%BA-%E6%B0%91%E8%A6%96%E6%96%B0%E8%81%9E/vi-AA2kMh0X",
+   "title": "信義商圈元旦驚見「撞人族」 男撞路人還潑水波及6人-民視新聞",
+   "source": "FTV 民視新聞",
+   "published_at": "2027-01-02T04:11:40+08:00",
+   "event_key": "art:5d57f0815b2120d2360bf13a9c8716c864309f0bee4f14870e84b9d451943a57",
+   "primary": true,
+   "summary": "【民視即時新聞】曾經在日本街頭引發熱議的「撞人族」,也出現在台北街頭嗎?元旦連假,台北市信義商圈人潮眾多,就在元旦晚間,一名30多歲的林姓男子,在百貨公司「空橋」刻意大力衝撞路人,還朝人潑水,至少六人受害,過程中也引發大家不滿,最後警方到場,將男子壓制上銬,帶回管束。 #台灣新聞 #TaiwanNews #民視新聞 #",
+   "date_only": true
   },
   {
    "url": "https://www.msn.com/zh-tw/news/national/%E8%AD%A6%E5%8D%94%E5%8A%A9%E5%BC%B7%E5%88%B6%E9%80%81%E9%86%AB-%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E9%80%A3%E6%92%9E6%E4%BA%BA%E9%82%84%E6%BD%91%E6%B0%B4-%E6%80%AA%E7%94%B7%E6%9A%B4%E8%B5%B0%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89/ar-AA2kMGiG",
    "title": "警協助強制送醫! 信義商圈連撞6人還潑水 怪男暴走原因曝光",
    "source": "三立新聞網",
    "published_at": "2027-01-02T03:00:00+08:00",
-   "event_key": "art:a8e59fac8007997a6305f3b37db51a5df173057d3b0424891d1c7477d1be730d",
-   "primary": true,
-   "summary": "日本撞人族再現台北街頭?台北市1名30多歲林姓男子,1日晚間9時許行經百貨公司空橋時,不但與6名路人發生碰撞,還刻意朝他人潑水,引起現場民眾不滿,進而上演街頭追逐戰,遭到3名警員合力壓制,並將林男帶回派出所偵辦,撞人原因也跟著曝光。",
-   "date_only": true
+   "event_key": "art:82ef9e6bd723c51796af149b4f03338322c884a98ee1f5054d42578123a5932f",
+   "primary": false
   },
   {
    "url": "https://udn.com/news/story/7320/9975595",
@@ -95,6 +140,16 @@
    "date_only": true
   },
   {
+   "url": "https://www.nexttv.com.tw/NextTV/News/Home/Society/2027-01-02/2573182.html",
+   "title": "北市信義商圈「撞人族」出沒 被害人理論遭潑水、警到場逮人",
+   "source": "nexttv",
+   "published_at": "2027-01-01T23:14:00+08:00",
+   "event_key": "art:874b4e34606c58aa8d8b54f25b9cfdcd2932d83262621ac6c04903cf51a0cd00",
+   "primary": true,
+   "summary": "台北市信義區在1日元旦晚間9時許,一名32歲的林姓男子獨自走在路上,隨機用身體碰撞路人,接著轉頭就跑。多名被撞民眾心生不滿,想要上前理論,林男卻不願認錯,不斷扭動身體,挑釁意味濃厚,甚至對其他民眾潑水,場面一度相當失控。最後警方獲報到場,在民眾協助下,依《社維法》將他上銬逮捕,後續移送簡易庭裁罰。",
+   "date_only": true
+  },
+  {
    "url": "https://www.sohu.com/a/1122856683_121106832",
    "title": "跨年夜南京重点商圈营业额↑26.6%!新年首日商圈人气旺",
    "source": "搜狐",
@@ -124,26 +179,6 @@
    "primary": true
   },
   {
-   "url": "https://www.setn.com/news/1965453",
-   "title": "警協助強制送醫!信義商圈連撞6人還潑水 怪男暴走原因曝光",
-   "source": "三立新聞網",
-   "published_at": "2027-01-01T21:00:00+08:00",
-   "event_key": "art:82ef9e6bd723c51796af149b4f03338322c884a98ee1f5054d42578123a5932f",
-   "primary": true,
-   "summary": "日本撞人族再現台北街頭?台北市1名30多歲林姓男子,1日晚間9時許行經百貨公司空橋時,不但與6名路人發生碰撞,還刻意朝他人潑水,引起現場民眾不滿,進而上演街頭追逐戰,遭到3名警員合力壓制,並將林男帶回派出所偵辦,撞人原因也跟著曝光。",
-   "date_only": true
-  },
-  {
-   "url": "https://news.tvbs.com.tw/local/4074118",
-   "title": "信義商圈元旦驚現「撞人族」!男連環撞路人還潑水波及6人",
-   "source": "TVBS新聞網",
-   "published_at": "2027-01-01T19:53:00+08:00",
-   "event_key": "art:0929d52282409f0861c03bb5cfd6aa3efbc57fa4299a8985a929d3aa0f26b7d1",
-   "primary": true,
-   "summary": "台北市信義商圈元旦夜出現「撞人族」,1日晚間9時許,一名30多歲的林姓男子獨自在信義區某百貨公司空橋一帶逛街時,疑因人潮眾多,竟直接硬闖人群,接連撞上多名路人後不理不睬,引發民眾不滿。林男甚至拿出自備的礦泉水朝群眾潑灑,共造成6名路人遭波及。警方獲報到場,考量林男情緒不穩,依法實施保護管束並強制送醫,後續將針對其潑水行",
-   "date_only": true
-  },
-  {
    "url": "https://www.storm.mg/article/11196688",
    "title": "微型婚宴、小桌尾牙需求升溫!鴨寮街元旦啟用鳳山宴會廳搶攻LaLaport商圈商機| 徐炳文 | 地方新聞",
    "source": "風傳媒",
@@ -158,16 +193,6 @@
    "published_at": "2027-01-01T19:19:00+08:00",
    "event_key": "art:633a54962e932c47afd34c3763f75ab5edaa4bf1a69f049e58df93b83fac1bd5",
    "primary": false
-  },
-  {
-   "url": "https://new7.storm.mg/article/5589629",
-   "title": "【新新聞】松江路大變身》南港有東區門戶計畫、松江路只能自救?蔣萬安的老商圈復興藍圖在哪裡?",
-   "source": "新新聞",
-   "published_at": "2027-01-01T18:40:00+08:00",
-   "event_key": "art:329c99f603befb7f503544f5b4b9d3245b555857c1c455cd7f6f4774620b0acb",
-   "primary": true,
-   "summary": "從農田、眷村到高樓林立的國際金融中心,台北市政府透過信義計畫區的整體開發,改變了台北市的商業版圖;從工廠、鐵路調車場到科技企業總部聚集的新興商業區,歷任台北市長也透過東區門戶計畫,讓南港成功翻身。如今,曾經是台北市最繁華商業大道之一的松江路,正迎來半世紀罕見的大規模重建潮,台 ...",
-   "date_only": true
   },
   {
    "url": "https://tw.news.yahoo.com/%E7%99%BE%E8%B2%A8%E5%95%86%E5%9C%88%E9%81%87%E8%B2%A1%E7%A5%9E%E7%88%BA-%E5%8F%B0%E4%B8%AD13%E8%99%95%E8%A1%8C%E4%BA%BA%E8%99%9F%E8%AA%8C%E8%AE%8A-q%E7%89%88%E7%A5%9E%E6%98%8E-101602294.html",
@@ -204,8 +229,8 @@
    "title": "跨年夜「催油門」爆怒火 台中一中商圈2男「拳」武行",
    "source": "年代電視",
    "published_at": "2027-01-01T14:53:00+08:00",
-   "event_key": "art:bfb8076f8f88d0b9e1dc5bbc591056c8c6109bafce3c2100f9a490d4d7919470",
-   "primary": true,
+   "event_key": "art:5b41e5b7c58d5ff0cf18e60231a27aef92b405f4f423a9322bb384dafd87114f",
+   "primary": false,
    "cities": [
     "台中市"
    ],
@@ -218,8 +243,8 @@
    "title": "跨年夜「催油門」爆怒火 台中一中商圈2男「拳」武行",
    "source": "壹電視",
    "published_at": "2027-01-01T14:42:00+08:00",
-   "event_key": "art:bfb8076f8f88d0b9e1dc5bbc591056c8c6109bafce3c2100f9a490d4d7919470",
-   "primary": false,
+   "event_key": "art:5b41e5b7c58d5ff0cf18e60231a27aef92b405f4f423a9322bb384dafd87114f",
+   "primary": true,
    "cities": [
     "台中市"
    ],
@@ -468,7 +493,7 @@
    "title": "阿里山太平山城夜遊新亮點 太平雲梯點燈串聯老街夜間觀光",
    "source": "蕃新聞",
    "published_at": "2026-12-31T15:16:00+08:00",
-   "event_key": "art:8ed063ba7e6bfe6604343240041383c24f5e9398903d46d2c4e93b47d7f4044e",
+   "event_key": "archive:be00e32c72a0a4f6",
    "primary": true
   },
   {
@@ -542,20 +567,6 @@
    "primary": true
   },
   {
-   "url": "https://www.chilling.tw/article/90550",
-   "title": "HTC 隨身AI 夥伴 VIVEE 再推出全新限量毛絨娃包,限定快閃店 12/31 正式進駐台北中山商圈!",
-   "source": "潮癮CHILLING",
-   "published_at": "2026-12-31T12:13:00+08:00",
-   "event_key": "art:cf840269e6feffcf801a043fc00e9e2709a05c399aed8ff06f33394b5d7f8f36",
-   "primary": true,
-   "cities": [
-    "台北市"
-   ],
-   "districts": [
-    "中山商圈"
-   ]
-  },
-  {
    "url": "https://www.msn.com/zh-tw/news/other/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88%E4%BA%94%E5%88%86%E5%9F%94-%E7%99%BE%E5%AE%B6%E9%9F%93%E6%9C%8D%E9%A3%BE-%E5%9C%B0%E4%B8%8B%E5%8C%AF%E5%85%8C23%E5%84%84-newsebc/vi-AA2kG1i2",
    "title": "一中商圈.五分埔 百家韓服飾「地下匯兌2.3億」@newsebc",
    "source": "EBC 東森新聞",
@@ -603,6 +614,22 @@
    "event_key": "art:c85a30cc9dd65ee2bb83a89646c31630367a5f39efa8f2bd7ae4be02bdd736a0",
    "primary": false,
    "summary": "今年跨年夜,东中街商圈不举办聚集性跨年活动,也没有倒计时、灯光秀一类的现场安排,大家不用专程前往等待、聚集。 跨年夜(2026年12月31日)当晚,东中街商圈内的大型商业综合体(大悦城、吾悦广场、新玛特、华为智慧生活馆)均计划22:00闭店。 请合理规划交通方式和出行时间,建议乘坐地铁、公交,错峰出行,并听从现场工作人",
+   "date_only": true
+  },
+  {
+   "url": "https://www.chilling.tw/article/90550",
+   "title": "HTC 隨身AI 夥伴 VIVEE 再推出全新限量毛絨娃包,限定快閃店 12/31 正式進駐台北中山商圈!",
+   "source": "chilling",
+   "published_at": "2026-12-31T00:00:00+08:00",
+   "event_key": "art:cf840269e6feffcf801a043fc00e9e2709a05c399aed8ff06f33394b5d7f8f36",
+   "primary": true,
+   "summary": "HTC 旗下可換裝的 AI 隨身夥伴 VIVEE 日前宣布進駐台北中山商圈,於誠品生活南西開設「VIVEE 麻吉快閃店」,12 月 30 日展開試營運,12 月 31 日正式開幕。現場首度揭曉三款全新限量毛絨動物造型娃包 VIVEE Suit,其中隱藏款「黑嚕嚕貓」也將於開幕日獨家首賣。",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    "中山商圈"
+   ],
    "date_only": true
   },
   {

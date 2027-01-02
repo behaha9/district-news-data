@@ -1,21 +1,64 @@
 {
- "fetched_at": "2027-01-02T12:17:15+08:00",
+ "fetched_at": "2027-01-02T14:51:03+08:00",
  "stats": {
   "queries": 5,
   "query_errors": [],
-  "raw": 138,
-  "kept": 51,
-  "resolved": 51,
-  "items": 49,
+  "raw": 143,
+  "kept": 49,
+  "resolved": 48,
+  "items": 48,
   "resolve_this_run": {
-   "online": 6
+   "online": 3,
+   "error": 1,
+   "examples": [
+    "error:429"
+   ]
   },
   "dropped_old": [
-   "中壢站前商圈轉型！「中壢嗨！南洋奶茶生活節」9/12熱鬧登場（原文日期 2026-09-10）",
-   "台北商圈空置率走低！劉佩真：遠東Garden City將考驗東區消費力（原文日期 2026-10-14）"
+   "中壢站前商圈轉型！「中壢嗨！南洋奶茶生活節」9/12熱鬧登場（原文日期 2026-09-10）"
   ]
  },
  "items": [
+  {
+   "title": "北市信義商圈「撞人族」出沒 被害人理論遭潑水、警到場逮人",
+   "google_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoQ0xHT0stcm5hRE5WUmw1WUlPZmxmTGJMRkV3TkNNcHQ0Q3NlT0NaYlkydGpaU2pkQWlCTVVXaXJTNjdsOHROeWtVSUhmRlpxS2NSN05mNkpkdkN1a0ozV1NkZDA0eVV1SGNqWlFGakxObE01c1BydmdnWVFVRVk?oc=5",
+   "source": "壹電視",
+   "source_site": "https://www.nexttv.com.tw",
+   "published_at": "2027-01-02T13:13+08:00",
+   "query": "商圈",
+   "url": "https://www.nexttv.com.tw/NextTV/News/Home/Society/2027-01-02/2573182.html",
+   "resolved": true
+  },
+  {
+   "title": "信義商圈多人控行走空橋遭撞 涉案男子情緒不穩遭強制送醫",
+   "google_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45V1JwbGZUYkkxVEtTRWJxSDluUXRoWV9oV0g1bU5fcUFwS1hXSnBEbXJRM3RqRnJUdTBpLXpSZU5BdHlsMWxXTWpzamhJNDg?oc=5",
+   "source": "公視新聞",
+   "source_site": "https://news.pts.org.tw",
+   "published_at": "2027-01-02T12:54+08:00",
+   "query": "商圈",
+   "url": "https://news.pts.org.tw/article/842797",
+   "resolved": true
+  },
+  {
+   "title": "信義商圈元旦驚見\"撞人族\" 男撞路人還潑水波及6人－民視新聞- 民視新聞網",
+   "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FcEZmMUdDYWlXeTEwNEdvaTBYTUNOX19zQzVwRUgxbEh5QVZPUEU2c0tGb3dodW5BSDdHc0M5eF9YTjhWeThJVEc2Z0lpVThZdzlMZnpGSmJ3T2ZfbkdxeTBwQmJ6XzQ?oc=5",
+   "source": "民視新聞網",
+   "source_site": "https://www.ftvnews.com.tw",
+   "published_at": "2027-01-02T12:10+08:00",
+   "query": "商圈",
+   "url": "https://www.ftvnews.com.tw/shortvideo/detail/I5LyNQgS8t8",
+   "resolved": true
+  },
+  {
+   "title": "定遠：老街煥彩出新 點亮煙火商圈",
+   "google_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41Z0h0OEh0RXdzZmZWck5VTTJzUjhiVzlmLUNpWDQ0Tnh1MXJ1NVRwWWVPT3ZiOHp0c2xIa1VKNmJaY2dHU2lXR2Z1dTJlNjRvajlNUGdvRFg1Mm5KbW9RN3NHeWM1VU9JZmY5VFN2SnI?oc=5",
+   "source": "人民网－安徽频道",
+   "source_site": "http://ah.people.com.cn",
+   "published_at": "2027-01-02T11:42+08:00",
+   "query": "商圈",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41Z0h0OEh0RXdzZmZWck5VTTJzUjhiVzlmLUNpWDQ0Tnh1MXJ1NVRwWWVPT3ZiOHp0c2xIa1VKNmJaY2dHU2lXR2Z1dTJlNjRvajlNUGdvRFg1Mm5KbW9RN3NHeWM1VU9JZmY5VFN2SnI?oc=5",
+   "resolved": false
+  },
   {
    "title": "警協助強制送醫！信義商圈連撞6人還潑水　怪男暴走原因曝光",
    "google_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KRGJ4eUdkOEk4OUdIcW9BdXY1WVhuSnRraTNZNlEwS1RBSUNCTHZ5T0xFUUowdEZVNXotVTdsakxFRk54dDFxdNIBTEFVX3lxTFB0alYxeTVaeGpDS2EyUnk2MlprSXBaeE5yREtHMWxKYjF0LU11M3JhYklrbXhMQlhyQnp4cWdiM1ZtMjljVUhsQURHVks?oc=5",
@@ -99,7 +142,7 @@
   {
    "title": "又見「撞人族」？北市信義商圈男子撞人潑水 6人遭殃",
    "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01UlhuOVVNU1gwdmFKNUNCNkd4UERsVUh6OC1xZHU3UUg5V0hQS1ltc25DdjU0dGpKMUt1NjcwNUpLRms0UFcwb0pUOWZCUGI10gFWQVVfeXFMTklOZEZzeXNKWXpfQjRLYmdBbVhvSnBwLVpfZExMdXNPaDQ1Ni1CVEIyaDdvZ004N2hkTHoyYWR3Uy1NQWVjVHpVX2VpQ0o5b3ZRel90eGc?oc=5",
-   "source": "UDN",
+   "source": "udn",
    "source_site": "https://udn.com",
    "published_at": "2027-01-02T00:41+08:00",
    "query": "商圈",
@@ -187,16 +230,6 @@
    "resolved": true
   },
   {
-   "title": "百貨商圈遇財神爺? 台中13處行人號誌變\"Q版神明\"",
-   "google_url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQMmxpc1hMUWVjUGwtMWNaZWd4aXlkT05Ldm9mR3JlLV9GTlBoaWlxZDBrWGJOa2lYWGk0NFdUd084UmY5SVFxRklPdlJxT0U2b0U3RFowek9pUFkwdndtRFJFa0ZWNDBpZjAtVzhJUzNXMmNQVjFiY2tPWG14OWRXclJfenFwZDVRTFFmUlF0djFVUlBSSkhWQU53YXpQNlJ3TkRBQ1VSdmttWUYwWDJxNzdORURnQWJMdmpJSW9aY1F5Uk04dlRhaXFZdURfM0xNbElQSXY2ajdhdi14OVdsdzBGR2pWUkpReHBtNC10b2Q2NktTeGgwTm11RnJGUjk4V3R2dHQ4Q0hVdlFVTGtNSGxrR0RPVks1TERBc2tDcnRRa2dJam5fOEVRZVB2dUM4TFhQNG5mWnlhLUJaVUE?oc=5",
-   "source": "Yahoo新聞",
-   "source_site": "https://tw.news.yahoo.com",
-   "published_at": "2027-01-01T18:22+08:00",
-   "query": "商圈",
-   "url": "https://tw.news.yahoo.com/%E7%99%BE%E8%B2%A8%E5%95%86%E5%9C%88%E9%81%87%E8%B2%A1%E7%A5%9E%E7%88%BA-%E5%8F%B0%E4%B8%AD13%E8%99%95%E8%A1%8C%E4%BA%BA%E8%99%9F%E8%AA%8C%E8%AE%8A-q%E7%89%88%E7%A5%9E%E6%98%8E-101602294.html",
-   "resolved": true
-  },
-  {
    "title": "百貨商圈遇財神爺? 台中13處行人號誌變\"Q版神明\"－民視新聞- 民視新聞網",
    "google_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXLXNyNDJBb1lfXzNZY1VPd3k4UnEzQ2VGVnRyeWxxSHpPeW0wZkllYXpnNThpQmdHN0VJd3lSVzJIdDdvQy1lbDU0UnZuNUlERHBWZUhzanVfVks2blBFcE9ZRG45bVU?oc=5",
    "source": "民視新聞網",
@@ -207,13 +240,13 @@
    "resolved": true
   },
   {
-   "title": "慢遊嘉義元旦起集章抽Switch 2！奮起湖老街、車站可集2區，24處景點與回程班次整理",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMamN3ZlhoLV90N3lhb0hnQnZVeVNRc3RtVWJvOElsOE1aYkVCWlpQNlNUVmNuME1ybVFtQXlycVFqS0UxTDZ5ZlQxUFFUTEhvUkE?oc=5",
-   "source": "蕃新聞",
-   "source_site": "https://n.yam.com",
-   "published_at": "2027-01-01T15:09+08:00",
-   "query": "老街",
-   "url": "https://n.yam.com/Article/20270101446009",
+   "title": "台中百貨商圈遇財神爺？ １３處行人號誌變「Q版神明」",
+   "google_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCN1gwSWdvMFJUTUhvWjNwcVFsTWVYa0hPMnhfS09HREZzYWh0M1MwVjhJSTRDUmpocy1jWTVyczdKcWtUMlU3N2lGbHJJSHMwbVRNM3lJcnFYODhjLXU3bA?oc=5",
+   "source": "民視新聞網",
+   "source_site": "https://www.ftvnews.com.tw",
+   "published_at": "2027-01-01T18:09+08:00",
+   "query": "商圈",
+   "url": "https://www.ftvnews.com.tw/news/detail/2027101C10M1",
    "resolved": true
   },
   {
@@ -224,6 +257,16 @@
    "published_at": "2027-01-01T14:42+08:00",
    "query": "商圈",
    "url": "https://www.nexttv.com.tw/NextTV/News/Home/Society/2027-01-01/2572496.html",
+   "resolved": true
+  },
+  {
+   "title": "慢遊嘉義元旦起集章抽Switch 2！奮起湖老街、車站可集2區，24處景點與回程班次整理",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMamN3ZlhoLV90N3lhb0hnQnZVeVNRc3RtVWJvOElsOE1aYkVCWlpQNlNUVmNuME1ybVFtQXlycVFqS0UxTDZ5ZlQxUFFUTEhvUkE?oc=5",
+   "source": "蕃新聞",
+   "source_site": "https://n.yam.com",
+   "published_at": "2027-01-01T14:00+08:00",
+   "query": "老街",
+   "url": "https://n.yam.com/Article/20270101446009",
    "resolved": true
   },
   {
@@ -437,6 +480,16 @@
    "resolved": true
   },
   {
+   "title": "阿里山太平山城夜遊新亮點 太平雲梯點燈串聯老街夜間觀光",
+   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yXzNKQmZ1S3haQmloMVh4SGo1YUhQa0puVUlVX1dSa0RtOGhOMFpUYjl3UVJhVFN3SkNGY2ZlY0VVQzFESXNuNmFHLU5ucy1UZnc?oc=5",
+   "source": "蕃新聞",
+   "source_site": "https://n.yam.com",
+   "published_at": "2026-12-31T15:16+08:00",
+   "query": "老街",
+   "url": "https://n.yam.com/Article/20261231562606",
+   "resolved": true
+  },
+  {
    "title": "高雄別只會去愛河、旗山老街！內行都去1景點「交通方便風景美、小店多很好逛」：適合全家出遊| 黃慈語 | 風生活",
    "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVQlN2NHlnZVAzSjRSRHVuOUZSS1JQaXZ5bzN6N2NhckFzZlNHOXJuZlBhQWswZXRld2VZOVlHTHlXbjV5dXViakZEUFFoRVZB?oc=5",
    "source": "風傳媒",
@@ -444,66 +497,6 @@
    "published_at": "2026-12-31T15:00+08:00",
    "query": "老街",
    "url": "https://www.storm.mg/lifestyle/11195869",
-   "resolved": true
-  },
-  {
-   "title": "阿里山太平山城夜遊新亮點 太平雲梯點燈串聯老街夜間觀光",
-   "google_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPejNQZEpacWRGWHRuWnZPaFRjS1doeEJfOWtZei05MzBVMjVNRTV4WlNYMjlRcm1iejdBdHVwSHZiYTFNWF9DMmxibUR0YXhRdC1vWEt0OXg3OUVqZnJxQUV0U2lFV2dkSmoyUkxhLUlIb0VJSVVOQ19nZlZTcDR4MFhNOTJtOE5vZFdUcA?oc=5",
-   "source": "PChome Online 新聞",
-   "source_site": "https://news.pchome.com.tw",
-   "published_at": "2026-12-31T14:49+08:00",
-   "query": "商圈",
-   "url": "https://news.pchome.com.tw/expense/hoomedia/20261231/index-79869978373057344013.html",
-   "resolved": true
-  },
-  {
-   "title": "嘉義太平雲梯明起11天限定夜間開放　看夕陽光雕、領券逛老街",
-   "google_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RUkc4SWFfQlB0bndrZHRJSTE5WEYtZE1LY3ZFaU83NEFaTVkzSG5RZDFzRzNVOE9TS3B3X0Y2VG1TZE00WmpnVXJvUEFTM2xLeGs2WUhQc2I4UdIBT0FVX3lxTFBKTEU0NllNemdRVkZNVHRLVWNjdTNRTE55SmtTQ0hKRmhwX2l3UXYtd2JqNk04b1VnV3NIaWQ3bkdZVGN6M3dsRUVuZ1NiMWs?oc=5",
-   "source": "ETtoday旅遊雲",
-   "source_site": "https://travel.ettoday.net",
-   "published_at": "2026-12-31T14:36+08:00",
-   "query": "老街",
-   "url": "https://travel.ettoday.net/article/3297767.htm",
-   "resolved": true
-  },
-  {
-   "title": "嘉義太平雲梯推夜遊新玩法 新春連假延長老街營業時間再送折價券",
-   "google_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BcEtUeFhLUzBOS1JXX2tqY2FKSUZaN2FGUFJsamV4UWZ6V0V3b3lJUC1yS09zV1I5YU0tcG9aeWNqanluekF2dVM4OXRXRWdC0gFWQVVfeXFMTjVTbEoyeGZiMk1BZW5ZWlZ6TlRMcE1sNFBaZVFoM0lDNE0zWEtOLUtkc2ZzcTE5a3FsTVdXVVlGRmRaNkI5ZGRlSlpBbkR5X21obnJ1Z3c?oc=5",
-   "source": "UDN",
-   "source_site": "https://udn.com",
-   "published_at": "2026-12-31T13:58+08:00",
-   "query": "老街",
-   "url": "https://udn.com/news/story/7326/9973080",
-   "resolved": true
-  },
-  {
-   "title": "中央大案都在 1 月截止，這期補地方小額：桃園智慧製造 30 萬、商圈 50 萬，參展補助桃園 2/26、新北 3/1",
-   "google_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rLVR5NGFzZTdOLTFYQ1BKVTF1TFZBSHFyeVJyRWRBWHN4MVdyRVBDV1p6OURLWUVZdXNLaDZQTXcteS00V3ZiWlJ3RWMyU19oR1lUdExUb2V3VHJFZEHSAWNBVV95cUxOZTNSRHVLSjFtV1Z4c0hRUGJSc0diU2x1bXIwZzlMcVZabkZvTFROalgtRkdyYXEtTEJhZDlXX0NIbU5EU1lqVHRUOUVMN0RINVJXU0J0X1duNXlQVUVxWnoyNjQ?oc=5",
-   "source": "vocus.cc",
-   "source_site": "https://vocus.cc",
-   "published_at": "2026-12-31T13:50+08:00",
-   "query": "商圈",
-   "url": "https://vocus.cc/article/6b35cf0dfd89780001963b20",
-   "resolved": true
-  },
-  {
-   "title": "臺東警察分局元旦連假加強交管 鎖定市區商圈與觀光熱點",
-   "google_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hZnFvd3RzQmItMGNhVVFjbHFmY3dsd2xxakcybmNlQmxoLVN4RTNEU2RScXJLV1VnOTNoeDRleEF2VDFUalJCOFZtYlUxMlcyMWc?oc=5",
-   "source": "蕃新聞",
-   "source_site": "https://n.yam.com",
-   "published_at": "2026-12-31T13:39+08:00",
-   "query": "商圈",
-   "url": "https://n.yam.com/Article/20261231941801",
-   "resolved": true
-  },
-  {
-   "title": "HTC VIVEE 麻吉快閃店進駐中山商圈　隱藏款「黑嚕嚕貓」首度亮相　三款限量毛毛動物造型新衣陸續開賣　跨年開幕祭出 1 元加購優惠",
-   "google_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnMFJJeVpsQzBWb0h6b1kwNVNSNDBLc01HRW1MWnpvU0F6RnVZTnoxWnVsalJWM2llbHNpbzJiSGRCR09wcWVxeDhKZGV3alAwQmNsRNIBWkFVX3lxTE5rZFZqQVZpOVpORFQwVmphQnVmUkVadERBLXNOcHlDQk9nYmwwa0JrWnVvQWhmQmRLd0JobkFSalZBZUdjaTExQlV1SHBsbjBnelJWUl9EVjZnQQ?oc=5",
-   "source": "3C 達人廖阿輝",
-   "source_site": "https://ahui3c.com",
-   "published_at": "2026-12-31T12:59+08:00",
-   "query": "商圈",
-   "url": "https://ahui3c.com/149015/htc-vivee-shop-2",
    "resolved": true
   }
  ]
