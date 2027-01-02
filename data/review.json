@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T07:18:27+08:00",
+ "updated_at": "2027-01-02T12:18:10+08:00",
  "reviewed": {
   "https://agora0.github.io/news/cna/2026/12/18/CNA-%E6%97%A5%E8%97%A5%E6%9C%AC%E8%88%96%E9%80%B2%E9%A7%90%E6%96%B0%E7%AB%B9%E6%99%B6%E5%93%81%E5%9F%8E-%E6%B7%B1%E5%8C%96%E7%AB%99%E5%89%8D%E5%95%86%E5%9C%88%E5%B8%83%E5%B1%80.html": {
    "decision": "kept",
@@ -182,6 +182,11 @@
    "reason": "治安車禍",
    "at": "2026-12-26"
   },
+  "https://news.ltn.com.tw/news/Taipei/breakingnews/5690141": {
+   "decision": "hidden",
+   "reason": "治安車禍",
+   "at": "2027-01-02"
+  },
   "https://news.ltn.com.tw/news/Taoyuan/breakingnews/5686251": {
    "decision": "kept",
    "item": "20261228-zhongping-traffic",
@@ -241,6 +246,11 @@
    "decision": "hidden",
    "reason": "業配遊記",
    "at": "2026-12-29"
+  },
+  "https://news.tvbs.com.tw/local/4074118": {
+   "decision": "hidden",
+   "reason": "治安車禍",
+   "at": "2027-01-02"
   },
   "https://news.tvbs.com.tw/world/4073477": {
    "decision": "hidden",
@@ -347,11 +357,6 @@
    "item": "20261223-moea-district-results",
    "at": "2026-12-24"
   },
-  "https://tw.news.yahoo.com/%E7%99%BE%E8%B2%A8%E5%95%86%E5%9C%88%E9%81%87%E8%B2%A1%E7%A5%9E%E7%88%BA-%E5%8F%B0%E4%B8%AD13%E8%99%95%E8%A1%8C%E4%BA%BA%E8%99%9F%E8%AA%8C%E8%AE%8A-q%E7%89%88%E7%A5%9E%E6%98%8E-101602294.html": {
-   "decision": "hidden",
-   "reason": "非商圈",
-   "at": "2027-01-01"
-  },
   "https://tw.news.yahoo.com/%E8%B2%A1%E7%A5%9E%E7%88%BA%E9%A7%90%E5%95%86%E5%9C%88-%E5%8F%B0%E4%B8%AD%E8%B7%AF%E5%8F%A3%E7%8F%BE-%E7%A5%9E%E4%BB%99-%E8%A1%8C%E4%BA%BA%E8%99%9F%E8%AA%8C-154400933.html": {
    "decision": "hidden",
    "reason": "非商圈",
@@ -378,6 +383,11 @@
    "at": "2026-12-21"
   },
   "https://udn.com/news/story/7320/9975595": {
+   "decision": "hidden",
+   "reason": "治安車禍",
+   "at": "2027-01-02"
+  },
+  "https://video.udn.com/news/1335436": {
    "decision": "hidden",
    "reason": "治安車禍",
    "at": "2027-01-02"
@@ -522,6 +532,11 @@
    "reason": "非商圈",
    "at": "2026-12-29"
   },
+  "https://www.eracom.com.tw/EraNews/Home/Society/2027-01-01/2572493.html": {
+   "decision": "hidden",
+   "reason": "治安車禍",
+   "at": "2027-01-02"
+  },
   "https://www.ettoday.net/news/20270101/3298231.htm": {
    "decision": "hidden",
    "reason": "治安車禍",
@@ -560,11 +575,6 @@
   "https://www.ftvnews.com.tw/shortvideo/detail/9zsyiqrdKZw": {
    "decision": "hidden",
    "reason": "治安車禍",
-   "at": "2027-01-02"
-  },
-  "https://www.ftvnews.com.tw/shortvideo/detail/ZLPJCuSyfdg": {
-   "decision": "hidden",
-   "reason": "非商圈",
    "at": "2027-01-02"
   },
   "https://www.iwaishin.com/29885/": {
@@ -612,11 +622,6 @@
    "reason": "治安車禍",
    "at": "2026-12-28"
   },
-  "https://www.mirrormedia.mg/external/setn_1965278": {
-   "decision": "hidden",
-   "reason": "非商圈",
-   "at": "2027-01-02"
-  },
   "https://www.mnews.tw/external/mirrordaily106384": {
    "decision": "hidden",
    "reason": "治安車禍",
@@ -636,6 +641,11 @@
    "decision": "hidden",
    "reason": "國外",
    "at": "2026-12-23"
+  },
+  "https://www.msn.cn/zh-cn/money/%E9%80%9A%E7%94%A8/%E5%8D%97%E4%BA%AC%E9%87%8D%E7%82%B9%E5%95%86%E5%9C%88%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%90%A5%E4%B8%9A%E9%A2%9D%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF26-6/ar-AA2kM7L9": {
+   "decision": "hidden",
+   "reason": "國外",
+   "at": "2027-01-02"
   },
   "https://www.msn.cn/zh-cn/news/other/%E4%BD%A0%E5%A5%89%E7%8C%AE%E6%88%91%E5%9B%9E%E9%A6%88-%E5%90%B4%E6%B1%9F%E5%8C%BA%E9%A6%96%E4%B8%AA-%E5%BF%97%E7%BE%8E%E5%95%86%E5%9C%88-%E8%90%BD%E5%9C%B0/ar-AA2k8Dqc": {
    "decision": "hidden",
@@ -696,6 +706,11 @@
    "decision": "kept",
    "item": "20261228-zhongping-traffic",
    "at": "2026-12-30"
+  },
+  "https://www.msn.com/zh-tw/news/national/%E8%AD%A6%E5%8D%94%E5%8A%A9%E5%BC%B7%E5%88%B6%E9%80%81%E9%86%AB-%E4%BF%A1%E7%BE%A9%E5%95%86%E5%9C%88%E9%80%A3%E6%92%9E6%E4%BA%BA%E9%82%84%E6%BD%91%E6%B0%B4-%E6%80%AA%E7%94%B7%E6%9A%B4%E8%B5%B0%E5%8E%9F%E5%9B%A0%E6%9B%9D%E5%85%89/ar-AA2kMGiG": {
+   "decision": "hidden",
+   "reason": "治安車禍",
+   "at": "2027-01-02"
   },
   "https://www.msn.com/zh-tw/news/other/%E4%B8%80%E4%B8%AD%E5%95%86%E5%9C%88%E4%BA%94%E5%88%86%E5%9F%94-%E7%99%BE%E5%AE%B6%E9%9F%93%E6%9C%8D%E9%A3%BE-%E5%9C%B0%E4%B8%8B%E5%8C%AF%E5%85%8C23%E5%84%84-newsebc/vi-AA2kG1i2": {
    "decision": "hidden",
@@ -812,9 +827,9 @@
    "item": "20261228-htc-vivee-zhongshan",
    "at": "2026-12-31"
   },
-  "https://www.setn.com/news/1965278": {
+  "https://www.setn.com/news/1965453": {
    "decision": "hidden",
-   "reason": "非商圈",
+   "reason": "治安車禍",
    "at": "2027-01-02"
   },
   "https://www.singtao.ca/7725349/2026-12-29/news-%E6%9D%AD%E5%B7%9E%E8%BB%8A%E6%92%9E%E4%BA%BA%E7%BE%A4%E4%BA%8B%E4%BB%B6%E5%BE%8C++%E6%B9%96%E6%BF%B1%E5%95%86%E5%9C%88%E8%B7%A8%E5%B9%B4%E5%A4%9C%E8%87%A8%E6%99%82%E7%AE%A1%E6%8E%A7/": {
