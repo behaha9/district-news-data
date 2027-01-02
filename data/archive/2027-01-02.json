@@ -189,6 +189,40 @@
    "items": [],
    "discussions_added": 0,
    "discussions_updated": 0
+  },
+  {
+   "at": "2027-01-02T20:56:09+08:00",
+   "added": 1,
+   "merged": 0,
+   "items": [
+    {
+     "id": "20270102-storm-taipei-top-spot",
+     "title": "觀光署統計：台北101及信義商圈以3,667萬人次居台北景點之冠",
+     "summary": "報導引用交通部觀光署2026年1至10月統計，台北101及信義商圈遊客人次居台北市前10名之首，約3,667萬人次。",
+     "category": "商圈動向",
+     "alert": null,
+     "published_at": "2027-01-02T16:15:00+08:00",
+     "cities": [
+      "台北市"
+     ],
+     "districts": [
+      {
+       "name": "信義商圈",
+       "priority": false
+      }
+     ],
+     "sources": [
+      {
+       "outlet": "風傳媒",
+       "url": "https://www.storm.mg/lifestyle/11194840",
+       "published_at": "2027-01-02T16:15:00+08:00"
+      }
+     ],
+     "image": "https://images.storm.mg/i/w_1600,h_900,g_sm,s_jpg/gallery/2119798/gMnmK1UYGCh7WRqLlchLY4q2Lre3xcai5JeIBFYC.jpg"
+    }
+   ],
+   "discussions_added": 0,
+   "discussions_updated": 0
   }
  ]
 }

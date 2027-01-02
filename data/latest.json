@@ -1,7 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-02T16:55:33+08:00",
+ "generated_at": "2027-01-02T20:56:09+08:00",
  "items": [
+  {
+   "id": "20270102-storm-taipei-top-spot",
+   "title": "觀光署統計：台北101及信義商圈以3,667萬人次居台北景點之冠",
+   "summary": "報導引用交通部觀光署2026年1至10月統計，台北101及信義商圈遊客人次居台北市前10名之首，約3,667萬人次。",
+   "category": "商圈動向",
+   "alert": null,
+   "published_at": "2027-01-02T16:15:00+08:00",
+   "cities": [
+    "台北市"
+   ],
+   "districts": [
+    {
+     "name": "信義商圈",
+     "priority": false
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "風傳媒",
+     "url": "https://www.storm.mg/lifestyle/11194840",
+     "published_at": "2027-01-02T16:15:00+08:00"
+    }
+   ],
+   "image": "https://images.storm.mg/i/w_1600,h_900,g_sm,s_jpg/gallery/2119798/gMnmK1UYGCh7WRqLlchLY4q2Lre3xcai5JeIBFYC.jpg"
+  },
   {
    "id": "20270102-taoyuan-shopping-festival-aftermath",
    "title": "投書談桃園購物節41億元商業效益後，商圈還留下了什麼",
@@ -2076,8 +2101,7 @@
      "url": "https://www.cardu.com.tw/mpay/detail.php?67403",
      "published_at": "2026-12-23T15:28:00+08:00"
     }
-   ],
-   "image": "https://imgcloud.cardu.com.tw/201910/20261222/Cardu_6b2a90e02f0de.jpg"
+   ]
   },
   {
    "id": "20261222-tainan-district-awards",
@@ -2602,71 +2626,6 @@
      "published_at": "2026-12-20T00:00:00+08:00"
     }
    ]
-  },
-  {
-   "id": "20261219-kaohsiung-xiong-hao-guang",
-   "title": "高雄「雄好逛」串聯30大商圈，推動觀光消費",
-   "summary": "報導指高雄推出「雄好逛」，串聯30大商圈以活絡庶民經濟、帶動觀光消費（依標題整理）。",
-   "category": "營運與政策",
-   "alert": null,
-   "published_at": "2026-12-19T19:51:00+08:00",
-   "cities": [
-    "高雄市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "Yahoo奇摩新聞",
-     "url": "https://tw.news.yahoo.com/%E4%B8%B2%E8%81%AF30%E5%A4%A7%E5%95%86%E5%9C%88-2026%E7%A7%8B%E6%94%B6%E9%AB%98%E9%9B%84-%E9%9B%84%E5%A5%BD%E9%80%9B-%E9%A0%92%E7%8D%8E%E8%A1%A8%E6%8F%9A%E6%98%9F%E5%BA%97-%E5%85%B1%E5%89%B5%E5%9C%B0%E6%96%B9%E7%B6%93%E6%BF%9F%E6%A6%AE%E6%99%AF-115101016.html",
-     "published_at": "2026-12-19T19:51:00+08:00"
-    },
-    {
-     "outlet": "台灣好報",
-     "url": "https://newstaiwan.net/2026/12/19/512850/",
-     "published_at": "2026-12-19T19:51:00+08:00"
-    },
-    {
-     "outlet": "樂聯網",
-     "url": "https://leho.com.tw/archives/457835",
-     "published_at": "2026-12-19T18:53:00+08:00"
-    },
-    {
-     "outlet": "波新聞",
-     "url": "https://www.bo6s.com.tw/news_detail.php?NewsID=120129",
-     "published_at": "2026-12-19T13:59:00+08:00"
-    },
-    {
-     "outlet": "波新聞",
-     "url": "https://www.bo6s.com.tw/search_detail.php?NewsID=120129&SourceTable=newsmain",
-     "published_at": "2026-12-19T13:59:00+08:00"
-    }
-   ],
-   "image": "https://media.zenfs.com/ko/newstaiwandigi_com_938/6ad96e444e75dec74e9b17109a9e8cd8.jpg_up.jpg"
-  },
-  {
-   "id": "20261218-yanshui-manyuemei",
-   "title": "鹽水老街「漫月美行動」登場，6件新作搭配13件常設作品",
-   "summary": "報導指鹽水「漫月美行動」18日登場，以手機傳送數字訊息、跟著地圖走進老街「採花」，今年推出6件新作品。",
-   "category": "活動與街區",
-   "alert": null,
-   "published_at": "2026-12-19T19:00:00+08:00",
-   "cities": [
-    "台南市"
-   ],
-   "districts": [],
-   "sources": [
-    {
-     "outlet": "台灣大紀元",
-     "url": "https://www.epochtimes.com.tw/n520985/2026%E6%BC%AB%E6%9C%88%E7%BE%8E%E8%A1%8C%E5%8B%95%E9%96%8B%E5%B9%95-%E8%8A%B1%E7%8F%BE%E9%B9%BD%E6%B0%B4%E6%96%B0%E9%A2%A8%E6%99%AF.html",
-     "published_at": "2026-12-19T19:00:00+08:00"
-    },
-    {
-     "outlet": "中時新聞網",
-     "url": "https://truemii.chinatimes.com/content/20261218004351-265001",
-     "published_at": "2026-12-18T20:03:00+08:00"
-    }
-   ],
-   "image": "https://img.epochtimes.com.tw/upload/images/2026/12/19/891873_medium.jpg"
   }
  ],
  "discussions": []
